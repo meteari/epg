@@ -1,0 +1,18 @@
+Son calisma (UTC): 2026-12-22 07:15
+
+[open-epg Turkiye] tamam
+  SporSmart.tr     Smart Spor       36 satir (yeni)  20261220220000 +0000  ->  20261223070000 +0000
+  SporSmart2.tr    Smart Spor 2     35 satir (yeni)  20261220214500 +0000  ->  20261223080000 +0000
+  SSport.tr        S Sport          46 satir (yeni)  20261220190000 +0000  ->  20261223083000 +0000
+  SSport2.tr       S Sport 2        41 satir (yeni)  20261220200000 +0000  ->  20261223080000 +0000
+  TabiiSpor.tr     tabii Spor       33 satir (yeni)  20261220210000 +0000  ->  20261222210000 +0000
+
+[epgx.net] tamam
+  idman            İdman TV         49 satir (yeni)  20261221050000 +0300  ->  20261223110000 +0300
+  kazsport         Qazsport         41 satir (yeni)  20261221050000 +0300  ->  20261223112500 +0300
+
+[epgshare01 S Sport Plus] tamam
+  S.Sport.Plus.tr  S Sport Plus     91 satir (yeni)  20261221001500 +0300  ->  20261224233000 +0300
+  + S.Sport.Plus.1.tr ... S.Sport.Plus.20.tr: ayni 91 satir, 20 kanala yazildi
+
+Toplam: 28 kanal (20'i numarali kopya), 2192 satir (kaynaklardan 372 yeni)

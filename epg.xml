@@ -114,80 +114,48 @@
   <display-name>SSport Plus 10</display-name>
   <display-name>S Sport Plus 10 HD</display-name>
  </channel>
- <programme start="20261221210000 +0000" stop="20261221230000 +0000" channel="SporSmart.tr">
-  <title>Andorra - Murcia Tekrar</title>
-  <sub-title>İspanya Basketbol Ligi</sub-title>
-  <desc>İspanya Basketbol Ligi</desc>
- </programme>
- <programme start="20261221230000 +0000" stop="20261221233000 +0000" channel="SporSmart.tr">
-  <title>Monster Jam ''Yarış''</title>
-  <sub-title>2026</sub-title>
-  <desc>2026</desc>
- </programme>
- <programme start="20261221233000 +0000" stop="20261222013000 +0000" channel="SporSmart.tr">
-  <title>River Plate - R.Central Tekrar</title>
-  <sub-title>Arjantin Clasura</sub-title>
-  <desc>Arjantin Clasura</desc>
- </programme>
- <programme start="20261222013000 +0000" stop="20261222033000 +0000" channel="SporSmart.tr">
-  <title>Joventut - Obradoiro Tekrar</title>
-  <sub-title>İspanya Basketbol Ligi</sub-title>
-  <desc>İspanya Basketbol Ligi</desc>
- </programme>
- <programme start="20261222033000 +0000" stop="20261222050000 +0000" channel="SporSmart.tr">
-  <title>Beach Football 2026 Tekrar</title>
-  <sub-title>Beach Football 2026</sub-title>
-  <desc>Beach Football 2026</desc>
- </programme>
- <programme start="20261222050000 +0000" stop="20261222110000 +0000" channel="SporSmart.tr">
-  <title>Open Golf Turnuvası Tekrar</title>
-  <sub-title>Open Golf Turnuvası / Tekrar</sub-title>
-  <desc>Open Golf Turnuvası / "Tekrar"</desc>
- </programme>
- <programme start="20261222110000 +0000" stop="20261222111500 +0000" channel="SporSmart.tr">
-  <title>Haber 14</title>
-  <sub-title>Gündem</sub-title>
-  <desc>Gündem</desc>
- </programme>
- <programme start="20261222111500 +0000" stop="20261222121500 +0000" channel="SporSmart.tr">
-  <title>Dünyanın Futbolu 2026</title>
-  <sub-title>Highlight</sub-title>
-  <desc>Highlight</desc>
- </programme>
- <programme start="20261222121500 +0000" stop="20261222140000 +0000" channel="SporSmart.tr">
-  <title>Breogan - Real Madrid Tekrar</title>
-  <sub-title>İspanya Basketbol Ligi</sub-title>
-  <desc>İspanya Basketbol Ligi</desc>
- </programme>
- <programme start="20261222140000 +0000" stop="20261222141500 +0000" channel="SporSmart.tr">
-  <title>Haber 17</title>
-  <desc>Haber 17</desc>
- </programme>
- <programme start="20261222141500 +0000" stop="20261222161500 +0000" channel="SporSmart.tr">
-  <title>Al Qadsiah - Al Shamal Tkr</title>
-  <sub-title>Asya Şampiyonlar Ligi Elit</sub-title>
-  <desc>Asya Şampiyonlar Ligi Elit</desc>
- </programme>
- <programme start="20261222161500 +0000" stop="20261222181500 +0000" channel="SporSmart.tr">
-  <title>Al Gharafa - Al Nassr ''Tekrar''</title>
-  <sub-title>Asya Şampiyonlar Ligi Elit</sub-title>
-  <desc>Asya Şampiyonlar Ligi Elit</desc>
- </programme>
- <programme start="20261222181500 +0000" stop="20261222183000 +0000" channel="SporSmart.tr">
-  <title>Özel Haber Kuşağı</title>
-  <sub-title>Özel Haber Yayını</sub-title>
-  <desc>Özel Haber Yayını</desc>
- </programme>
- <programme start="20261222183000 +0000" stop="20261222200000 +0000" channel="SporSmart.tr">
-  <title>Smart Sahne Yeni Bölüm</title>
-  <sub-title>Eğlence Programı</sub-title>
-  <desc>Eğlence Programı</desc>
- </programme>
- <programme start="20261222200000 +0000" stop="20261222210000 +0000" channel="SporSmart.tr">
-  <title>Dünyanın Futbolu 2026</title>
-  <sub-title>Highlight</sub-title>
-  <desc>Highlight</desc>
- </programme>
+ <channel id="TabiiSpor1.tr">
+  <display-name>tabii Spor 1</display-name>
+  <display-name>Tabii Spor 1</display-name>
+  <display-name>tabii Spor 1 HD</display-name>
+  <display-name>TABII SPOR 1</display-name>
+ </channel>
+ <channel id="TabiiSpor2.tr">
+  <display-name>tabii Spor 2</display-name>
+  <display-name>Tabii Spor 2</display-name>
+  <display-name>tabii Spor 2 HD</display-name>
+  <display-name>TABII SPOR 2</display-name>
+ </channel>
+ <channel id="TabiiSpor3.tr">
+  <display-name>tabii Spor 3</display-name>
+  <display-name>Tabii Spor 3</display-name>
+  <display-name>tabii Spor 3 HD</display-name>
+  <display-name>TABII SPOR 3</display-name>
+ </channel>
+ <channel id="TabiiSpor4.tr">
+  <display-name>tabii Spor 4</display-name>
+  <display-name>Tabii Spor 4</display-name>
+  <display-name>tabii Spor 4 HD</display-name>
+  <display-name>TABII SPOR 4</display-name>
+ </channel>
+ <channel id="TabiiSpor5.tr">
+  <display-name>tabii Spor 5</display-name>
+  <display-name>Tabii Spor 5</display-name>
+  <display-name>tabii Spor 5 HD</display-name>
+  <display-name>TABII SPOR 5</display-name>
+ </channel>
+ <channel id="TabiiSpor6.tr">
+  <display-name>tabii Spor 6</display-name>
+  <display-name>Tabii Spor 6</display-name>
+  <display-name>tabii Spor 6 HD</display-name>
+  <display-name>TABII SPOR 6</display-name>
+ </channel>
+ <channel id="TabiiSpor7.tr">
+  <display-name>tabii Spor 7</display-name>
+  <display-name>Tabii Spor 7</display-name>
+  <display-name>tabii Spor 7 HD</display-name>
+  <display-name>TABII SPOR 7</display-name>
+ </channel>
  <programme start="20261222210000 +0000" stop="20261222230000 +0000" channel="SporSmart.tr">
   <title>Bahia - A. Mineiro Tekrar</title>
   <sub-title>Brezilya Ligi</sub-title>
@@ -331,66 +299,50 @@
   <sub-title>Brezilya Ligi</sub-title>
   <desc>Brezilya Ligi</desc>
  </programme>
- <programme start="20261221221500 +0000" stop="20261222001500 +0000" channel="SporSmart2.tr">
-  <title>Pakhtakor - Tractor Tekrar</title>
-  <sub-title>Asya Şampiyonlar Ligi Elit</sub-title>
-  <desc>Asya Şampiyonlar Ligi Elit</desc>
- </programme>
- <programme start="20261222001500 +0000" stop="20261222021500 +0000" channel="SporSmart2.tr">
-  <title>Cruzeiro-Internacional Tekrar</title>
-  <sub-title>Brezilya Ligi</sub-title>
-  <desc>Brezilya Ligi</desc>
- </programme>
- <programme start="20261222021500 +0000" stop="20261222050000 +0000" channel="SporSmart2.tr">
-  <title>Open Golf Turnuvası Tekrar</title>
-  <sub-title>Open Golf Turnuvası</sub-title>
-  <desc>Open Golf Turnuvası</desc>
- </programme>
- <programme start="20261222050000 +0000" stop="20261222070000 +0000" channel="SporSmart2.tr">
-  <title>Tenerife - Manresa Tekrar</title>
-  <sub-title>İspanya Basketbol Ligi</sub-title>
-  <desc>İspanya Basketbol Ligi</desc>
- </programme>
- <programme start="20261222070000 +0000" stop="20261222090000 +0000" channel="SporSmart2.tr">
-  <title>Joventut - Obradoiro Tekrar</title>
-  <sub-title>İspanya Basketbol Ligi</sub-title>
-  <desc>İspanya Basketbol Ligi</desc>
- </programme>
- <programme start="20261222090000 +0000" stop="20261222100000 +0000" channel="SporSmart2.tr">
-  <title>Dünyanın Futbolu 2026</title>
+ <programme start="20261224161500 +0000" stop="20261224163000 +0000" channel="SporSmart.tr">
+  <title>İspanya Basketbol Ligi Özetler</title>
   <sub-title>Highlight</sub-title>
   <desc>Highlight</desc>
  </programme>
- <programme start="20261222100000 +0000" stop="20261222120000 +0000" channel="SporSmart2.tr">
-  <title>River Plate - R.Central Tekrar</title>
-  <sub-title>Arjantin Clasura</sub-title>
-  <desc>Arjantin Clasura</desc>
+ <programme start="20261224163000 +0000" stop="20261224170000 +0000" channel="SporSmart.tr">
+  <title>Monster Jam ''Yarış''</title>
+  <sub-title>2026</sub-title>
+  <desc>2026</desc>
  </programme>
- <programme start="20261222120000 +0000" stop="20261222121500 +0000" channel="SporSmart2.tr">
-  <title>Haber 15</title>
+ <programme start="20261224170000 +0000" stop="20261224183000 +0000" channel="SporSmart.tr">
+  <title>Spor Ajansı Yeni Bölüm</title>
+  <sub-title>Spor Gündemi</sub-title>
+  <desc>Spor Gündemi</desc>
  </programme>
- <programme start="20261222121500 +0000" stop="20261222160000 +0000" channel="SporSmart2.tr">
-  <title>Open Golf Turnuvası Tekrar</title>
-  <sub-title>Open Golf Turnuvası</sub-title>
-  <desc>Open Golf Turnuvası</desc>
+ <programme start="20261224183000 +0000" stop="20261224200000 +0000" channel="SporSmart.tr">
+  <title>Smart Sahne Tekrar</title>
+  <sub-title>Eğlence Programı</sub-title>
+  <desc>Eğlence Programı</desc>
  </programme>
- <programme start="20261222160000 +0000" stop="20261222161500 +0000" channel="SporSmart2.tr">
-  <title>Haber 19</title>
- </programme>
- <programme start="20261222161500 +0000" stop="20261222181500 +0000" channel="SporSmart2.tr">
-  <title>Burgos - Barcelona Tekrar</title>
+ <programme start="20261224200000 +0000" stop="20261224220000 +0000" channel="SporSmart.tr">
+  <title>Breogan - Real Madrid Tekrar</title>
   <sub-title>İspanya Basketbol Ligi</sub-title>
   <desc>İspanya Basketbol Ligi</desc>
  </programme>
- <programme start="20261222181500 +0000" stop="20261222201500 +0000" channel="SporSmart2.tr">
-  <title>River Plate - R.Central Tekrar</title>
-  <sub-title>Arjantin Clasura</sub-title>
-  <desc>Arjantin Clasura</desc>
+ <programme start="20261224220000 +0000" stop="20261225000000 +0000" channel="SporSmart.tr">
+  <title>Chapecoense-Palmeiras Tkr</title>
+  <sub-title>Brezilya Ligi</sub-title>
+  <desc>Brezilya Ligi</desc>
  </programme>
- <programme start="20261222201500 +0000" stop="20261222221500 +0000" channel="SporSmart2.tr">
-  <title>Al Ahli-Shabab Al Ahli Tekrar</title>
-  <sub-title>Asya Şampiyonlar Ligi Elit</sub-title>
-  <desc>Asya Şampiyonlar Ligi Elit</desc>
+ <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="SporSmart.tr">
+  <title>Monster Jam ''Yarış''</title>
+  <sub-title>2026</sub-title>
+  <desc>2026</desc>
+ </programme>
+ <programme start="20261225003000 +0000" stop="20261225050000 +0000" channel="SporSmart.tr">
+  <title>Open Golf Turnuvası Tekrar</title>
+  <sub-title>Open Golf Turnuvası / Tekrar</sub-title>
+  <desc>Open Golf Turnuvası / "Tekrar"</desc>
+ </programme>
+ <programme start="20261225050000 +0000" stop="20261225070000 +0000" channel="SporSmart.tr">
+  <title>Open Golf Turnuvası Tekrar</title>
+  <sub-title>Open Golf Turnuvası / Tekrar</sub-title>
+  <desc>Open Golf Turnuvası / "Tekrar"</desc>
  </programme>
  <programme start="20261222221500 +0000" stop="20261222233000 +0000" channel="SporSmart2.tr">
   <title>Smart Sahne Tekrar</title>
@@ -528,73 +480,44 @@
  <programme start="20261224160000 +0000" stop="20261224161500 +0000" channel="SporSmart2.tr">
   <title>Haber 19</title>
  </programme>
- <programme start="20261221190000 +0000" stop="20261221210000 +0000" channel="SSport.tr">
-  <title>Basketbol: Euroleague</title>
-  <desc>Basketbol: Euroleague</desc>
+ <programme start="20261224161500 +0000" stop="20261224201500 +0000" channel="SporSmart2.tr">
+  <title>Open Golf Turnuvası Tekrar</title>
+  <sub-title>Open Golf Turnuvası</sub-title>
+  <desc>Open Golf Turnuvası</desc>
  </programme>
- <programme start="20261221210000 +0000" stop="20261221233000 +0000" channel="SSport.tr">
-  <title>Basketbol: NBA</title>
-  <desc>Basketbol: NBA</desc>
+ <programme start="20261224201500 +0000" stop="20261224213000 +0000" channel="SporSmart2.tr">
+  <title>Spor Ajansı Tekrar</title>
+  <sub-title>Spor Gündemi</sub-title>
+  <desc>Spor Gündemi</desc>
  </programme>
- <programme start="20261221233000 +0000" stop="20261222000000 +0000" channel="SSport.tr">
-  <title>NBA Action</title>
-  <desc>NBA Action</desc>
+ <programme start="20261224213000 +0000" stop="20261224230000 +0000" channel="SporSmart2.tr">
+  <title>Beach Football Alanya Tekrar</title>
+  <desc>Beach Football Alanya "Tekrar"</desc>
  </programme>
- <programme start="20261222000000 +0000" stop="20261222010000 +0000" channel="SSport.tr">
-  <title>Pro Bull Riders</title>
-  <desc>Pro Bull Riders</desc>
+ <programme start="20261224230000 +0000" stop="20261225010000 +0000" channel="SporSmart2.tr">
+  <title>Al Wasl - Al Ittihad Tekrar</title>
+  <sub-title>Asya Şampiyonlar Ligi Elit</sub-title>
+  <desc>Asya Şampiyonlar Ligi Elit</desc>
  </programme>
- <programme start="20261222010000 +0000" stop="20261222030000 +0000" channel="SSport.tr">
-  <title>Futbol: İspanya La Liga</title>
-  <desc>Futbol: İspanya La Liga</desc>
+ <programme start="20261225010000 +0000" stop="20261225030000 +0000" channel="SporSmart2.tr">
+  <title>Al Ahli-Shabab Al Ahli Tekrar</title>
+  <sub-title>Asya Şampiyonlar Ligi Elit</sub-title>
+  <desc>Asya Şampiyonlar Ligi Elit</desc>
  </programme>
- <programme start="20261222030000 +0000" stop="20261222033000 +0000" channel="SSport.tr">
-  <title>Racemax</title>
-  <desc>Racemax</desc>
+ <programme start="20261225030000 +0000" stop="20261225050000 +0000" channel="SporSmart2.tr">
+  <title>Al Shorta-East Bengal Tekrar</title>
+  <sub-title>Asya Şampiyonlar Ligi 2</sub-title>
+  <desc>Asya Şampiyonlar Ligi 2</desc>
  </programme>
- <programme start="20261222033000 +0000" stop="20261222053000 +0000" channel="SSport.tr">
-  <title>Basketbol: NBA</title>
-  <desc>Basketbol: NBA</desc>
+ <programme start="20261225050000 +0000" stop="20261225054500 +0000" channel="SporSmart2.tr">
+  <title>FoodBall Tekrar</title>
+  <sub-title>Nazlı Demir'in Sunduğu Program Her Çarşamba Saat 20:00'de Sporsmart 'da Sizlerle...</sub-title>
+  <desc>Nazlı Demir'in Sunduğu Program Her Çarşamba Saat 20:00'de Sporsmart 'da Sizlerle...</desc>
  </programme>
- <programme start="20261222053000 +0000" stop="20261222063000 +0000" channel="SSport.tr">
-  <title>3'te 3 NBA</title>
-  <desc>3'te 3 NBA</desc>
- </programme>
- <programme start="20261222063000 +0000" stop="20261222083000 +0000" channel="SSport.tr">
-  <title>Futbol: İspanya La Liga</title>
-  <desc>Futbol: İspanya La Liga</desc>
- </programme>
- <programme start="20261222083000 +0000" stop="20261222090000 +0000" channel="SSport.tr">
-  <title>NBA Özetler</title>
-  <desc>NBA Özetler</desc>
- </programme>
- <programme start="20261222090000 +0000" stop="20261222110000 +0000" channel="SSport.tr">
-  <title>Basketbol: Euroleague</title>
-  <desc>Basketbol: Euroleague</desc>
- </programme>
- <programme start="20261222110000 +0000" stop="20261222130000 +0000" channel="SSport.tr">
-  <title>Basketbol: NBA</title>
-  <desc>Basketbol: NBA</desc>
- </programme>
- <programme start="20261222130000 +0000" stop="20261222140000 +0000" channel="SSport.tr">
-  <title>Maça Doğru</title>
-  <desc>Maça Doğru</desc>
- </programme>
- <programme start="20261222140000 +0000" stop="20261222160000 +0000" channel="SSport.tr">
-  <title>Basketbol: Euroleague</title>
-  <desc>Basketbol: Euroleague</desc>
- </programme>
- <programme start="20261222160000 +0000" stop="20261222163000 +0000" channel="SSport.tr">
-  <title>Maçın Ardından</title>
-  <desc>Maçın Ardından</desc>
- </programme>
- <programme start="20261222163000 +0000" stop="20261222173000 +0000" channel="SSport.tr">
-  <title>Dünyanın Futbolu</title>
-  <desc>Dünyanın Futbolu</desc>
- </programme>
- <programme start="20261222173000 +0000" stop="20261222180000 +0000" channel="SSport.tr">
-  <title>Serbest Atış</title>
-  <desc>Serbest Atış</desc>
+ <programme start="20261225054500 +0000" stop="20261225074500 +0000" channel="SporSmart2.tr">
+  <title>Gremio - Mirassol Tekrar</title>
+  <sub-title>Brezilya Ligi</sub-title>
+  <desc>Brezilya Ligi</desc>
  </programme>
  <programme start="20261222180000 +0000" stop="20261222200000 +0000" channel="SSport.tr">
   <title>Basketbol: Euroleague</title>
@@ -728,69 +651,45 @@
   <title>Futbol: İspanya La Liga</title>
   <desc>Futbol: İspanya La Liga</desc>
  </programme>
- <programme start="20261221190000 +0000" stop="20261221210000 +0000" channel="SSport2.tr">
-  <title>Supercars</title>
-  <desc>Supercars</desc>
+ <programme start="20261224180000 +0000" stop="20261224183000 +0000" channel="SSport.tr">
+  <title>Racemax</title>
+  <desc>Racemax</desc>
  </programme>
- <programme start="20261221210000 +0000" stop="20261221220000 +0000" channel="SSport2.tr">
-  <title>Reaction Sports</title>
-  <desc>Reaction Sports</desc>
+ <programme start="20261224183000 +0000" stop="20261224203000 +0000" channel="SSport.tr">
+  <title>EuroLeague Özetler</title>
+  <desc>EuroLeague Özetler</desc>
  </programme>
- <programme start="20261221220000 +0000" stop="20261221230000 +0000" channel="SSport2.tr">
-  <title>Moto 3 Valencia</title>
-  <desc>Moto 3 Valencia</desc>
+ <programme start="20261224203000 +0000" stop="20261224223000 +0000" channel="SSport.tr">
+  <title>Futbol: İspanya La Liga</title>
+  <desc>Futbol: İspanya La Liga</desc>
  </programme>
- <programme start="20261221230000 +0000" stop="20261222010000 +0000" channel="SSport2.tr">
-  <title>Futbol: Serie A</title>
-  <desc>Futbol: Serie A</desc>
- </programme>
- <programme start="20261222010000 +0000" stop="20261222030000 +0000" channel="SSport2.tr">
-  <title>Basketbol: Euroleague</title>
-  <desc>Basketbol: Euroleague</desc>
- </programme>
- <programme start="20261222030000 +0000" stop="20261222040000 +0000" channel="SSport2.tr">
-  <title>Moto 2 Yarış</title>
-  <desc>Moto 2 Yarış</desc>
- </programme>
- <programme start="20261222040000 +0000" stop="20261222060000 +0000" channel="SSport2.tr">
-  <title>Futbol: Serie A</title>
-  <desc>Futbol: Serie A</desc>
- </programme>
- <programme start="20261222060000 +0000" stop="20261222080000 +0000" channel="SSport2.tr">
-  <title>Basketbol: NBA</title>
-  <desc>Basketbol: NBA</desc>
- </programme>
- <programme start="20261222080000 +0000" stop="20261222090000 +0000" channel="SSport2.tr">
-  <title>Bundesliga Özetler</title>
-  <desc>Bundesliga Özetler</desc>
- </programme>
- <programme start="20261222090000 +0000" stop="20261222100000 +0000" channel="SSport2.tr">
-  <title>Moto 3 Valencia</title>
-  <desc>Moto 3 Valencia</desc>
- </programme>
- <programme start="20261222100000 +0000" stop="20261222103000 +0000" channel="SSport2.tr">
+ <programme start="20261224223000 +0000" stop="20261224230000 +0000" channel="SSport.tr">
   <title>NBA Özetler</title>
   <desc>NBA Özetler</desc>
  </programme>
- <programme start="20261222103000 +0000" stop="20261222123000 +0000" channel="SSport2.tr">
-  <title>Futbol: Serie A</title>
-  <desc>Futbol: Serie A</desc>
+ <programme start="20261224230000 +0000" stop="20261225010000 +0000" channel="SSport.tr">
+  <title>Basketbol: NBA</title>
+  <desc>Basketbol: NBA</desc>
  </programme>
- <programme start="20261222123000 +0000" stop="20261222143000 +0000" channel="SSport2.tr">
-  <title>Basketbol: Euroleague</title>
-  <desc>Basketbol: Euroleague</desc>
+ <programme start="20261225010000 +0000" stop="20261225030000 +0000" channel="SSport.tr">
+  <title>Futbol: İspanya La Liga</title>
+  <desc>Futbol: İspanya La Liga</desc>
  </programme>
- <programme start="20261222143000 +0000" stop="20261222150000 +0000" channel="SSport2.tr">
-  <title>Made in Italy</title>
-  <desc>Made in Italy</desc>
+ <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="SSport.tr">
+  <title>La liga freetour</title>
+  <desc>La liga freetour</desc>
  </programme>
- <programme start="20261222150000 +0000" stop="20261222160000 +0000" channel="SSport2.tr">
-  <title>Dünyanın Futbolu</title>
-  <desc>Dünyanın Futbolu</desc>
+ <programme start="20261225033000 +0000" stop="20261225053000 +0000" channel="SSport.tr">
+  <title>Basketbol: NBA</title>
+  <desc>Basketbol: NBA</desc>
  </programme>
- <programme start="20261222160000 +0000" stop="20261222180000 +0000" channel="SSport2.tr">
-  <title>Basketbol: Euroleague</title>
-  <desc>Basketbol: Euroleague</desc>
+ <programme start="20261225053000 +0000" stop="20261225063000 +0000" channel="SSport.tr">
+  <title>MotoGP</title>
+  <desc>MotoGP</desc>
+ </programme>
+ <programme start="20261225063000 +0000" stop="20261225083000 +0000" channel="SSport.tr">
+  <title>Futbol: İspanya La Liga</title>
+  <desc>Futbol: İspanya La Liga</desc>
  </programme>
  <programme start="20261222180000 +0000" stop="20261222200000 +0000" channel="SSport2.tr">
   <title>Basketbol: Euroleague</title>
@@ -920,61 +819,41 @@
   <title>Basketbol: NBA</title>
   <desc>Basketbol: NBA</desc>
  </programme>
- <programme start="20261221210000 +0000" stop="20261222063000 +0000" channel="TabiiSpor.tr">
-  <title>TRT Spor Yıldız Ortak Yayın</title>
+ <programme start="20261224170000 +0000" stop="20261224190000 +0000" channel="SSport2.tr">
+  <title>Futbol: Serie A</title>
+  <desc>Futbol: Serie A</desc>
  </programme>
- <programme start="20261222063000 +0000" stop="20261222065500 +0000" channel="TabiiSpor.tr">
-  <title>Futbolun En Büyük Sahnesi</title>
+ <programme start="20261224190000 +0000" stop="20261224210000 +0000" channel="SSport2.tr">
+  <title>Basketbol: Euroleague</title>
+  <desc>Basketbol: Euroleague</desc>
  </programme>
- <programme start="20261222065500 +0000" stop="20261222083500 +0000" channel="TabiiSpor.tr">
-  <title>Kairat Almaty - Univ. Craiova</title>
-  <desc>Uefa Avrupa Konferans Ligi Futbol Karşılaşması</desc>
+ <programme start="20261224210000 +0000" stop="20261224220000 +0000" channel="SSport2.tr">
+  <title>Strongman Champions League</title>
+  <desc>Strongman Champions League</desc>
  </programme>
- <programme start="20261222083500 +0000" stop="20261222090000 +0000" channel="TabiiSpor.tr">
-  <title>Contenders</title>
+ <programme start="20261224220000 +0000" stop="20261224230000 +0000" channel="SSport2.tr">
+  <title>Moto 3 Valencia</title>
+  <desc>Moto 3 Valencia</desc>
  </programme>
- <programme start="20261222090000 +0000" stop="20261222104000 +0000" channel="TabiiSpor.tr">
-  <title>Rennes - Dinamo Zagreb</title>
-  <desc>Uefa Avrupa Ligi Futbol Karşılaşması</desc>
+ <programme start="20261224230000 +0000" stop="20261225010000 +0000" channel="SSport2.tr">
+  <title>Futbol: Serie A</title>
+  <desc>Futbol: Serie A</desc>
  </programme>
- <programme start="20261222104000 +0000" stop="20261222110000 +0000" channel="TabiiSpor.tr">
-  <title>Bizim Ligler</title>
-  <desc>Gebzespor</desc>
+ <programme start="20261225010000 +0000" stop="20261225030000 +0000" channel="SSport2.tr">
+  <title>Basketbol: Euroleague</title>
+  <desc>Basketbol: Euroleague</desc>
  </programme>
- <programme start="20261222110000 +0000" stop="20261222131000 +0000" channel="TabiiSpor.tr">
-  <title>Şampiyonlar Ligi Özetler</title>
-  <desc>Şampiyonlar Ligi'nde haftanın karşılaşmalarının özet görüntüleri ekranlarınıza geliyor.</desc>
+ <programme start="20261225030000 +0000" stop="20261225040000 +0000" channel="SSport2.tr">
+  <title>Supercars</title>
+  <desc>Supercars</desc>
  </programme>
- <programme start="20261222131000 +0000" stop="20261222140000 +0000" channel="TabiiSpor.tr">
-  <title>UEFA Avrupa Ligi Magazin</title>
-  <desc>2026-27 Sezonu 2. Bölüm</desc>
+ <programme start="20261225040000 +0000" stop="20261225060000 +0000" channel="SSport2.tr">
+  <title>Futbol: Serie A</title>
+  <desc>Futbol: Serie A</desc>
  </programme>
- <programme start="20261222140000 +0000" stop="20261222154000 +0000" channel="TabiiSpor.tr">
-  <title>Milan - Sunderland</title>
-  <desc>Uefa Avrupa Ligi Futbol Karşılaşması</desc>
- </programme>
- <programme start="20261222154000 +0000" stop="20261222155000 +0000" channel="TabiiSpor.tr">
-  <title>Onsuz Asla</title>
-  <desc>Onsuz Asla</desc>
- </programme>
- <programme start="20261222155000 +0000" stop="20261222164500 +0000" channel="TabiiSpor.tr">
-  <title>UEFA Avrupa Ligi Özetler</title>
-  <desc>UEFA Avrupa Liginde haftanın karşılaşmalarının özet görüntüleri ekranlarınıza geliyor.</desc>
- </programme>
- <programme start="20261222164500 +0000" stop="20261222171500 +0000" channel="TabiiSpor.tr">
-  <title>Karşı Karşıya</title>
-  <desc>Avrupa futbolundaki taktiksel yaklaşımlar, kulüplerin iş modelleri ve oyuncu gelişim süreçleri aktarılıyor. Futbol, felsefesi üzerinden kapsamlı bir sohbetle ele alınıyor.</desc>
- </programme>
- <programme start="20261222171500 +0000" stop="20261222185500 +0000" channel="TabiiSpor.tr">
-  <title>Anderlecht - Hoffenheim</title>
-  <desc>Uefa Avrupa Ligi Futbol Karşılaşması</desc>
- </programme>
- <programme start="20261222185500 +0000" stop="20261222192000 +0000" channel="TabiiSpor.tr">
-  <title>Futbolun En Büyük Sahnesi</title>
- </programme>
- <programme start="20261222192000 +0000" stop="20261222210000 +0000" channel="TabiiSpor.tr">
-  <title>AEK - Galatasaray</title>
-  <desc>Uefa Şampiyonlar Ligi Futbol Karşılaşması</desc>
+ <programme start="20261225060000 +0000" stop="20261225080000 +0000" channel="SSport2.tr">
+  <title>Basketbol: NBA</title>
+  <desc>Basketbol: NBA</desc>
  </programme>
  <programme start="20261222210000 +0000" stop="20261223063000 +0000" channel="TabiiSpor.tr">
   <title>TRT Spor Yıldız Ortak Yayın</title>
@@ -983,7 +862,8 @@
   <title>Futbolun En Büyük Sahnesi</title>
  </programme>
  <programme start="20261223065500 +0000" stop="20261223083500 +0000" channel="TabiiSpor.tr">
-  <title>Uefa Şampiyonlar Ligi Futbol Karşılaşmasıvıllareal - Sabah</title>
+  <title>Villareal - Sabah</title>
+  <desc>Uefa Şampiyonlar Ligi Futbol Karşılaşması</desc>
  </programme>
  <programme start="20261223083500 +0000" stop="20261223090000 +0000" channel="TabiiSpor.tr">
   <title>UEFA Şampiyonlar Ligi Magazin</title>
@@ -998,126 +878,93 @@
   <desc>UEFA Avrupa Liginde haftanın karşılaşmalarının özet görüntüleri ekranlarınıza geliyor.</desc>
  </programme>
  <programme start="20261223102500 +0000" stop="20261223120500 +0000" channel="TabiiSpor.tr">
-  <title>Uefa Şampiyonlar Ligi Futbol Karşılaşmasıbarcelona - Manchester Cıty</title>
+  <title>Barcelona - Manchester City</title>
+  <desc>Uefa Şampiyonlar Ligi Futbol Karşılaşması</desc>
  </programme>
- <programme start="20261223120500 +0000" stop="20261223123000 +0000" channel="TabiiSpor.tr">
+ <programme start="20261223120500 +0000" stop="20261223134500 +0000" channel="TabiiSpor.tr">
+  <title>Kızılyıldız - Trabzonspor</title>
+  <desc>Sırbistan'ın başkenti Belgrad'daki Rajko Mitić Stadyumunda oynanıyor.</desc>
+ </programme>
+ <programme start="20261223134500 +0000" stop="20261223141000 +0000" channel="TabiiSpor.tr">
   <title>Contenders</title>
  </programme>
- <programme start="20261223123000 +0000" stop="20261223125000 +0000" channel="TabiiSpor.tr">
+ <programme start="20261223141000 +0000" stop="20261223144500 +0000" channel="TabiiSpor.tr">
   <title>Uefa Konferans Ligi Özetler</title>
   <desc>Uefa Konferans Ligi maçlarından özet görüntüler ekrana geliyor.</desc>
  </programme>
- <programme start="20261223125000 +0000" stop="20261223134000 +0000" channel="TabiiSpor.tr">
+ <programme start="20261223144500 +0000" stop="20261223153500 +0000" channel="TabiiSpor.tr">
   <title>UEFA Avrupa Ligi Magazin</title>
   <desc>2026-27 Sezonu 2. Bölüm</desc>
  </programme>
- <programme start="20261223134000 +0000" stop="20261223152000 +0000" channel="TabiiSpor.tr">
-  <title>Uefa Şampiyonlar Ligi Futbol Karşılaşmasıvıkıng - Feyenoord</title>
+ <programme start="20261223153500 +0000" stop="20261223171500 +0000" channel="TabiiSpor.tr">
+  <title>Viking - Feyenoord</title>
+  <desc>Uefa Şampiyonlar Ligi Futbol Karşılaşması</desc>
  </programme>
- <programme start="20261223152000 +0000" stop="20261223154000 +0000" channel="TabiiSpor.tr">
-  <title>Bizim Ligler</title>
-  <desc>Gebzespor</desc>
+ <programme start="20261223171500 +0000" stop="20261223185500 +0000" channel="TabiiSpor.tr">
+  <title>Aston Villa - Psg</title>
+  <desc>Uefa Şampiyonlar Ligi Futbol Karşılaşması</desc>
  </programme>
- <programme start="20261223154000 +0000" stop="20261223172000 +0000" channel="TabiiSpor.tr">
-  <title>Uefa Şampiyonlar Ligi Futbol Karşılaşmasıaston Vılla - Psg</title>
- </programme>
- <programme start="20261223172000 +0000" stop="20261223175000 +0000" channel="TabiiSpor.tr">
+ <programme start="20261223185500 +0000" stop="20261223191500 +0000" channel="TabiiSpor.tr">
   <title>Sormazsam Olmaz</title>
   <desc>Sormazsam Olmaz</desc>
  </programme>
- <programme start="20261223175000 +0000" stop="20261223193000 +0000" channel="TabiiSpor.tr">
-  <title>İtalya Kupasıson 16 Turu Futbol Karşılaşmasıbologna - Palermo</title>
+ <programme start="20261223191500 +0000" stop="20261223210000 +0000" channel="TabiiSpor.tr">
+  <title>Inter - Lazio</title>
+  <desc>İtalya Süper Kupa Final Futbol Karşılaşması</desc>
  </programme>
- <programme start="20261223193000 +0000" stop="20261223200000 +0000" channel="TabiiSpor.tr">
-  <title>Futbolun En Büyük Sahnesi</title>
- </programme>
- <programme start="20261223200000 +0000" stop="20261223220000 +0000" channel="TabiiSpor.tr">
-  <title>Kadınlar Şampiyonlar Ligi Futbol Karşılaşması ınter - Arsenal</title>
- </programme>
- <programme start="20261223220000 +0000" stop="20261224000000 +0000" channel="TabiiSpor.tr">
+ <programme start="20261223210000 +0000" stop="20261223220000 +0000" channel="TabiiSpor.tr">
   <title>TRT Spor Yıldız Ortak Yayın</title>
  </programme>
- <programme start="20261222050000 +0300" stop="20261222060000 +0300" channel="idman">
-  <title>Выживать</title>
-  <desc>Азербайджан</desc>
+ <programme start="20261223220000 +0000" stop="20261224063000 +0000" channel="TabiiSpor.tr">
+  <title>TRT Spor Yıldız Ortak Yayın</title>
  </programme>
- <programme start="20261222060000 +0300" stop="20261222070000 +0300" channel="idman">
-  <title>Профессиональная лига Човкана</title>
-  <desc>Ход встреч на поле Човкен, стратегия игры команд и ловкость всадников освещаются широко. Динамичные моменты гонки, точные удары, быстрые атаки и эпизоды защиты демонстрируются зрителям. Предоставляется информация о правилах национальной конной игры, подготовке спортсменов и командном духе. Репортаж отражает напряженность соревнований, атмосферу соперничества и усилия, прилагаемые ради победы.</desc>
+ <programme start="20261224063000 +0000" stop="20261224065500 +0000" channel="TabiiSpor.tr">
+  <title>Futbolun En Büyük Sahnesi</title>
  </programme>
- <programme start="20261222070000 +0300" stop="20261222073000 +0300" channel="idman">
-  <title>Спортивные женщины</title>
-  <desc>Путь женщин-спортсменок к профессиональной карьере, ежедневные тренировки и процесс подготовки к соревнованиям находятся в центре внимания. Воля, физическая сила и уверенность, проявленные перед трудными испытаниями, делают их истории успеха еще более впечатляющими. Цели, стремление к победе и достижения талантливых женщин, соревнующихся в различных видах спорта, вдохновляют любителей спорта</desc>
+ <programme start="20261224065500 +0000" stop="20261224083500 +0000" channel="TabiiSpor.tr">
+  <title>Uefa Şampiyonlar Ligi Futbol Karşılaşmasıbayern Munıh - Slavıa Prag</title>
  </programme>
- <programme start="20261222073000 +0300" stop="20261222090000 +0300" channel="idman">
-  <title>⋗ Спортивное утро</title>
-  <desc>Прямой утренний эфир позволяет следить за последними событиями в мире спорта. Результаты соревнований, предстоящие встречи, важные новости, актуальные темы и примечательные спортивные факты подаются зрителям ясно и сжато. Оперативная информация, главные новости дня и полезные комментарии предоставляют интересный взгляд для тех, кто хочет начать день с энергией. Азербайджан</desc>
+ <programme start="20261224083500 +0000" stop="20261224092500 +0000" channel="TabiiSpor.tr">
+  <title>7 Metre</title>
+  <desc>Milli takım ve Süper Lig ekiplerinin son durumu , maçlarda öne çıkanlar, röportajlar, haftanın karması, kural kitabı gibi özel içerikler hentbolun nabzını tutan 7 Metrede...</desc>
  </programme>
- <programme start="20261222090000 +0300" stop="20261222110000 +0300" channel="idman">
-  <title>Валенсия Марафон 2026</title>
+ <programme start="20261224092500 +0000" stop="20261224095000 +0000" channel="TabiiSpor.tr">
+  <title>Contenders</title>
  </programme>
- <programme start="20261222110000 +0300" stop="20261222113000 +0300" channel="idman">
-  <title>Спортивные новости</title>
-  <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
+ <programme start="20261224095000 +0000" stop="20261224113000 +0000" channel="TabiiSpor.tr">
+  <title>Uefa Şampiyonlar Ligi Futbol Karşılaşmasıroma - Sportıng Cp</title>
  </programme>
- <programme start="20261222113000 +0300" stop="20261222130000 +0300" channel="idman">
-  <title>Есть футбол</title>
-  <desc>В мире футбола в центре внимания находятся самые важные события, результаты матчей и игра, демонстрируемая командами. Тактические решения, запоминающиеся эпизоды, борьба в турнирах и ожидания предстоящих встреч создают возможность для спортивных болельщиков более подробно понять происходящее на поле</desc>
+ <programme start="20261224113000 +0000" stop="20261224114500 +0000" channel="TabiiSpor.tr">
+  <title>Ultra</title>
+  <desc>Türkiye'nin farklı bölgelerinde yapılan koşular ekrana taşınıyor.</desc>
  </programme>
- <programme start="20261222130000 +0300" stop="20261222150000 +0300" channel="idman">
-  <title>Футбол. Чемпионат Испании Севилья – Малага</title>
+ <programme start="20261224114500 +0000" stop="20261224132500 +0000" channel="TabiiSpor.tr">
+  <title>Uefa Şampiyonlar Ligi Futbol Karşılaşmasıaek - Galatasaray</title>
  </programme>
- <programme start="20261222150000 +0300" stop="20261222153000 +0300" channel="idman">
-  <title>Спортивные новости</title>
-  <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
+ <programme start="20261224132500 +0000" stop="20261224135500 +0000" channel="TabiiSpor.tr">
+  <title>Karşı Karşıya</title>
+  <desc>Avrupa futbolundaki taktiksel yaklaşımlar, kulüplerin iş modelleri ve oyuncu gelişim süreçleri aktarılıyor. Futbol, felsefesi üzerinden kapsamlı bir sohbetle ele alınıyor.</desc>
  </programme>
- <programme start="20261222153000 +0300" stop="20261222163000 +0300" channel="idman">
-  <title>Обзор чемпионата Англии</title>
-  <desc>Представлены результаты матчей, проведённых в чемпионате Англии, позиции команд в турнирной таблице и основные моменты борьбы. Предоставляется подробная информация о напряжённых играх, забитых голах, решающих эпизодах, выделяющихся выступлениях и ходе соревнования за чемпионство</desc>
+ <programme start="20261224135500 +0000" stop="20261224153500 +0000" channel="TabiiSpor.tr">
+  <title>İtalya Kupasıson 16 Turu Futbol Karşılaşmasınapoli - Fıorentına</title>
  </programme>
- <programme start="20261222163000 +0300" stop="20261222170000 +0300" channel="idman">
-  <title>Лига Стар</title>
-  <desc>В мире спорта широко представляются важные события, результаты соревнований и примечательная статистика. Особенности различных видов спорта, ход состязаний, основные факторы достижения успеха и интересные факты доносятся до зрителей простыми, ясными объяснениями. Актуальная информация, аналитический подход и образовательные моменты повышают интерес к спорту и помогают лучше понимать соревнования</desc>
+ <programme start="20261224153500 +0000" stop="20261224163500 +0000" channel="TabiiSpor.tr">
+  <title>UEFA Avrupa Ligi Özetler</title>
+  <desc>UEFA Avrupa Liginde haftanın karşılaşmalarının özet görüntüleri ekranlarınıza geliyor.</desc>
  </programme>
- <programme start="20261222170000 +0300" stop="20261222180000 +0300" channel="idman">
-  <title>Плавание. Кубок мира</title>
+ <programme start="20261224163500 +0000" stop="20261224182000 +0000" channel="TabiiSpor.tr">
+  <title>Lask - Fenerbahçe , Uefa Şampiyonlar Ligi Grup Maçları</title>
+  <desc>Karşılaşma Avusturya'nın Linz kentindeki Raiffeisen Arena'da oynanıyor.</desc>
  </programme>
- <programme start="20261222180000 +0300" stop="20261222183000 +0300" channel="idman">
-  <title>Спортивные новости</title>
-  <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
+ <programme start="20261224182000 +0000" stop="20261224200000 +0000" channel="TabiiSpor.tr">
+  <title>Trabzonspor - Jablonec , Uefa Konferans Ligi Grup Maçları</title>
+  <desc>Karşılaşma Trabzon'daki Papara Park'ta oynanıyor.</desc>
  </programme>
- <programme start="20261222183000 +0300" stop="20261222190000 +0300" channel="idman">
-  <title>Последняя схватка</title>
+ <programme start="20261224200000 +0000" stop="20261224220000 +0000" channel="TabiiSpor.tr">
+  <title>Uefa Avrupa Konferans Ligi Futbol Karşılaşmasımonaco - Lıncoln Red Imps</title>
  </programme>
- <programme start="20261222190000 +0300" stop="20261222200000 +0300" channel="idman">
-  <title>Между двумя океанами</title>
-  <desc>Незримые связи между океанами играют важную роль в поддержании жизни на Земле. Холодные и тёплые течения влияют на климат побережий, подводные экосистемы и на жизнь существ, которые здесь обитают. В этом путешествии показано, как океаны взаимодействуют друг с другом, в каких условиях формируются морские леса и как богатый животный мир приспосабливается к этой изменчивой среде. Азербайджан</desc>
- </programme>
- <programme start="20261222200000 +0300" stop="20261222210000 +0300" channel="idman">
-  <title>⋗ Глобальный футбол</title>
-  <desc>В мировом футболе подробно освещаются основные темы повестки дня, результаты проведенных матчей, изменения в турнирных таблицах, подготовка команд и ожидания перед встречами. С мест событий оперативно передаются свежие новости, важные события и новости, привлекающие внимание футбольного сообщества</desc>
- </programme>
- <programme start="20261222210000 +0300" stop="20261222230000 +0300" channel="idman">
-  <title>Баскетбол</title>
-  <desc>Основными темами в баскетболе Евролиги и ФИБА являются результаты проведенных игр, выступления команд и изменения в турнирной таблице. Предоставляется подробная информация о важных моментах в матчах, отличившихся игроках и событиях, которые могут повлиять на следующий этап.</desc>
- </programme>
- <programme start="20261222230000 +0300" stop="20261223000000 +0300" channel="idman">
-  <title>Обзор чемпионата Германии</title>
-  <desc>В чемпионате Германии самые запоминающиеся моменты матчей, борьба команд, забитые голы и достигнутые результаты собираются вместе. Освещается положение в турнирной таблице, конкуренция за лидерство и ключевые события, влияющие на позиции команд в следующем этапе. Любители футбола получают полную и краткую информацию о последних играх чемпионата</desc>
- </programme>
- <programme start="20261223000000 +0300" stop="20261223013000 +0300" channel="idman">
-  <title>Настоящий Рокки</title>
-  <desc>Чак Вепнер – обычный продавец напитков из Нью-Джерси и бывший чемпион по боксу в тяжелом весе. Тяжелые травмы, полученные в бою с Сонни Листоном, принесли ему прозвище «Кровоточащий Байонн». Однако событие, изменившее его жизнь, произошло в поединке с Мухаммедом Али: Вепнер сражался с сильным соперником до конца, и эта борьба вдохновила на создание знаменитого боксерского образа. Позже он предпринимал необычные шаги, чтобы оставаться в центре внимания, и боролся за признание своей истории. Реж.: Джефф Фойерцайг. США</desc>
- </programme>
- <programme start="20261223013000 +0300" stop="20261223020000 +0300" channel="idman">
-  <title>Последняя схватка</title>
- </programme>
- <programme start="20261223020000 +0300" stop="20261223030000 +0300" channel="idman">
-  <title>Про бык</title>
-  <desc>Рассматривается динамичный и рискованный мир родео. Подробно освещается борьба профессиональных участников на быках, выступления, требующие скорости, ловкости и равновесия. Результаты соревнований, важные встречи, тактические методы спортсменов и самые запоминающиеся моменты представлены в репортажах и аналитических материалах. Также даётся познавательная информация о правилах, требованиях безопасности и уникальных особенностях этого вида спорта</desc>
- </programme>
- <programme start="20261223030000 +0300" stop="20261223050000 +0300" channel="idman">
-  <title>Футбол. Чемпионат Испании</title>
+ <programme start="20261224220000 +0000" stop="20261225000000 +0000" channel="TabiiSpor.tr">
+  <title>TRT Spor Yıldız Ortak Yayın</title>
  </programme>
  <programme start="20261223050000 +0300" stop="20261223060000 +0300" channel="idman">
   <title>Ледяные водопады</title>
@@ -1213,65 +1060,69 @@
   <title>Спортивные новости</title>
   <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
  </programme>
- <programme start="20261222050000 +0300" stop="20261222050500 +0300" channel="kazsport">
-  <title>Гимн</title>
-  <desc>Звучит Государственный Гимн</desc>
+ <programme start="20261224113000 +0300" stop="20261224133000 +0300" channel="idman">
+  <title>Футбол. Чемпионат Англии</title>
  </programme>
- <programme start="20261222050500 +0300" stop="20261222055000 +0300" channel="kazsport">
-  <title>Док. фильм</title>
-  <desc>Документальный фильм в программе телеканала</desc>
+ <programme start="20261224133000 +0300" stop="20261224140000 +0300" channel="idman">
+  <title>Мечты в гараже</title>
+  <desc>Гаражи иногда бывают не просто местом хранения автомобилей, а превращаются в очаг творчества и труда, где сбываются большие мечты. В центр внимания попадают истории людей, проявляющих интерес к технике, увлеченных спортом и идущих за своими идеями. Ручной труд, мастерство, страсть к скорости и упорство в достижении цели демонстрируются на различных примерах. Мечта, скрытая за каждым гаражом, выглядит ярче благодаря труду людей, которые её воплощают в жизнь</desc>
  </programme>
- <programme start="20261222055000 +0300" stop="20261222073500 +0300" channel="kazsport">
-  <title>Футбол. ЛЧ. 1 тур. Ливерпуль – Атлетико</title>
+ <programme start="20261224140000 +0300" stop="20261224150000 +0300" channel="idman">
+  <title>Грохочущий дым Виктория водопада</title>
+  <desc>Виктория-Фолс – одно из самых впечатляющих природных чудес Африки. Река Замбези здесь с шумом падает вниз по широким скалистым ущельям, а мощный поток воды поднимает в воздух разноцветную дымку. Это природное явление видно даже за километры от водопада. Великолепное единство воды, скал и окружающего ландшафта создает незабываемый пейзаж</desc>
  </programme>
- <programme start="20261222073500 +0300" stop="20261222080500 +0300" channel="kazsport">
-  <title>Обзор спорта</title>
-  <desc>Зрителей ждут последние новости спорта, обзоры матчей и яркие моменты недели</desc>
+ <programme start="20261224150000 +0300" stop="20261224153000 +0300" channel="idman">
+  <title>Спортивные новости</title>
+  <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
  </programme>
- <programme start="20261222080500 +0300" stop="20261222085500 +0300" channel="kazsport">
-  <title>Футбол. Обзор Лиги Европы и Лиги Конференций УЕФА</title>
-  <desc>Еуропалық клубтар арасындағы тартысты кездесулердің негізгі оқиғалары ұсынылады. Ойын нәтижелері, шешуші голдар, қауіпті шабуылдар мен қақпашылардың шеберлігі талданып, командалардың тактикалық таңдауы сараланады. Турнир кестесіндегі өзгерістер, келесі кезеңге өту мүмкіндігі және жарыстағы фавориттердің жағдайы сарапшылар пікірімен бағаланады</desc>
+ <programme start="20261224153000 +0300" stop="20261224173000 +0300" channel="idman">
+  <title>Футбол. Чемпионат Германии</title>
  </programme>
- <programme start="20261222085500 +0300" stop="20261222105500 +0300" channel="kazsport">
-  <title>⋗ Волейбол. Кубок Республики Казахстан (мужчины). 1/4 финала</title>
+ <programme start="20261224173000 +0300" stop="20261224180000 +0300" channel="idman">
+  <title>Спортивные новости</title>
+  <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
  </programme>
- <programme start="20261222105500 +0300" stop="20261222112500 +0300" channel="kazsport">
-  <title>ЛК. Итоги 6 тура. Pro Football</title>
+ <programme start="20261224180000 +0300" stop="20261224200000 +0300" channel="idman">
+  <title>⋗ Баскетбол.ФИБА Гянджа – Рилски</title>
  </programme>
- <programme start="20261222112500 +0300" stop="20261222132500 +0300" channel="kazsport">
-  <title>⋗ Волейбол. Кубок Республики Казахстан (мужчины). 1/4 финала</title>
+ <programme start="20261224200000 +0300" stop="20261224204500 +0300" channel="idman">
+  <title>Скрытые правила</title>
+  <desc>Скалы, расположенные в горных районах Азербайджана, сохраняют важные следы прошлого. Наскальные изображения, древние поселения и загадочные знаки дают ценную информацию о образе жизни людей, живших на этих землях. Во время исследований основное внимание уделяется происхождению, возрасту и научной значимости этих следов. История, скрытая в скалах, изучается заново с современной точки зрения. Азербайджан</desc>
  </programme>
- <programme start="20261222132500 +0300" stop="20261222135500 +0300" channel="kazsport">
-  <title>Футбол. Обзор Лиги чемпионов УЕФА</title>
-  <desc>Еуропаның үздік клубтары арасындағы тартыстың негізгі оқиғалары кеңінен талданады. Көрермендер алаңдағы шешуші сәттерді, нәтижеге әсер еткен голдар мен қауіпті шабуылдарды тамашалай алады. Командалардың ойын мәнері, тактикалық шешімдері, көшбасшылардың өнері және турнир кестесіндегі өзгерістер сараланады. Сондай-ақ келесі кезеңге жолдама алу мүмкіндігі мен жарыстың одан әрі өрбуіне ықпал ететін маңызды факторларға назар аударылады</desc>
+ <programme start="20261224204500 +0300" stop="20261224224500 +0300" channel="idman">
+  <title>⋗ Баскетбол.Евролига Фенербахче – Анадолу Эфес</title>
  </programme>
- <programme start="20261222135500 +0300" stop="20261222155500 +0300" channel="kazsport">
-  <title>⋗ Волейбол. Кубок Республики Казахстан (мужчины). 1/4 финала</title>
+ <programme start="20261224224500 +0300" stop="20261225010000 +0300" channel="idman">
+  <title>⋗ Баскетбол. Евролига Париж – Реал М</title>
  </programme>
- <programme start="20261222155500 +0300" stop="20261222162500 +0300" channel="kazsport">
-  <title>Обзор спорта</title>
-  <desc>Зрителей ждут последние новости спорта, обзоры матчей и яркие моменты недели</desc>
+ <programme start="20261225010000 +0300" stop="20261225030000 +0300" channel="idman">
+  <title>Футбол. Чемпионат Испании</title>
  </programme>
- <programme start="20261222162500 +0300" stop="20261222182500 +0300" channel="kazsport">
-  <title>⋗ Волейбол. Кубок Республики Казахстан (мужчины). 1/4 финала</title>
+ <programme start="20261225030000 +0300" stop="20261225040000 +0300" channel="idman">
+  <title>KOTV Классик</title>
+  <desc>Ночь боев ММА на ринге запомнится высоким темпом, точной тактикой и мощными ударами. Профессиональные спортсмены продемонстрируют все свои навыки, чтобы получить преимущество, в каждом поединке будут напряженные моменты, неожиданные повороты и великолепная борьба. Этот спортивный вечер, объединяющий различные стили боевых искусств, вызовет особый интерес у зрителей, любящих адреналин и дух соперничества</desc>
  </programme>
- <programme start="20261222182500 +0300" stop="20261222201000 +0300" channel="kazsport">
-  <title>Дзюдо. Мастерс 2026</title>
+ <programme start="20261225040000 +0300" stop="20261225050000 +0300" channel="idman">
+  <title>Выживать</title>
+  <desc>Азербайджан</desc>
  </programme>
- <programme start="20261222201000 +0300" stop="20261222204000 +0300" channel="kazsport">
-  <title>Обзор спорта</title>
-  <desc>Зрителей ждут последние новости спорта, обзоры матчей и яркие моменты недели</desc>
+ <programme start="20261225050000 +0300" stop="20261225060000 +0300" channel="idman">
+  <title>Обзор чемпионата Германии</title>
+  <desc>В чемпионате Германии самые запоминающиеся моменты матчей, борьба команд, забитые голы и достигнутые результаты собираются вместе. Освещается положение в турнирной таблице, конкуренция за лидерство и ключевые события, влияющие на позиции команд в следующем этапе. Любители футбола получают полную и краткую информацию о последних играх чемпионата</desc>
  </programme>
- <programme start="20261222204000 +0300" stop="20261222223000 +0300" channel="kazsport">
-  <title>Футбол. ЛЧ. Групповой этап. 1 тур. Манчестер Юнайтед (Англия) – Саба (Азербайджан)</title>
+ <programme start="20261225060000 +0300" stop="20261225073000 +0300" channel="idman">
+  <title>Батутная гимнастика. Кубок мира</title>
  </programme>
- <programme start="20261222223000 +0300" stop="20261222230000 +0300" channel="kazsport">
-  <title>Футбол. Обзор Лиги чемпионов УЕФА</title>
-  <desc>Еуропаның үздік клубтары арасындағы тартыстың негізгі оқиғалары кеңінен талданады. Көрермендер алаңдағы шешуші сәттерді, нәтижеге әсер еткен голдар мен қауіпті шабуылдарды тамашалай алады. Командалардың ойын мәнері, тактикалық шешімдері, көшбасшылардың өнері және турнир кестесіндегі өзгерістер сараланады. Сондай-ақ келесі кезеңге жолдама алу мүмкіндігі мен жарыстың одан әрі өрбуіне ықпал ететін маңызды факторларға назар аударылады</desc>
+ <programme start="20261225073000 +0300" stop="20261225090000 +0300" channel="idman">
+  <title>⋗ Спортивное утро</title>
+  <desc>Прямой утренний эфир позволяет следить за последними событиями в мире спорта. Результаты соревнований, предстоящие встречи, важные новости, актуальные темы и примечательные спортивные факты подаются зрителям ясно и сжато. Оперативная информация, главные новости дня и полезные комментарии предоставляют интересный взгляд для тех, кто хочет начать день с энергией. Азербайджан</desc>
  </programme>
- <programme start="20261222230000 +0300" stop="20261223050000 +0300" channel="kazsport">
-  <title>Гимн</title>
-  <desc>Звучит Государственный Гимн</desc>
+ <programme start="20261225090000 +0300" stop="20261225110000 +0300" channel="idman">
+  <title>Баскетбол. ФИБА Гянджа – Рилски</title>
+ </programme>
+ <programme start="20261225110000 +0300" stop="20261225113000 +0300" channel="idman">
+  <title>Спортивные новости</title>
+  <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
  </programme>
  <programme start="20261223050000 +0300" stop="20261223050500 +0300" channel="kazsport">
   <title>Гимн</title>
@@ -1285,28 +1136,28 @@
   <desc>Казахстан</desc>
  </programme>
  <programme start="20261223070500 +0300" stop="20261223085500 +0300" channel="kazsport">
-  <title>Футбол. ЛЧ. 2 тур. Рома (Италия) – Реал Мадрид (Испания)</title>
+  <title>⋗ Футбол. ЛЧ. 3 тур. ПСЖ (Франция) – Барселона (Испания)</title>
  </programme>
  <programme start="20261223085500 +0300" stop="20261223105500 +0300" channel="kazsport">
   <title>⋗ Волейбол. Кубок Казахстана (Мужчины). За 5-8 места</title>
  </programme>
  <programme start="20261223105500 +0300" stop="20261223112500 +0300" channel="kazsport">
-  <title>Pro football (ЛЕ. Итоги 6 тура)</title>
-  <desc>Делается обзор важных встреч в главных соревнованиях европейского футбола. Анализируется игра команд в четвертом туре Лиги чемпионов УЕФА, обсуждаются победители и неожиданные результаты. Кроме того, подводятся итоги матчей Лиги Европы и Лиги конференций, рассматриваются изменения в турнирной таблице, борьба за плей-офф и основные факторы, влияющие на последующие игры. Эксперты обращают внимание на решающие моменты на поле, оценивают тактику и возможности команд</desc>
+  <title>ПРО Хоккей (5)</title>
+  <desc>Актуальные обзоры хоккейных матчей, последние новости и анализ для настоящих болельщиков. Казахстан</desc>
  </programme>
  <programme start="20261223112500 +0300" stop="20261223132500 +0300" channel="kazsport">
   <title>⋗ Волейбол. Кубок Казахстана (Мужчины). За 5-8 места</title>
  </programme>
  <programme start="20261223132500 +0300" stop="20261223135500 +0300" channel="kazsport">
-  <title>Док. фильм</title>
-  <desc>Документальный фильм в программе телеканала</desc>
+  <title>Чемпион гигант</title>
+  <desc>В уникальном репортаже о национальных героях рассказывается о силе, традициях и духе казахских батыров. Казахстан</desc>
  </programme>
  <programme start="20261223135500 +0300" stop="20261223155500 +0300" channel="kazsport">
   <title>⋗ Волейбол. Кубок Казахстана (Мужчины). Полуфинал</title>
  </programme>
  <programme start="20261223155500 +0300" stop="20261223162000 +0300" channel="kazsport">
-  <title>Обзор спорта</title>
-  <desc>Зрителей ждут последние новости спорта, обзоры матчей и яркие моменты недели</desc>
+  <title>Информационно-аналитическая программа Sport review</title>
+  <desc>Важные новости профессионального и любительского спорта, результаты международных соревнований и памятные события анализируются с экспертной точки зрения. Подробно рассматривается ход захватывающих соревнований, подготовка команд, достижения и показатели спортсменов. Представлены актуальные мнения о соревнованиях, оценки специалистов и вопросы, привлекающие внимание болельщиков, а также делается всесторонний обзор последних изменений в мире спорта. Казахстан</desc>
  </programme>
  <programme start="20261223162000 +0300" stop="20261223165000 +0300" channel="kazsport">
   <title>Футбол. Обзор Лиги чемпионов УЕФА</title>
@@ -1315,13 +1166,13 @@
  <programme start="20261223165000 +0300" stop="20261223193000 +0300" channel="kazsport">
   <title>⋗ Хоккей. КХЛ. Барыс (Астана) – Ак Барс (Казань)</title>
  </programme>
- <programme start="20261223193000 +0300" stop="20261223211500 +0300" channel="kazsport">
-  <title>Футбол. ЛЧ. 2 тур. Галатасарай – Барселона</title>
+ <programme start="20261223193000 +0300" stop="20261223212000 +0300" channel="kazsport">
+  <title>⋗ Футбол. ЛЧ. 3 тур. Бавария (Германия) – Арсенал (Англия)</title>
  </programme>
- <programme start="20261223211500 +0300" stop="20261223230000 +0300" channel="kazsport">
-  <title>Дзюдо. Мастерс 2026</title>
+ <programme start="20261223212000 +0300" stop="20261223230500 +0300" channel="kazsport">
+  <title>Бокс. Финальный этап Кубка мира</title>
  </programme>
- <programme start="20261223230000 +0300" stop="20261224050000 +0300" channel="kazsport">
+ <programme start="20261223230500 +0300" stop="20261224050000 +0300" channel="kazsport">
   <title>Гимн</title>
   <desc>Звучит Государственный Гимн</desc>
  </programme>
@@ -1329,30 +1180,83 @@
   <title>Гимн</title>
   <desc>Звучит Государственный Гимн</desc>
  </programme>
- <programme start="20261224050500 +0300" stop="20261224055500 +0300" channel="kazsport">
+ <programme start="20261224050500 +0300" stop="20261224060000 +0300" channel="kazsport">
   <title>Футбол. Обзор Лиги Европы и Лиги Конференций УЕФА</title>
   <desc>Еуропалық клубтар арасындағы тартысты кездесулердің негізгі оқиғалары ұсынылады. Ойын нәтижелері, шешуші голдар, қауіпті шабуылдар мен қақпашылардың шеберлігі талданып, командалардың тактикалық таңдауы сараланады. Турнир кестесіндегі өзгерістер, келесі кезеңге өту мүмкіндігі және жарыстағы фавориттердің жағдайы сарапшылар пікірімен бағаланады</desc>
  </programme>
- <programme start="20261224055500 +0300" stop="20261224062500 +0300" channel="kazsport">
-  <title>Обзор спорта</title>
-  <desc>Зрителей ждут последние новости спорта, обзоры матчей и яркие моменты недели</desc>
+ <programme start="20261224060000 +0300" stop="20261224063000 +0300" channel="kazsport">
+  <title>Информационно-аналитическая программа Sport review</title>
+  <desc>Важные новости профессионального и любительского спорта, результаты международных соревнований и памятные события анализируются с экспертной точки зрения. Подробно рассматривается ход захватывающих соревнований, подготовка команд, достижения и показатели спортсменов. Представлены актуальные мнения о соревнованиях, оценки специалистов и вопросы, привлекающие внимание болельщиков, а также делается всесторонний обзор последних изменений в мире спорта. Казахстан</desc>
  </programme>
- <programme start="20261224062500 +0300" stop="20261224081500 +0300" channel="kazsport">
-  <title>Футбол. ЛЧ. 2 тур. ЛАСК (Австрия) – Ливерпуль (Англия)</title>
+ <programme start="20261224063000 +0300" stop="20261224082500 +0300" channel="kazsport">
+  <title>Футбол. ЛЧ. 4 тур. АЕК (Греция) – Реал Мадрид (Испания)</title>
  </programme>
- <programme start="20261224081500 +0300" stop="20261224085500 +0300" channel="kazsport">
-  <title>Док. фильм</title>
-  <desc>Документальный фильм в программе телеканала</desc>
+ <programme start="20261224082500 +0300" stop="20261224085500 +0300" channel="kazsport">
+  <title>ПРО Хоккей (5)</title>
+  <desc>Актуальные обзоры хоккейных матчей, последние новости и анализ для настоящих болельщиков. Казахстан</desc>
  </programme>
  <programme start="20261224085500 +0300" stop="20261224105500 +0300" channel="kazsport">
   <title>⋗ Волейбол. Кубок Казахстана (Мужчины). За 7-8 места</title>
  </programme>
  <programme start="20261224105500 +0300" stop="20261224112500 +0300" channel="kazsport">
-  <title>Обзор спорта</title>
-  <desc>Зрителей ждут последние новости спорта, обзоры матчей и яркие моменты недели</desc>
+  <title>Информационно-аналитическая программа Sport review</title>
+  <desc>Важные новости профессионального и любительского спорта, результаты международных соревнований и памятные события анализируются с экспертной точки зрения. Подробно рассматривается ход захватывающих соревнований, подготовка команд, достижения и показатели спортсменов. Представлены актуальные мнения о соревнованиях, оценки специалистов и вопросы, привлекающие внимание болельщиков, а также делается всесторонний обзор последних изменений в мире спорта. Казахстан</desc>
  </programme>
  <programme start="20261224112500 +0300" stop="20261224132500 +0300" channel="kazsport">
   <title>Волейбол. Кубок Казахстана (Мужчины). За 5-6 места</title>
+ </programme>
+ <programme start="20261224132500 +0300" stop="20261224135500 +0300" channel="kazsport">
+  <title>Pro football (ЛЧ. Итоги 6 тура)</title>
+  <desc>Делается обзор важных встреч в главных соревнованиях европейского футбола. Анализируется игра команд в четвертом туре Лиги чемпионов УЕФА, обсуждаются победители и неожиданные результаты. Кроме того, подводятся итоги матчей Лиги Европы и Лиги конференций, рассматриваются изменения в турнирной таблице, борьба за плей-офф и основные факторы, влияющие на последующие игры. Эксперты обращают внимание на решающие моменты на поле, оценивают тактику и возможности команд</desc>
+ </programme>
+ <programme start="20261224135500 +0300" stop="20261224155500 +0300" channel="kazsport">
+  <title>Волейбол. Кубок Казахстана (Мужчины). За 3-4 места</title>
+ </programme>
+ <programme start="20261224155500 +0300" stop="20261224162500 +0300" channel="kazsport">
+  <title>Информационно-аналитическая программа Sport review</title>
+  <desc>Важные новости профессионального и любительского спорта, результаты международных соревнований и памятные события анализируются с экспертной точки зрения. Подробно рассматривается ход захватывающих соревнований, подготовка команд, достижения и показатели спортсменов. Представлены актуальные мнения о соревнованиях, оценки специалистов и вопросы, привлекающие внимание болельщиков, а также делается всесторонний обзор последних изменений в мире спорта. Казахстан</desc>
+ </programme>
+ <programme start="20261224162500 +0300" stop="20261224182500 +0300" channel="kazsport">
+  <title>Волейбол. Кубок Казахстана. (Мужчины) Финал</title>
+ </programme>
+ <programme start="20261224182500 +0300" stop="20261224201500 +0300" channel="kazsport">
+  <title>Футбол. ЛЧ. 4 тур. Атлетико (Испания) – Бавария (Германия)</title>
+ </programme>
+ <programme start="20261224201500 +0300" stop="20261224230000 +0300" channel="kazsport">
+  <title>Бокс. Финальный этап Кубка мира</title>
+ </programme>
+ <programme start="20261224230000 +0300" stop="20261225050000 +0300" channel="kazsport">
+  <title>Гимн</title>
+  <desc>Звучит Государственный Гимн</desc>
+ </programme>
+ <programme start="20261225050000 +0300" stop="20261225050500 +0300" channel="kazsport">
+  <title>Гимн</title>
+  <desc>Звучит Государственный Гимн</desc>
+ </programme>
+ <programme start="20261225050500 +0300" stop="20261225070000 +0300" channel="kazsport">
+  <title>Фигурное катание. Гран-при. Мужчины. Произвольная программа</title>
+ </programme>
+ <programme start="20261225070000 +0300" stop="20261225073000 +0300" channel="kazsport">
+  <title>Король ринга</title>
+  <desc>Казахстан</desc>
+ </programme>
+ <programme start="20261225073000 +0300" stop="20261225092500 +0300" channel="kazsport">
+  <title>Футбол. ЛЧ. 5 тур. Арсенал (Англия) – Боруссия Д (Германия)</title>
+ </programme>
+ <programme start="20261225092500 +0300" stop="20261225094000 +0300" channel="kazsport">
+  <title>Специальный репортаж. Противостояние на татами в Туркестане</title>
+  <desc>Казахстан</desc>
+ </programme>
+ <programme start="20261225094000 +0300" stop="20261225103000 +0300" channel="kazsport">
+  <title>Футбол. Обзор Лиги Европы и Лиги Конференций УЕФА</title>
+  <desc>Еуропалық клубтар арасындағы тартысты кездесулердің негізгі оқиғалары ұсынылады. Ойын нәтижелері, шешуші голдар, қауіпті шабуылдар мен қақпашылардың шеберлігі талданып, командалардың тактикалық таңдауы сараланады. Турнир кестесіндегі өзгерістер, келесі кезеңге өту мүмкіндігі және жарыстағы фавориттердің жағдайы сарапшылар пікірімен бағаланады</desc>
+ </programme>
+ <programme start="20261225103000 +0300" stop="20261225110000 +0300" channel="kazsport">
+  <title>ПРО Хоккей (5)</title>
+  <desc>Актуальные обзоры хоккейных матчей, последние новости и анализ для настоящих болельщиков. Казахстан</desc>
+ </programme>
+ <programme start="20261225110000 +0300" stop="20261225125000 +0300" channel="kazsport">
+  <title>Дзюдо. Мастера 2026</title>
  </programme>
  <programme start="20261223001500 +0300" stop="20261223011500 +0300" channel="S.Sport.Plus.tr">
   <title lang="tr">R.Smith – R.Owen</title>
@@ -3387,6 +3291,11 @@
  <programme start="20261230224500 +0300" stop="20261231010000 +0300" channel="S.Sport.Plus.10.tr">
   <title lang="tr">Paris – Kizilyildiz</title>
   <desc lang="tr">Euroleague. Devam eden: Bayern Münih – Beşiktaş Fuzul (Euroleague); Asvel Villeurbanne – Olympiakos (Euroleague); Virtus Bologna – Olimpia Milano (Euroleague).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261223200000 +0300" stop="20261223221500 +0300" channel="TabiiSpor6.tr">
+  <title lang="tr">Tofaş – Basket Napoli</title>
+  <desc lang="tr">Eurocup.</desc>
   <category lang="tr">Sport</category>
  </programme>
 </tv>

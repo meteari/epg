@@ -1,4 +1,4 @@
-Son calisma (UTC): 2026-12-23 10:13 (ara calisma: yalniz web sayfalari okundu)
+Son calisma (UTC): 2026-12-23 18:57 (ara calisma: yalniz web sayfalari okundu)
 
 [open-epg Turkiye] atlandi (ara calisma; onceki dosyadaki satirlar tasindi)
   SporSmart.tr     Smart Spor       38 satir (onceki dosyadan)  20261222210000 +0000  ->  20261225050000 +0000
@@ -11,11 +11,11 @@ Son calisma (UTC): 2026-12-23 10:13 (ara calisma: yalniz web sayfalari okundu)
   idman            İdman TV         44 satir (onceki dosyadan)  20261223050000 +0300  ->  20261225110000 +0300
   kazsport         Qazsport         38 satir (onceki dosyadan)  20261223050000 +0300  ->  20261225110000 +0300
 
-[sporekrani S Sport Plus] tamam (40 yayin, 37 satir, sayfa verisinden)
-  S.Sport.Plus.tr  S Sport Plus     37 satir (yeni)  20261223001500 +0300  ->  20261230224500 +0300
-  + S.Sport.Plus.1.tr ... S.Sport.Plus.10.tr: ayni 37 satir, 10 kanala yazildi
+[sporekrani S Sport Plus] tamam (120 yayin, 98 satir, sayfa verisinden)
+  S.Sport.Plus.tr  S Sport Plus     98 satir (yeni)  20261223001500 +0300  ->  20270112223000 +0300
+  + S.Sport.Plus.1.tr ... S.Sport.Plus.10.tr: ayni 98 satir, 10 kanala yazildi
 
-[sporekrani tabii Spor 1-7] tamam (sayfada 1 yayin, bu kanallara 1 satir)
+[sporekrani tabii Spor 1-7] tamam (sayfada 67 yayin, bu kanallara 1 satir)
   TabiiSpor1.tr    tabii Spor 1      0 satir (mac yok)
   TabiiSpor2.tr    tabii Spor 2      0 satir (mac yok)
   TabiiSpor3.tr    tabii Spor 3      0 satir (mac yok)
@@ -24,4 +24,4 @@ Son calisma (UTC): 2026-12-23 10:13 (ara calisma: yalniz web sayfalari okundu)
   TabiiSpor6.tr    tabii Spor 6      1 satir (yeni)  20261223200000 +0300  ->  20261223200000 +0300
   TabiiSpor7.tr    tabii Spor 7      0 satir (mac yok)
 
-Toplam: 25 kanal (10'i numarali kopya), 680 satir (kaynaklardan 38 yeni)
+Toplam: 25 kanal (10'i numarali kopya), 1351 satir (kaynaklardan 99 yeni)

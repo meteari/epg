@@ -1258,69 +1258,9 @@
  <programme start="20261225110000 +0300" stop="20261225125000 +0300" channel="kazsport">
   <title>Дзюдо. Мастера 2026</title>
  </programme>
- <programme start="20261223001500 +0300" stop="20261223011500 +0300" channel="S.Sport.Plus.tr">
-  <title lang="tr">R.Smith – R.Owen</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223063000 +0300" stop="20261223084500 +0300" channel="S.Sport.Plus.tr">
-  <title lang="tr">GS Warriors – Dallas Mavericks</title>
-  <desc lang="tr">NBA.</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223153000 +0300" stop="20261223163000 +0300" channel="S.Sport.Plus.tr">
-  <title lang="tr">N.Springer – R.Arihara</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223164000 +0300" stop="20261223174000 +0300" channel="S.Sport.Plus.tr">
-  <title lang="tr">R.Joyce – N.Kumar</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223174000 +0300" stop="20261223184000 +0300" channel="S.Sport.Plus.tr">
-  <title lang="tr">R.Smith – A.Soutar</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223184000 +0300" stop="20261223190000 +0300" channel="S.Sport.Plus.tr">
-  <title lang="tr">L.Woodhouse – M. L.Leung</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223190000 +0300" stop="20261223210000 +0300" channel="S.Sport.Plus.tr">
-  <title lang="tr">Dubai Basket – Panathinaikos</title>
-  <desc lang="tr">Euroleague. Aynı saatte: Al Ahli – Al Nassr Riyadh (Suudi Arabistan Süper Kupasi). Devam eden: L.Woodhouse – M. L.Leung (PDC Dünya Dart Şampiyonasi).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223210000 +0300" stop="20261223220000 +0300" channel="S.Sport.Plus.tr">
-  <title lang="tr">Zalgiris Kaunas – Valencia Basket</title>
-  <desc lang="tr">Euroleague. Devam eden: Dubai Basket – Panathinaikos (Euroleague).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223220000 +0300" stop="20261223220500 +0300" channel="S.Sport.Plus.tr">
-  <title lang="tr">Kizilyildiz – Baskonia</title>
-  <desc lang="tr">Euroleague. Aynı saatte: W.Nijman – M.Hopp (PDC Dünya Dart Şampiyonasi). Devam eden: Zalgiris Kaunas – Valencia Basket (Euroleague).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223220500 +0300" stop="20261223223000 +0300" channel="S.Sport.Plus.tr">
-  <title lang="tr">Maccabi Fox – Anadolu Efes</title>
-  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Valencia Basket (Euroleague); Kizilyildiz – Baskonia (Euroleague); W.Nijman – M.Hopp (PDC Dünya Dart Şampiyonasi).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223223000 +0300" stop="20261223231500 +0300" channel="S.Sport.Plus.tr">
-  <title lang="tr">Olimpia Milano – Paris</title>
-  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Valencia Basket (Euroleague); Kizilyildiz – Baskonia (Euroleague); W.Nijman – M.Hopp (PDC Dünya Dart Şampiyonasi); Maccabi Fox – Anadolu Efes (Euroleague).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223231500 +0300" stop="20261224001500 +0300" channel="S.Sport.Plus.tr">
-  <title lang="tr">R.Searle – C.Crabtree</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Kizilyildiz – Baskonia (Euroleague); Maccabi Fox – Anadolu Efes (Euroleague); Olimpia Milano – Paris (Euroleague).</desc>
-  <category lang="tr">Sport</category>
- </programme>
  <programme start="20261224001500 +0300" stop="20261224010000 +0300" channel="S.Sport.Plus.tr">
   <title lang="tr">M.Van Gerwen – K.Barry</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Maccabi Fox – Anadolu Efes (Euroleague); Olimpia Milano – Paris (Euroleague).</desc>
+  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261224010000 +0300" stop="20261224020000 +0300" channel="S.Sport.Plus.tr">
@@ -1743,74 +1683,59 @@
   <desc lang="tr">Euroleague. Aynı saatte: Panathinaikos – Valencia Basket (Euroleague). Devam eden: Leipzig – Stuttgart (Almanya Bundesliga); Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270112223000 +0300" stop="20270113003000 +0300" channel="S.Sport.Plus.tr">
+ <programme start="20270112223000 +0300" stop="20270113004500 +0300" channel="S.Sport.Plus.tr">
   <title lang="tr">Augsburg – Monchengladbach</title>
-  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga); Barcelona – Olimpia Milano (Euroleague); Virtus Bologna – Anadolu Efes (Euroleague). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223001500 +0300" stop="20261223011500 +0300" channel="S.Sport.Plus.1.tr">
-  <title lang="tr">R.Smith – R.Owen</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270113200000 +0300" stop="20270113203000 +0300" channel="S.Sport.Plus.tr">
+  <title lang="tr">Beşiktaş Fuzul – Partizan</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223063000 +0300" stop="20261223084500 +0300" channel="S.Sport.Plus.1.tr">
-  <title lang="tr">GS Warriors – Dallas Mavericks</title>
-  <desc lang="tr">NBA.</desc>
+ <programme start="20270113203000 +0300" stop="20270113221500 +0300" channel="S.Sport.Plus.tr">
+  <title lang="tr">Elversberg – Eintracht Frankfurt</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Beşiktaş Fuzul – Partizan (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223153000 +0300" stop="20261223163000 +0300" channel="S.Sport.Plus.1.tr">
-  <title lang="tr">N.Springer – R.Arihara</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270113221500 +0300" stop="20270113223000 +0300" channel="S.Sport.Plus.tr">
+  <title lang="tr">Olympiakos – Baskonia</title>
+  <desc lang="tr">Euroleague. Devam eden: Elversberg – Eintracht Frankfurt (Almanya Bundesliga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223164000 +0300" stop="20261223174000 +0300" channel="S.Sport.Plus.1.tr">
-  <title lang="tr">R.Joyce – N.Kumar</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270113223000 +0300" stop="20270114003000 +0300" channel="S.Sport.Plus.tr">
+  <title lang="tr">Bayern Münih – Bayer Leverkusen</title>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Freiburg – Hamburg (Almanya Bundesliga); Union Berlin – Paderborn (Almanya Bundesliga). Devam eden: Olympiakos – Baskonia (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223174000 +0300" stop="20261223184000 +0300" channel="S.Sport.Plus.1.tr">
-  <title lang="tr">R.Smith – A.Soutar</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270114210000 +0300" stop="20270114214500 +0300" channel="S.Sport.Plus.tr">
+  <title lang="tr">Zalgiris Kaunas – Kizilyildiz</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223184000 +0300" stop="20261223190000 +0300" channel="S.Sport.Plus.1.tr">
-  <title lang="tr">L.Woodhouse – M. L.Leung</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270114214500 +0300" stop="20270114221500 +0300" channel="S.Sport.Plus.tr">
+  <title lang="tr">Hapoel Tel Aviv – Valencia Basket</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223190000 +0300" stop="20261223210000 +0300" channel="S.Sport.Plus.1.tr">
-  <title lang="tr">Dubai Basket – Panathinaikos</title>
-  <desc lang="tr">Euroleague. Aynı saatte: Al Ahli – Al Nassr Riyadh (Suudi Arabistan Süper Kupasi). Devam eden: L.Woodhouse – M. L.Leung (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270114221500 +0300" stop="20270114223000 +0300" channel="S.Sport.Plus.tr">
+  <title lang="tr">Panathinaikos – Bayern Münih</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague); Hapoel Tel Aviv – Valencia Basket (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223210000 +0300" stop="20261223220000 +0300" channel="S.Sport.Plus.1.tr">
-  <title lang="tr">Zalgiris Kaunas – Valencia Basket</title>
-  <desc lang="tr">Euroleague. Devam eden: Dubai Basket – Panathinaikos (Euroleague).</desc>
+ <programme start="20270114223000 +0300" stop="20270114224500 +0300" channel="S.Sport.Plus.tr">
+  <title lang="tr">Schalke 04 – Werder Bremen</title>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Olimpia Milano – Asvel Villeurbanne (Euroleague). Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague); Hapoel Tel Aviv – Valencia Basket (Euroleague); Panathinaikos – Bayern Münih (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223220000 +0300" stop="20261223220500 +0300" channel="S.Sport.Plus.1.tr">
-  <title lang="tr">Kizilyildiz – Baskonia</title>
-  <desc lang="tr">Euroleague. Aynı saatte: W.Nijman – M.Hopp (PDC Dünya Dart Şampiyonasi). Devam eden: Zalgiris Kaunas – Valencia Basket (Euroleague).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223220500 +0300" stop="20261223223000 +0300" channel="S.Sport.Plus.1.tr">
-  <title lang="tr">Maccabi Fox – Anadolu Efes</title>
-  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Valencia Basket (Euroleague); Kizilyildiz – Baskonia (Euroleague); W.Nijman – M.Hopp (PDC Dünya Dart Şampiyonasi).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223223000 +0300" stop="20261223231500 +0300" channel="S.Sport.Plus.1.tr">
-  <title lang="tr">Olimpia Milano – Paris</title>
-  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Valencia Basket (Euroleague); Kizilyildiz – Baskonia (Euroleague); W.Nijman – M.Hopp (PDC Dünya Dart Şampiyonasi); Maccabi Fox – Anadolu Efes (Euroleague).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223231500 +0300" stop="20261224001500 +0300" channel="S.Sport.Plus.1.tr">
-  <title lang="tr">R.Searle – C.Crabtree</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Kizilyildiz – Baskonia (Euroleague); Maccabi Fox – Anadolu Efes (Euroleague); Olimpia Milano – Paris (Euroleague).</desc>
+ <programme start="20270114224500 +0300" stop="20270115010000 +0300" channel="S.Sport.Plus.tr">
+  <title lang="tr">Real Madrid – Anadolu Efes</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague); Hapoel Tel Aviv – Valencia Basket (Euroleague); Panathinaikos – Bayern Münih (Euroleague); Schalke 04 – Werder Bremen (Almanya Bundesliga); Olimpia Milano – Asvel Villeurbanne (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261224001500 +0300" stop="20261224010000 +0300" channel="S.Sport.Plus.1.tr">
   <title lang="tr">M.Van Gerwen – K.Barry</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Maccabi Fox – Anadolu Efes (Euroleague); Olimpia Milano – Paris (Euroleague).</desc>
+  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261224010000 +0300" stop="20261224020000 +0300" channel="S.Sport.Plus.1.tr">
@@ -2233,74 +2158,59 @@
   <desc lang="tr">Euroleague. Aynı saatte: Panathinaikos – Valencia Basket (Euroleague). Devam eden: Leipzig – Stuttgart (Almanya Bundesliga); Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270112223000 +0300" stop="20270113003000 +0300" channel="S.Sport.Plus.1.tr">
+ <programme start="20270112223000 +0300" stop="20270113004500 +0300" channel="S.Sport.Plus.1.tr">
   <title lang="tr">Augsburg – Monchengladbach</title>
-  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga); Barcelona – Olimpia Milano (Euroleague); Virtus Bologna – Anadolu Efes (Euroleague). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223001500 +0300" stop="20261223011500 +0300" channel="S.Sport.Plus.2.tr">
-  <title lang="tr">R.Smith – R.Owen</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270113200000 +0300" stop="20270113203000 +0300" channel="S.Sport.Plus.1.tr">
+  <title lang="tr">Beşiktaş Fuzul – Partizan</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223063000 +0300" stop="20261223084500 +0300" channel="S.Sport.Plus.2.tr">
-  <title lang="tr">GS Warriors – Dallas Mavericks</title>
-  <desc lang="tr">NBA.</desc>
+ <programme start="20270113203000 +0300" stop="20270113221500 +0300" channel="S.Sport.Plus.1.tr">
+  <title lang="tr">Elversberg – Eintracht Frankfurt</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Beşiktaş Fuzul – Partizan (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223153000 +0300" stop="20261223163000 +0300" channel="S.Sport.Plus.2.tr">
-  <title lang="tr">N.Springer – R.Arihara</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270113221500 +0300" stop="20270113223000 +0300" channel="S.Sport.Plus.1.tr">
+  <title lang="tr">Olympiakos – Baskonia</title>
+  <desc lang="tr">Euroleague. Devam eden: Elversberg – Eintracht Frankfurt (Almanya Bundesliga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223164000 +0300" stop="20261223174000 +0300" channel="S.Sport.Plus.2.tr">
-  <title lang="tr">R.Joyce – N.Kumar</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270113223000 +0300" stop="20270114003000 +0300" channel="S.Sport.Plus.1.tr">
+  <title lang="tr">Bayern Münih – Bayer Leverkusen</title>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Freiburg – Hamburg (Almanya Bundesliga); Union Berlin – Paderborn (Almanya Bundesliga). Devam eden: Olympiakos – Baskonia (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223174000 +0300" stop="20261223184000 +0300" channel="S.Sport.Plus.2.tr">
-  <title lang="tr">R.Smith – A.Soutar</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270114210000 +0300" stop="20270114214500 +0300" channel="S.Sport.Plus.1.tr">
+  <title lang="tr">Zalgiris Kaunas – Kizilyildiz</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223184000 +0300" stop="20261223190000 +0300" channel="S.Sport.Plus.2.tr">
-  <title lang="tr">L.Woodhouse – M. L.Leung</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270114214500 +0300" stop="20270114221500 +0300" channel="S.Sport.Plus.1.tr">
+  <title lang="tr">Hapoel Tel Aviv – Valencia Basket</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223190000 +0300" stop="20261223210000 +0300" channel="S.Sport.Plus.2.tr">
-  <title lang="tr">Dubai Basket – Panathinaikos</title>
-  <desc lang="tr">Euroleague. Aynı saatte: Al Ahli – Al Nassr Riyadh (Suudi Arabistan Süper Kupasi). Devam eden: L.Woodhouse – M. L.Leung (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270114221500 +0300" stop="20270114223000 +0300" channel="S.Sport.Plus.1.tr">
+  <title lang="tr">Panathinaikos – Bayern Münih</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague); Hapoel Tel Aviv – Valencia Basket (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223210000 +0300" stop="20261223220000 +0300" channel="S.Sport.Plus.2.tr">
-  <title lang="tr">Zalgiris Kaunas – Valencia Basket</title>
-  <desc lang="tr">Euroleague. Devam eden: Dubai Basket – Panathinaikos (Euroleague).</desc>
+ <programme start="20270114223000 +0300" stop="20270114224500 +0300" channel="S.Sport.Plus.1.tr">
+  <title lang="tr">Schalke 04 – Werder Bremen</title>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Olimpia Milano – Asvel Villeurbanne (Euroleague). Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague); Hapoel Tel Aviv – Valencia Basket (Euroleague); Panathinaikos – Bayern Münih (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223220000 +0300" stop="20261223220500 +0300" channel="S.Sport.Plus.2.tr">
-  <title lang="tr">Kizilyildiz – Baskonia</title>
-  <desc lang="tr">Euroleague. Aynı saatte: W.Nijman – M.Hopp (PDC Dünya Dart Şampiyonasi). Devam eden: Zalgiris Kaunas – Valencia Basket (Euroleague).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223220500 +0300" stop="20261223223000 +0300" channel="S.Sport.Plus.2.tr">
-  <title lang="tr">Maccabi Fox – Anadolu Efes</title>
-  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Valencia Basket (Euroleague); Kizilyildiz – Baskonia (Euroleague); W.Nijman – M.Hopp (PDC Dünya Dart Şampiyonasi).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223223000 +0300" stop="20261223231500 +0300" channel="S.Sport.Plus.2.tr">
-  <title lang="tr">Olimpia Milano – Paris</title>
-  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Valencia Basket (Euroleague); Kizilyildiz – Baskonia (Euroleague); W.Nijman – M.Hopp (PDC Dünya Dart Şampiyonasi); Maccabi Fox – Anadolu Efes (Euroleague).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223231500 +0300" stop="20261224001500 +0300" channel="S.Sport.Plus.2.tr">
-  <title lang="tr">R.Searle – C.Crabtree</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Kizilyildiz – Baskonia (Euroleague); Maccabi Fox – Anadolu Efes (Euroleague); Olimpia Milano – Paris (Euroleague).</desc>
+ <programme start="20270114224500 +0300" stop="20270115010000 +0300" channel="S.Sport.Plus.1.tr">
+  <title lang="tr">Real Madrid – Anadolu Efes</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague); Hapoel Tel Aviv – Valencia Basket (Euroleague); Panathinaikos – Bayern Münih (Euroleague); Schalke 04 – Werder Bremen (Almanya Bundesliga); Olimpia Milano – Asvel Villeurbanne (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261224001500 +0300" stop="20261224010000 +0300" channel="S.Sport.Plus.2.tr">
   <title lang="tr">M.Van Gerwen – K.Barry</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Maccabi Fox – Anadolu Efes (Euroleague); Olimpia Milano – Paris (Euroleague).</desc>
+  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261224010000 +0300" stop="20261224020000 +0300" channel="S.Sport.Plus.2.tr">
@@ -2723,74 +2633,59 @@
   <desc lang="tr">Euroleague. Aynı saatte: Panathinaikos – Valencia Basket (Euroleague). Devam eden: Leipzig – Stuttgart (Almanya Bundesliga); Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270112223000 +0300" stop="20270113003000 +0300" channel="S.Sport.Plus.2.tr">
+ <programme start="20270112223000 +0300" stop="20270113004500 +0300" channel="S.Sport.Plus.2.tr">
   <title lang="tr">Augsburg – Monchengladbach</title>
-  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga); Barcelona – Olimpia Milano (Euroleague); Virtus Bologna – Anadolu Efes (Euroleague). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223001500 +0300" stop="20261223011500 +0300" channel="S.Sport.Plus.3.tr">
-  <title lang="tr">R.Smith – R.Owen</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270113200000 +0300" stop="20270113203000 +0300" channel="S.Sport.Plus.2.tr">
+  <title lang="tr">Beşiktaş Fuzul – Partizan</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223063000 +0300" stop="20261223084500 +0300" channel="S.Sport.Plus.3.tr">
-  <title lang="tr">GS Warriors – Dallas Mavericks</title>
-  <desc lang="tr">NBA.</desc>
+ <programme start="20270113203000 +0300" stop="20270113221500 +0300" channel="S.Sport.Plus.2.tr">
+  <title lang="tr">Elversberg – Eintracht Frankfurt</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Beşiktaş Fuzul – Partizan (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223153000 +0300" stop="20261223163000 +0300" channel="S.Sport.Plus.3.tr">
-  <title lang="tr">N.Springer – R.Arihara</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270113221500 +0300" stop="20270113223000 +0300" channel="S.Sport.Plus.2.tr">
+  <title lang="tr">Olympiakos – Baskonia</title>
+  <desc lang="tr">Euroleague. Devam eden: Elversberg – Eintracht Frankfurt (Almanya Bundesliga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223164000 +0300" stop="20261223174000 +0300" channel="S.Sport.Plus.3.tr">
-  <title lang="tr">R.Joyce – N.Kumar</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270113223000 +0300" stop="20270114003000 +0300" channel="S.Sport.Plus.2.tr">
+  <title lang="tr">Bayern Münih – Bayer Leverkusen</title>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Freiburg – Hamburg (Almanya Bundesliga); Union Berlin – Paderborn (Almanya Bundesliga). Devam eden: Olympiakos – Baskonia (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223174000 +0300" stop="20261223184000 +0300" channel="S.Sport.Plus.3.tr">
-  <title lang="tr">R.Smith – A.Soutar</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270114210000 +0300" stop="20270114214500 +0300" channel="S.Sport.Plus.2.tr">
+  <title lang="tr">Zalgiris Kaunas – Kizilyildiz</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223184000 +0300" stop="20261223190000 +0300" channel="S.Sport.Plus.3.tr">
-  <title lang="tr">L.Woodhouse – M. L.Leung</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270114214500 +0300" stop="20270114221500 +0300" channel="S.Sport.Plus.2.tr">
+  <title lang="tr">Hapoel Tel Aviv – Valencia Basket</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223190000 +0300" stop="20261223210000 +0300" channel="S.Sport.Plus.3.tr">
-  <title lang="tr">Dubai Basket – Panathinaikos</title>
-  <desc lang="tr">Euroleague. Aynı saatte: Al Ahli – Al Nassr Riyadh (Suudi Arabistan Süper Kupasi). Devam eden: L.Woodhouse – M. L.Leung (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270114221500 +0300" stop="20270114223000 +0300" channel="S.Sport.Plus.2.tr">
+  <title lang="tr">Panathinaikos – Bayern Münih</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague); Hapoel Tel Aviv – Valencia Basket (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223210000 +0300" stop="20261223220000 +0300" channel="S.Sport.Plus.3.tr">
-  <title lang="tr">Zalgiris Kaunas – Valencia Basket</title>
-  <desc lang="tr">Euroleague. Devam eden: Dubai Basket – Panathinaikos (Euroleague).</desc>
+ <programme start="20270114223000 +0300" stop="20270114224500 +0300" channel="S.Sport.Plus.2.tr">
+  <title lang="tr">Schalke 04 – Werder Bremen</title>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Olimpia Milano – Asvel Villeurbanne (Euroleague). Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague); Hapoel Tel Aviv – Valencia Basket (Euroleague); Panathinaikos – Bayern Münih (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223220000 +0300" stop="20261223220500 +0300" channel="S.Sport.Plus.3.tr">
-  <title lang="tr">Kizilyildiz – Baskonia</title>
-  <desc lang="tr">Euroleague. Aynı saatte: W.Nijman – M.Hopp (PDC Dünya Dart Şampiyonasi). Devam eden: Zalgiris Kaunas – Valencia Basket (Euroleague).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223220500 +0300" stop="20261223223000 +0300" channel="S.Sport.Plus.3.tr">
-  <title lang="tr">Maccabi Fox – Anadolu Efes</title>
-  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Valencia Basket (Euroleague); Kizilyildiz – Baskonia (Euroleague); W.Nijman – M.Hopp (PDC Dünya Dart Şampiyonasi).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223223000 +0300" stop="20261223231500 +0300" channel="S.Sport.Plus.3.tr">
-  <title lang="tr">Olimpia Milano – Paris</title>
-  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Valencia Basket (Euroleague); Kizilyildiz – Baskonia (Euroleague); W.Nijman – M.Hopp (PDC Dünya Dart Şampiyonasi); Maccabi Fox – Anadolu Efes (Euroleague).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223231500 +0300" stop="20261224001500 +0300" channel="S.Sport.Plus.3.tr">
-  <title lang="tr">R.Searle – C.Crabtree</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Kizilyildiz – Baskonia (Euroleague); Maccabi Fox – Anadolu Efes (Euroleague); Olimpia Milano – Paris (Euroleague).</desc>
+ <programme start="20270114224500 +0300" stop="20270115010000 +0300" channel="S.Sport.Plus.2.tr">
+  <title lang="tr">Real Madrid – Anadolu Efes</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague); Hapoel Tel Aviv – Valencia Basket (Euroleague); Panathinaikos – Bayern Münih (Euroleague); Schalke 04 – Werder Bremen (Almanya Bundesliga); Olimpia Milano – Asvel Villeurbanne (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261224001500 +0300" stop="20261224010000 +0300" channel="S.Sport.Plus.3.tr">
   <title lang="tr">M.Van Gerwen – K.Barry</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Maccabi Fox – Anadolu Efes (Euroleague); Olimpia Milano – Paris (Euroleague).</desc>
+  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261224010000 +0300" stop="20261224020000 +0300" channel="S.Sport.Plus.3.tr">
@@ -3213,74 +3108,59 @@
   <desc lang="tr">Euroleague. Aynı saatte: Panathinaikos – Valencia Basket (Euroleague). Devam eden: Leipzig – Stuttgart (Almanya Bundesliga); Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270112223000 +0300" stop="20270113003000 +0300" channel="S.Sport.Plus.3.tr">
+ <programme start="20270112223000 +0300" stop="20270113004500 +0300" channel="S.Sport.Plus.3.tr">
   <title lang="tr">Augsburg – Monchengladbach</title>
-  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga); Barcelona – Olimpia Milano (Euroleague); Virtus Bologna – Anadolu Efes (Euroleague). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223001500 +0300" stop="20261223011500 +0300" channel="S.Sport.Plus.4.tr">
-  <title lang="tr">R.Smith – R.Owen</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270113200000 +0300" stop="20270113203000 +0300" channel="S.Sport.Plus.3.tr">
+  <title lang="tr">Beşiktaş Fuzul – Partizan</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223063000 +0300" stop="20261223084500 +0300" channel="S.Sport.Plus.4.tr">
-  <title lang="tr">GS Warriors – Dallas Mavericks</title>
-  <desc lang="tr">NBA.</desc>
+ <programme start="20270113203000 +0300" stop="20270113221500 +0300" channel="S.Sport.Plus.3.tr">
+  <title lang="tr">Elversberg – Eintracht Frankfurt</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Beşiktaş Fuzul – Partizan (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223153000 +0300" stop="20261223163000 +0300" channel="S.Sport.Plus.4.tr">
-  <title lang="tr">N.Springer – R.Arihara</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270113221500 +0300" stop="20270113223000 +0300" channel="S.Sport.Plus.3.tr">
+  <title lang="tr">Olympiakos – Baskonia</title>
+  <desc lang="tr">Euroleague. Devam eden: Elversberg – Eintracht Frankfurt (Almanya Bundesliga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223164000 +0300" stop="20261223174000 +0300" channel="S.Sport.Plus.4.tr">
-  <title lang="tr">R.Joyce – N.Kumar</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270113223000 +0300" stop="20270114003000 +0300" channel="S.Sport.Plus.3.tr">
+  <title lang="tr">Bayern Münih – Bayer Leverkusen</title>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Freiburg – Hamburg (Almanya Bundesliga); Union Berlin – Paderborn (Almanya Bundesliga). Devam eden: Olympiakos – Baskonia (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223174000 +0300" stop="20261223184000 +0300" channel="S.Sport.Plus.4.tr">
-  <title lang="tr">R.Smith – A.Soutar</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270114210000 +0300" stop="20270114214500 +0300" channel="S.Sport.Plus.3.tr">
+  <title lang="tr">Zalgiris Kaunas – Kizilyildiz</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223184000 +0300" stop="20261223190000 +0300" channel="S.Sport.Plus.4.tr">
-  <title lang="tr">L.Woodhouse – M. L.Leung</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270114214500 +0300" stop="20270114221500 +0300" channel="S.Sport.Plus.3.tr">
+  <title lang="tr">Hapoel Tel Aviv – Valencia Basket</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223190000 +0300" stop="20261223210000 +0300" channel="S.Sport.Plus.4.tr">
-  <title lang="tr">Dubai Basket – Panathinaikos</title>
-  <desc lang="tr">Euroleague. Aynı saatte: Al Ahli – Al Nassr Riyadh (Suudi Arabistan Süper Kupasi). Devam eden: L.Woodhouse – M. L.Leung (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270114221500 +0300" stop="20270114223000 +0300" channel="S.Sport.Plus.3.tr">
+  <title lang="tr">Panathinaikos – Bayern Münih</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague); Hapoel Tel Aviv – Valencia Basket (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223210000 +0300" stop="20261223220000 +0300" channel="S.Sport.Plus.4.tr">
-  <title lang="tr">Zalgiris Kaunas – Valencia Basket</title>
-  <desc lang="tr">Euroleague. Devam eden: Dubai Basket – Panathinaikos (Euroleague).</desc>
+ <programme start="20270114223000 +0300" stop="20270114224500 +0300" channel="S.Sport.Plus.3.tr">
+  <title lang="tr">Schalke 04 – Werder Bremen</title>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Olimpia Milano – Asvel Villeurbanne (Euroleague). Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague); Hapoel Tel Aviv – Valencia Basket (Euroleague); Panathinaikos – Bayern Münih (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223220000 +0300" stop="20261223220500 +0300" channel="S.Sport.Plus.4.tr">
-  <title lang="tr">Kizilyildiz – Baskonia</title>
-  <desc lang="tr">Euroleague. Aynı saatte: W.Nijman – M.Hopp (PDC Dünya Dart Şampiyonasi). Devam eden: Zalgiris Kaunas – Valencia Basket (Euroleague).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223220500 +0300" stop="20261223223000 +0300" channel="S.Sport.Plus.4.tr">
-  <title lang="tr">Maccabi Fox – Anadolu Efes</title>
-  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Valencia Basket (Euroleague); Kizilyildiz – Baskonia (Euroleague); W.Nijman – M.Hopp (PDC Dünya Dart Şampiyonasi).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223223000 +0300" stop="20261223231500 +0300" channel="S.Sport.Plus.4.tr">
-  <title lang="tr">Olimpia Milano – Paris</title>
-  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Valencia Basket (Euroleague); Kizilyildiz – Baskonia (Euroleague); W.Nijman – M.Hopp (PDC Dünya Dart Şampiyonasi); Maccabi Fox – Anadolu Efes (Euroleague).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223231500 +0300" stop="20261224001500 +0300" channel="S.Sport.Plus.4.tr">
-  <title lang="tr">R.Searle – C.Crabtree</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Kizilyildiz – Baskonia (Euroleague); Maccabi Fox – Anadolu Efes (Euroleague); Olimpia Milano – Paris (Euroleague).</desc>
+ <programme start="20270114224500 +0300" stop="20270115010000 +0300" channel="S.Sport.Plus.3.tr">
+  <title lang="tr">Real Madrid – Anadolu Efes</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague); Hapoel Tel Aviv – Valencia Basket (Euroleague); Panathinaikos – Bayern Münih (Euroleague); Schalke 04 – Werder Bremen (Almanya Bundesliga); Olimpia Milano – Asvel Villeurbanne (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261224001500 +0300" stop="20261224010000 +0300" channel="S.Sport.Plus.4.tr">
   <title lang="tr">M.Van Gerwen – K.Barry</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Maccabi Fox – Anadolu Efes (Euroleague); Olimpia Milano – Paris (Euroleague).</desc>
+  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261224010000 +0300" stop="20261224020000 +0300" channel="S.Sport.Plus.4.tr">
@@ -3703,74 +3583,59 @@
   <desc lang="tr">Euroleague. Aynı saatte: Panathinaikos – Valencia Basket (Euroleague). Devam eden: Leipzig – Stuttgart (Almanya Bundesliga); Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270112223000 +0300" stop="20270113003000 +0300" channel="S.Sport.Plus.4.tr">
+ <programme start="20270112223000 +0300" stop="20270113004500 +0300" channel="S.Sport.Plus.4.tr">
   <title lang="tr">Augsburg – Monchengladbach</title>
-  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga); Barcelona – Olimpia Milano (Euroleague); Virtus Bologna – Anadolu Efes (Euroleague). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223001500 +0300" stop="20261223011500 +0300" channel="S.Sport.Plus.5.tr">
-  <title lang="tr">R.Smith – R.Owen</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270113200000 +0300" stop="20270113203000 +0300" channel="S.Sport.Plus.4.tr">
+  <title lang="tr">Beşiktaş Fuzul – Partizan</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223063000 +0300" stop="20261223084500 +0300" channel="S.Sport.Plus.5.tr">
-  <title lang="tr">GS Warriors – Dallas Mavericks</title>
-  <desc lang="tr">NBA.</desc>
+ <programme start="20270113203000 +0300" stop="20270113221500 +0300" channel="S.Sport.Plus.4.tr">
+  <title lang="tr">Elversberg – Eintracht Frankfurt</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Beşiktaş Fuzul – Partizan (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223153000 +0300" stop="20261223163000 +0300" channel="S.Sport.Plus.5.tr">
-  <title lang="tr">N.Springer – R.Arihara</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270113221500 +0300" stop="20270113223000 +0300" channel="S.Sport.Plus.4.tr">
+  <title lang="tr">Olympiakos – Baskonia</title>
+  <desc lang="tr">Euroleague. Devam eden: Elversberg – Eintracht Frankfurt (Almanya Bundesliga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223164000 +0300" stop="20261223174000 +0300" channel="S.Sport.Plus.5.tr">
-  <title lang="tr">R.Joyce – N.Kumar</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270113223000 +0300" stop="20270114003000 +0300" channel="S.Sport.Plus.4.tr">
+  <title lang="tr">Bayern Münih – Bayer Leverkusen</title>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Freiburg – Hamburg (Almanya Bundesliga); Union Berlin – Paderborn (Almanya Bundesliga). Devam eden: Olympiakos – Baskonia (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223174000 +0300" stop="20261223184000 +0300" channel="S.Sport.Plus.5.tr">
-  <title lang="tr">R.Smith – A.Soutar</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270114210000 +0300" stop="20270114214500 +0300" channel="S.Sport.Plus.4.tr">
+  <title lang="tr">Zalgiris Kaunas – Kizilyildiz</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223184000 +0300" stop="20261223190000 +0300" channel="S.Sport.Plus.5.tr">
-  <title lang="tr">L.Woodhouse – M. L.Leung</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270114214500 +0300" stop="20270114221500 +0300" channel="S.Sport.Plus.4.tr">
+  <title lang="tr">Hapoel Tel Aviv – Valencia Basket</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223190000 +0300" stop="20261223210000 +0300" channel="S.Sport.Plus.5.tr">
-  <title lang="tr">Dubai Basket – Panathinaikos</title>
-  <desc lang="tr">Euroleague. Aynı saatte: Al Ahli – Al Nassr Riyadh (Suudi Arabistan Süper Kupasi). Devam eden: L.Woodhouse – M. L.Leung (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270114221500 +0300" stop="20270114223000 +0300" channel="S.Sport.Plus.4.tr">
+  <title lang="tr">Panathinaikos – Bayern Münih</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague); Hapoel Tel Aviv – Valencia Basket (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223210000 +0300" stop="20261223220000 +0300" channel="S.Sport.Plus.5.tr">
-  <title lang="tr">Zalgiris Kaunas – Valencia Basket</title>
-  <desc lang="tr">Euroleague. Devam eden: Dubai Basket – Panathinaikos (Euroleague).</desc>
+ <programme start="20270114223000 +0300" stop="20270114224500 +0300" channel="S.Sport.Plus.4.tr">
+  <title lang="tr">Schalke 04 – Werder Bremen</title>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Olimpia Milano – Asvel Villeurbanne (Euroleague). Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague); Hapoel Tel Aviv – Valencia Basket (Euroleague); Panathinaikos – Bayern Münih (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223220000 +0300" stop="20261223220500 +0300" channel="S.Sport.Plus.5.tr">
-  <title lang="tr">Kizilyildiz – Baskonia</title>
-  <desc lang="tr">Euroleague. Aynı saatte: W.Nijman – M.Hopp (PDC Dünya Dart Şampiyonasi). Devam eden: Zalgiris Kaunas – Valencia Basket (Euroleague).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223220500 +0300" stop="20261223223000 +0300" channel="S.Sport.Plus.5.tr">
-  <title lang="tr">Maccabi Fox – Anadolu Efes</title>
-  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Valencia Basket (Euroleague); Kizilyildiz – Baskonia (Euroleague); W.Nijman – M.Hopp (PDC Dünya Dart Şampiyonasi).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223223000 +0300" stop="20261223231500 +0300" channel="S.Sport.Plus.5.tr">
-  <title lang="tr">Olimpia Milano – Paris</title>
-  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Valencia Basket (Euroleague); Kizilyildiz – Baskonia (Euroleague); W.Nijman – M.Hopp (PDC Dünya Dart Şampiyonasi); Maccabi Fox – Anadolu Efes (Euroleague).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223231500 +0300" stop="20261224001500 +0300" channel="S.Sport.Plus.5.tr">
-  <title lang="tr">R.Searle – C.Crabtree</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Kizilyildiz – Baskonia (Euroleague); Maccabi Fox – Anadolu Efes (Euroleague); Olimpia Milano – Paris (Euroleague).</desc>
+ <programme start="20270114224500 +0300" stop="20270115010000 +0300" channel="S.Sport.Plus.4.tr">
+  <title lang="tr">Real Madrid – Anadolu Efes</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague); Hapoel Tel Aviv – Valencia Basket (Euroleague); Panathinaikos – Bayern Münih (Euroleague); Schalke 04 – Werder Bremen (Almanya Bundesliga); Olimpia Milano – Asvel Villeurbanne (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261224001500 +0300" stop="20261224010000 +0300" channel="S.Sport.Plus.5.tr">
   <title lang="tr">M.Van Gerwen – K.Barry</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Maccabi Fox – Anadolu Efes (Euroleague); Olimpia Milano – Paris (Euroleague).</desc>
+  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261224010000 +0300" stop="20261224020000 +0300" channel="S.Sport.Plus.5.tr">
@@ -4193,74 +4058,59 @@
   <desc lang="tr">Euroleague. Aynı saatte: Panathinaikos – Valencia Basket (Euroleague). Devam eden: Leipzig – Stuttgart (Almanya Bundesliga); Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270112223000 +0300" stop="20270113003000 +0300" channel="S.Sport.Plus.5.tr">
+ <programme start="20270112223000 +0300" stop="20270113004500 +0300" channel="S.Sport.Plus.5.tr">
   <title lang="tr">Augsburg – Monchengladbach</title>
-  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga); Barcelona – Olimpia Milano (Euroleague); Virtus Bologna – Anadolu Efes (Euroleague). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223001500 +0300" stop="20261223011500 +0300" channel="S.Sport.Plus.6.tr">
-  <title lang="tr">R.Smith – R.Owen</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270113200000 +0300" stop="20270113203000 +0300" channel="S.Sport.Plus.5.tr">
+  <title lang="tr">Beşiktaş Fuzul – Partizan</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223063000 +0300" stop="20261223084500 +0300" channel="S.Sport.Plus.6.tr">
-  <title lang="tr">GS Warriors – Dallas Mavericks</title>
-  <desc lang="tr">NBA.</desc>
+ <programme start="20270113203000 +0300" stop="20270113221500 +0300" channel="S.Sport.Plus.5.tr">
+  <title lang="tr">Elversberg – Eintracht Frankfurt</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Beşiktaş Fuzul – Partizan (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223153000 +0300" stop="20261223163000 +0300" channel="S.Sport.Plus.6.tr">
-  <title lang="tr">N.Springer – R.Arihara</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270113221500 +0300" stop="20270113223000 +0300" channel="S.Sport.Plus.5.tr">
+  <title lang="tr">Olympiakos – Baskonia</title>
+  <desc lang="tr">Euroleague. Devam eden: Elversberg – Eintracht Frankfurt (Almanya Bundesliga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223164000 +0300" stop="20261223174000 +0300" channel="S.Sport.Plus.6.tr">
-  <title lang="tr">R.Joyce – N.Kumar</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270113223000 +0300" stop="20270114003000 +0300" channel="S.Sport.Plus.5.tr">
+  <title lang="tr">Bayern Münih – Bayer Leverkusen</title>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Freiburg – Hamburg (Almanya Bundesliga); Union Berlin – Paderborn (Almanya Bundesliga). Devam eden: Olympiakos – Baskonia (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223174000 +0300" stop="20261223184000 +0300" channel="S.Sport.Plus.6.tr">
-  <title lang="tr">R.Smith – A.Soutar</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270114210000 +0300" stop="20270114214500 +0300" channel="S.Sport.Plus.5.tr">
+  <title lang="tr">Zalgiris Kaunas – Kizilyildiz</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223184000 +0300" stop="20261223190000 +0300" channel="S.Sport.Plus.6.tr">
-  <title lang="tr">L.Woodhouse – M. L.Leung</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270114214500 +0300" stop="20270114221500 +0300" channel="S.Sport.Plus.5.tr">
+  <title lang="tr">Hapoel Tel Aviv – Valencia Basket</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223190000 +0300" stop="20261223210000 +0300" channel="S.Sport.Plus.6.tr">
-  <title lang="tr">Dubai Basket – Panathinaikos</title>
-  <desc lang="tr">Euroleague. Aynı saatte: Al Ahli – Al Nassr Riyadh (Suudi Arabistan Süper Kupasi). Devam eden: L.Woodhouse – M. L.Leung (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270114221500 +0300" stop="20270114223000 +0300" channel="S.Sport.Plus.5.tr">
+  <title lang="tr">Panathinaikos – Bayern Münih</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague); Hapoel Tel Aviv – Valencia Basket (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223210000 +0300" stop="20261223220000 +0300" channel="S.Sport.Plus.6.tr">
-  <title lang="tr">Zalgiris Kaunas – Valencia Basket</title>
-  <desc lang="tr">Euroleague. Devam eden: Dubai Basket – Panathinaikos (Euroleague).</desc>
+ <programme start="20270114223000 +0300" stop="20270114224500 +0300" channel="S.Sport.Plus.5.tr">
+  <title lang="tr">Schalke 04 – Werder Bremen</title>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Olimpia Milano – Asvel Villeurbanne (Euroleague). Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague); Hapoel Tel Aviv – Valencia Basket (Euroleague); Panathinaikos – Bayern Münih (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223220000 +0300" stop="20261223220500 +0300" channel="S.Sport.Plus.6.tr">
-  <title lang="tr">Kizilyildiz – Baskonia</title>
-  <desc lang="tr">Euroleague. Aynı saatte: W.Nijman – M.Hopp (PDC Dünya Dart Şampiyonasi). Devam eden: Zalgiris Kaunas – Valencia Basket (Euroleague).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223220500 +0300" stop="20261223223000 +0300" channel="S.Sport.Plus.6.tr">
-  <title lang="tr">Maccabi Fox – Anadolu Efes</title>
-  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Valencia Basket (Euroleague); Kizilyildiz – Baskonia (Euroleague); W.Nijman – M.Hopp (PDC Dünya Dart Şampiyonasi).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223223000 +0300" stop="20261223231500 +0300" channel="S.Sport.Plus.6.tr">
-  <title lang="tr">Olimpia Milano – Paris</title>
-  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Valencia Basket (Euroleague); Kizilyildiz – Baskonia (Euroleague); W.Nijman – M.Hopp (PDC Dünya Dart Şampiyonasi); Maccabi Fox – Anadolu Efes (Euroleague).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223231500 +0300" stop="20261224001500 +0300" channel="S.Sport.Plus.6.tr">
-  <title lang="tr">R.Searle – C.Crabtree</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Kizilyildiz – Baskonia (Euroleague); Maccabi Fox – Anadolu Efes (Euroleague); Olimpia Milano – Paris (Euroleague).</desc>
+ <programme start="20270114224500 +0300" stop="20270115010000 +0300" channel="S.Sport.Plus.5.tr">
+  <title lang="tr">Real Madrid – Anadolu Efes</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague); Hapoel Tel Aviv – Valencia Basket (Euroleague); Panathinaikos – Bayern Münih (Euroleague); Schalke 04 – Werder Bremen (Almanya Bundesliga); Olimpia Milano – Asvel Villeurbanne (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261224001500 +0300" stop="20261224010000 +0300" channel="S.Sport.Plus.6.tr">
   <title lang="tr">M.Van Gerwen – K.Barry</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Maccabi Fox – Anadolu Efes (Euroleague); Olimpia Milano – Paris (Euroleague).</desc>
+  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261224010000 +0300" stop="20261224020000 +0300" channel="S.Sport.Plus.6.tr">
@@ -4683,74 +4533,59 @@
   <desc lang="tr">Euroleague. Aynı saatte: Panathinaikos – Valencia Basket (Euroleague). Devam eden: Leipzig – Stuttgart (Almanya Bundesliga); Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270112223000 +0300" stop="20270113003000 +0300" channel="S.Sport.Plus.6.tr">
+ <programme start="20270112223000 +0300" stop="20270113004500 +0300" channel="S.Sport.Plus.6.tr">
   <title lang="tr">Augsburg – Monchengladbach</title>
-  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga); Barcelona – Olimpia Milano (Euroleague); Virtus Bologna – Anadolu Efes (Euroleague). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223001500 +0300" stop="20261223011500 +0300" channel="S.Sport.Plus.7.tr">
-  <title lang="tr">R.Smith – R.Owen</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270113200000 +0300" stop="20270113203000 +0300" channel="S.Sport.Plus.6.tr">
+  <title lang="tr">Beşiktaş Fuzul – Partizan</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223063000 +0300" stop="20261223084500 +0300" channel="S.Sport.Plus.7.tr">
-  <title lang="tr">GS Warriors – Dallas Mavericks</title>
-  <desc lang="tr">NBA.</desc>
+ <programme start="20270113203000 +0300" stop="20270113221500 +0300" channel="S.Sport.Plus.6.tr">
+  <title lang="tr">Elversberg – Eintracht Frankfurt</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Beşiktaş Fuzul – Partizan (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223153000 +0300" stop="20261223163000 +0300" channel="S.Sport.Plus.7.tr">
-  <title lang="tr">N.Springer – R.Arihara</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270113221500 +0300" stop="20270113223000 +0300" channel="S.Sport.Plus.6.tr">
+  <title lang="tr">Olympiakos – Baskonia</title>
+  <desc lang="tr">Euroleague. Devam eden: Elversberg – Eintracht Frankfurt (Almanya Bundesliga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223164000 +0300" stop="20261223174000 +0300" channel="S.Sport.Plus.7.tr">
-  <title lang="tr">R.Joyce – N.Kumar</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270113223000 +0300" stop="20270114003000 +0300" channel="S.Sport.Plus.6.tr">
+  <title lang="tr">Bayern Münih – Bayer Leverkusen</title>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Freiburg – Hamburg (Almanya Bundesliga); Union Berlin – Paderborn (Almanya Bundesliga). Devam eden: Olympiakos – Baskonia (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223174000 +0300" stop="20261223184000 +0300" channel="S.Sport.Plus.7.tr">
-  <title lang="tr">R.Smith – A.Soutar</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270114210000 +0300" stop="20270114214500 +0300" channel="S.Sport.Plus.6.tr">
+  <title lang="tr">Zalgiris Kaunas – Kizilyildiz</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223184000 +0300" stop="20261223190000 +0300" channel="S.Sport.Plus.7.tr">
-  <title lang="tr">L.Woodhouse – M. L.Leung</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270114214500 +0300" stop="20270114221500 +0300" channel="S.Sport.Plus.6.tr">
+  <title lang="tr">Hapoel Tel Aviv – Valencia Basket</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223190000 +0300" stop="20261223210000 +0300" channel="S.Sport.Plus.7.tr">
-  <title lang="tr">Dubai Basket – Panathinaikos</title>
-  <desc lang="tr">Euroleague. Aynı saatte: Al Ahli – Al Nassr Riyadh (Suudi Arabistan Süper Kupasi). Devam eden: L.Woodhouse – M. L.Leung (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270114221500 +0300" stop="20270114223000 +0300" channel="S.Sport.Plus.6.tr">
+  <title lang="tr">Panathinaikos – Bayern Münih</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague); Hapoel Tel Aviv – Valencia Basket (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223210000 +0300" stop="20261223220000 +0300" channel="S.Sport.Plus.7.tr">
-  <title lang="tr">Zalgiris Kaunas – Valencia Basket</title>
-  <desc lang="tr">Euroleague. Devam eden: Dubai Basket – Panathinaikos (Euroleague).</desc>
+ <programme start="20270114223000 +0300" stop="20270114224500 +0300" channel="S.Sport.Plus.6.tr">
+  <title lang="tr">Schalke 04 – Werder Bremen</title>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Olimpia Milano – Asvel Villeurbanne (Euroleague). Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague); Hapoel Tel Aviv – Valencia Basket (Euroleague); Panathinaikos – Bayern Münih (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223220000 +0300" stop="20261223220500 +0300" channel="S.Sport.Plus.7.tr">
-  <title lang="tr">Kizilyildiz – Baskonia</title>
-  <desc lang="tr">Euroleague. Aynı saatte: W.Nijman – M.Hopp (PDC Dünya Dart Şampiyonasi). Devam eden: Zalgiris Kaunas – Valencia Basket (Euroleague).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223220500 +0300" stop="20261223223000 +0300" channel="S.Sport.Plus.7.tr">
-  <title lang="tr">Maccabi Fox – Anadolu Efes</title>
-  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Valencia Basket (Euroleague); Kizilyildiz – Baskonia (Euroleague); W.Nijman – M.Hopp (PDC Dünya Dart Şampiyonasi).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223223000 +0300" stop="20261223231500 +0300" channel="S.Sport.Plus.7.tr">
-  <title lang="tr">Olimpia Milano – Paris</title>
-  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Valencia Basket (Euroleague); Kizilyildiz – Baskonia (Euroleague); W.Nijman – M.Hopp (PDC Dünya Dart Şampiyonasi); Maccabi Fox – Anadolu Efes (Euroleague).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223231500 +0300" stop="20261224001500 +0300" channel="S.Sport.Plus.7.tr">
-  <title lang="tr">R.Searle – C.Crabtree</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Kizilyildiz – Baskonia (Euroleague); Maccabi Fox – Anadolu Efes (Euroleague); Olimpia Milano – Paris (Euroleague).</desc>
+ <programme start="20270114224500 +0300" stop="20270115010000 +0300" channel="S.Sport.Plus.6.tr">
+  <title lang="tr">Real Madrid – Anadolu Efes</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague); Hapoel Tel Aviv – Valencia Basket (Euroleague); Panathinaikos – Bayern Münih (Euroleague); Schalke 04 – Werder Bremen (Almanya Bundesliga); Olimpia Milano – Asvel Villeurbanne (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261224001500 +0300" stop="20261224010000 +0300" channel="S.Sport.Plus.7.tr">
   <title lang="tr">M.Van Gerwen – K.Barry</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Maccabi Fox – Anadolu Efes (Euroleague); Olimpia Milano – Paris (Euroleague).</desc>
+  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261224010000 +0300" stop="20261224020000 +0300" channel="S.Sport.Plus.7.tr">
@@ -5173,74 +5008,59 @@
   <desc lang="tr">Euroleague. Aynı saatte: Panathinaikos – Valencia Basket (Euroleague). Devam eden: Leipzig – Stuttgart (Almanya Bundesliga); Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270112223000 +0300" stop="20270113003000 +0300" channel="S.Sport.Plus.7.tr">
+ <programme start="20270112223000 +0300" stop="20270113004500 +0300" channel="S.Sport.Plus.7.tr">
   <title lang="tr">Augsburg – Monchengladbach</title>
-  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga); Barcelona – Olimpia Milano (Euroleague); Virtus Bologna – Anadolu Efes (Euroleague). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223001500 +0300" stop="20261223011500 +0300" channel="S.Sport.Plus.8.tr">
-  <title lang="tr">R.Smith – R.Owen</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270113200000 +0300" stop="20270113203000 +0300" channel="S.Sport.Plus.7.tr">
+  <title lang="tr">Beşiktaş Fuzul – Partizan</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223063000 +0300" stop="20261223084500 +0300" channel="S.Sport.Plus.8.tr">
-  <title lang="tr">GS Warriors – Dallas Mavericks</title>
-  <desc lang="tr">NBA.</desc>
+ <programme start="20270113203000 +0300" stop="20270113221500 +0300" channel="S.Sport.Plus.7.tr">
+  <title lang="tr">Elversberg – Eintracht Frankfurt</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Beşiktaş Fuzul – Partizan (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223153000 +0300" stop="20261223163000 +0300" channel="S.Sport.Plus.8.tr">
-  <title lang="tr">N.Springer – R.Arihara</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270113221500 +0300" stop="20270113223000 +0300" channel="S.Sport.Plus.7.tr">
+  <title lang="tr">Olympiakos – Baskonia</title>
+  <desc lang="tr">Euroleague. Devam eden: Elversberg – Eintracht Frankfurt (Almanya Bundesliga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223164000 +0300" stop="20261223174000 +0300" channel="S.Sport.Plus.8.tr">
-  <title lang="tr">R.Joyce – N.Kumar</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270113223000 +0300" stop="20270114003000 +0300" channel="S.Sport.Plus.7.tr">
+  <title lang="tr">Bayern Münih – Bayer Leverkusen</title>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Freiburg – Hamburg (Almanya Bundesliga); Union Berlin – Paderborn (Almanya Bundesliga). Devam eden: Olympiakos – Baskonia (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223174000 +0300" stop="20261223184000 +0300" channel="S.Sport.Plus.8.tr">
-  <title lang="tr">R.Smith – A.Soutar</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270114210000 +0300" stop="20270114214500 +0300" channel="S.Sport.Plus.7.tr">
+  <title lang="tr">Zalgiris Kaunas – Kizilyildiz</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223184000 +0300" stop="20261223190000 +0300" channel="S.Sport.Plus.8.tr">
-  <title lang="tr">L.Woodhouse – M. L.Leung</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270114214500 +0300" stop="20270114221500 +0300" channel="S.Sport.Plus.7.tr">
+  <title lang="tr">Hapoel Tel Aviv – Valencia Basket</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223190000 +0300" stop="20261223210000 +0300" channel="S.Sport.Plus.8.tr">
-  <title lang="tr">Dubai Basket – Panathinaikos</title>
-  <desc lang="tr">Euroleague. Aynı saatte: Al Ahli – Al Nassr Riyadh (Suudi Arabistan Süper Kupasi). Devam eden: L.Woodhouse – M. L.Leung (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270114221500 +0300" stop="20270114223000 +0300" channel="S.Sport.Plus.7.tr">
+  <title lang="tr">Panathinaikos – Bayern Münih</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague); Hapoel Tel Aviv – Valencia Basket (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223210000 +0300" stop="20261223220000 +0300" channel="S.Sport.Plus.8.tr">
-  <title lang="tr">Zalgiris Kaunas – Valencia Basket</title>
-  <desc lang="tr">Euroleague. Devam eden: Dubai Basket – Panathinaikos (Euroleague).</desc>
+ <programme start="20270114223000 +0300" stop="20270114224500 +0300" channel="S.Sport.Plus.7.tr">
+  <title lang="tr">Schalke 04 – Werder Bremen</title>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Olimpia Milano – Asvel Villeurbanne (Euroleague). Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague); Hapoel Tel Aviv – Valencia Basket (Euroleague); Panathinaikos – Bayern Münih (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223220000 +0300" stop="20261223220500 +0300" channel="S.Sport.Plus.8.tr">
-  <title lang="tr">Kizilyildiz – Baskonia</title>
-  <desc lang="tr">Euroleague. Aynı saatte: W.Nijman – M.Hopp (PDC Dünya Dart Şampiyonasi). Devam eden: Zalgiris Kaunas – Valencia Basket (Euroleague).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223220500 +0300" stop="20261223223000 +0300" channel="S.Sport.Plus.8.tr">
-  <title lang="tr">Maccabi Fox – Anadolu Efes</title>
-  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Valencia Basket (Euroleague); Kizilyildiz – Baskonia (Euroleague); W.Nijman – M.Hopp (PDC Dünya Dart Şampiyonasi).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223223000 +0300" stop="20261223231500 +0300" channel="S.Sport.Plus.8.tr">
-  <title lang="tr">Olimpia Milano – Paris</title>
-  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Valencia Basket (Euroleague); Kizilyildiz – Baskonia (Euroleague); W.Nijman – M.Hopp (PDC Dünya Dart Şampiyonasi); Maccabi Fox – Anadolu Efes (Euroleague).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223231500 +0300" stop="20261224001500 +0300" channel="S.Sport.Plus.8.tr">
-  <title lang="tr">R.Searle – C.Crabtree</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Kizilyildiz – Baskonia (Euroleague); Maccabi Fox – Anadolu Efes (Euroleague); Olimpia Milano – Paris (Euroleague).</desc>
+ <programme start="20270114224500 +0300" stop="20270115010000 +0300" channel="S.Sport.Plus.7.tr">
+  <title lang="tr">Real Madrid – Anadolu Efes</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague); Hapoel Tel Aviv – Valencia Basket (Euroleague); Panathinaikos – Bayern Münih (Euroleague); Schalke 04 – Werder Bremen (Almanya Bundesliga); Olimpia Milano – Asvel Villeurbanne (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261224001500 +0300" stop="20261224010000 +0300" channel="S.Sport.Plus.8.tr">
   <title lang="tr">M.Van Gerwen – K.Barry</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Maccabi Fox – Anadolu Efes (Euroleague); Olimpia Milano – Paris (Euroleague).</desc>
+  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261224010000 +0300" stop="20261224020000 +0300" channel="S.Sport.Plus.8.tr">
@@ -5663,74 +5483,59 @@
   <desc lang="tr">Euroleague. Aynı saatte: Panathinaikos – Valencia Basket (Euroleague). Devam eden: Leipzig – Stuttgart (Almanya Bundesliga); Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270112223000 +0300" stop="20270113003000 +0300" channel="S.Sport.Plus.8.tr">
+ <programme start="20270112223000 +0300" stop="20270113004500 +0300" channel="S.Sport.Plus.8.tr">
   <title lang="tr">Augsburg – Monchengladbach</title>
-  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga); Barcelona – Olimpia Milano (Euroleague); Virtus Bologna – Anadolu Efes (Euroleague). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223001500 +0300" stop="20261223011500 +0300" channel="S.Sport.Plus.9.tr">
-  <title lang="tr">R.Smith – R.Owen</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270113200000 +0300" stop="20270113203000 +0300" channel="S.Sport.Plus.8.tr">
+  <title lang="tr">Beşiktaş Fuzul – Partizan</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223063000 +0300" stop="20261223084500 +0300" channel="S.Sport.Plus.9.tr">
-  <title lang="tr">GS Warriors – Dallas Mavericks</title>
-  <desc lang="tr">NBA.</desc>
+ <programme start="20270113203000 +0300" stop="20270113221500 +0300" channel="S.Sport.Plus.8.tr">
+  <title lang="tr">Elversberg – Eintracht Frankfurt</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Beşiktaş Fuzul – Partizan (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223153000 +0300" stop="20261223163000 +0300" channel="S.Sport.Plus.9.tr">
-  <title lang="tr">N.Springer – R.Arihara</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270113221500 +0300" stop="20270113223000 +0300" channel="S.Sport.Plus.8.tr">
+  <title lang="tr">Olympiakos – Baskonia</title>
+  <desc lang="tr">Euroleague. Devam eden: Elversberg – Eintracht Frankfurt (Almanya Bundesliga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223164000 +0300" stop="20261223174000 +0300" channel="S.Sport.Plus.9.tr">
-  <title lang="tr">R.Joyce – N.Kumar</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270113223000 +0300" stop="20270114003000 +0300" channel="S.Sport.Plus.8.tr">
+  <title lang="tr">Bayern Münih – Bayer Leverkusen</title>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Freiburg – Hamburg (Almanya Bundesliga); Union Berlin – Paderborn (Almanya Bundesliga). Devam eden: Olympiakos – Baskonia (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223174000 +0300" stop="20261223184000 +0300" channel="S.Sport.Plus.9.tr">
-  <title lang="tr">R.Smith – A.Soutar</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270114210000 +0300" stop="20270114214500 +0300" channel="S.Sport.Plus.8.tr">
+  <title lang="tr">Zalgiris Kaunas – Kizilyildiz</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223184000 +0300" stop="20261223190000 +0300" channel="S.Sport.Plus.9.tr">
-  <title lang="tr">L.Woodhouse – M. L.Leung</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270114214500 +0300" stop="20270114221500 +0300" channel="S.Sport.Plus.8.tr">
+  <title lang="tr">Hapoel Tel Aviv – Valencia Basket</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223190000 +0300" stop="20261223210000 +0300" channel="S.Sport.Plus.9.tr">
-  <title lang="tr">Dubai Basket – Panathinaikos</title>
-  <desc lang="tr">Euroleague. Aynı saatte: Al Ahli – Al Nassr Riyadh (Suudi Arabistan Süper Kupasi). Devam eden: L.Woodhouse – M. L.Leung (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270114221500 +0300" stop="20270114223000 +0300" channel="S.Sport.Plus.8.tr">
+  <title lang="tr">Panathinaikos – Bayern Münih</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague); Hapoel Tel Aviv – Valencia Basket (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223210000 +0300" stop="20261223220000 +0300" channel="S.Sport.Plus.9.tr">
-  <title lang="tr">Zalgiris Kaunas – Valencia Basket</title>
-  <desc lang="tr">Euroleague. Devam eden: Dubai Basket – Panathinaikos (Euroleague).</desc>
+ <programme start="20270114223000 +0300" stop="20270114224500 +0300" channel="S.Sport.Plus.8.tr">
+  <title lang="tr">Schalke 04 – Werder Bremen</title>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Olimpia Milano – Asvel Villeurbanne (Euroleague). Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague); Hapoel Tel Aviv – Valencia Basket (Euroleague); Panathinaikos – Bayern Münih (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223220000 +0300" stop="20261223220500 +0300" channel="S.Sport.Plus.9.tr">
-  <title lang="tr">Kizilyildiz – Baskonia</title>
-  <desc lang="tr">Euroleague. Aynı saatte: W.Nijman – M.Hopp (PDC Dünya Dart Şampiyonasi). Devam eden: Zalgiris Kaunas – Valencia Basket (Euroleague).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223220500 +0300" stop="20261223223000 +0300" channel="S.Sport.Plus.9.tr">
-  <title lang="tr">Maccabi Fox – Anadolu Efes</title>
-  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Valencia Basket (Euroleague); Kizilyildiz – Baskonia (Euroleague); W.Nijman – M.Hopp (PDC Dünya Dart Şampiyonasi).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223223000 +0300" stop="20261223231500 +0300" channel="S.Sport.Plus.9.tr">
-  <title lang="tr">Olimpia Milano – Paris</title>
-  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Valencia Basket (Euroleague); Kizilyildiz – Baskonia (Euroleague); W.Nijman – M.Hopp (PDC Dünya Dart Şampiyonasi); Maccabi Fox – Anadolu Efes (Euroleague).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223231500 +0300" stop="20261224001500 +0300" channel="S.Sport.Plus.9.tr">
-  <title lang="tr">R.Searle – C.Crabtree</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Kizilyildiz – Baskonia (Euroleague); Maccabi Fox – Anadolu Efes (Euroleague); Olimpia Milano – Paris (Euroleague).</desc>
+ <programme start="20270114224500 +0300" stop="20270115010000 +0300" channel="S.Sport.Plus.8.tr">
+  <title lang="tr">Real Madrid – Anadolu Efes</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague); Hapoel Tel Aviv – Valencia Basket (Euroleague); Panathinaikos – Bayern Münih (Euroleague); Schalke 04 – Werder Bremen (Almanya Bundesliga); Olimpia Milano – Asvel Villeurbanne (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261224001500 +0300" stop="20261224010000 +0300" channel="S.Sport.Plus.9.tr">
   <title lang="tr">M.Van Gerwen – K.Barry</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Maccabi Fox – Anadolu Efes (Euroleague); Olimpia Milano – Paris (Euroleague).</desc>
+  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261224010000 +0300" stop="20261224020000 +0300" channel="S.Sport.Plus.9.tr">
@@ -6153,74 +5958,59 @@
   <desc lang="tr">Euroleague. Aynı saatte: Panathinaikos – Valencia Basket (Euroleague). Devam eden: Leipzig – Stuttgart (Almanya Bundesliga); Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270112223000 +0300" stop="20270113003000 +0300" channel="S.Sport.Plus.9.tr">
+ <programme start="20270112223000 +0300" stop="20270113004500 +0300" channel="S.Sport.Plus.9.tr">
   <title lang="tr">Augsburg – Monchengladbach</title>
-  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga); Barcelona – Olimpia Milano (Euroleague); Virtus Bologna – Anadolu Efes (Euroleague). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223001500 +0300" stop="20261223011500 +0300" channel="S.Sport.Plus.10.tr">
-  <title lang="tr">R.Smith – R.Owen</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270113200000 +0300" stop="20270113203000 +0300" channel="S.Sport.Plus.9.tr">
+  <title lang="tr">Beşiktaş Fuzul – Partizan</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223063000 +0300" stop="20261223084500 +0300" channel="S.Sport.Plus.10.tr">
-  <title lang="tr">GS Warriors – Dallas Mavericks</title>
-  <desc lang="tr">NBA.</desc>
+ <programme start="20270113203000 +0300" stop="20270113221500 +0300" channel="S.Sport.Plus.9.tr">
+  <title lang="tr">Elversberg – Eintracht Frankfurt</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Beşiktaş Fuzul – Partizan (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223153000 +0300" stop="20261223163000 +0300" channel="S.Sport.Plus.10.tr">
-  <title lang="tr">N.Springer – R.Arihara</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270113221500 +0300" stop="20270113223000 +0300" channel="S.Sport.Plus.9.tr">
+  <title lang="tr">Olympiakos – Baskonia</title>
+  <desc lang="tr">Euroleague. Devam eden: Elversberg – Eintracht Frankfurt (Almanya Bundesliga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223164000 +0300" stop="20261223174000 +0300" channel="S.Sport.Plus.10.tr">
-  <title lang="tr">R.Joyce – N.Kumar</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270113223000 +0300" stop="20270114003000 +0300" channel="S.Sport.Plus.9.tr">
+  <title lang="tr">Bayern Münih – Bayer Leverkusen</title>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Freiburg – Hamburg (Almanya Bundesliga); Union Berlin – Paderborn (Almanya Bundesliga). Devam eden: Olympiakos – Baskonia (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223174000 +0300" stop="20261223184000 +0300" channel="S.Sport.Plus.10.tr">
-  <title lang="tr">R.Smith – A.Soutar</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270114210000 +0300" stop="20270114214500 +0300" channel="S.Sport.Plus.9.tr">
+  <title lang="tr">Zalgiris Kaunas – Kizilyildiz</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223184000 +0300" stop="20261223190000 +0300" channel="S.Sport.Plus.10.tr">
-  <title lang="tr">L.Woodhouse – M. L.Leung</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270114214500 +0300" stop="20270114221500 +0300" channel="S.Sport.Plus.9.tr">
+  <title lang="tr">Hapoel Tel Aviv – Valencia Basket</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223190000 +0300" stop="20261223210000 +0300" channel="S.Sport.Plus.10.tr">
-  <title lang="tr">Dubai Basket – Panathinaikos</title>
-  <desc lang="tr">Euroleague. Aynı saatte: Al Ahli – Al Nassr Riyadh (Suudi Arabistan Süper Kupasi). Devam eden: L.Woodhouse – M. L.Leung (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270114221500 +0300" stop="20270114223000 +0300" channel="S.Sport.Plus.9.tr">
+  <title lang="tr">Panathinaikos – Bayern Münih</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague); Hapoel Tel Aviv – Valencia Basket (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223210000 +0300" stop="20261223220000 +0300" channel="S.Sport.Plus.10.tr">
-  <title lang="tr">Zalgiris Kaunas – Valencia Basket</title>
-  <desc lang="tr">Euroleague. Devam eden: Dubai Basket – Panathinaikos (Euroleague).</desc>
+ <programme start="20270114223000 +0300" stop="20270114224500 +0300" channel="S.Sport.Plus.9.tr">
+  <title lang="tr">Schalke 04 – Werder Bremen</title>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Olimpia Milano – Asvel Villeurbanne (Euroleague). Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague); Hapoel Tel Aviv – Valencia Basket (Euroleague); Panathinaikos – Bayern Münih (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261223220000 +0300" stop="20261223220500 +0300" channel="S.Sport.Plus.10.tr">
-  <title lang="tr">Kizilyildiz – Baskonia</title>
-  <desc lang="tr">Euroleague. Aynı saatte: W.Nijman – M.Hopp (PDC Dünya Dart Şampiyonasi). Devam eden: Zalgiris Kaunas – Valencia Basket (Euroleague).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223220500 +0300" stop="20261223223000 +0300" channel="S.Sport.Plus.10.tr">
-  <title lang="tr">Maccabi Fox – Anadolu Efes</title>
-  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Valencia Basket (Euroleague); Kizilyildiz – Baskonia (Euroleague); W.Nijman – M.Hopp (PDC Dünya Dart Şampiyonasi).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223223000 +0300" stop="20261223231500 +0300" channel="S.Sport.Plus.10.tr">
-  <title lang="tr">Olimpia Milano – Paris</title>
-  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Valencia Basket (Euroleague); Kizilyildiz – Baskonia (Euroleague); W.Nijman – M.Hopp (PDC Dünya Dart Şampiyonasi); Maccabi Fox – Anadolu Efes (Euroleague).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261223231500 +0300" stop="20261224001500 +0300" channel="S.Sport.Plus.10.tr">
-  <title lang="tr">R.Searle – C.Crabtree</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Kizilyildiz – Baskonia (Euroleague); Maccabi Fox – Anadolu Efes (Euroleague); Olimpia Milano – Paris (Euroleague).</desc>
+ <programme start="20270114224500 +0300" stop="20270115010000 +0300" channel="S.Sport.Plus.9.tr">
+  <title lang="tr">Real Madrid – Anadolu Efes</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague); Hapoel Tel Aviv – Valencia Basket (Euroleague); Panathinaikos – Bayern Münih (Euroleague); Schalke 04 – Werder Bremen (Almanya Bundesliga); Olimpia Milano – Asvel Villeurbanne (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261224001500 +0300" stop="20261224010000 +0300" channel="S.Sport.Plus.10.tr">
   <title lang="tr">M.Van Gerwen – K.Barry</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Maccabi Fox – Anadolu Efes (Euroleague); Olimpia Milano – Paris (Euroleague).</desc>
+  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261224010000 +0300" stop="20261224020000 +0300" channel="S.Sport.Plus.10.tr">
@@ -6643,9 +6433,54 @@
   <desc lang="tr">Euroleague. Aynı saatte: Panathinaikos – Valencia Basket (Euroleague). Devam eden: Leipzig – Stuttgart (Almanya Bundesliga); Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270112223000 +0300" stop="20270113003000 +0300" channel="S.Sport.Plus.10.tr">
+ <programme start="20270112223000 +0300" stop="20270113004500 +0300" channel="S.Sport.Plus.10.tr">
   <title lang="tr">Augsburg – Monchengladbach</title>
-  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga); Barcelona – Olimpia Milano (Euroleague); Virtus Bologna – Anadolu Efes (Euroleague). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270113200000 +0300" stop="20270113203000 +0300" channel="S.Sport.Plus.10.tr">
+  <title lang="tr">Beşiktaş Fuzul – Partizan</title>
+  <desc lang="tr">Euroleague.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270113203000 +0300" stop="20270113221500 +0300" channel="S.Sport.Plus.10.tr">
+  <title lang="tr">Elversberg – Eintracht Frankfurt</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Beşiktaş Fuzul – Partizan (Euroleague).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270113221500 +0300" stop="20270113223000 +0300" channel="S.Sport.Plus.10.tr">
+  <title lang="tr">Olympiakos – Baskonia</title>
+  <desc lang="tr">Euroleague. Devam eden: Elversberg – Eintracht Frankfurt (Almanya Bundesliga).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270113223000 +0300" stop="20270114003000 +0300" channel="S.Sport.Plus.10.tr">
+  <title lang="tr">Bayern Münih – Bayer Leverkusen</title>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Freiburg – Hamburg (Almanya Bundesliga); Union Berlin – Paderborn (Almanya Bundesliga). Devam eden: Olympiakos – Baskonia (Euroleague).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270114210000 +0300" stop="20270114214500 +0300" channel="S.Sport.Plus.10.tr">
+  <title lang="tr">Zalgiris Kaunas – Kizilyildiz</title>
+  <desc lang="tr">Euroleague.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270114214500 +0300" stop="20270114221500 +0300" channel="S.Sport.Plus.10.tr">
+  <title lang="tr">Hapoel Tel Aviv – Valencia Basket</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270114221500 +0300" stop="20270114223000 +0300" channel="S.Sport.Plus.10.tr">
+  <title lang="tr">Panathinaikos – Bayern Münih</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague); Hapoel Tel Aviv – Valencia Basket (Euroleague).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270114223000 +0300" stop="20270114224500 +0300" channel="S.Sport.Plus.10.tr">
+  <title lang="tr">Schalke 04 – Werder Bremen</title>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Olimpia Milano – Asvel Villeurbanne (Euroleague). Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague); Hapoel Tel Aviv – Valencia Basket (Euroleague); Panathinaikos – Bayern Münih (Euroleague).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270114224500 +0300" stop="20270115010000 +0300" channel="S.Sport.Plus.10.tr">
+  <title lang="tr">Real Madrid – Anadolu Efes</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague); Hapoel Tel Aviv – Valencia Basket (Euroleague); Panathinaikos – Bayern Münih (Euroleague); Schalke 04 – Werder Bremen (Almanya Bundesliga); Olimpia Milano – Asvel Villeurbanne (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261223200000 +0300" stop="20261223221500 +0300" channel="TabiiSpor6.tr">

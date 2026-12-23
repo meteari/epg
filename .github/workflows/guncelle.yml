@@ -2,11 +2,22 @@ name: EPG guncelle
 
 on:
   schedule:
-    - cron: "30 19 * * *"   # her gun 22:30 (Turkiye saati); GitHub saati UTC'dir
-  workflow_dispatch:         # Actions sekmesinden elle calistirmak icin
+    - cron: "30 19 * * *"          # her gun 22:30 (Turkiye saati): butun kaynaklar; GitHub saati UTC'dir
+    - cron: "10 0-18/2,22 * * *"   # ara calisma, iki saatte bir: yalniz sporekrani sayfalari (mac numaralari gec giriliyor)
+  workflow_dispatch:               # Actions sekmesinden elle calistirmak icin
+    inputs:
+      hafif:
+        description: "Ara calisma: yalniz sporekrani sayfalarini oku (isaretlenmezse butun kaynaklar)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
+
+# Iki calisma ayni anda depoya yazmasin
+concurrency:
+  group: epg-guncelle
+  cancel-in-progress: false
 
 jobs:
   guncelle:
@@ -15,6 +26,9 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Kaynaklari indir ve birlestir
+        env:
+          # Gunluk tam calisma (22:30) disindaki zamanli calismalar "ara calisma"dir
+          EPG_HAFIF: ${{ ((github.event_name == 'schedule' && github.event.schedule != '30 19 * * *') || inputs.hafif) && '1' || '' }}
         run: python3 birlestir.py
 
       - name: Sonucu depoya yaz

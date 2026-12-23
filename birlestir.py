@@ -1,15 +1,21 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Iki XMLTV kaynagindan ve bir web sayfasindan yalniz secili 8 kanali alir, tek dosyada birlestirir.
+Iki XMLTV kaynagindan ve iki web sayfasindan yalniz secili kanallari alir, tek dosyada birlestirir.
 S Sport Plus yayinlari sporekrani.com'daki kanal sayfasindan okunur ve ayrica numarali
 S Sport Plus kanallarinin (1, 2, 3 ...) hepsine yazilir.
+tabii Spor 1-7 maclari da sporekrani.com'dan okunur; sayfa her macin hangi numarali kanalda
+oldugunu yazdigi icin her kanala yalniz kendi maclari yazilir.
 
 Cikti: epg.xml, epg.xml.gz ve durum.txt (bu betigin yanina yazilir).
 Yalniz Python 3 standart kutuphanesini kullanir.
 
 Bir kaynak o gun acilmazsa ya da bir kanal icin bos gelirse, o kanalin
 onceki ciktidaki satirlari korunur; boylece dosya bosalmaz.
+
+Ara calisma (EPG_HAFIF=1): buyuk XMLTV dosyalari indirilmez, o kanallarin onceki ciktidaki
+satirlari aynen tasinir; yalniz sporekrani.com sayfalari yeniden okunur. Mac numaralari sayfaya
+gec girildigi icin (cogu zaman bir gun once ya da ayni sabah) bu sayfalar gunde birkac kez okunur.
 """
 import copy
 import datetime as dt
@@ -54,6 +60,23 @@ KAYNAKLAR = [
             "S.Sport.Plus.tr": "S Sport Plus",
         },
     },
+    {
+        # Web sayfasi: tabii'nin butun kanallarinin maclarini, her macin kanal adiyla verir.
+        # sporekrani_kanalli_oku() her kanala yalniz kendi maclarini yazar. Gorunen ad,
+        # sayfadaki kanal adiyla ayni olmalidir (buyuk-kucuk harf onemli degil).
+        "ad": "sporekrani tabii Spor 1-7",
+        "tur": "sporekrani_kanalli",
+        "adres": "https://www.sporekrani.com/home/channel/tabii-spor",
+        "kanallar": {
+            "TabiiSpor1.tr": "tabii Spor 1",
+            "TabiiSpor2.tr": "tabii Spor 2",
+            "TabiiSpor3.tr": "tabii Spor 3",
+            "TabiiSpor4.tr": "tabii Spor 4",
+            "TabiiSpor5.tr": "tabii Spor 5",
+            "TabiiSpor6.tr": "tabii Spor 6",
+            "TabiiSpor7.tr": "tabii Spor 7",
+        },
+    },
 ]
 
 # Tek kanallik bir akisi, ayni adla baslayan numarali kanallara da yazar.
@@ -79,6 +102,8 @@ EK_ADLAR = {
     "kazsport": ["QazSport", "Kazsport", "Qazsport TV"],
     "S.Sport.Plus.tr": ["S Sport+", "SSport Plus"],
 }
+for _n in range(1, 8):
+    EK_ADLAR["TabiiSpor%d.tr" % _n] = ["Tabii Spor %d" % _n, "tabii Spor %d HD" % _n, "TABII SPOR %d" % _n]
 
 KLASOR = os.path.dirname(os.path.abspath(__file__))
 CIKTI = os.path.join(KLASOR, "epg.xml")
@@ -89,6 +114,10 @@ DURUM = os.path.join(KLASOR, "durum.txt")
 # Dosya adi adresin son parcasidir (sporekrani sayfasi icin: s-sport-plus).
 YEREL_KLASOR = os.environ.get("EPG_YEREL_KLASOR", "")
 ESKI_SATIR_GUN = 1  # onceki ciktidan tasinan satirlarda bundan eski olanlar atilir
+# Ara calisma: XMLTV dosyalari indirilmez, yalniz web sayfalari yeniden okunur.
+HAFIF = os.environ.get("EPG_HAFIF", "") not in ("", "0")
+# Deneme icin: "simdi" yerine kullanilacak an, ornek 2026-12-09T18:30:00+00:00
+SIMDI = os.environ.get("EPG_SIMDI", "")
 
 # --- sporekrani.com sayfasi ---
 # Sayfadaki saatler Turkiye saatidir; Turkiye yil boyu UTC+3'tur.
@@ -214,20 +243,44 @@ def yayin_kur(sira, baslangic, ad, ev, dep, lig, spor, mac):
             "mac": mac, "sure": sure}
 
 
-def sporekrani_veriden(metin):
-    """Yayinlari sayfaya gomulu veri blogundan (window.__INITIAL_STATE__) okur."""
+def sporekrani_durumu(metin):
+    """Sayfaya gomulu veri blogunun (window.__INITIAL_STATE__) "common" bolumunu verir; yoksa None."""
     isaret = "window.__INITIAL_STATE__"
     yer = metin.find(isaret)
     if yer < 0:
-        return []
+        return None
     yer = metin.find("{", yer + len(isaret))
     if yer < 0:
-        return []
+        return None
     try:
         veri, _ = json.JSONDecoder().raw_decode(metin, yer)
-        satirlar = veri["common"]["eventRows"]
+        ortak = veri["common"]
     except (ValueError, KeyError, TypeError):
+        return None
+    return ortak if isinstance(ortak, dict) else None
+
+
+def kanal_adlari(satir, rehber):
+    """Bir yayinin kanal adlari. Sayfa kanallari numarayla verir, adlar ayri bir rehberdedir."""
+    adlar = []
+    kanallar = satir.get("channels")
+    for k in kanallar if isinstance(kanallar, list) else []:
+        if isinstance(k, dict):
+            ad = k.get("name")
+        else:
+            kayit = rehber.get(str(k)) if isinstance(rehber, dict) else None
+            ad = kayit.get("name") if isinstance(kayit, dict) else None
+        if duz(ad):
+            adlar.append(duz(ad))
+    return adlar
+
+
+def sporekrani_veriden(metin):
+    """Yayinlari sayfaya gomulu veri blogundan (window.__INITIAL_STATE__) okur."""
+    ortak = sporekrani_durumu(metin)
+    if ortak is None:
         return []
+    satirlar, rehber = ortak.get("eventRows"), ortak.get("eventChannels")
     yayinlar = []
     for s in satirlar if isinstance(satirlar, list) else []:
         if not isinstance(s, dict):
@@ -245,8 +298,10 @@ def sporekrani_veriden(metin):
         # Sayfa, lig adinin yanina varsa ek bilgiyi (post_fix) de yazar.
         lig = duz("%s %s" % (duz(s.get("league_name")), duz(s.get("post_fix"))))
         mac = bool(ev and dep) or s.get("event_type_name") == "match"
-        yayinlar.append(yayin_kur(len(yayinlar), baslangic.replace(tzinfo=TR_SAATI),
-                                  ad, ev, dep, lig, duz(s.get("sport_name")), mac))
+        yayin = yayin_kur(len(yayinlar), baslangic.replace(tzinfo=TR_SAATI),
+                          ad, ev, dep, lig, duz(s.get("sport_name")), mac)
+        yayin["kanallar"] = kanal_adlari(s, rehber)
+        yayinlar.append(yayin)
     return yayinlar
 
 
@@ -354,6 +409,57 @@ def sporekrani_oku(yol, istenen):
     return {}, programlar, bilgi
 
 
+def sporekrani_kanalli_oku(yol, istenen):
+    """sporekrani.com sayfasindaki yayinlari, sayfada yazan kanal adina gore kanallara dagitir.
+
+    tabii Spor 1-7 yalniz mac saatinde acilan kanallardir. Sayfa her macin hangi numarada
+    oldugunu yazar; her kanala yalniz kendi maclari yazilir. Numarasi yazilmamis maclar
+    (sayfada yalniz "tabii Spor" diye gecenler) hicbir numarali kanala yazilmaz.
+    Sayfada o an hic mac olmamasi hata degildir: mac olmayan gunlerde bu kanallar bostur.
+    Sayfa yalniz baslangic saatini verir; bitis, spora gore tahmini suredir.
+    """
+    with ac(yol) as akis:
+        metin = akis.read().decode("utf-8", "replace")
+    ortak = sporekrani_durumu(metin)
+    if ortak is None or not isinstance(ortak.get("eventRows"), list):
+        raise ValueError("sayfada veri blogu bulunamadi")
+    yayinlar = sporekrani_veriden(metin)
+
+    programlar, yazilan = {}, 0
+    for kimlik, ad in istenen.items():
+        kendi = [y for y in yayinlar if sade(ad) in [sade(k) for k in y["kanallar"]]]
+        kendi.sort(key=lambda y: (y["baslangic"], y["sira"]))
+        programlar[kimlik] = []
+        i = 0
+        while i < len(kendi):
+            j = i + 1
+            while j < len(kendi) and kendi[j]["baslangic"] == kendi[i]["baslangic"]:
+                j += 1
+            grup = kendi[i:j]
+            ana = next((y for y in grup if y["mac"]), grup[0])
+            bitis = ana["baslangic"] + dt.timedelta(minutes=max(y["sure"] for y in grup))
+            if j < len(kendi):
+                bitis = min(bitis, kendi[j]["baslangic"])
+            parcalar = [ana["etiket"] + "."] if ana["etiket"] else []
+            yaninda = []
+            for y in grup:
+                if y is not ana and sade(y["baslik"]) != sade(ana["baslik"]) and etiketli(y) not in yaninda:
+                    yaninda.append(etiketli(y))
+            if yaninda:
+                parcalar.append("Aynı saatte: " + "; ".join(yaninda) + ".")
+            p = ET.Element("programme", {"start": xmltv_zamani(ana["baslangic"]),
+                                         "stop": xmltv_zamani(bitis), "channel": kimlik})
+            ET.SubElement(p, "title", {"lang": "tr"}).text = ana["baslik"]
+            if parcalar:
+                ET.SubElement(p, "desc", {"lang": "tr"}).text = " ".join(parcalar)
+            ET.SubElement(p, "category", {"lang": "tr"}).text = "Sport"
+            programlar[kimlik].append(p)
+            i = j
+        yazilan += len(programlar[kimlik])
+    bilgi = "sayfada %d yayin, bu kanallara %d satir" % (len(yayinlar), yazilan)
+    return {}, programlar, bilgi
+
+
 def zaman(metin):
     """XMLTV zamanini (YYYYMMDDHHMMSS +0300) UTC tarih-saate cevirir."""
     if not metin:
@@ -374,17 +480,49 @@ def zaman(metin):
 
 
 def onceki_cikti():
-    """Varsa onceki epg.xml dosyasindaki satirlari kanal kanal dondurur."""
-    programlar = {}
+    """Varsa onceki epg.xml dosyasindaki satirlari ve kanal kayitlarini kanal kanal dondurur."""
+    programlar, kanallar = {}, {}
     if not os.path.exists(CIKTI):
-        return programlar
+        return programlar, kanallar
     try:
         kok = ET.parse(CIKTI).getroot()
     except ET.ParseError:
-        return programlar
+        return programlar, kanallar
     for p in kok.findall("programme"):
         programlar.setdefault(p.get("channel"), []).append(p)
-    return programlar
+    for k in kok.findall("channel"):
+        kanallar[k.get("id")] = k
+    return programlar, kanallar
+
+
+def simdiki_an():
+    """Su an (UTC). Denemede EPG_SIMDI ile baska bir an verilebilir."""
+    if SIMDI:
+        an = dt.datetime.fromisoformat(SIMDI.replace("Z", "+00:00"))
+        if an.tzinfo is None:
+            an = an.replace(tzinfo=dt.timezone.utc)
+        return an.astimezone(dt.timezone.utc)
+    return dt.datetime.now(dt.timezone.utc)
+
+
+def baslamis_olanlar(eskiler, yeniler, simdi, sinir):
+    """Onceki dosyadan, baslamis olup yeni listede yer almayan satirlari verir.
+
+    Sayfa, baslamis bir maci listesinden dusurebilir. O sirada yayinda olan macin rehberden
+    silinmemesi icin onceki dosyadaki baslamis satirlar tasinir; yeni bir satirla ayni
+    saate denk gelen eski satir tasinmaz.
+    """
+    araliklar = [(zaman(p.get("start")), zaman(p.get("stop"))) for p in yeniler]
+    tasinan = []
+    for p in eskiler:
+        bas, bit = zaman(p.get("start")), zaman(p.get("stop"))
+        if bas is None or bas >= simdi or (bit or bas) < sinir:
+            continue
+        bit = bit or bas
+        if any(yb is not None and yb < bit and (ys or yb) > bas or yb == bas for yb, ys in araliklar):
+            continue
+        tasinan.append(p)
+    return tasinan
 
 
 def temizle(eleman):
@@ -427,44 +565,66 @@ def kopyala(satirlar, yeni_kimlik):
 
 
 def main():
-    simdi = dt.datetime.now(dt.timezone.utc)
-    eski = onceki_cikti()
+    simdi = simdiki_an()
+    eski, eski_kanallar = onceki_cikti()
     tv = ET.Element("tv", {"generator-info-name": "epg-birlestir"})
     tum_programlar = []
-    rapor = ["Son calisma (UTC): " + simdi.strftime("%Y-%m-%d %H:%M"), ""]
+    rapor = ["Son calisma (UTC): " + simdi.strftime("%Y-%m-%d %H:%M")
+             + (" (ara calisma: yalniz web sayfalari okundu)" if HAFIF else ""), ""]
     yeni_satir = 0
     kopya_kanal = 0
 
     for kaynak in KAYNAKLAR:
         istenen = kaynak["kanallar"]
+        tur = kaynak.get("tur")
         kanallar, programlar, hata, bilgi = {}, {k: [] for k in istenen}, None, ""
         yol, sil = None, False
-        try:
-            yol, sil = indir(kaynak["adres"])
-            if kaynak.get("tur") == "sporekrani":
-                kanallar, programlar, bilgi = sporekrani_oku(yol, istenen)
-            else:
-                kanallar, programlar = oku(yol, istenen)
-        except Exception as e:  # kaynak acilmadiysa digerleriyle devam et
-            hata = "%s: %s" % (type(e).__name__, e)
-        finally:
-            if sil and yol and os.path.exists(yol):
-                os.remove(yol)
-        durum = "ACILAMADI (" + hata + ")" if hata else "tamam" + (" (" + bilgi + ")" if bilgi else "")
+        atlandi = HAFIF and not tur  # ara calismada XMLTV dosyalari indirilmez
+        if not atlandi:
+            try:
+                yol, sil = indir(kaynak["adres"])
+                if tur == "sporekrani":
+                    kanallar, programlar, bilgi = sporekrani_oku(yol, istenen)
+                elif tur == "sporekrani_kanalli":
+                    kanallar, programlar, bilgi = sporekrani_kanalli_oku(yol, istenen)
+                else:
+                    kanallar, programlar = oku(yol, istenen)
+            except Exception as e:  # kaynak acilmadiysa digerleriyle devam et
+                hata = "%s: %s" % (type(e).__name__, e)
+            finally:
+                if sil and yol and os.path.exists(yol):
+                    os.remove(yol)
+        if atlandi:
+            durum = "atlandi (ara calisma; onceki dosyadaki satirlar tasindi)"
+        elif hata:
+            durum = "ACILAMADI (" + hata + ")"
+        else:
+            durum = "tamam" + (" (" + bilgi + ")" if bilgi else "")
         rapor.append("[%s] %s" % (kaynak["ad"], durum))
 
         for kimlik, ad in istenen.items():
             satirlar = programlar.get(kimlik) or []
             not_ = "yeni"
-            if satirlar:
+            sinir = simdi - dt.timedelta(days=ESKI_SATIR_GUN)
+            if tur == "sporekrani_kanalli" and not hata:
+                # Mac kanali: bos olmasi olagandir. Baslamis maclar onceki dosyadan tasinir.
+                yeni_satir += len(satirlar)
+                tasinan = baslamis_olanlar(eski.get(kimlik, []), satirlar, simdi, sinir)
+                if tasinan:
+                    not_ = "%d yeni, %d baslamis mac onceki dosyadan" % (len(satirlar), len(tasinan))
+                satirlar = tasinan + satirlar
+                if not satirlar:
+                    not_ = "mac yok"
+            elif satirlar:
                 yeni_satir += len(satirlar)
             else:
-                sinir = simdi - dt.timedelta(days=ESKI_SATIR_GUN)
                 satirlar = [p for p in eski.get(kimlik, [])
                             if (zaman(p.get("stop")) or zaman(p.get("start")) or simdi) >= sinir]
                 not_ = "onceki dosyadan" if satirlar else "BOS"
 
             kaynak_kanal = kanallar.get(kimlik)
+            if kaynak_kanal is None and atlandi:
+                kaynak_kanal = eski_kanallar.get(kimlik)  # logo ve ek adlar kaybolmasin
             kanal_ekle(tv, kimlik, [ad] + EK_ADLAR.get(kimlik, []), kaynak_kanal)
 
             # ayni kanal ve ayni baslangic iki kez gelirse biri atilir
@@ -483,7 +643,7 @@ def main():
                 ilk, son = tekil[0].get("start", ""), tekil[-1].get("start", "")
                 rapor.append("  %-16s %-14s %4d satir (%s)  %s  ->  %s" % (kimlik, ad, len(tekil), not_, ilk, son))
             else:
-                rapor.append("  %-16s %-14s    0 satir (BOS)" % (kimlik, ad))
+                rapor.append("  %-16s %-14s    0 satir (%s)" % (kimlik, ad, "mac yok" if not_ == "mac yok" else "BOS"))
 
             # ayni akisi numarali kanallara da yaz
             cogalt = COGALT.get(kimlik)

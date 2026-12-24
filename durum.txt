@@ -1,15 +1,15 @@
-Son calisma (UTC): 2026-12-23 23:47
+Son calisma (UTC): 2026-12-24 02:30 (ara calisma: yalniz web sayfalari okundu)
 
-[open-epg Turkiye] tamam
-  SporSmart.tr     Smart Spor       38 satir (yeni)  20261222210000 +0000  ->  20261225050000 +0000
-  SporSmart2.tr    Smart Spor 2     37 satir (yeni)  20261222221500 +0000  ->  20261225054500 +0000
-  SSport.tr        S Sport          43 satir (yeni)  20261222180000 +0000  ->  20261225063000 +0000
-  SSport2.tr       S Sport 2        41 satir (yeni)  20261222180000 +0000  ->  20261225060000 +0000
-  TabiiSpor.tr     tabii Spor       31 satir (yeni)  20261222210000 +0000  ->  20261224220000 +0000
+[open-epg Turkiye] atlandi (ara calisma; onceki dosyadaki satirlar tasindi)
+  SporSmart.tr     Smart Spor       36 satir (onceki dosyadan)  20261223010000 +0000  ->  20261225050000 +0000
+  SporSmart2.tr    Smart Spor 2     34 satir (onceki dosyadan)  20261223010000 +0000  ->  20261225054500 +0000
+  SSport.tr        S Sport          38 satir (onceki dosyadan)  20261223010000 +0000  ->  20261225063000 +0000
+  SSport2.tr       S Sport 2        36 satir (onceki dosyadan)  20261223010000 +0000  ->  20261225060000 +0000
+  TabiiSpor.tr     tabii Spor       31 satir (onceki dosyadan)  20261222210000 +0000  ->  20261224220000 +0000
 
-[epgx.net] tamam
-  idman            İdman TV         44 satir (yeni)  20261223050000 +0300  ->  20261225110000 +0300
-  kazsport         Qazsport         38 satir (yeni)  20261223050000 +0300  ->  20261225110000 +0300
+[epgx.net] atlandi (ara calisma; onceki dosyadaki satirlar tasindi)
+  idman            İdman TV         44 satir (onceki dosyadan)  20261223050000 +0300  ->  20261225110000 +0300
+  kazsport         Qazsport         37 satir (onceki dosyadan)  20261223050500 +0300  ->  20261225110000 +0300
 
 [sporekrani S Sport Plus] tamam (120 yayin, 95 satir, sayfa verisinden)
   S.Sport.Plus.tr  S Sport Plus     95 satir (yeni)  20261224001500 +0300  ->  20270114224500 +0300
@@ -24,4 +24,4 @@ Son calisma (UTC): 2026-12-23 23:47
   TabiiSpor6.tr    tabii Spor 6      1 satir (0 yeni, 1 baslamis mac onceki dosyadan)  20261223200000 +0300  ->  20261223200000 +0300
   TabiiSpor7.tr    tabii Spor 7      0 satir (mac yok)
 
-Toplam: 25 kanal (10'i numarali kopya), 1318 satir (kaynaklardan 367 yeni)
+Toplam: 25 kanal (10'i numarali kopya), 1302 satir (kaynaklardan 95 yeni)

@@ -156,16 +156,6 @@
   <display-name>tabii Spor 7 HD</display-name>
   <display-name>TABII SPOR 7</display-name>
  </channel>
- <programme start="20261222210000 +0000" stop="20261222230000 +0000" channel="SporSmart.tr">
-  <title>Bahia - A. Mineiro Tekrar</title>
-  <sub-title>Brezilya Ligi</sub-title>
-  <desc>Brezilya Ligi</desc>
- </programme>
- <programme start="20261222230000 +0000" stop="20261223010000 +0000" channel="SporSmart.tr">
-  <title>Tenerife - Manresa Tekrar</title>
-  <sub-title>İspanya Basketbol Ligi</sub-title>
-  <desc>İspanya Basketbol Ligi</desc>
- </programme>
  <programme start="20261223010000 +0000" stop="20261223030000 +0000" channel="SporSmart.tr">
   <title>Santos - Botafogo Tekrar</title>
   <sub-title>Brezilya Ligi</sub-title>
@@ -344,21 +334,6 @@
   <sub-title>Open Golf Turnuvası / Tekrar</sub-title>
   <desc>Open Golf Turnuvası / "Tekrar"</desc>
  </programme>
- <programme start="20261222221500 +0000" stop="20261222233000 +0000" channel="SporSmart2.tr">
-  <title>Smart Sahne Tekrar</title>
-  <sub-title>Eğlence Programı</sub-title>
-  <desc>Eğlence Programı</desc>
- </programme>
- <programme start="20261222233000 +0000" stop="20261223003000 +0000" channel="SporSmart2.tr">
-  <title>Dünyanın Futbolu 2026</title>
-  <sub-title>Highlight</sub-title>
-  <desc>Highlight</desc>
- </programme>
- <programme start="20261223003000 +0000" stop="20261223010000 +0000" channel="SporSmart2.tr">
-  <title>Monster Jam ''Yarış''</title>
-  <sub-title>Yarış</sub-title>
-  <desc>Yarış</desc>
- </programme>
  <programme start="20261223010000 +0000" stop="20261223030000 +0000" channel="SporSmart2.tr">
   <title>Pakhtakor - Tractor Tekrar</title>
   <sub-title>Asya Şampiyonlar Ligi Elit</sub-title>
@@ -519,26 +494,6 @@
   <sub-title>Brezilya Ligi</sub-title>
   <desc>Brezilya Ligi</desc>
  </programme>
- <programme start="20261222180000 +0000" stop="20261222200000 +0000" channel="SSport.tr">
-  <title>Basketbol: Euroleague</title>
-  <desc>Basketbol: Euroleague</desc>
- </programme>
- <programme start="20261222200000 +0000" stop="20261222220000 +0000" channel="SSport.tr">
-  <title>Basketbol: NBA</title>
-  <desc>Basketbol: NBA</desc>
- </programme>
- <programme start="20261222220000 +0000" stop="20261223000000 +0000" channel="SSport.tr">
-  <title>Futbol: İspanya La Liga</title>
-  <desc>Futbol: İspanya La Liga</desc>
- </programme>
- <programme start="20261223000000 +0000" stop="20261223003000 +0000" channel="SSport.tr">
-  <title>NBA Özetler</title>
-  <desc>NBA Özetler</desc>
- </programme>
- <programme start="20261223003000 +0000" stop="20261223010000 +0000" channel="SSport.tr">
-  <title>Basketbol: NBA</title>
-  <desc>Basketbol: NBA</desc>
- </programme>
  <programme start="20261223010000 +0000" stop="20261223030000 +0000" channel="SSport.tr">
   <title>Basketbol: NBA</title>
   <desc>Basketbol: NBA</desc>
@@ -690,26 +645,6 @@
  <programme start="20261225063000 +0000" stop="20261225083000 +0000" channel="SSport.tr">
   <title>Futbol: İspanya La Liga</title>
   <desc>Futbol: İspanya La Liga</desc>
- </programme>
- <programme start="20261222180000 +0000" stop="20261222200000 +0000" channel="SSport2.tr">
-  <title>Basketbol: Euroleague</title>
-  <desc>Basketbol: Euroleague</desc>
- </programme>
- <programme start="20261222200000 +0000" stop="20261222210000 +0000" channel="SSport2.tr">
-  <title>Reaction Sports</title>
-  <desc>Reaction Sports</desc>
- </programme>
- <programme start="20261222210000 +0000" stop="20261222220000 +0000" channel="SSport2.tr">
-  <title>Pro Bull Riders</title>
-  <desc>Pro Bull Riders</desc>
- </programme>
- <programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="SSport2.tr">
-  <title>Moto GP Yarış</title>
-  <desc>Moto GP Yarış</desc>
- </programme>
- <programme start="20261222230000 +0000" stop="20261223010000 +0000" channel="SSport2.tr">
-  <title>Futbol: Serie A</title>
-  <desc>Futbol: Serie A</desc>
  </programme>
  <programme start="20261223010000 +0000" stop="20261223030000 +0000" channel="SSport2.tr">
   <title>Basketbol: Euroleague</title>
@@ -1123,10 +1058,6 @@
  <programme start="20261225110000 +0300" stop="20261225113000 +0300" channel="idman">
   <title>Спортивные новости</title>
   <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
- </programme>
- <programme start="20261223050000 +0300" stop="20261223050500 +0300" channel="kazsport">
-  <title>Гимн</title>
-  <desc>Звучит Государственный Гимн</desc>
  </programme>
  <programme start="20261223050500 +0300" stop="20261223065000 +0300" channel="kazsport">
   <title>Футбол. ЛК. 1 тур. Рига (Латвия) – Кайрат (Казахстан)</title>

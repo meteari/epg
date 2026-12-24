@@ -46,7 +46,7 @@ KAYNAKLAR = [
             "MovieSmartTurk.tr": "MovieSmart Türk",
             "MovieSmartClassic.tr": "MovieSmart Classic",
             "DiziSmartMax.tr": "DiziSmart Max",
-            # Bu bes kanalin kaynagi Digiturk'un kendi rehberidir; o rehber 21:00-24:00 arasinda
+            # Bu yedi kanalin kaynagi Digiturk'un kendi rehberidir; o rehber 21:00-24:00 arasinda
             # baslayan yayinlari vermedigi icin bu kanallarda aksam saatleri bos kalir.
             # MAX 1 ve MAX 2'de mac olmadiginda kaynak yalniz kanal adini yazar.
             "beINMOVIESPREMIERE.tr": "beIN MOVIES PREMIERE",
@@ -54,6 +54,8 @@ KAYNAKLAR = [
             "beINSPORTS5.tr": "beIN SPORTS 5",
             "beINSPORTSMAX1.tr": "beIN SPORTS MAX 1",
             "beINSPORTSMAX2.tr": "beIN SPORTS MAX 2",
+            "beINSERIES1.tr": "beIN SERIES 1",
+            "beINSERIES2.tr": "beIN SERIES 2",
         },
     },
     {
@@ -157,6 +159,8 @@ for _n in (1, 2):
     EK_ADLAR["beINSPORTSMAX%d.tr" % _n] = ["beIN SPORTS MAX %d HD" % _n, "beIN Sports Max %d" % _n,
                                            "Bein Sports Max %d" % _n, "beIN SPORTS MAX %d FHD" % _n,
                                            "TR: beIN SPORTS MAX %d" % _n]
+    EK_ADLAR["beINSERIES%d.tr" % _n] = ["beIN SERIES %d HD" % _n, "beIN Series %d" % _n, "Bein Series %d" % _n,
+                                        "beIN SERIES %d FHD" % _n, "TR: beIN SERIES %d" % _n]
 
 # Ayni kanal, listelerde baska bir kimlikle (tvg-id) de gecebilir. Buradaki her kimlik icin
 # ayni satirlarla ikinci bir kanal kaydi acilir; boylece hangi kimlik kullanilirsa kullanilsin eslesir.
@@ -174,15 +178,18 @@ ES_KIMLIK = {
     "beINSPORTS5.tr": ["beIN.SPORTS.5.tr"],
     "beINSPORTSMAX1.tr": ["beIN.SPORTS.MAX.1.tr"],
     "beINSPORTSMAX2.tr": ["beIN.SPORTS.MAX.2.tr"],
+    "beINSERIES1.tr": ["beIN.SERIES.1.tr"],
+    "beINSERIES2.tr": ["beIN.SERIES.2.tr"],
 }
 
 # open-epg, Digiturk'un rehberinden gelen bazi kanallari uc saat erken yaziyor (Aralik 2026'da
-# beIN MOVIES STARS boyle: Digiturk'te 20:00'de baslayan film dosyada 17:00'de gorunuyor).
+# beIN MOVIES STARS ve beIN SERIES 1-2 boyle: Digiturk'te 20:00'de baslayan yayin dosyada 17:00'de gorunuyor).
 # Digiturk'un rehberi 21:00-24:00 arasinda baslayan satir vermedigi icin, saatleri dogru yazilmis
 # bir kanalda o saatlerde baslayan satir olmaz, 18:00-21:00 arasinda ise olur. Bir kanalda tersi
 # gorulurse (18:00-21:00 arasinda hic satir yok, 21:00-24:00 arasinda var) satirlar uc saat ileri
 # alinir. Kaynak duzelirse kosul saglanmaz ve saatlere dokunulmaz. Yalniz bu kanallara bakilir.
-KAYMA_DENETIMI = ("beINMOVIESPREMIERE.tr", "beINMOVIESSTARS.tr", "beINSPORTS5.tr")
+KAYMA_DENETIMI = ("beINMOVIESPREMIERE.tr", "beINMOVIESSTARS.tr", "beINSPORTS5.tr",
+                  "beINSERIES1.tr", "beINSERIES2.tr")
 KAYMA = dt.timedelta(hours=3)
 
 KLASOR = os.path.dirname(os.path.abspath(__file__))

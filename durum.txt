@@ -1,4 +1,4 @@
-Son calisma (UTC): 2026-12-24 11:56
+Son calisma (UTC): 2026-12-24 15:22
 
 [open-epg Turkiye] tamam
   SporSmart.tr           Smart Spor             40 satir (yeni)  20261223210000 +0000  ->  20261226081500 +0000
@@ -21,6 +21,10 @@ Son calisma (UTC): 2026-12-24 11:56
   + ayni 29 satir su kimlikle de yazildi: beIN.SPORTS.MAX.1.tr
   beINSPORTSMAX2.tr      beIN SPORTS MAX 2      31 satir (yeni)  20261223230000 +0000  ->  20261226080000 +0000
   + ayni 31 satir su kimlikle de yazildi: beIN.SPORTS.MAX.2.tr
+  beINSERIES1.tr         beIN SERIES 1         115 satir (yeni; kaynak 3 saat erken yazmis, saatler duzeltildi)  20261223210100 +0000  ->  20261226113900 +0000
+  + ayni 115 satir su kimlikle de yazildi: beIN.SERIES.1.tr
+  beINSERIES2.tr         beIN SERIES 2         140 satir (yeni; kaynak 3 saat erken yazmis, saatler duzeltildi)  20261223210100 +0000  ->  20261226114100 +0000
+  + ayni 140 satir su kimlikle de yazildi: beIN.SERIES.2.tr
 
 [epgx.net] tamam
   idman                  İdman TV               44 satir (yeni)  20261224050000 +0300  ->  20261226110000 +0300
@@ -55,4 +59,4 @@ Son calisma (UTC): 2026-12-24 11:56
   TabiiSpor6.tr          tabii Spor 6            1 satir (0 yeni, 1 baslamis mac onceki dosyadan)  20261223200000 +0300  ->  20261223200000 +0300
   TabiiSpor7.tr          tabii Spor 7            0 satir (mac yok)
 
-Toplam: 55 kanal (10'i numarali kopya, 14'i es kimlik), 2806 satir (kaynaklardan 1137 yeni)
+Toplam: 59 kanal (10'i numarali kopya, 16'i es kimlik), 3316 satir (kaynaklardan 1392 yeni)

@@ -181,6 +181,46 @@
   <display-name>beIN SPORTS MAX 2.tr</display-name>
   <icon src="https://images.open-epg.com/x2485.png" />
  </channel>
+ <channel id="beINSERIES1.tr">
+  <display-name>beIN SERIES 1</display-name>
+  <display-name>beIN SERIES 1 HD</display-name>
+  <display-name>beIN Series 1</display-name>
+  <display-name>Bein Series 1</display-name>
+  <display-name>beIN SERIES 1 FHD</display-name>
+  <display-name>TR: beIN SERIES 1</display-name>
+  <display-name>beIN SERIES 1.tr</display-name>
+  <icon src="https://images.open-epg.com/x2497.png" />
+ </channel>
+ <channel id="beIN.SERIES.1.tr">
+  <display-name>beIN SERIES 1</display-name>
+  <display-name>beIN SERIES 1 HD</display-name>
+  <display-name>beIN Series 1</display-name>
+  <display-name>Bein Series 1</display-name>
+  <display-name>beIN SERIES 1 FHD</display-name>
+  <display-name>TR: beIN SERIES 1</display-name>
+  <display-name>beIN SERIES 1.tr</display-name>
+  <icon src="https://images.open-epg.com/x2497.png" />
+ </channel>
+ <channel id="beINSERIES2.tr">
+  <display-name>beIN SERIES 2</display-name>
+  <display-name>beIN SERIES 2 HD</display-name>
+  <display-name>beIN Series 2</display-name>
+  <display-name>Bein Series 2</display-name>
+  <display-name>beIN SERIES 2 FHD</display-name>
+  <display-name>TR: beIN SERIES 2</display-name>
+  <display-name>beIN SERIES 2.tr</display-name>
+  <icon src="https://images.open-epg.com/x2498.png" />
+ </channel>
+ <channel id="beIN.SERIES.2.tr">
+  <display-name>beIN SERIES 2</display-name>
+  <display-name>beIN SERIES 2 HD</display-name>
+  <display-name>beIN Series 2</display-name>
+  <display-name>Bein Series 2</display-name>
+  <display-name>beIN SERIES 2 FHD</display-name>
+  <display-name>TR: beIN SERIES 2</display-name>
+  <display-name>beIN SERIES 2.tr</display-name>
+  <icon src="https://images.open-epg.com/x2498.png" />
+ </channel>
  <channel id="idman">
   <display-name>İdman TV</display-name>
   <display-name>Idman TV</display-name>
@@ -3871,6 +3911,2252 @@
  <programme start="20261226080000 +0000" stop="20261226090000 +0000" channel="beIN.SPORTS.MAX.2.tr">
   <title>beIN Sports Max 2</title>
   <desc>Maç heyecanı beIN SPORTS'ta!</desc>
+ </programme>
+ <programme start="20261223210100 +0000" stop="20261223214300 +0000" channel="beINSERIES1.tr">
+  <title>FBI S8 Ep 3</title>
+  <desc>FBI Season 8</desc>
+  <episode-num system="xmltv_ns">7.2.0</episode-num>
+ </programme>
+ <programme start="20261223214300 +0000" stop="20261223220100 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261223220100 +0000" stop="20261223224100 +0000" channel="beINSERIES1.tr">
+  <title>FBI S9 Ep 2</title>
+  <desc>FBI S9</desc>
+  <episode-num system="xmltv_ns">8.1.0</episode-num>
+ </programme>
+ <programme start="20261223224100 +0000" stop="20261223230000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261223230000 +0000" stop="20261223234300 +0000" channel="beINSERIES1.tr">
+  <title>CIA S2 Ep 2</title>
+  <desc>CIA S2</desc>
+  <episode-num system="xmltv_ns">1.1.0</episode-num>
+ </programme>
+ <programme start="20261223234300 +0000" stop="20261224000000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224000000 +0000" stop="20261224004900 +0000" channel="beINSERIES1.tr">
+  <title>Day of the Jackal, The S1 Ep 8</title>
+  <desc>Day of the Jackal S1, The</desc>
+  <episode-num system="xmltv_ns">0.7.0</episode-num>
+ </programme>
+ <programme start="20261224004900 +0000" stop="20261224010100 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224010100 +0000" stop="20261224014200 +0000" channel="beINSERIES1.tr">
+  <title>Chicago PD S13 Ep 2</title>
+  <desc>Chicago PD S13</desc>
+  <episode-num system="xmltv_ns">12.1.0</episode-num>
+ </programme>
+ <programme start="20261224014200 +0000" stop="20261224020000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224020000 +0000" stop="20261224025400 +0000" channel="beINSERIES1.tr">
+  <title>Agency S1 EP 5, The</title>
+  <desc>Agency S1, The</desc>
+  <episode-num system="xmltv_ns">0.4.0</episode-num>
+ </programme>
+ <programme start="20261224025400 +0000" stop="20261224030000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224030000 +0000" stop="20261224034300 +0000" channel="beINSERIES1.tr">
+  <title>NCIS S23 Ep 13</title>
+  <desc>NCIS S23</desc>
+  <episode-num system="xmltv_ns">22.12.0</episode-num>
+ </programme>
+ <programme start="20261224034300 +0000" stop="20261224040000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224040000 +0000" stop="20261224044300 +0000" channel="beINSERIES1.tr">
+  <title>NCIS: Origins S3 Ep 4</title>
+  <desc>NCIS: Origins S3</desc>
+  <episode-num system="xmltv_ns">2.3.0</episode-num>
+ </programme>
+ <programme start="20261224044300 +0000" stop="20261224050000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224050000 +0000" stop="20261224054900 +0000" channel="beINSERIES1.tr">
+  <title>Day of the Jackal, The S1 Ep 8</title>
+  <desc>Day of the Jackal S1, The</desc>
+  <episode-num system="xmltv_ns">0.7.0</episode-num>
+ </programme>
+ <programme start="20261224054900 +0000" stop="20261224060000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224060000 +0000" stop="20261224064100 +0000" channel="beINSERIES1.tr">
+  <title>Chicago PD S13 Ep 3</title>
+  <desc>Chicago PD S13</desc>
+  <episode-num system="xmltv_ns">12.2.0</episode-num>
+ </programme>
+ <programme start="20261224064100 +0000" stop="20261224070000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224070000 +0000" stop="20261224074600 +0000" channel="beINSERIES1.tr">
+  <title>Agency S1 EP 6, The</title>
+  <desc>Agency S1, The</desc>
+  <episode-num system="xmltv_ns">0.5.0</episode-num>
+ </programme>
+ <programme start="20261224074600 +0000" stop="20261224080000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224080000 +0000" stop="20261224084200 +0000" channel="beINSERIES1.tr">
+  <title>NCIS S24 Ep 4</title>
+  <desc>NCIS S24</desc>
+  <episode-num system="xmltv_ns">23.3.0</episode-num>
+ </programme>
+ <programme start="20261224084200 +0000" stop="20261224090000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224090000 +0000" stop="20261224094300 +0000" channel="beINSERIES1.tr">
+  <title>NCIS: Origins S3 Ep 4</title>
+  <desc>NCIS: Origins S3</desc>
+  <episode-num system="xmltv_ns">2.3.0</episode-num>
+ </programme>
+ <programme start="20261224094300 +0000" stop="20261224100100 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224100100 +0000" stop="20261224104900 +0000" channel="beINSERIES1.tr">
+  <title>Day of the Jackal, The S1 Ep 8</title>
+  <desc>Day of the Jackal S1, The</desc>
+  <episode-num system="xmltv_ns">0.7.0</episode-num>
+ </programme>
+ <programme start="20261224104900 +0000" stop="20261224110000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224110000 +0000" stop="20261224114200 +0000" channel="beINSERIES1.tr">
+  <title>Chicago PD S13 Ep 3</title>
+  <desc>Chicago PD S13</desc>
+  <episode-num system="xmltv_ns">12.2.0</episode-num>
+ </programme>
+ <programme start="20261224114200 +0000" stop="20261224120000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224120000 +0000" stop="20261224124600 +0000" channel="beINSERIES1.tr">
+  <title>Agency S1 EP 6, The</title>
+  <desc>Agency S1, The</desc>
+  <episode-num system="xmltv_ns">0.5.0</episode-num>
+ </programme>
+ <programme start="20261224124600 +0000" stop="20261224130000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224130000 +0000" stop="20261224134200 +0000" channel="beINSERIES1.tr">
+  <title>NCIS S24 Ep 4</title>
+  <desc>NCIS S24</desc>
+  <episode-num system="xmltv_ns">23.3.0</episode-num>
+ </programme>
+ <programme start="20261224134200 +0000" stop="20261224140100 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224140100 +0000" stop="20261224144300 +0000" channel="beINSERIES1.tr">
+  <title>NCIS: Origins S3 Ep 4</title>
+  <desc>NCIS: Origins S3</desc>
+  <episode-num system="xmltv_ns">2.3.0</episode-num>
+ </programme>
+ <programme start="20261224144300 +0000" stop="20261224150000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224150000 +0000" stop="20261224155000 +0000" channel="beINSERIES1.tr">
+  <title>Day of the Jackal, The S1 Ep 8</title>
+  <desc>Day of the Jackal S1, The</desc>
+  <episode-num system="xmltv_ns">0.7.0</episode-num>
+ </programme>
+ <programme start="20261224155000 +0000" stop="20261224160100 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224160100 +0000" stop="20261224164200 +0000" channel="beINSERIES1.tr">
+  <title>Chicago PD S13 Ep 4</title>
+  <desc>Chicago PD S13</desc>
+  <episode-num system="xmltv_ns">12.3.0</episode-num>
+ </programme>
+ <programme start="20261224164200 +0000" stop="20261224170000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224170000 +0000" stop="20261224174600 +0000" channel="beINSERIES1.tr">
+  <title>Agency S1 EP 7, The</title>
+  <desc>Agency S1, The</desc>
+  <episode-num system="xmltv_ns">0.6.0</episode-num>
+ </programme>
+ <programme start="20261224174600 +0000" stop="20261224180000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224210000 +0000" stop="20261224214100 +0000" channel="beINSERIES1.tr">
+  <title>FBI S8 Ep 4</title>
+  <desc>FBI Season 8</desc>
+  <episode-num system="xmltv_ns">7.3.0</episode-num>
+ </programme>
+ <programme start="20261224214100 +0000" stop="20261224220000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224220000 +0000" stop="20261224224200 +0000" channel="beINSERIES1.tr">
+  <title>NCIS S24 Ep 4</title>
+  <desc>NCIS S24</desc>
+  <episode-num system="xmltv_ns">23.3.0</episode-num>
+ </programme>
+ <programme start="20261224224200 +0000" stop="20261224230000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224230000 +0000" stop="20261224234300 +0000" channel="beINSERIES1.tr">
+  <title>NCIS: Origins S3 Ep 4</title>
+  <desc>NCIS: Origins S3</desc>
+  <episode-num system="xmltv_ns">2.3.0</episode-num>
+ </programme>
+ <programme start="20261224234300 +0000" stop="20261225000000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225000000 +0000" stop="20261225004900 +0000" channel="beINSERIES1.tr">
+  <title>Day of the Jackal, The S1 Ep 9</title>
+  <desc>Day of the Jackal S1, The</desc>
+  <episode-num system="xmltv_ns">0.8.0</episode-num>
+ </programme>
+ <programme start="20261225004900 +0000" stop="20261225010000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225010000 +0000" stop="20261225014200 +0000" channel="beINSERIES1.tr">
+  <title>Chicago PD S13 Ep 3</title>
+  <desc>Chicago PD S13</desc>
+  <episode-num system="xmltv_ns">12.2.0</episode-num>
+ </programme>
+ <programme start="20261225014200 +0000" stop="20261225020100 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225020100 +0000" stop="20261225024700 +0000" channel="beINSERIES1.tr">
+  <title>Agency S1 EP 6, The</title>
+  <desc>Agency S1, The</desc>
+  <episode-num system="xmltv_ns">0.5.0</episode-num>
+ </programme>
+ <programme start="20261225024700 +0000" stop="20261225030000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225030000 +0000" stop="20261225034000 +0000" channel="beINSERIES1.tr">
+  <title>Chicago PD S13 Ep 4</title>
+  <desc>Chicago PD S13</desc>
+  <episode-num system="xmltv_ns">12.3.0</episode-num>
+ </programme>
+ <programme start="20261225034000 +0000" stop="20261225040000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225040000 +0000" stop="20261225044400 +0000" channel="beINSERIES1.tr">
+  <title>Sweetpea S2 Ep 2</title>
+  <desc>Sweetpea S2</desc>
+  <episode-num system="xmltv_ns">1.1.0</episode-num>
+ </programme>
+ <programme start="20261225044400 +0000" stop="20261225050000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225050000 +0000" stop="20261225054700 +0000" channel="beINSERIES1.tr">
+  <title>Day of the Jackal, The S1 Ep 9</title>
+  <desc>Day of the Jackal S1, The</desc>
+  <episode-num system="xmltv_ns">0.8.0</episode-num>
+ </programme>
+ <programme start="20261225054700 +0000" stop="20261225060000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225060000 +0000" stop="20261225064000 +0000" channel="beINSERIES1.tr">
+  <title>Chicago PD S13 Ep 4</title>
+  <desc>Chicago PD S13</desc>
+  <episode-num system="xmltv_ns">12.3.0</episode-num>
+ </programme>
+ <programme start="20261225064000 +0000" stop="20261225070000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225070000 +0000" stop="20261225074400 +0000" channel="beINSERIES1.tr">
+  <title>Agency S1 EP 7, The</title>
+  <desc>Agency S1, The</desc>
+  <episode-num system="xmltv_ns">0.6.0</episode-num>
+ </programme>
+ <programme start="20261225074400 +0000" stop="20261225080000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225080000 +0000" stop="20261225083900 +0000" channel="beINSERIES1.tr">
+  <title>Chicago PD S14 Ep 4</title>
+  <desc>Chicago PD S14</desc>
+  <episode-num system="xmltv_ns">13.3.0</episode-num>
+ </programme>
+ <programme start="20261225083900 +0000" stop="20261225090000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225090000 +0000" stop="20261225094400 +0000" channel="beINSERIES1.tr">
+  <title>Sweetpea S2 Ep 2</title>
+  <desc>Sweetpea S2</desc>
+  <episode-num system="xmltv_ns">1.1.0</episode-num>
+ </programme>
+ <programme start="20261225094400 +0000" stop="20261225100000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225100000 +0000" stop="20261225104700 +0000" channel="beINSERIES1.tr">
+  <title>Day of the Jackal, The S1 Ep 9</title>
+  <desc>Day of the Jackal S1, The</desc>
+  <episode-num system="xmltv_ns">0.8.0</episode-num>
+ </programme>
+ <programme start="20261225104700 +0000" stop="20261225110000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225110000 +0000" stop="20261225114000 +0000" channel="beINSERIES1.tr">
+  <title>Chicago PD S13 Ep 4</title>
+  <desc>Chicago PD S13</desc>
+  <episode-num system="xmltv_ns">12.3.0</episode-num>
+ </programme>
+ <programme start="20261225114000 +0000" stop="20261225120000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225120000 +0000" stop="20261225124400 +0000" channel="beINSERIES1.tr">
+  <title>Agency S1 EP 7, The</title>
+  <desc>Agency S1, The</desc>
+  <episode-num system="xmltv_ns">0.6.0</episode-num>
+ </programme>
+ <programme start="20261225124400 +0000" stop="20261225130000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225130000 +0000" stop="20261225133900 +0000" channel="beINSERIES1.tr">
+  <title>Chicago PD S14 Ep 4</title>
+  <desc>Chicago PD S14</desc>
+  <episode-num system="xmltv_ns">13.3.0</episode-num>
+ </programme>
+ <programme start="20261225133900 +0000" stop="20261225140000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225140000 +0000" stop="20261225144400 +0000" channel="beINSERIES1.tr">
+  <title>Sweetpea S2 Ep 2</title>
+  <desc>Sweetpea S2</desc>
+  <episode-num system="xmltv_ns">1.1.0</episode-num>
+ </programme>
+ <programme start="20261225144400 +0000" stop="20261225150000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225150000 +0000" stop="20261225154700 +0000" channel="beINSERIES1.tr">
+  <title>Day of the Jackal, The S1 Ep 9</title>
+  <desc>Day of the Jackal S1, The</desc>
+  <episode-num system="xmltv_ns">0.8.0</episode-num>
+ </programme>
+ <programme start="20261225154700 +0000" stop="20261225160000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225160000 +0000" stop="20261225163900 +0000" channel="beINSERIES1.tr">
+  <title>Chicago PD S13 Ep 5</title>
+  <desc>Chicago PD S13</desc>
+  <episode-num system="xmltv_ns">12.4.0</episode-num>
+ </programme>
+ <programme start="20261225163900 +0000" stop="20261225170000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225170000 +0000" stop="20261225174700 +0000" channel="beINSERIES1.tr">
+  <title>Agency S1 EP 8, The</title>
+  <desc>Agency S1, The</desc>
+  <episode-num system="xmltv_ns">0.7.0</episode-num>
+ </programme>
+ <programme start="20261225174700 +0000" stop="20261225210000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225210000 +0000" stop="20261225213900 +0000" channel="beINSERIES1.tr">
+  <title>FBI S8 Ep 5</title>
+  <desc>FBI Season 8</desc>
+  <episode-num system="xmltv_ns">7.4.0</episode-num>
+ </programme>
+ <programme start="20261225210200 +0000" stop="20261225213900 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225213900 +0000" stop="20261225220000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225220000 +0000" stop="20261225223900 +0000" channel="beINSERIES1.tr">
+  <title>Chicago PD S14 Ep 4</title>
+  <desc>Chicago PD S14</desc>
+  <episode-num system="xmltv_ns">13.3.0</episode-num>
+ </programme>
+ <programme start="20261225223900 +0000" stop="20261225230000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225230000 +0000" stop="20261225234500 +0000" channel="beINSERIES1.tr">
+  <title>Sweetpea S2 Ep 3</title>
+  <desc>Sweetpea S2</desc>
+  <episode-num system="xmltv_ns">1.2.0</episode-num>
+ </programme>
+ <programme start="20261225234500 +0000" stop="20261226000000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226000000 +0000" stop="20261226010200 +0000" channel="beINSERIES1.tr">
+  <title>Day of the Jackal, The S1 Ep 10</title>
+  <desc>Day of the Jackal S1, The</desc>
+  <episode-num system="xmltv_ns">0.9.0</episode-num>
+ </programme>
+ <programme start="20261226010000 +0000" stop="20261226014000 +0000" channel="beINSERIES1.tr">
+  <title>Chicago PD S13 Ep 4</title>
+  <desc>Chicago PD S13</desc>
+  <episode-num system="xmltv_ns">12.3.0</episode-num>
+ </programme>
+ <programme start="20261226010200 +0000" stop="20261226014000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226014000 +0000" stop="20261226020000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226020000 +0000" stop="20261226024400 +0000" channel="beINSERIES1.tr">
+  <title>Agency S1 EP 7, The</title>
+  <desc>Agency S1, The</desc>
+  <episode-num system="xmltv_ns">0.6.0</episode-num>
+ </programme>
+ <programme start="20261226024400 +0000" stop="20261226030000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226030000 +0000" stop="20261226034000 +0000" channel="beINSERIES1.tr">
+  <title>Chicago PD S13 Ep 1</title>
+  <desc>Chicago PD S13</desc>
+  <episode-num system="xmltv_ns">12.0.0</episode-num>
+ </programme>
+ <programme start="20261226034000 +0000" stop="20261226040000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226040000 +0000" stop="20261226044000 +0000" channel="beINSERIES1.tr">
+  <title>Chicago PD S13 Ep 2</title>
+  <desc>Chicago PD S13</desc>
+  <episode-num system="xmltv_ns">12.1.0</episode-num>
+ </programme>
+ <programme start="20261226044000 +0000" stop="20261226050000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226050000 +0000" stop="20261226054000 +0000" channel="beINSERIES1.tr">
+  <title>Chicago PD S13 Ep 3</title>
+  <desc>Chicago PD S13</desc>
+  <episode-num system="xmltv_ns">12.2.0</episode-num>
+ </programme>
+ <programme start="20261226054000 +0000" stop="20261226060000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226060000 +0000" stop="20261226064100 +0000" channel="beINSERIES1.tr">
+  <title>Boston Blue S2 Ep 8</title>
+  <desc>Boston Blue S2</desc>
+  <episode-num system="xmltv_ns">1.7.0</episode-num>
+ </programme>
+ <programme start="20261226064100 +0000" stop="20261226064200 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226070000 +0000" stop="20261226073900 +0000" channel="beINSERIES1.tr">
+  <title>Chicago PD S14 Ep 4</title>
+  <desc>Chicago PD S14</desc>
+  <episode-num system="xmltv_ns">13.3.0</episode-num>
+ </programme>
+ <programme start="20261226073900 +0000" stop="20261226080000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226080000 +0000" stop="20261226084900 +0000" channel="beINSERIES1.tr">
+  <title>Day of the Jackal, The S1 Ep 6</title>
+  <desc>Day of the Jackal S1, The</desc>
+  <episode-num system="xmltv_ns">0.5.0</episode-num>
+ </programme>
+ <programme start="20261226084900 +0000" stop="20261226090000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226090000 +0000" stop="20261226094500 +0000" channel="beINSERIES1.tr">
+  <title>Day of the Jackal, The S1 Ep 7</title>
+  <desc>Day of the Jackal S1, The</desc>
+  <episode-num system="xmltv_ns">0.6.0</episode-num>
+ </programme>
+ <programme start="20261226094500 +0000" stop="20261226100000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226100000 +0000" stop="20261226104800 +0000" channel="beINSERIES1.tr">
+  <title>Day of the Jackal, The S1 Ep 8</title>
+  <desc>Day of the Jackal S1, The</desc>
+  <episode-num system="xmltv_ns">0.7.0</episode-num>
+ </programme>
+ <programme start="20261226104800 +0000" stop="20261226110000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226110000 +0000" stop="20261226113900 +0000" channel="beINSERIES1.tr">
+  <title>American Hostage S1 EP 1</title>
+  <desc>American Hostage S1</desc>
+  <episode-num system="xmltv_ns">0.0.0</episode-num>
+ </programme>
+ <programme start="20261226113900 +0000" stop="20261226120000 +0000" channel="beINSERIES1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261223210100 +0000" stop="20261223214300 +0000" channel="beIN.SERIES.1.tr">
+  <title>FBI S8 Ep 3</title>
+  <desc>FBI Season 8</desc>
+  <episode-num system="xmltv_ns">7.2.0</episode-num>
+ </programme>
+ <programme start="20261223214300 +0000" stop="20261223220100 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261223220100 +0000" stop="20261223224100 +0000" channel="beIN.SERIES.1.tr">
+  <title>FBI S9 Ep 2</title>
+  <desc>FBI S9</desc>
+  <episode-num system="xmltv_ns">8.1.0</episode-num>
+ </programme>
+ <programme start="20261223224100 +0000" stop="20261223230000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261223230000 +0000" stop="20261223234300 +0000" channel="beIN.SERIES.1.tr">
+  <title>CIA S2 Ep 2</title>
+  <desc>CIA S2</desc>
+  <episode-num system="xmltv_ns">1.1.0</episode-num>
+ </programme>
+ <programme start="20261223234300 +0000" stop="20261224000000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224000000 +0000" stop="20261224004900 +0000" channel="beIN.SERIES.1.tr">
+  <title>Day of the Jackal, The S1 Ep 8</title>
+  <desc>Day of the Jackal S1, The</desc>
+  <episode-num system="xmltv_ns">0.7.0</episode-num>
+ </programme>
+ <programme start="20261224004900 +0000" stop="20261224010100 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224010100 +0000" stop="20261224014200 +0000" channel="beIN.SERIES.1.tr">
+  <title>Chicago PD S13 Ep 2</title>
+  <desc>Chicago PD S13</desc>
+  <episode-num system="xmltv_ns">12.1.0</episode-num>
+ </programme>
+ <programme start="20261224014200 +0000" stop="20261224020000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224020000 +0000" stop="20261224025400 +0000" channel="beIN.SERIES.1.tr">
+  <title>Agency S1 EP 5, The</title>
+  <desc>Agency S1, The</desc>
+  <episode-num system="xmltv_ns">0.4.0</episode-num>
+ </programme>
+ <programme start="20261224025400 +0000" stop="20261224030000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224030000 +0000" stop="20261224034300 +0000" channel="beIN.SERIES.1.tr">
+  <title>NCIS S23 Ep 13</title>
+  <desc>NCIS S23</desc>
+  <episode-num system="xmltv_ns">22.12.0</episode-num>
+ </programme>
+ <programme start="20261224034300 +0000" stop="20261224040000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224040000 +0000" stop="20261224044300 +0000" channel="beIN.SERIES.1.tr">
+  <title>NCIS: Origins S3 Ep 4</title>
+  <desc>NCIS: Origins S3</desc>
+  <episode-num system="xmltv_ns">2.3.0</episode-num>
+ </programme>
+ <programme start="20261224044300 +0000" stop="20261224050000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224050000 +0000" stop="20261224054900 +0000" channel="beIN.SERIES.1.tr">
+  <title>Day of the Jackal, The S1 Ep 8</title>
+  <desc>Day of the Jackal S1, The</desc>
+  <episode-num system="xmltv_ns">0.7.0</episode-num>
+ </programme>
+ <programme start="20261224054900 +0000" stop="20261224060000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224060000 +0000" stop="20261224064100 +0000" channel="beIN.SERIES.1.tr">
+  <title>Chicago PD S13 Ep 3</title>
+  <desc>Chicago PD S13</desc>
+  <episode-num system="xmltv_ns">12.2.0</episode-num>
+ </programme>
+ <programme start="20261224064100 +0000" stop="20261224070000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224070000 +0000" stop="20261224074600 +0000" channel="beIN.SERIES.1.tr">
+  <title>Agency S1 EP 6, The</title>
+  <desc>Agency S1, The</desc>
+  <episode-num system="xmltv_ns">0.5.0</episode-num>
+ </programme>
+ <programme start="20261224074600 +0000" stop="20261224080000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224080000 +0000" stop="20261224084200 +0000" channel="beIN.SERIES.1.tr">
+  <title>NCIS S24 Ep 4</title>
+  <desc>NCIS S24</desc>
+  <episode-num system="xmltv_ns">23.3.0</episode-num>
+ </programme>
+ <programme start="20261224084200 +0000" stop="20261224090000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224090000 +0000" stop="20261224094300 +0000" channel="beIN.SERIES.1.tr">
+  <title>NCIS: Origins S3 Ep 4</title>
+  <desc>NCIS: Origins S3</desc>
+  <episode-num system="xmltv_ns">2.3.0</episode-num>
+ </programme>
+ <programme start="20261224094300 +0000" stop="20261224100100 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224100100 +0000" stop="20261224104900 +0000" channel="beIN.SERIES.1.tr">
+  <title>Day of the Jackal, The S1 Ep 8</title>
+  <desc>Day of the Jackal S1, The</desc>
+  <episode-num system="xmltv_ns">0.7.0</episode-num>
+ </programme>
+ <programme start="20261224104900 +0000" stop="20261224110000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224110000 +0000" stop="20261224114200 +0000" channel="beIN.SERIES.1.tr">
+  <title>Chicago PD S13 Ep 3</title>
+  <desc>Chicago PD S13</desc>
+  <episode-num system="xmltv_ns">12.2.0</episode-num>
+ </programme>
+ <programme start="20261224114200 +0000" stop="20261224120000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224120000 +0000" stop="20261224124600 +0000" channel="beIN.SERIES.1.tr">
+  <title>Agency S1 EP 6, The</title>
+  <desc>Agency S1, The</desc>
+  <episode-num system="xmltv_ns">0.5.0</episode-num>
+ </programme>
+ <programme start="20261224124600 +0000" stop="20261224130000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224130000 +0000" stop="20261224134200 +0000" channel="beIN.SERIES.1.tr">
+  <title>NCIS S24 Ep 4</title>
+  <desc>NCIS S24</desc>
+  <episode-num system="xmltv_ns">23.3.0</episode-num>
+ </programme>
+ <programme start="20261224134200 +0000" stop="20261224140100 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224140100 +0000" stop="20261224144300 +0000" channel="beIN.SERIES.1.tr">
+  <title>NCIS: Origins S3 Ep 4</title>
+  <desc>NCIS: Origins S3</desc>
+  <episode-num system="xmltv_ns">2.3.0</episode-num>
+ </programme>
+ <programme start="20261224144300 +0000" stop="20261224150000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224150000 +0000" stop="20261224155000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Day of the Jackal, The S1 Ep 8</title>
+  <desc>Day of the Jackal S1, The</desc>
+  <episode-num system="xmltv_ns">0.7.0</episode-num>
+ </programme>
+ <programme start="20261224155000 +0000" stop="20261224160100 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224160100 +0000" stop="20261224164200 +0000" channel="beIN.SERIES.1.tr">
+  <title>Chicago PD S13 Ep 4</title>
+  <desc>Chicago PD S13</desc>
+  <episode-num system="xmltv_ns">12.3.0</episode-num>
+ </programme>
+ <programme start="20261224164200 +0000" stop="20261224170000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224170000 +0000" stop="20261224174600 +0000" channel="beIN.SERIES.1.tr">
+  <title>Agency S1 EP 7, The</title>
+  <desc>Agency S1, The</desc>
+  <episode-num system="xmltv_ns">0.6.0</episode-num>
+ </programme>
+ <programme start="20261224174600 +0000" stop="20261224180000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224210000 +0000" stop="20261224214100 +0000" channel="beIN.SERIES.1.tr">
+  <title>FBI S8 Ep 4</title>
+  <desc>FBI Season 8</desc>
+  <episode-num system="xmltv_ns">7.3.0</episode-num>
+ </programme>
+ <programme start="20261224214100 +0000" stop="20261224220000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224220000 +0000" stop="20261224224200 +0000" channel="beIN.SERIES.1.tr">
+  <title>NCIS S24 Ep 4</title>
+  <desc>NCIS S24</desc>
+  <episode-num system="xmltv_ns">23.3.0</episode-num>
+ </programme>
+ <programme start="20261224224200 +0000" stop="20261224230000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224230000 +0000" stop="20261224234300 +0000" channel="beIN.SERIES.1.tr">
+  <title>NCIS: Origins S3 Ep 4</title>
+  <desc>NCIS: Origins S3</desc>
+  <episode-num system="xmltv_ns">2.3.0</episode-num>
+ </programme>
+ <programme start="20261224234300 +0000" stop="20261225000000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225000000 +0000" stop="20261225004900 +0000" channel="beIN.SERIES.1.tr">
+  <title>Day of the Jackal, The S1 Ep 9</title>
+  <desc>Day of the Jackal S1, The</desc>
+  <episode-num system="xmltv_ns">0.8.0</episode-num>
+ </programme>
+ <programme start="20261225004900 +0000" stop="20261225010000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225010000 +0000" stop="20261225014200 +0000" channel="beIN.SERIES.1.tr">
+  <title>Chicago PD S13 Ep 3</title>
+  <desc>Chicago PD S13</desc>
+  <episode-num system="xmltv_ns">12.2.0</episode-num>
+ </programme>
+ <programme start="20261225014200 +0000" stop="20261225020100 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225020100 +0000" stop="20261225024700 +0000" channel="beIN.SERIES.1.tr">
+  <title>Agency S1 EP 6, The</title>
+  <desc>Agency S1, The</desc>
+  <episode-num system="xmltv_ns">0.5.0</episode-num>
+ </programme>
+ <programme start="20261225024700 +0000" stop="20261225030000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225030000 +0000" stop="20261225034000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Chicago PD S13 Ep 4</title>
+  <desc>Chicago PD S13</desc>
+  <episode-num system="xmltv_ns">12.3.0</episode-num>
+ </programme>
+ <programme start="20261225034000 +0000" stop="20261225040000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225040000 +0000" stop="20261225044400 +0000" channel="beIN.SERIES.1.tr">
+  <title>Sweetpea S2 Ep 2</title>
+  <desc>Sweetpea S2</desc>
+  <episode-num system="xmltv_ns">1.1.0</episode-num>
+ </programme>
+ <programme start="20261225044400 +0000" stop="20261225050000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225050000 +0000" stop="20261225054700 +0000" channel="beIN.SERIES.1.tr">
+  <title>Day of the Jackal, The S1 Ep 9</title>
+  <desc>Day of the Jackal S1, The</desc>
+  <episode-num system="xmltv_ns">0.8.0</episode-num>
+ </programme>
+ <programme start="20261225054700 +0000" stop="20261225060000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225060000 +0000" stop="20261225064000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Chicago PD S13 Ep 4</title>
+  <desc>Chicago PD S13</desc>
+  <episode-num system="xmltv_ns">12.3.0</episode-num>
+ </programme>
+ <programme start="20261225064000 +0000" stop="20261225070000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225070000 +0000" stop="20261225074400 +0000" channel="beIN.SERIES.1.tr">
+  <title>Agency S1 EP 7, The</title>
+  <desc>Agency S1, The</desc>
+  <episode-num system="xmltv_ns">0.6.0</episode-num>
+ </programme>
+ <programme start="20261225074400 +0000" stop="20261225080000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225080000 +0000" stop="20261225083900 +0000" channel="beIN.SERIES.1.tr">
+  <title>Chicago PD S14 Ep 4</title>
+  <desc>Chicago PD S14</desc>
+  <episode-num system="xmltv_ns">13.3.0</episode-num>
+ </programme>
+ <programme start="20261225083900 +0000" stop="20261225090000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225090000 +0000" stop="20261225094400 +0000" channel="beIN.SERIES.1.tr">
+  <title>Sweetpea S2 Ep 2</title>
+  <desc>Sweetpea S2</desc>
+  <episode-num system="xmltv_ns">1.1.0</episode-num>
+ </programme>
+ <programme start="20261225094400 +0000" stop="20261225100000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225100000 +0000" stop="20261225104700 +0000" channel="beIN.SERIES.1.tr">
+  <title>Day of the Jackal, The S1 Ep 9</title>
+  <desc>Day of the Jackal S1, The</desc>
+  <episode-num system="xmltv_ns">0.8.0</episode-num>
+ </programme>
+ <programme start="20261225104700 +0000" stop="20261225110000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225110000 +0000" stop="20261225114000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Chicago PD S13 Ep 4</title>
+  <desc>Chicago PD S13</desc>
+  <episode-num system="xmltv_ns">12.3.0</episode-num>
+ </programme>
+ <programme start="20261225114000 +0000" stop="20261225120000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225120000 +0000" stop="20261225124400 +0000" channel="beIN.SERIES.1.tr">
+  <title>Agency S1 EP 7, The</title>
+  <desc>Agency S1, The</desc>
+  <episode-num system="xmltv_ns">0.6.0</episode-num>
+ </programme>
+ <programme start="20261225124400 +0000" stop="20261225130000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225130000 +0000" stop="20261225133900 +0000" channel="beIN.SERIES.1.tr">
+  <title>Chicago PD S14 Ep 4</title>
+  <desc>Chicago PD S14</desc>
+  <episode-num system="xmltv_ns">13.3.0</episode-num>
+ </programme>
+ <programme start="20261225133900 +0000" stop="20261225140000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225140000 +0000" stop="20261225144400 +0000" channel="beIN.SERIES.1.tr">
+  <title>Sweetpea S2 Ep 2</title>
+  <desc>Sweetpea S2</desc>
+  <episode-num system="xmltv_ns">1.1.0</episode-num>
+ </programme>
+ <programme start="20261225144400 +0000" stop="20261225150000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225150000 +0000" stop="20261225154700 +0000" channel="beIN.SERIES.1.tr">
+  <title>Day of the Jackal, The S1 Ep 9</title>
+  <desc>Day of the Jackal S1, The</desc>
+  <episode-num system="xmltv_ns">0.8.0</episode-num>
+ </programme>
+ <programme start="20261225154700 +0000" stop="20261225160000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225160000 +0000" stop="20261225163900 +0000" channel="beIN.SERIES.1.tr">
+  <title>Chicago PD S13 Ep 5</title>
+  <desc>Chicago PD S13</desc>
+  <episode-num system="xmltv_ns">12.4.0</episode-num>
+ </programme>
+ <programme start="20261225163900 +0000" stop="20261225170000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225170000 +0000" stop="20261225174700 +0000" channel="beIN.SERIES.1.tr">
+  <title>Agency S1 EP 8, The</title>
+  <desc>Agency S1, The</desc>
+  <episode-num system="xmltv_ns">0.7.0</episode-num>
+ </programme>
+ <programme start="20261225174700 +0000" stop="20261225210000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225210000 +0000" stop="20261225213900 +0000" channel="beIN.SERIES.1.tr">
+  <title>FBI S8 Ep 5</title>
+  <desc>FBI Season 8</desc>
+  <episode-num system="xmltv_ns">7.4.0</episode-num>
+ </programme>
+ <programme start="20261225210200 +0000" stop="20261225213900 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225213900 +0000" stop="20261225220000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225220000 +0000" stop="20261225223900 +0000" channel="beIN.SERIES.1.tr">
+  <title>Chicago PD S14 Ep 4</title>
+  <desc>Chicago PD S14</desc>
+  <episode-num system="xmltv_ns">13.3.0</episode-num>
+ </programme>
+ <programme start="20261225223900 +0000" stop="20261225230000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225230000 +0000" stop="20261225234500 +0000" channel="beIN.SERIES.1.tr">
+  <title>Sweetpea S2 Ep 3</title>
+  <desc>Sweetpea S2</desc>
+  <episode-num system="xmltv_ns">1.2.0</episode-num>
+ </programme>
+ <programme start="20261225234500 +0000" stop="20261226000000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226000000 +0000" stop="20261226010200 +0000" channel="beIN.SERIES.1.tr">
+  <title>Day of the Jackal, The S1 Ep 10</title>
+  <desc>Day of the Jackal S1, The</desc>
+  <episode-num system="xmltv_ns">0.9.0</episode-num>
+ </programme>
+ <programme start="20261226010000 +0000" stop="20261226014000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Chicago PD S13 Ep 4</title>
+  <desc>Chicago PD S13</desc>
+  <episode-num system="xmltv_ns">12.3.0</episode-num>
+ </programme>
+ <programme start="20261226010200 +0000" stop="20261226014000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226014000 +0000" stop="20261226020000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226020000 +0000" stop="20261226024400 +0000" channel="beIN.SERIES.1.tr">
+  <title>Agency S1 EP 7, The</title>
+  <desc>Agency S1, The</desc>
+  <episode-num system="xmltv_ns">0.6.0</episode-num>
+ </programme>
+ <programme start="20261226024400 +0000" stop="20261226030000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226030000 +0000" stop="20261226034000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Chicago PD S13 Ep 1</title>
+  <desc>Chicago PD S13</desc>
+  <episode-num system="xmltv_ns">12.0.0</episode-num>
+ </programme>
+ <programme start="20261226034000 +0000" stop="20261226040000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226040000 +0000" stop="20261226044000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Chicago PD S13 Ep 2</title>
+  <desc>Chicago PD S13</desc>
+  <episode-num system="xmltv_ns">12.1.0</episode-num>
+ </programme>
+ <programme start="20261226044000 +0000" stop="20261226050000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226050000 +0000" stop="20261226054000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Chicago PD S13 Ep 3</title>
+  <desc>Chicago PD S13</desc>
+  <episode-num system="xmltv_ns">12.2.0</episode-num>
+ </programme>
+ <programme start="20261226054000 +0000" stop="20261226060000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226060000 +0000" stop="20261226064100 +0000" channel="beIN.SERIES.1.tr">
+  <title>Boston Blue S2 Ep 8</title>
+  <desc>Boston Blue S2</desc>
+  <episode-num system="xmltv_ns">1.7.0</episode-num>
+ </programme>
+ <programme start="20261226064100 +0000" stop="20261226064200 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226070000 +0000" stop="20261226073900 +0000" channel="beIN.SERIES.1.tr">
+  <title>Chicago PD S14 Ep 4</title>
+  <desc>Chicago PD S14</desc>
+  <episode-num system="xmltv_ns">13.3.0</episode-num>
+ </programme>
+ <programme start="20261226073900 +0000" stop="20261226080000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226080000 +0000" stop="20261226084900 +0000" channel="beIN.SERIES.1.tr">
+  <title>Day of the Jackal, The S1 Ep 6</title>
+  <desc>Day of the Jackal S1, The</desc>
+  <episode-num system="xmltv_ns">0.5.0</episode-num>
+ </programme>
+ <programme start="20261226084900 +0000" stop="20261226090000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226090000 +0000" stop="20261226094500 +0000" channel="beIN.SERIES.1.tr">
+  <title>Day of the Jackal, The S1 Ep 7</title>
+  <desc>Day of the Jackal S1, The</desc>
+  <episode-num system="xmltv_ns">0.6.0</episode-num>
+ </programme>
+ <programme start="20261226094500 +0000" stop="20261226100000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226100000 +0000" stop="20261226104800 +0000" channel="beIN.SERIES.1.tr">
+  <title>Day of the Jackal, The S1 Ep 8</title>
+  <desc>Day of the Jackal S1, The</desc>
+  <episode-num system="xmltv_ns">0.7.0</episode-num>
+ </programme>
+ <programme start="20261226104800 +0000" stop="20261226110000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226110000 +0000" stop="20261226113900 +0000" channel="beIN.SERIES.1.tr">
+  <title>American Hostage S1 EP 1</title>
+  <desc>American Hostage S1</desc>
+  <episode-num system="xmltv_ns">0.0.0</episode-num>
+ </programme>
+ <programme start="20261226113900 +0000" stop="20261226120000 +0000" channel="beIN.SERIES.1.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261223210100 +0000" stop="20261223214200 +0000" channel="beINSERIES2.tr">
+  <title>Law And Order ('21) S5 EP 11</title>
+  <desc>Law And Order ('21) S5</desc>
+  <episode-num system="xmltv_ns">4.10.0</episode-num>
+ </programme>
+ <programme start="20261223214200 +0000" stop="20261223220100 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261223220100 +0000" stop="20261223224400 +0000" channel="beINSERIES2.tr">
+  <title>Elsbeth S4 Ep 3</title>
+  <desc>Elsbeth S4</desc>
+  <episode-num system="xmltv_ns">3.2.0</episode-num>
+ </programme>
+ <programme start="20261223224400 +0000" stop="20261223230000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261223230000 +0000" stop="20261223235000 +0000" channel="beINSERIES2.tr">
+  <title>Amadeus S1 Ep 4</title>
+  <desc>Amadeus S1</desc>
+  <episode-num system="xmltv_ns">0.3.0</episode-num>
+ </programme>
+ <programme start="20261223235000 +0000" stop="20261224000000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224000000 +0000" stop="20261224004300 +0000" channel="beINSERIES2.tr">
+  <title>Watson S1 EP 3</title>
+  <desc>Watson S1</desc>
+  <episode-num system="xmltv_ns">0.2.0</episode-num>
+ </programme>
+ <programme start="20261224004300 +0000" stop="20261224010100 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224010100 +0000" stop="20261224012300 +0000" channel="beINSERIES2.tr">
+  <title>Her Şey Mümkün S1 Ep. 7</title>
+  <desc>Her Şey Mümkün S1</desc>
+ </programme>
+ <programme start="20261224012300 +0000" stop="20261224013000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224013000 +0000" stop="20261224015200 +0000" channel="beINSERIES2.tr">
+  <title>Baş Başa S1 Ep. 7</title>
+  <desc>Baş Başa S1</desc>
+ </programme>
+ <programme start="20261224015200 +0000" stop="20261224020000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224020000 +0000" stop="20261224024200 +0000" channel="beINSERIES2.tr">
+  <title>Bull S6 Ep 18</title>
+  <desc>Bull S6</desc>
+  <episode-num system="xmltv_ns">5.17.0</episode-num>
+ </programme>
+ <programme start="20261224024200 +0000" stop="20261224030000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224030000 +0000" stop="20261224034300 +0000" channel="beINSERIES2.tr">
+  <title>Fire Country S5 Ep 7</title>
+  <desc>Fire Country S5</desc>
+  <episode-num system="xmltv_ns">4.6.0</episode-num>
+ </programme>
+ <programme start="20261224034300 +0000" stop="20261224040100 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224040100 +0000" stop="20261224044100 +0000" channel="beINSERIES2.tr">
+  <title>Chicago Med S11 Ep 3</title>
+  <desc>Chicago Med S11</desc>
+  <episode-num system="xmltv_ns">10.2.0</episode-num>
+ </programme>
+ <programme start="20261224044100 +0000" stop="20261224050100 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224050100 +0000" stop="20261224054300 +0000" channel="beINSERIES2.tr">
+  <title>Watson S1 EP 3</title>
+  <desc>Watson S1</desc>
+  <episode-num system="xmltv_ns">0.2.0</episode-num>
+ </programme>
+ <programme start="20261224054300 +0000" stop="20261224060000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224060000 +0000" stop="20261224062100 +0000" channel="beINSERIES2.tr">
+  <title>Her Şey Mümkün S1 Ep. 8</title>
+  <desc>Her Şey Mümkün S1</desc>
+ </programme>
+ <programme start="20261224062100 +0000" stop="20261224063100 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224063100 +0000" stop="20261224065100 +0000" channel="beINSERIES2.tr">
+  <title>Baş Başa S1 Ep. 8</title>
+  <desc>Baş Başa S1</desc>
+ </programme>
+ <programme start="20261224065100 +0000" stop="20261224070000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224070000 +0000" stop="20261224074100 +0000" channel="beINSERIES2.tr">
+  <title>Bull S6 Ep 19</title>
+  <desc>Bull S6</desc>
+  <episode-num system="xmltv_ns">5.18.0</episode-num>
+ </programme>
+ <programme start="20261224074100 +0000" stop="20261224080000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224080000 +0000" stop="20261224084300 +0000" channel="beINSERIES2.tr">
+  <title>Fire Country S5 Ep 7</title>
+  <desc>Fire Country S5</desc>
+  <episode-num system="xmltv_ns">4.6.0</episode-num>
+ </programme>
+ <programme start="20261224084300 +0000" stop="20261224090000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224090000 +0000" stop="20261224094000 +0000" channel="beINSERIES2.tr">
+  <title>Chicago Med S12 Ep 4</title>
+  <desc>Chicago Med S12</desc>
+  <episode-num system="xmltv_ns">11.3.0</episode-num>
+ </programme>
+ <programme start="20261224094000 +0000" stop="20261224100100 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224100100 +0000" stop="20261224104300 +0000" channel="beINSERIES2.tr">
+  <title>Watson S1 EP 3</title>
+  <desc>Watson S1</desc>
+  <episode-num system="xmltv_ns">0.2.0</episode-num>
+ </programme>
+ <programme start="20261224104300 +0000" stop="20261224110000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224110000 +0000" stop="20261224112100 +0000" channel="beINSERIES2.tr">
+  <title>Her Şey Mümkün S1 Ep. 8</title>
+  <desc>Her Şey Mümkün S1</desc>
+ </programme>
+ <programme start="20261224112100 +0000" stop="20261224113100 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224113100 +0000" stop="20261224115100 +0000" channel="beINSERIES2.tr">
+  <title>Baş Başa S1 Ep. 8</title>
+  <desc>Baş Başa S1</desc>
+ </programme>
+ <programme start="20261224115100 +0000" stop="20261224120100 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224120100 +0000" stop="20261224124200 +0000" channel="beINSERIES2.tr">
+  <title>Bull S6 Ep 19</title>
+  <desc>Bull S6</desc>
+  <episode-num system="xmltv_ns">5.18.0</episode-num>
+ </programme>
+ <programme start="20261224124200 +0000" stop="20261224130000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224130000 +0000" stop="20261224134300 +0000" channel="beINSERIES2.tr">
+  <title>Fire Country S5 Ep 7</title>
+  <desc>Fire Country S5</desc>
+  <episode-num system="xmltv_ns">4.6.0</episode-num>
+ </programme>
+ <programme start="20261224134300 +0000" stop="20261224140000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224140000 +0000" stop="20261224144000 +0000" channel="beINSERIES2.tr">
+  <title>Chicago Med S12 Ep 4</title>
+  <desc>Chicago Med S12</desc>
+  <episode-num system="xmltv_ns">11.3.0</episode-num>
+ </programme>
+ <programme start="20261224144000 +0000" stop="20261224150000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224150000 +0000" stop="20261224154300 +0000" channel="beINSERIES2.tr">
+  <title>Watson S1 EP 3</title>
+  <desc>Watson S1</desc>
+  <episode-num system="xmltv_ns">0.2.0</episode-num>
+ </programme>
+ <programme start="20261224154300 +0000" stop="20261224160100 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224160100 +0000" stop="20261224162600 +0000" channel="beINSERIES2.tr">
+  <title>Her Şey Mümkün S1 Ep. 9</title>
+  <desc>Her Şey Mümkün S1</desc>
+ </programme>
+ <programme start="20261224162600 +0000" stop="20261224163100 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224163100 +0000" stop="20261224165400 +0000" channel="beINSERIES2.tr">
+  <title>Baş Başa S1 Ep. 9</title>
+  <desc>Baş Başa S1</desc>
+ </programme>
+ <programme start="20261224165400 +0000" stop="20261224170000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224170000 +0000" stop="20261224174000 +0000" channel="beINSERIES2.tr">
+  <title>Bull S6 Ep 20</title>
+  <desc>Bull S6</desc>
+  <episode-num system="xmltv_ns">5.19.0</episode-num>
+ </programme>
+ <programme start="20261224174000 +0000" stop="20261224180000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224210000 +0000" stop="20261224214200 +0000" channel="beINSERIES2.tr">
+  <title>Law And Order ('21) S5 EP 12</title>
+  <desc>Law And Order ('21) S5</desc>
+  <episode-num system="xmltv_ns">4.11.0</episode-num>
+ </programme>
+ <programme start="20261224214200 +0000" stop="20261224220000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224220000 +0000" stop="20261224224300 +0000" channel="beINSERIES2.tr">
+  <title>Fire Country S5 Ep 8</title>
+  <desc>Fire Country S5</desc>
+  <episode-num system="xmltv_ns">4.7.0</episode-num>
+ </programme>
+ <programme start="20261224224300 +0000" stop="20261224230100 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224230100 +0000" stop="20261224234100 +0000" channel="beINSERIES2.tr">
+  <title>Chicago Med S12 Ep 4</title>
+  <desc>Chicago Med S12</desc>
+  <episode-num system="xmltv_ns">11.3.0</episode-num>
+ </programme>
+ <programme start="20261224234100 +0000" stop="20261225000000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225000000 +0000" stop="20261225004200 +0000" channel="beINSERIES2.tr">
+  <title>Watson S1 EP 4</title>
+  <desc>Watson S1</desc>
+  <episode-num system="xmltv_ns">0.3.0</episode-num>
+ </programme>
+ <programme start="20261225004200 +0000" stop="20261225010000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225010000 +0000" stop="20261225012200 +0000" channel="beINSERIES2.tr">
+  <title>Her Şey Mümkün S1 Ep. 8</title>
+  <desc>Her Şey Mümkün S1</desc>
+ </programme>
+ <programme start="20261225012200 +0000" stop="20261225013100 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225013100 +0000" stop="20261225015100 +0000" channel="beINSERIES2.tr">
+  <title>Baş Başa S1 Ep. 8</title>
+  <desc>Baş Başa S1</desc>
+ </programme>
+ <programme start="20261225015100 +0000" stop="20261225020000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225020000 +0000" stop="20261225024200 +0000" channel="beINSERIES2.tr">
+  <title>Bull S6 Ep 19</title>
+  <desc>Bull S6</desc>
+  <episode-num system="xmltv_ns">5.18.0</episode-num>
+ </programme>
+ <programme start="20261225024000 +0000" stop="20261225030000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225030000 +0000" stop="20261225032200 +0000" channel="beINSERIES2.tr">
+  <title>NASIL FENOMEN OLDUM S1 EP 5</title>
+  <desc>NASIL FENOMEN OLDUM S1</desc>
+  <episode-num system="xmltv_ns">0.4.0</episode-num>
+ </programme>
+ <programme start="20261225032200 +0000" stop="20261225033000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225033000 +0000" stop="20261225035300 +0000" channel="beINSERIES2.tr">
+  <title>NASIL FENOMEN OLDUM S1 EP 6</title>
+  <desc>NASIL FENOMEN OLDUM S1</desc>
+  <episode-num system="xmltv_ns">0.5.0</episode-num>
+ </programme>
+ <programme start="20261225035300 +0000" stop="20261225040000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225040000 +0000" stop="20261225044600 +0000" channel="beINSERIES2.tr">
+  <title>Lady, The S1 Ep 3</title>
+  <desc>LADY, THE (UK): SEASON 01</desc>
+  <episode-num system="xmltv_ns">0.2.0</episode-num>
+ </programme>
+ <programme start="20261225044600 +0000" stop="20261225050000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225050000 +0000" stop="20261225054100 +0000" channel="beINSERIES2.tr">
+  <title>Watson S1 EP 4</title>
+  <desc>Watson S1</desc>
+  <episode-num system="xmltv_ns">0.3.0</episode-num>
+ </programme>
+ <programme start="20261225054100 +0000" stop="20261225060000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225060000 +0000" stop="20261225062400 +0000" channel="beINSERIES2.tr">
+  <title>Her Şey Mümkün S1 Ep. 9</title>
+  <desc>Her Şey Mümkün S1</desc>
+ </programme>
+ <programme start="20261225062400 +0000" stop="20261225063000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225063000 +0000" stop="20261225065200 +0000" channel="beINSERIES2.tr">
+  <title>Baş Başa S1 Ep. 9</title>
+  <desc>Baş Başa S1</desc>
+ </programme>
+ <programme start="20261225065200 +0000" stop="20261225070000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225070000 +0000" stop="20261225073900 +0000" channel="beINSERIES2.tr">
+  <title>Bull S6 Ep 20</title>
+  <desc>Bull S6</desc>
+  <episode-num system="xmltv_ns">5.19.0</episode-num>
+ </programme>
+ <programme start="20261225073900 +0000" stop="20261225080000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225080000 +0000" stop="20261225084100 +0000" channel="beINSERIES2.tr">
+  <title>Grey's Anatomy S23 Ep 5</title>
+  <desc>Grey's Anatomy S23</desc>
+  <episode-num system="xmltv_ns">22.4.0</episode-num>
+ </programme>
+ <programme start="20261225084100 +0000" stop="20261225090000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225090000 +0000" stop="20261225094600 +0000" channel="beINSERIES2.tr">
+  <title>Lady, The S1 Ep 3</title>
+  <desc>LADY, THE (UK): SEASON 01</desc>
+  <episode-num system="xmltv_ns">0.2.0</episode-num>
+ </programme>
+ <programme start="20261225094600 +0000" stop="20261225100000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225100000 +0000" stop="20261225104100 +0000" channel="beINSERIES2.tr">
+  <title>Watson S1 EP 4</title>
+  <desc>Watson S1</desc>
+  <episode-num system="xmltv_ns">0.3.0</episode-num>
+ </programme>
+ <programme start="20261225104100 +0000" stop="20261225110000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225110000 +0000" stop="20261225112400 +0000" channel="beINSERIES2.tr">
+  <title>Her Şey Mümkün S1 Ep. 9</title>
+  <desc>Her Şey Mümkün S1</desc>
+ </programme>
+ <programme start="20261225112400 +0000" stop="20261225113000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225113000 +0000" stop="20261225115200 +0000" channel="beINSERIES2.tr">
+  <title>Baş Başa S1 Ep. 9</title>
+  <desc>Baş Başa S1</desc>
+ </programme>
+ <programme start="20261225115200 +0000" stop="20261225120000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225120000 +0000" stop="20261225123900 +0000" channel="beINSERIES2.tr">
+  <title>Bull S6 Ep 20</title>
+  <desc>Bull S6</desc>
+  <episode-num system="xmltv_ns">5.19.0</episode-num>
+ </programme>
+ <programme start="20261225123900 +0000" stop="20261225130000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225130000 +0000" stop="20261225134100 +0000" channel="beINSERIES2.tr">
+  <title>Grey's Anatomy S23 Ep 5</title>
+  <desc>Grey's Anatomy S23</desc>
+  <episode-num system="xmltv_ns">22.4.0</episode-num>
+ </programme>
+ <programme start="20261225134100 +0000" stop="20261225140000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225140000 +0000" stop="20261225144600 +0000" channel="beINSERIES2.tr">
+  <title>Lady, The S1 Ep 3</title>
+  <desc>LADY, THE (UK): SEASON 01</desc>
+  <episode-num system="xmltv_ns">0.2.0</episode-num>
+ </programme>
+ <programme start="20261225144600 +0000" stop="20261225150000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225150000 +0000" stop="20261225154100 +0000" channel="beINSERIES2.tr">
+  <title>Watson S1 EP 4</title>
+  <desc>Watson S1</desc>
+  <episode-num system="xmltv_ns">0.3.0</episode-num>
+ </programme>
+ <programme start="20261225154100 +0000" stop="20261225160000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225160000 +0000" stop="20261225162200 +0000" channel="beINSERIES2.tr">
+  <title>Her Şey Mümkün S1 Ep. 10</title>
+  <desc>Her Şey Mümkün S1</desc>
+ </programme>
+ <programme start="20261225162200 +0000" stop="20261225163000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225163000 +0000" stop="20261225165900 +0000" channel="beINSERIES2.tr">
+  <title>Baş Başa S1 Ep. 10</title>
+  <desc>Baş Başa S1</desc>
+ </programme>
+ <programme start="20261225165900 +0000" stop="20261225170000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225170000 +0000" stop="20261225174100 +0000" channel="beINSERIES2.tr">
+  <title>Bull S6 Ep 21</title>
+  <desc>Bull S6</desc>
+  <episode-num system="xmltv_ns">5.20.0</episode-num>
+ </programme>
+ <programme start="20261225174100 +0000" stop="20261225210000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225210000 +0000" stop="20261225214000 +0000" channel="beINSERIES2.tr">
+  <title>Law And Order ('21) S5 EP 13</title>
+  <desc>Law And Order ('21) S5</desc>
+  <episode-num system="xmltv_ns">4.12.0</episode-num>
+ </programme>
+ <programme start="20261225214000 +0000" stop="20261225220000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225220000 +0000" stop="20261225224100 +0000" channel="beINSERIES2.tr">
+  <title>Grey's Anatomy S23 Ep 5</title>
+  <desc>Grey's Anatomy S23</desc>
+  <episode-num system="xmltv_ns">22.4.0</episode-num>
+ </programme>
+ <programme start="20261225224100 +0000" stop="20261225230000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225230000 +0000" stop="20261225234600 +0000" channel="beINSERIES2.tr">
+  <title>Lady, The S1 Ep 4</title>
+  <desc>LADY, THE (UK): SEASON 01</desc>
+  <episode-num system="xmltv_ns">0.3.0</episode-num>
+ </programme>
+ <programme start="20261225234600 +0000" stop="20261226000000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226000000 +0000" stop="20261226004100 +0000" channel="beINSERIES2.tr">
+  <title>Watson S1 EP 5</title>
+  <desc>Watson S1</desc>
+  <episode-num system="xmltv_ns">0.4.0</episode-num>
+ </programme>
+ <programme start="20261226004100 +0000" stop="20261226004200 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226010000 +0000" stop="20261226012400 +0000" channel="beINSERIES2.tr">
+  <title>Her Şey Mümkün S1 Ep. 9</title>
+  <desc>Her Şey Mümkün S1</desc>
+ </programme>
+ <programme start="20261226012400 +0000" stop="20261226013000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226013000 +0000" stop="20261226015200 +0000" channel="beINSERIES2.tr">
+  <title>Baş Başa S1 Ep. 9</title>
+  <desc>Baş Başa S1</desc>
+ </programme>
+ <programme start="20261226015200 +0000" stop="20261226020000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226020000 +0000" stop="20261226023900 +0000" channel="beINSERIES2.tr">
+  <title>Bull S6 Ep 20</title>
+  <desc>Bull S6</desc>
+  <episode-num system="xmltv_ns">5.19.0</episode-num>
+ </programme>
+ <programme start="20261226023900 +0000" stop="20261226030000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226030000 +0000" stop="20261226032500 +0000" channel="beINSERIES2.tr">
+  <title>Her Şey Mümkün S1 Ep. 6</title>
+  <desc>Her Şey Mümkün S1</desc>
+ </programme>
+ <programme start="20261226032500 +0000" stop="20261226033000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226033000 +0000" stop="20261226035100 +0000" channel="beINSERIES2.tr">
+  <title>Her Şey Mümkün S1 Ep. 7</title>
+  <desc>Her Şey Mümkün S1</desc>
+ </programme>
+ <programme start="20261226035100 +0000" stop="20261226040000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226040000 +0000" stop="20261226042000 +0000" channel="beINSERIES2.tr">
+  <title>Her Şey Mümkün S1 Ep. 8</title>
+  <desc>Her Şey Mümkün S1</desc>
+ </programme>
+ <programme start="20261226042000 +0000" stop="20261226043000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226043000 +0000" stop="20261226045200 +0000" channel="beINSERIES2.tr">
+  <title>Baş Başa S1 Ep. 6</title>
+  <desc>Baş Başa S1</desc>
+ </programme>
+ <programme start="20261226045200 +0000" stop="20261226050000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226050000 +0000" stop="20261226052100 +0000" channel="beINSERIES2.tr">
+  <title>Baş Başa S1 Ep. 7</title>
+  <desc>Baş Başa S1</desc>
+ </programme>
+ <programme start="20261226052100 +0000" stop="20261226053000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226053000 +0000" stop="20261226055000 +0000" channel="beINSERIES2.tr">
+  <title>Baş Başa S1 Ep. 8</title>
+  <desc>Baş Başa S1</desc>
+ </programme>
+ <programme start="20261226055000 +0000" stop="20261226060000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226060000 +0000" stop="20261226064800 +0000" channel="beINSERIES2.tr">
+  <title>Amadeus S1 Ep 4</title>
+  <desc>Amadeus S1</desc>
+  <episode-num system="xmltv_ns">0.3.0</episode-num>
+ </programme>
+ <programme start="20261226064800 +0000" stop="20261226070000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226070000 +0000" stop="20261226074100 +0000" channel="beINSERIES2.tr">
+  <title>Elsbeth S4 Ep 3</title>
+  <desc>Elsbeth S4</desc>
+  <episode-num system="xmltv_ns">3.2.0</episode-num>
+ </programme>
+ <programme start="20261226074100 +0000" stop="20261226080000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226080000 +0000" stop="20261226084100 +0000" channel="beINSERIES2.tr">
+  <title>Bull S6 Ep 17</title>
+  <desc>Bull S6</desc>
+  <episode-num system="xmltv_ns">5.16.0</episode-num>
+ </programme>
+ <programme start="20261226084100 +0000" stop="20261226090000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226090000 +0000" stop="20261226094000 +0000" channel="beINSERIES2.tr">
+  <title>Bull S6 Ep 18</title>
+  <desc>Bull S6</desc>
+  <episode-num system="xmltv_ns">5.17.0</episode-num>
+ </programme>
+ <programme start="20261226094000 +0000" stop="20261226100000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226100000 +0000" stop="20261226104000 +0000" channel="beINSERIES2.tr">
+  <title>Bull S6 Ep 19</title>
+  <desc>Bull S6</desc>
+  <episode-num system="xmltv_ns">5.18.0</episode-num>
+ </programme>
+ <programme start="20261226104000 +0000" stop="20261226110000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226110000 +0000" stop="20261226114100 +0000" channel="beINSERIES2.tr">
+  <title>Grey's Anatomy S23 Ep 5</title>
+  <desc>Grey's Anatomy S23</desc>
+  <episode-num system="xmltv_ns">22.4.0</episode-num>
+ </programme>
+ <programme start="20261226114100 +0000" stop="20261226120000 +0000" channel="beINSERIES2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261223210100 +0000" stop="20261223214200 +0000" channel="beIN.SERIES.2.tr">
+  <title>Law And Order ('21) S5 EP 11</title>
+  <desc>Law And Order ('21) S5</desc>
+  <episode-num system="xmltv_ns">4.10.0</episode-num>
+ </programme>
+ <programme start="20261223214200 +0000" stop="20261223220100 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261223220100 +0000" stop="20261223224400 +0000" channel="beIN.SERIES.2.tr">
+  <title>Elsbeth S4 Ep 3</title>
+  <desc>Elsbeth S4</desc>
+  <episode-num system="xmltv_ns">3.2.0</episode-num>
+ </programme>
+ <programme start="20261223224400 +0000" stop="20261223230000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261223230000 +0000" stop="20261223235000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Amadeus S1 Ep 4</title>
+  <desc>Amadeus S1</desc>
+  <episode-num system="xmltv_ns">0.3.0</episode-num>
+ </programme>
+ <programme start="20261223235000 +0000" stop="20261224000000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224000000 +0000" stop="20261224004300 +0000" channel="beIN.SERIES.2.tr">
+  <title>Watson S1 EP 3</title>
+  <desc>Watson S1</desc>
+  <episode-num system="xmltv_ns">0.2.0</episode-num>
+ </programme>
+ <programme start="20261224004300 +0000" stop="20261224010100 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224010100 +0000" stop="20261224012300 +0000" channel="beIN.SERIES.2.tr">
+  <title>Her Şey Mümkün S1 Ep. 7</title>
+  <desc>Her Şey Mümkün S1</desc>
+ </programme>
+ <programme start="20261224012300 +0000" stop="20261224013000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224013000 +0000" stop="20261224015200 +0000" channel="beIN.SERIES.2.tr">
+  <title>Baş Başa S1 Ep. 7</title>
+  <desc>Baş Başa S1</desc>
+ </programme>
+ <programme start="20261224015200 +0000" stop="20261224020000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224020000 +0000" stop="20261224024200 +0000" channel="beIN.SERIES.2.tr">
+  <title>Bull S6 Ep 18</title>
+  <desc>Bull S6</desc>
+  <episode-num system="xmltv_ns">5.17.0</episode-num>
+ </programme>
+ <programme start="20261224024200 +0000" stop="20261224030000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224030000 +0000" stop="20261224034300 +0000" channel="beIN.SERIES.2.tr">
+  <title>Fire Country S5 Ep 7</title>
+  <desc>Fire Country S5</desc>
+  <episode-num system="xmltv_ns">4.6.0</episode-num>
+ </programme>
+ <programme start="20261224034300 +0000" stop="20261224040100 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224040100 +0000" stop="20261224044100 +0000" channel="beIN.SERIES.2.tr">
+  <title>Chicago Med S11 Ep 3</title>
+  <desc>Chicago Med S11</desc>
+  <episode-num system="xmltv_ns">10.2.0</episode-num>
+ </programme>
+ <programme start="20261224044100 +0000" stop="20261224050100 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224050100 +0000" stop="20261224054300 +0000" channel="beIN.SERIES.2.tr">
+  <title>Watson S1 EP 3</title>
+  <desc>Watson S1</desc>
+  <episode-num system="xmltv_ns">0.2.0</episode-num>
+ </programme>
+ <programme start="20261224054300 +0000" stop="20261224060000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224060000 +0000" stop="20261224062100 +0000" channel="beIN.SERIES.2.tr">
+  <title>Her Şey Mümkün S1 Ep. 8</title>
+  <desc>Her Şey Mümkün S1</desc>
+ </programme>
+ <programme start="20261224062100 +0000" stop="20261224063100 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224063100 +0000" stop="20261224065100 +0000" channel="beIN.SERIES.2.tr">
+  <title>Baş Başa S1 Ep. 8</title>
+  <desc>Baş Başa S1</desc>
+ </programme>
+ <programme start="20261224065100 +0000" stop="20261224070000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224070000 +0000" stop="20261224074100 +0000" channel="beIN.SERIES.2.tr">
+  <title>Bull S6 Ep 19</title>
+  <desc>Bull S6</desc>
+  <episode-num system="xmltv_ns">5.18.0</episode-num>
+ </programme>
+ <programme start="20261224074100 +0000" stop="20261224080000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224080000 +0000" stop="20261224084300 +0000" channel="beIN.SERIES.2.tr">
+  <title>Fire Country S5 Ep 7</title>
+  <desc>Fire Country S5</desc>
+  <episode-num system="xmltv_ns">4.6.0</episode-num>
+ </programme>
+ <programme start="20261224084300 +0000" stop="20261224090000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224090000 +0000" stop="20261224094000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Chicago Med S12 Ep 4</title>
+  <desc>Chicago Med S12</desc>
+  <episode-num system="xmltv_ns">11.3.0</episode-num>
+ </programme>
+ <programme start="20261224094000 +0000" stop="20261224100100 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224100100 +0000" stop="20261224104300 +0000" channel="beIN.SERIES.2.tr">
+  <title>Watson S1 EP 3</title>
+  <desc>Watson S1</desc>
+  <episode-num system="xmltv_ns">0.2.0</episode-num>
+ </programme>
+ <programme start="20261224104300 +0000" stop="20261224110000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224110000 +0000" stop="20261224112100 +0000" channel="beIN.SERIES.2.tr">
+  <title>Her Şey Mümkün S1 Ep. 8</title>
+  <desc>Her Şey Mümkün S1</desc>
+ </programme>
+ <programme start="20261224112100 +0000" stop="20261224113100 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224113100 +0000" stop="20261224115100 +0000" channel="beIN.SERIES.2.tr">
+  <title>Baş Başa S1 Ep. 8</title>
+  <desc>Baş Başa S1</desc>
+ </programme>
+ <programme start="20261224115100 +0000" stop="20261224120100 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224120100 +0000" stop="20261224124200 +0000" channel="beIN.SERIES.2.tr">
+  <title>Bull S6 Ep 19</title>
+  <desc>Bull S6</desc>
+  <episode-num system="xmltv_ns">5.18.0</episode-num>
+ </programme>
+ <programme start="20261224124200 +0000" stop="20261224130000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224130000 +0000" stop="20261224134300 +0000" channel="beIN.SERIES.2.tr">
+  <title>Fire Country S5 Ep 7</title>
+  <desc>Fire Country S5</desc>
+  <episode-num system="xmltv_ns">4.6.0</episode-num>
+ </programme>
+ <programme start="20261224134300 +0000" stop="20261224140000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224140000 +0000" stop="20261224144000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Chicago Med S12 Ep 4</title>
+  <desc>Chicago Med S12</desc>
+  <episode-num system="xmltv_ns">11.3.0</episode-num>
+ </programme>
+ <programme start="20261224144000 +0000" stop="20261224150000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224150000 +0000" stop="20261224154300 +0000" channel="beIN.SERIES.2.tr">
+  <title>Watson S1 EP 3</title>
+  <desc>Watson S1</desc>
+  <episode-num system="xmltv_ns">0.2.0</episode-num>
+ </programme>
+ <programme start="20261224154300 +0000" stop="20261224160100 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224160100 +0000" stop="20261224162600 +0000" channel="beIN.SERIES.2.tr">
+  <title>Her Şey Mümkün S1 Ep. 9</title>
+  <desc>Her Şey Mümkün S1</desc>
+ </programme>
+ <programme start="20261224162600 +0000" stop="20261224163100 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224163100 +0000" stop="20261224165400 +0000" channel="beIN.SERIES.2.tr">
+  <title>Baş Başa S1 Ep. 9</title>
+  <desc>Baş Başa S1</desc>
+ </programme>
+ <programme start="20261224165400 +0000" stop="20261224170000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224170000 +0000" stop="20261224174000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Bull S6 Ep 20</title>
+  <desc>Bull S6</desc>
+  <episode-num system="xmltv_ns">5.19.0</episode-num>
+ </programme>
+ <programme start="20261224174000 +0000" stop="20261224180000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224210000 +0000" stop="20261224214200 +0000" channel="beIN.SERIES.2.tr">
+  <title>Law And Order ('21) S5 EP 12</title>
+  <desc>Law And Order ('21) S5</desc>
+  <episode-num system="xmltv_ns">4.11.0</episode-num>
+ </programme>
+ <programme start="20261224214200 +0000" stop="20261224220000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224220000 +0000" stop="20261224224300 +0000" channel="beIN.SERIES.2.tr">
+  <title>Fire Country S5 Ep 8</title>
+  <desc>Fire Country S5</desc>
+  <episode-num system="xmltv_ns">4.7.0</episode-num>
+ </programme>
+ <programme start="20261224224300 +0000" stop="20261224230100 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261224230100 +0000" stop="20261224234100 +0000" channel="beIN.SERIES.2.tr">
+  <title>Chicago Med S12 Ep 4</title>
+  <desc>Chicago Med S12</desc>
+  <episode-num system="xmltv_ns">11.3.0</episode-num>
+ </programme>
+ <programme start="20261224234100 +0000" stop="20261225000000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225000000 +0000" stop="20261225004200 +0000" channel="beIN.SERIES.2.tr">
+  <title>Watson S1 EP 4</title>
+  <desc>Watson S1</desc>
+  <episode-num system="xmltv_ns">0.3.0</episode-num>
+ </programme>
+ <programme start="20261225004200 +0000" stop="20261225010000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225010000 +0000" stop="20261225012200 +0000" channel="beIN.SERIES.2.tr">
+  <title>Her Şey Mümkün S1 Ep. 8</title>
+  <desc>Her Şey Mümkün S1</desc>
+ </programme>
+ <programme start="20261225012200 +0000" stop="20261225013100 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225013100 +0000" stop="20261225015100 +0000" channel="beIN.SERIES.2.tr">
+  <title>Baş Başa S1 Ep. 8</title>
+  <desc>Baş Başa S1</desc>
+ </programme>
+ <programme start="20261225015100 +0000" stop="20261225020000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225020000 +0000" stop="20261225024200 +0000" channel="beIN.SERIES.2.tr">
+  <title>Bull S6 Ep 19</title>
+  <desc>Bull S6</desc>
+  <episode-num system="xmltv_ns">5.18.0</episode-num>
+ </programme>
+ <programme start="20261225024000 +0000" stop="20261225030000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225030000 +0000" stop="20261225032200 +0000" channel="beIN.SERIES.2.tr">
+  <title>NASIL FENOMEN OLDUM S1 EP 5</title>
+  <desc>NASIL FENOMEN OLDUM S1</desc>
+  <episode-num system="xmltv_ns">0.4.0</episode-num>
+ </programme>
+ <programme start="20261225032200 +0000" stop="20261225033000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225033000 +0000" stop="20261225035300 +0000" channel="beIN.SERIES.2.tr">
+  <title>NASIL FENOMEN OLDUM S1 EP 6</title>
+  <desc>NASIL FENOMEN OLDUM S1</desc>
+  <episode-num system="xmltv_ns">0.5.0</episode-num>
+ </programme>
+ <programme start="20261225035300 +0000" stop="20261225040000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225040000 +0000" stop="20261225044600 +0000" channel="beIN.SERIES.2.tr">
+  <title>Lady, The S1 Ep 3</title>
+  <desc>LADY, THE (UK): SEASON 01</desc>
+  <episode-num system="xmltv_ns">0.2.0</episode-num>
+ </programme>
+ <programme start="20261225044600 +0000" stop="20261225050000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225050000 +0000" stop="20261225054100 +0000" channel="beIN.SERIES.2.tr">
+  <title>Watson S1 EP 4</title>
+  <desc>Watson S1</desc>
+  <episode-num system="xmltv_ns">0.3.0</episode-num>
+ </programme>
+ <programme start="20261225054100 +0000" stop="20261225060000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225060000 +0000" stop="20261225062400 +0000" channel="beIN.SERIES.2.tr">
+  <title>Her Şey Mümkün S1 Ep. 9</title>
+  <desc>Her Şey Mümkün S1</desc>
+ </programme>
+ <programme start="20261225062400 +0000" stop="20261225063000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225063000 +0000" stop="20261225065200 +0000" channel="beIN.SERIES.2.tr">
+  <title>Baş Başa S1 Ep. 9</title>
+  <desc>Baş Başa S1</desc>
+ </programme>
+ <programme start="20261225065200 +0000" stop="20261225070000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225070000 +0000" stop="20261225073900 +0000" channel="beIN.SERIES.2.tr">
+  <title>Bull S6 Ep 20</title>
+  <desc>Bull S6</desc>
+  <episode-num system="xmltv_ns">5.19.0</episode-num>
+ </programme>
+ <programme start="20261225073900 +0000" stop="20261225080000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225080000 +0000" stop="20261225084100 +0000" channel="beIN.SERIES.2.tr">
+  <title>Grey's Anatomy S23 Ep 5</title>
+  <desc>Grey's Anatomy S23</desc>
+  <episode-num system="xmltv_ns">22.4.0</episode-num>
+ </programme>
+ <programme start="20261225084100 +0000" stop="20261225090000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225090000 +0000" stop="20261225094600 +0000" channel="beIN.SERIES.2.tr">
+  <title>Lady, The S1 Ep 3</title>
+  <desc>LADY, THE (UK): SEASON 01</desc>
+  <episode-num system="xmltv_ns">0.2.0</episode-num>
+ </programme>
+ <programme start="20261225094600 +0000" stop="20261225100000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225100000 +0000" stop="20261225104100 +0000" channel="beIN.SERIES.2.tr">
+  <title>Watson S1 EP 4</title>
+  <desc>Watson S1</desc>
+  <episode-num system="xmltv_ns">0.3.0</episode-num>
+ </programme>
+ <programme start="20261225104100 +0000" stop="20261225110000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225110000 +0000" stop="20261225112400 +0000" channel="beIN.SERIES.2.tr">
+  <title>Her Şey Mümkün S1 Ep. 9</title>
+  <desc>Her Şey Mümkün S1</desc>
+ </programme>
+ <programme start="20261225112400 +0000" stop="20261225113000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225113000 +0000" stop="20261225115200 +0000" channel="beIN.SERIES.2.tr">
+  <title>Baş Başa S1 Ep. 9</title>
+  <desc>Baş Başa S1</desc>
+ </programme>
+ <programme start="20261225115200 +0000" stop="20261225120000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225120000 +0000" stop="20261225123900 +0000" channel="beIN.SERIES.2.tr">
+  <title>Bull S6 Ep 20</title>
+  <desc>Bull S6</desc>
+  <episode-num system="xmltv_ns">5.19.0</episode-num>
+ </programme>
+ <programme start="20261225123900 +0000" stop="20261225130000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225130000 +0000" stop="20261225134100 +0000" channel="beIN.SERIES.2.tr">
+  <title>Grey's Anatomy S23 Ep 5</title>
+  <desc>Grey's Anatomy S23</desc>
+  <episode-num system="xmltv_ns">22.4.0</episode-num>
+ </programme>
+ <programme start="20261225134100 +0000" stop="20261225140000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225140000 +0000" stop="20261225144600 +0000" channel="beIN.SERIES.2.tr">
+  <title>Lady, The S1 Ep 3</title>
+  <desc>LADY, THE (UK): SEASON 01</desc>
+  <episode-num system="xmltv_ns">0.2.0</episode-num>
+ </programme>
+ <programme start="20261225144600 +0000" stop="20261225150000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225150000 +0000" stop="20261225154100 +0000" channel="beIN.SERIES.2.tr">
+  <title>Watson S1 EP 4</title>
+  <desc>Watson S1</desc>
+  <episode-num system="xmltv_ns">0.3.0</episode-num>
+ </programme>
+ <programme start="20261225154100 +0000" stop="20261225160000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225160000 +0000" stop="20261225162200 +0000" channel="beIN.SERIES.2.tr">
+  <title>Her Şey Mümkün S1 Ep. 10</title>
+  <desc>Her Şey Mümkün S1</desc>
+ </programme>
+ <programme start="20261225162200 +0000" stop="20261225163000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225163000 +0000" stop="20261225165900 +0000" channel="beIN.SERIES.2.tr">
+  <title>Baş Başa S1 Ep. 10</title>
+  <desc>Baş Başa S1</desc>
+ </programme>
+ <programme start="20261225165900 +0000" stop="20261225170000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225170000 +0000" stop="20261225174100 +0000" channel="beIN.SERIES.2.tr">
+  <title>Bull S6 Ep 21</title>
+  <desc>Bull S6</desc>
+  <episode-num system="xmltv_ns">5.20.0</episode-num>
+ </programme>
+ <programme start="20261225174100 +0000" stop="20261225210000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225210000 +0000" stop="20261225214000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Law And Order ('21) S5 EP 13</title>
+  <desc>Law And Order ('21) S5</desc>
+  <episode-num system="xmltv_ns">4.12.0</episode-num>
+ </programme>
+ <programme start="20261225214000 +0000" stop="20261225220000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225220000 +0000" stop="20261225224100 +0000" channel="beIN.SERIES.2.tr">
+  <title>Grey's Anatomy S23 Ep 5</title>
+  <desc>Grey's Anatomy S23</desc>
+  <episode-num system="xmltv_ns">22.4.0</episode-num>
+ </programme>
+ <programme start="20261225224100 +0000" stop="20261225230000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261225230000 +0000" stop="20261225234600 +0000" channel="beIN.SERIES.2.tr">
+  <title>Lady, The S1 Ep 4</title>
+  <desc>LADY, THE (UK): SEASON 01</desc>
+  <episode-num system="xmltv_ns">0.3.0</episode-num>
+ </programme>
+ <programme start="20261225234600 +0000" stop="20261226000000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226000000 +0000" stop="20261226004100 +0000" channel="beIN.SERIES.2.tr">
+  <title>Watson S1 EP 5</title>
+  <desc>Watson S1</desc>
+  <episode-num system="xmltv_ns">0.4.0</episode-num>
+ </programme>
+ <programme start="20261226004100 +0000" stop="20261226004200 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226010000 +0000" stop="20261226012400 +0000" channel="beIN.SERIES.2.tr">
+  <title>Her Şey Mümkün S1 Ep. 9</title>
+  <desc>Her Şey Mümkün S1</desc>
+ </programme>
+ <programme start="20261226012400 +0000" stop="20261226013000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226013000 +0000" stop="20261226015200 +0000" channel="beIN.SERIES.2.tr">
+  <title>Baş Başa S1 Ep. 9</title>
+  <desc>Baş Başa S1</desc>
+ </programme>
+ <programme start="20261226015200 +0000" stop="20261226020000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226020000 +0000" stop="20261226023900 +0000" channel="beIN.SERIES.2.tr">
+  <title>Bull S6 Ep 20</title>
+  <desc>Bull S6</desc>
+  <episode-num system="xmltv_ns">5.19.0</episode-num>
+ </programme>
+ <programme start="20261226023900 +0000" stop="20261226030000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226030000 +0000" stop="20261226032500 +0000" channel="beIN.SERIES.2.tr">
+  <title>Her Şey Mümkün S1 Ep. 6</title>
+  <desc>Her Şey Mümkün S1</desc>
+ </programme>
+ <programme start="20261226032500 +0000" stop="20261226033000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226033000 +0000" stop="20261226035100 +0000" channel="beIN.SERIES.2.tr">
+  <title>Her Şey Mümkün S1 Ep. 7</title>
+  <desc>Her Şey Mümkün S1</desc>
+ </programme>
+ <programme start="20261226035100 +0000" stop="20261226040000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226040000 +0000" stop="20261226042000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Her Şey Mümkün S1 Ep. 8</title>
+  <desc>Her Şey Mümkün S1</desc>
+ </programme>
+ <programme start="20261226042000 +0000" stop="20261226043000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226043000 +0000" stop="20261226045200 +0000" channel="beIN.SERIES.2.tr">
+  <title>Baş Başa S1 Ep. 6</title>
+  <desc>Baş Başa S1</desc>
+ </programme>
+ <programme start="20261226045200 +0000" stop="20261226050000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226050000 +0000" stop="20261226052100 +0000" channel="beIN.SERIES.2.tr">
+  <title>Baş Başa S1 Ep. 7</title>
+  <desc>Baş Başa S1</desc>
+ </programme>
+ <programme start="20261226052100 +0000" stop="20261226053000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226053000 +0000" stop="20261226055000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Baş Başa S1 Ep. 8</title>
+  <desc>Baş Başa S1</desc>
+ </programme>
+ <programme start="20261226055000 +0000" stop="20261226060000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226060000 +0000" stop="20261226064800 +0000" channel="beIN.SERIES.2.tr">
+  <title>Amadeus S1 Ep 4</title>
+  <desc>Amadeus S1</desc>
+  <episode-num system="xmltv_ns">0.3.0</episode-num>
+ </programme>
+ <programme start="20261226064800 +0000" stop="20261226070000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226070000 +0000" stop="20261226074100 +0000" channel="beIN.SERIES.2.tr">
+  <title>Elsbeth S4 Ep 3</title>
+  <desc>Elsbeth S4</desc>
+  <episode-num system="xmltv_ns">3.2.0</episode-num>
+ </programme>
+ <programme start="20261226074100 +0000" stop="20261226080000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226080000 +0000" stop="20261226084100 +0000" channel="beIN.SERIES.2.tr">
+  <title>Bull S6 Ep 17</title>
+  <desc>Bull S6</desc>
+  <episode-num system="xmltv_ns">5.16.0</episode-num>
+ </programme>
+ <programme start="20261226084100 +0000" stop="20261226090000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226090000 +0000" stop="20261226094000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Bull S6 Ep 18</title>
+  <desc>Bull S6</desc>
+  <episode-num system="xmltv_ns">5.17.0</episode-num>
+ </programme>
+ <programme start="20261226094000 +0000" stop="20261226100000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226100000 +0000" stop="20261226104000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Bull S6 Ep 19</title>
+  <desc>Bull S6</desc>
+  <episode-num system="xmltv_ns">5.18.0</episode-num>
+ </programme>
+ <programme start="20261226104000 +0000" stop="20261226110000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
+ </programme>
+ <programme start="20261226110000 +0000" stop="20261226114100 +0000" channel="beIN.SERIES.2.tr">
+  <title>Grey's Anatomy S23 Ep 5</title>
+  <desc>Grey's Anatomy S23</desc>
+  <episode-num system="xmltv_ns">22.4.0</episode-num>
+ </programme>
+ <programme start="20261226114100 +0000" stop="20261226120000 +0000" channel="beIN.SERIES.2.tr">
+  <title>Az sonra...</title>
+  <desc>Az sonra...</desc>
  </programme>
  <programme start="20261224050000 +0300" stop="20261224060000 +0300" channel="idman">
   <title>Классические игры ЛЧ</title>

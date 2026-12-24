@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Iki XMLTV kaynagindan ve iki web sayfasindan yalniz secili kanallari alir, tek dosyada birlestirir.
+Uc XMLTV kaynagindan ve iki web sayfasindan yalniz secili kanallari alir, tek dosyada birlestirir.
 S Sport Plus yayinlari sporekrani.com'daki kanal sayfasindan okunur ve ayrica numarali
 S Sport Plus kanallarinin (1, 2, 3 ...) hepsine yazilir.
 tabii Spor 1-7 maclari da sporekrani.com'dan okunur; sayfa her macin hangi numarali kanalda
@@ -41,6 +41,11 @@ KAYNAKLAR = [
             "SSport.tr": "S Sport",
             "SSport2.tr": "S Sport 2",
             "TabiiSpor.tr": "tabii Spor",
+            # Digiturk'un kendi rehberi 21:00 sonrasini vermiyor; bu kanalin aksami bu dosyada dolu.
+            "beINMOVIESTURK.tr": "beIN MOVIES TURK",
+            "MovieSmartTurk.tr": "MovieSmart Türk",
+            "MovieSmartClassic.tr": "MovieSmart Classic",
+            "DiziSmartMax.tr": "DiziSmart Max",
         },
     },
     {
@@ -49,6 +54,21 @@ KAYNAKLAR = [
         "kanallar": {
             "idman": "İdman TV",
             "kazsport": "Qazsport",
+        },
+    },
+    {
+        # Bu dosyada ayni kanallarin buyuk harfli kimlikleri (beIN.SPORTS.1.tr ...) bostur;
+        # aksam saatleri dahil dolu olanlar asagidaki kimliklerdir.
+        "ad": "epgshare01 TR1",
+        "adres": "https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz",
+        "kanallar": {
+            "Beinsports.tr": "beIN SPORTS 1",
+            "Beinsports.2.tr": "beIN SPORTS 2",
+            "Beinsports.3.tr": "beIN SPORTS 3",
+            "Beinsports.4.tr": "beIN SPORTS 4",
+            "Bein.Sports.Haber.tr": "beIN SPORTS HABER",
+            "EUROSPORT.1.HD.tr": "Eurosport 1",
+            "EUROSPORT.2.TR.HD.tr": "Eurosport 2",
         },
     },
     {
@@ -104,6 +124,34 @@ EK_ADLAR = {
 }
 for _n in range(1, 8):
     EK_ADLAR["TabiiSpor%d.tr" % _n] = ["Tabii Spor %d" % _n, "tabii Spor %d HD" % _n, "TABII SPOR %d" % _n]
+for _kimlik, _n in (("Beinsports.tr", 1), ("Beinsports.2.tr", 2), ("Beinsports.3.tr", 3), ("Beinsports.4.tr", 4)):
+    EK_ADLAR[_kimlik] = ["beIN SPORTS %d HD" % _n, "beIN Sports %d" % _n, "Bein Sports %d" % _n,
+                         "beIN SPORTS %d FHD" % _n, "TR: beIN SPORTS %d" % _n]
+EK_ADLAR["Bein.Sports.Haber.tr"] = ["beIN SPORTS Haber", "beIN SPORTS HABER HD", "Bein Sports Haber",
+                                    "TR: beIN SPORTS HABER"]
+EK_ADLAR["EUROSPORT.1.HD.tr"] = ["EUROSPORT 1", "Eurosport 1 HD", "Eurosport", "TR: Eurosport 1"]
+EK_ADLAR["EUROSPORT.2.TR.HD.tr"] = ["EUROSPORT 2", "Eurosport 2 HD", "TR: Eurosport 2"]
+EK_ADLAR["beINMOVIESTURK.tr"] = ["beIN MOVIES Türk", "beIN MOVIES TURK HD", "beIN Movies Turk",
+                                 "Bein Movies Turk", "TR: beIN MOVIES TURK"]
+EK_ADLAR["MovieSmartTurk.tr"] = ["MovieSmart Turk", "Movie Smart Türk", "Moviesmart Türk", "MOVIESMART TÜRK",
+                                 "MovieSmart Türk HD", "TR: MovieSmart Türk"]
+EK_ADLAR["MovieSmartClassic.tr"] = ["Movie Smart Classic", "Moviesmart Classic", "MOVIESMART CLASSIC",
+                                    "MovieSmart Classic HD", "TR: MovieSmart Classic"]
+EK_ADLAR["DiziSmartMax.tr"] = ["Dizi Smart Max", "Dizismart Max", "DIZISMART MAX", "DiziSmart Max HD",
+                               "TR: DiziSmart Max"]
+
+# Ayni kanal, listelerde baska bir kimlikle (tvg-id) de gecebilir. Buradaki her kimlik icin
+# ayni satirlarla ikinci bir kanal kaydi acilir; boylece hangi kimlik kullanilirsa kullanilsin eslesir.
+ES_KIMLIK = {
+    "Beinsports.tr": ["beIN.SPORTS.1.tr"],
+    "Beinsports.2.tr": ["beIN.SPORTS.2.tr"],
+    "Beinsports.3.tr": ["beIN.SPORTS.3.tr"],
+    "Beinsports.4.tr": ["beIN.SPORTS.4.tr"],
+    "Bein.Sports.Haber.tr": ["beIN.SPORTS.HABER.tr", "beIN.SPORTS.HABER.HD.tr"],
+    "EUROSPORT.1.HD.tr": ["EUROSPORT.1.tr"],
+    "EUROSPORT.2.TR.HD.tr": ["EUROSPORT.2.tr"],
+    "beINMOVIESTURK.tr": ["beIN.MOVIES.TURK.tr"],
+}
 
 KLASOR = os.path.dirname(os.path.abspath(__file__))
 CIKTI = os.path.join(KLASOR, "epg.xml")
@@ -573,6 +621,7 @@ def main():
              + (" (ara calisma: yalniz web sayfalari okundu)" if HAFIF else ""), ""]
     yeni_satir = 0
     kopya_kanal = 0
+    es_kanal = 0
 
     for kaynak in KAYNAKLAR:
         istenen = kaynak["kanallar"]
@@ -641,9 +690,9 @@ def main():
 
             if tekil:
                 ilk, son = tekil[0].get("start", ""), tekil[-1].get("start", "")
-                rapor.append("  %-16s %-14s %4d satir (%s)  %s  ->  %s" % (kimlik, ad, len(tekil), not_, ilk, son))
+                rapor.append("  %-20s %-18s %4d satir (%s)  %s  ->  %s" % (kimlik, ad, len(tekil), not_, ilk, son))
             else:
-                rapor.append("  %-16s %-14s    0 satir (%s)" % (kimlik, ad, "mac yok" if not_ == "mac yok" else "BOS"))
+                rapor.append("  %-20s %-18s    0 satir (%s)" % (kimlik, ad, "mac yok" if not_ == "mac yok" else "BOS"))
 
             # ayni akisi numarali kanallara da yaz
             cogalt = COGALT.get(kimlik)
@@ -660,6 +709,15 @@ def main():
                 rapor.append("  + %s ... %s: ayni %d satir, %d kanala yazildi" % (
                     cogalt["kimlik"].format(n=cogalt["ilk"]), cogalt["kimlik"].format(n=cogalt["son"]),
                     len(tekil), cogalt["son"] - cogalt["ilk"] + 1))
+
+            # ayni akisi kanalin baska kimlikleriyle de yaz
+            esler = ES_KIMLIK.get(kimlik, [])
+            for es in esler:
+                kanal_ekle(tv, es, [ad] + EK_ADLAR.get(kimlik, []), kaynak_kanal)
+                tum_programlar.extend(kopyala(tekil, es))
+                es_kanal += 1
+            if esler:
+                rapor.append("  + ayni %d satir su kimlikle de yazildi: %s" % (len(tekil), ", ".join(esler)))
         rapor.append("")
 
     if not tum_programlar:
@@ -677,8 +735,8 @@ def main():
     with gzip.GzipFile(CIKTI_GZ, "wb", mtime=0) as f:
         f.write(veri)
 
-    rapor.append("Toplam: %d kanal (%d'i numarali kopya), %d satir (kaynaklardan %d yeni)" % (
-        len(tv.findall("channel")), kopya_kanal, len(tum_programlar), yeni_satir))
+    rapor.append("Toplam: %d kanal (%d'i numarali kopya, %d'i es kimlik), %d satir (kaynaklardan %d yeni)" % (
+        len(tv.findall("channel")), kopya_kanal, es_kanal, len(tum_programlar), yeni_satir))
     with open(DURUM, "w", encoding="utf-8") as f:
         f.write("\n".join(rapor) + "\n")
     print("\n".join(rapor))

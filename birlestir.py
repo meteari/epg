@@ -46,6 +46,14 @@ KAYNAKLAR = [
             "MovieSmartTurk.tr": "MovieSmart Türk",
             "MovieSmartClassic.tr": "MovieSmart Classic",
             "DiziSmartMax.tr": "DiziSmart Max",
+            # Bu bes kanalin kaynagi Digiturk'un kendi rehberidir; o rehber 21:00-24:00 arasinda
+            # baslayan yayinlari vermedigi icin bu kanallarda aksam saatleri bos kalir.
+            # MAX 1 ve MAX 2'de mac olmadiginda kaynak yalniz kanal adini yazar.
+            "beINMOVIESPREMIERE.tr": "beIN MOVIES PREMIERE",
+            "beINMOVIESSTARS.tr": "beIN MOVIES STARS",
+            "beINSPORTS5.tr": "beIN SPORTS 5",
+            "beINSPORTSMAX1.tr": "beIN SPORTS MAX 1",
+            "beINSPORTSMAX2.tr": "beIN SPORTS MAX 2",
         },
     },
     {
@@ -139,6 +147,16 @@ EK_ADLAR["MovieSmartClassic.tr"] = ["Movie Smart Classic", "Moviesmart Classic",
                                     "MovieSmart Classic HD", "TR: MovieSmart Classic"]
 EK_ADLAR["DiziSmartMax.tr"] = ["Dizi Smart Max", "Dizismart Max", "DIZISMART MAX", "DiziSmart Max HD",
                                "TR: DiziSmart Max"]
+EK_ADLAR["beINMOVIESPREMIERE.tr"] = ["beIN MOVIES Premiere", "beIN MOVIES PREMIERE HD", "beIN Movies Premiere",
+                                     "Bein Movies Premiere", "TR: beIN MOVIES PREMIERE"]
+EK_ADLAR["beINMOVIESSTARS.tr"] = ["beIN MOVIES Stars", "beIN MOVIES STARS HD", "beIN Movies Stars",
+                                  "Bein Movies Stars", "TR: beIN MOVIES STARS"]
+EK_ADLAR["beINSPORTS5.tr"] = ["beIN SPORTS 5 HD", "beIN Sports 5", "Bein Sports 5", "beIN SPORTS 5 FHD",
+                              "TR: beIN SPORTS 5"]
+for _n in (1, 2):
+    EK_ADLAR["beINSPORTSMAX%d.tr" % _n] = ["beIN SPORTS MAX %d HD" % _n, "beIN Sports Max %d" % _n,
+                                           "Bein Sports Max %d" % _n, "beIN SPORTS MAX %d FHD" % _n,
+                                           "TR: beIN SPORTS MAX %d" % _n]
 
 # Ayni kanal, listelerde baska bir kimlikle (tvg-id) de gecebilir. Buradaki her kimlik icin
 # ayni satirlarla ikinci bir kanal kaydi acilir; boylece hangi kimlik kullanilirsa kullanilsin eslesir.
@@ -151,7 +169,21 @@ ES_KIMLIK = {
     "EUROSPORT.1.HD.tr": ["EUROSPORT.1.tr"],
     "EUROSPORT.2.TR.HD.tr": ["EUROSPORT.2.tr"],
     "beINMOVIESTURK.tr": ["beIN.MOVIES.TURK.tr"],
+    "beINMOVIESPREMIERE.tr": ["beIN.MOVIES.PREMIERE.tr"],
+    "beINMOVIESSTARS.tr": ["beIN.MOVIES.STARS.tr"],
+    "beINSPORTS5.tr": ["beIN.SPORTS.5.tr"],
+    "beINSPORTSMAX1.tr": ["beIN.SPORTS.MAX.1.tr"],
+    "beINSPORTSMAX2.tr": ["beIN.SPORTS.MAX.2.tr"],
 }
+
+# open-epg, Digiturk'un rehberinden gelen bazi kanallari uc saat erken yaziyor (Aralik 2026'da
+# beIN MOVIES STARS boyle: Digiturk'te 20:00'de baslayan film dosyada 17:00'de gorunuyor).
+# Digiturk'un rehberi 21:00-24:00 arasinda baslayan satir vermedigi icin, saatleri dogru yazilmis
+# bir kanalda o saatlerde baslayan satir olmaz, 18:00-21:00 arasinda ise olur. Bir kanalda tersi
+# gorulurse (18:00-21:00 arasinda hic satir yok, 21:00-24:00 arasinda var) satirlar uc saat ileri
+# alinir. Kaynak duzelirse kosul saglanmaz ve saatlere dokunulmaz. Yalniz bu kanallara bakilir.
+KAYMA_DENETIMI = ("beINMOVIESPREMIERE.tr", "beINMOVIESSTARS.tr", "beINSPORTS5.tr")
+KAYMA = dt.timedelta(hours=3)
 
 KLASOR = os.path.dirname(os.path.abspath(__file__))
 CIKTI = os.path.join(KLASOR, "epg.xml")
@@ -527,6 +559,33 @@ def zaman(metin):
     return (t - fark).replace(tzinfo=dt.timezone.utc)
 
 
+def kaydir(metin, fark):
+    """XMLTV zamanini fark kadar ileri alir; saat dilimi eki oldugu gibi kalir."""
+    if not metin:
+        return metin
+    parca = metin.strip().split()
+    try:
+        t = dt.datetime.strptime(parca[0][:14], "%Y%m%d%H%M%S") + fark
+    except ValueError:
+        return metin
+    return " ".join([t.strftime("%Y%m%d%H%M%S")] + parca[1:])
+
+
+def uc_saat_erken_mi(satirlar):
+    """Kanalin satirlari uc saat erken mi yazilmis? Aciklamasi KAYMA_DENETIMI'nin ustunde."""
+    aksam_oncesi, gece = 0, 0
+    for p in satirlar:
+        t = zaman(p.get("start"))
+        if t is None:
+            continue
+        saat = t.astimezone(TR_SAATI).hour
+        if 18 <= saat < 21:
+            aksam_oncesi += 1
+        elif saat >= 21:
+            gece += 1
+    return aksam_oncesi == 0 and gece >= 2
+
+
 def onceki_cikti():
     """Varsa onceki epg.xml dosyasindaki satirlari ve kanal kayitlarini kanal kanal dondurur."""
     programlar, kanallar = {}, {}
@@ -654,6 +713,12 @@ def main():
         for kimlik, ad in istenen.items():
             satirlar = programlar.get(kimlik) or []
             not_ = "yeni"
+            if kimlik in KAYMA_DENETIMI and uc_saat_erken_mi(satirlar):
+                for p in satirlar:
+                    p.set("start", kaydir(p.get("start"), KAYMA))
+                    if p.get("stop"):
+                        p.set("stop", kaydir(p.get("stop"), KAYMA))
+                not_ = "yeni; kaynak 3 saat erken yazmis, saatler duzeltildi"
             sinir = simdi - dt.timedelta(days=ESKI_SATIR_GUN)
             if tur == "sporekrani_kanalli" and not hata:
                 # Mac kanali: bos olmasi olagandir. Baslamis maclar onceki dosyadan tasinir.
@@ -690,9 +755,9 @@ def main():
 
             if tekil:
                 ilk, son = tekil[0].get("start", ""), tekil[-1].get("start", "")
-                rapor.append("  %-20s %-18s %4d satir (%s)  %s  ->  %s" % (kimlik, ad, len(tekil), not_, ilk, son))
+                rapor.append("  %-22s %-20s %4d satir (%s)  %s  ->  %s" % (kimlik, ad, len(tekil), not_, ilk, son))
             else:
-                rapor.append("  %-20s %-18s    0 satir (%s)" % (kimlik, ad, "mac yok" if not_ == "mac yok" else "BOS"))
+                rapor.append("  %-22s %-20s    0 satir (%s)" % (kimlik, ad, "mac yok" if not_ == "mac yok" else "BOS"))
 
             # ayni akisi numarali kanallara da yaz
             cogalt = COGALT.get(kimlik)

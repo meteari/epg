@@ -221,16 +221,6 @@
   <display-name>beIN SERIES 2.tr</display-name>
   <icon src="https://images.open-epg.com/x2498.png" />
  </channel>
- <channel id="idman">
-  <display-name>İdman TV</display-name>
-  <display-name>Idman TV</display-name>
-  <display-name>İdman</display-name>
-  <display-name>Idman</display-name>
-  <display-name>AzTV Idman [AZ]</display-name>
-  <display-name>AzTV Idman</display-name>
-  <display-name>AzTV Idman HD</display-name>
-  <icon src="https://abc.doas.top/picons/idman.png" />
- </channel>
  <channel id="kazsport">
   <display-name>Qazsport</display-name>
   <display-name>QazSport</display-name>
@@ -480,6 +470,98 @@
   <display-name>Tabii Spor 7</display-name>
   <display-name>tabii Spor 7 HD</display-name>
   <display-name>TABII SPOR 7</display-name>
+ </channel>
+ <channel id="idman">
+  <display-name>İdman TV</display-name>
+  <display-name>Idman TV</display-name>
+  <display-name>İdman</display-name>
+  <display-name>Idman</display-name>
+  <display-name>İdman TV HD</display-name>
+  <display-name>Idman TV HD</display-name>
+  <display-name>AzTV Idman</display-name>
+  <display-name>AzTV Idman HD</display-name>
+  <display-name>AzTV Idman [AZ]</display-name>
+  <display-name>İdman Azərbaycan</display-name>
+  <display-name>AZ: İdman TV</display-name>
+ </channel>
+ <channel id="Idman.az">
+  <display-name>İdman TV</display-name>
+  <display-name>Idman TV</display-name>
+  <display-name>İdman</display-name>
+  <display-name>Idman</display-name>
+  <display-name>İdman TV HD</display-name>
+  <display-name>Idman TV HD</display-name>
+  <display-name>AzTV Idman</display-name>
+  <display-name>AzTV Idman HD</display-name>
+  <display-name>AzTV Idman [AZ]</display-name>
+  <display-name>İdman Azərbaycan</display-name>
+  <display-name>AZ: İdman TV</display-name>
+ </channel>
+ <channel id="IdmanTV.az">
+  <display-name>İdman TV</display-name>
+  <display-name>Idman TV</display-name>
+  <display-name>İdman</display-name>
+  <display-name>Idman</display-name>
+  <display-name>İdman TV HD</display-name>
+  <display-name>Idman TV HD</display-name>
+  <display-name>AzTV Idman</display-name>
+  <display-name>AzTV Idman HD</display-name>
+  <display-name>AzTV Idman [AZ]</display-name>
+  <display-name>İdman Azərbaycan</display-name>
+  <display-name>AZ: İdman TV</display-name>
+ </channel>
+ <channel id="idman-tv">
+  <display-name>İdman TV</display-name>
+  <display-name>Idman TV</display-name>
+  <display-name>İdman</display-name>
+  <display-name>Idman</display-name>
+  <display-name>İdman TV HD</display-name>
+  <display-name>Idman TV HD</display-name>
+  <display-name>AzTV Idman</display-name>
+  <display-name>AzTV Idman HD</display-name>
+  <display-name>AzTV Idman [AZ]</display-name>
+  <display-name>İdman Azərbaycan</display-name>
+  <display-name>AZ: İdman TV</display-name>
+ </channel>
+ <channel id="cbc-sport">
+  <display-name>CBC Sport</display-name>
+  <display-name>CBC Sport HD</display-name>
+  <display-name>CBC SPORT</display-name>
+  <display-name>CBC SPORT HD</display-name>
+  <display-name>CBC Sport AZ</display-name>
+  <display-name>CBC Sport Azerbaijan</display-name>
+  <display-name>AZ: CBC Sport</display-name>
+  <display-name>AZ: CBC Sport HD</display-name>
+ </channel>
+ <channel id="CBCSport.az">
+  <display-name>CBC Sport</display-name>
+  <display-name>CBC Sport HD</display-name>
+  <display-name>CBC SPORT</display-name>
+  <display-name>CBC SPORT HD</display-name>
+  <display-name>CBC Sport AZ</display-name>
+  <display-name>CBC Sport Azerbaijan</display-name>
+  <display-name>AZ: CBC Sport</display-name>
+  <display-name>AZ: CBC Sport HD</display-name>
+ </channel>
+ <channel id="CBC.Sport.az">
+  <display-name>CBC Sport</display-name>
+  <display-name>CBC Sport HD</display-name>
+  <display-name>CBC SPORT</display-name>
+  <display-name>CBC SPORT HD</display-name>
+  <display-name>CBC Sport AZ</display-name>
+  <display-name>CBC Sport Azerbaijan</display-name>
+  <display-name>AZ: CBC Sport</display-name>
+  <display-name>AZ: CBC Sport HD</display-name>
+ </channel>
+ <channel id="cbcsport">
+  <display-name>CBC Sport</display-name>
+  <display-name>CBC Sport HD</display-name>
+  <display-name>CBC SPORT</display-name>
+  <display-name>CBC SPORT HD</display-name>
+  <display-name>CBC Sport AZ</display-name>
+  <display-name>CBC Sport Azerbaijan</display-name>
+  <display-name>AZ: CBC Sport</display-name>
+  <display-name>AZ: CBC Sport HD</display-name>
  </channel>
  <channel id="24.tr">
   <display-name>24</display-name>
@@ -117973,166 +118055,6 @@
   <title>Az sonra...</title>
   <desc>Az sonra...</desc>
  </programme>
- <programme start="20261225050000 +0300" stop="20261225060000 +0300" channel="idman">
-  <title>Обзор чемпионата Германии</title>
-  <desc>В чемпионате Германии самые запоминающиеся моменты матчей, борьба команд, забитые голы и достигнутые результаты собираются вместе. Освещается положение в турнирной таблице, конкуренция за лидерство и ключевые события, влияющие на позиции команд в следующем этапе. Любители футбола получают полную и краткую информацию о последних играх чемпионата</desc>
- </programme>
- <programme start="20261225060000 +0300" stop="20261225073000 +0300" channel="idman">
-  <title>Батутная гимнастика. Кубок мира</title>
- </programme>
- <programme start="20261225073000 +0300" stop="20261225090000 +0300" channel="idman">
-  <title>⋗ Спортивное утро</title>
-  <desc>Прямой утренний эфир позволяет следить за последними событиями в мире спорта. Результаты соревнований, предстоящие встречи, важные новости, актуальные темы и примечательные спортивные факты подаются зрителям ясно и сжато. Оперативная информация, главные новости дня и полезные комментарии предоставляют интересный взгляд для тех, кто хочет начать день с энергией. Азербайджан</desc>
- </programme>
- <programme start="20261225090000 +0300" stop="20261225110000 +0300" channel="idman">
-  <title>Баскетбол. ФИБА Гянджа – Рилски</title>
- </programme>
- <programme start="20261225110000 +0300" stop="20261225113000 +0300" channel="idman">
-  <title>Спортивные новости</title>
-  <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
- </programme>
- <programme start="20261225113000 +0300" stop="20261225133000 +0300" channel="idman">
-  <title>Футбол. Чемпионат Испании</title>
- </programme>
- <programme start="20261225133000 +0300" stop="20261225140000 +0300" channel="idman">
-  <title>Опасное развлечение</title>
-  <desc>Испытания, наполненные адреналином и опасностью, выявляют смелость, ловкость и выносливость участников. Неожиданные препятствия, быстрые решения и рискованные задания делают каждый момент напряжённым и интересным. Борьба на грани развлечения и опасности дарит зрителям незабываемый восторг. Азербайджан</desc>
- </programme>
- <programme start="20261225140000 +0300" stop="20261225150000 +0300" channel="idman">
-  <title>Обзор чемпионата Германии</title>
-  <desc>В чемпионате Германии самые запоминающиеся моменты матчей, борьба команд, забитые голы и достигнутые результаты собираются вместе. Освещается положение в турнирной таблице, конкуренция за лидерство и ключевые события, влияющие на позиции команд в следующем этапе. Любители футбола получают полную и краткую информацию о последних играх чемпионата</desc>
- </programme>
- <programme start="20261225150000 +0300" stop="20261225153000 +0300" channel="idman">
-  <title>Спортивные новости</title>
-  <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
- </programme>
- <programme start="20261225153000 +0300" stop="20261225160000 +0300" channel="idman">
-  <title>⋗ Подбор</title>
-  <desc>Для любителей баскетбола подробно рассматриваются самые интересные события на площадке, решающие моменты матчей, индивидуальные показатели игроков и выступления команд. Актуальные спортивные новости, статистические данные, профессиональные комментарии и избранные темы из мира баскетбола объединяются, предоставляя зрителям полную и динамичную информацию</desc>
- </programme>
- <programme start="20261225160000 +0300" stop="20261225180000 +0300" channel="idman">
-  <title>⋗ Баскетбол. Чемпионат Азербайджана NTD – Landau Lions</title>
- </programme>
- <programme start="20261225180000 +0300" stop="20261225183000 +0300" channel="idman">
-  <title>Спортивные новости</title>
-  <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
- </programme>
- <programme start="20261225183000 +0300" stop="20261225190000 +0300" channel="idman">
-  <title>Последняя схватка</title>
- </programme>
- <programme start="20261225190000 +0300" stop="20261225210000 +0300" channel="idman">
-  <title>⋗ Баскетбол. Чемпионат Азербайджана Нахчыван – Сумгаит</title>
- </programme>
- <programme start="20261225210000 +0300" stop="20261225220000 +0300" channel="idman">
-  <title>Обзор чемпионата Англии</title>
-  <desc>Представлены результаты матчей, проведённых в чемпионате Англии, позиции команд в турнирной таблице и основные моменты борьбы. Предоставляется подробная информация о напряжённых играх, забитых голах, решающих эпизодах, выделяющихся выступлениях и ходе соревнования за чемпионство</desc>
- </programme>
- <programme start="20261225220000 +0300" stop="20261225223000 +0300" channel="idman">
-  <title>Monster. Автомобильное шоу</title>
- </programme>
- <programme start="20261225223000 +0300" stop="20261226003000 +0300" channel="idman">
-  <title>⋗ Футбол. Чемпионат Германии Гамбург – Шальке</title>
- </programme>
- <programme start="20261226003000 +0300" stop="20261226012000 +0300" channel="idman">
-  <title>ММА. Ночь боя</title>
- </programme>
- <programme start="20261226012000 +0300" stop="20261226020000 +0300" channel="idman">
-  <title>Выживать</title>
- </programme>
- <programme start="20261226020000 +0300" stop="20261226040000 +0300" channel="idman">
-  <title>Баскетбол</title>
-  <desc>Основными темами в баскетболе Евролиги и ФИБА являются результаты проведенных игр, выступления команд и изменения в турнирной таблице. Предоставляется подробная информация о важных моментах в матчах, отличившихся игроках и событиях, которые могут повлиять на следующий этап.</desc>
- </programme>
- <programme start="20261226040000 +0300" stop="20261226060000 +0300" channel="idman">
-  <title>Футбол. Чемпионат Испании</title>
- </programme>
- <programme start="20261226060000 +0300" stop="20261226070000 +0300" channel="idman">
-  <title>Серия GT мира</title>
- </programme>
- <programme start="20261226070000 +0300" stop="20261226080000 +0300" channel="idman">
-  <title>Профессиональная лига Човкана</title>
-  <desc>Ход встреч на поле Човкен, стратегия игры команд и ловкость всадников освещаются широко. Динамичные моменты гонки, точные удары, быстрые атаки и эпизоды защиты демонстрируются зрителям. Предоставляется информация о правилах национальной конной игры, подготовке спортсменов и командном духе. Репортаж отражает напряженность соревнований, атмосферу соперничества и усилия, прилагаемые ради победы.</desc>
- </programme>
- <programme start="20261226080000 +0300" stop="20261226100000 +0300" channel="idman">
-  <title>Баскетбол. Чемпионат Азербайджана NTD – Landau Lions</title>
- </programme>
- <programme start="20261226100000 +0300" stop="20261226110000 +0300" channel="idman">
-  <title>д/ф Приказ № 42</title>
- </programme>
- <programme start="20261226110000 +0300" stop="20261226113000 +0300" channel="idman">
-  <title>Спортивные новости</title>
-  <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
- </programme>
- <programme start="20261226113000 +0300" stop="20261226120000 +0300" channel="idman">
-  <title>Док. фильм</title>
-  <desc>Документальный фильм в программе телеканала</desc>
- </programme>
- <programme start="20261226120000 +0300" stop="20261226140000 +0300" channel="idman">
-  <title>Формула-1. Гран-при Азербайджана. Финал</title>
- </programme>
- <programme start="20261226140000 +0300" stop="20261226150000 +0300" channel="idman">
-  <title>д/ф Гейдар Алиев и спорт Азербайджана</title>
- </programme>
- <programme start="20261226150000 +0300" stop="20261226153000 +0300" channel="idman">
-  <title>Спортивные новости</title>
-  <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
- </programme>
- <programme start="20261226153000 +0300" stop="20261226160000 +0300" channel="idman">
-  <title>Док. фильм</title>
-  <desc>Документальный фильм в программе телеканала</desc>
- </programme>
- <programme start="20261226160000 +0300" stop="20261226180000 +0300" channel="idman">
-  <title>⋗ Футбол. Чемпионат Испании Леванте – Алавес</title>
- </programme>
- <programme start="20261226180000 +0300" stop="20261226200000 +0300" channel="idman">
-  <title>⋗ Футбол. Чемпионат Англии Ливерпуль – Лидс</title>
- </programme>
- <programme start="20261226200000 +0300" stop="20261226203000 +0300" channel="idman">
-  <title>Док. фильм</title>
-  <desc>Документальный фильм в программе телеканала</desc>
- </programme>
- <programme start="20261226203000 +0300" stop="20261226223000 +0300" channel="idman">
-  <title>⋗ Футбол. Чемпионат Англии Манчестер Сити – Челси</title>
- </programme>
- <programme start="20261226223000 +0300" stop="20261226230000 +0300" channel="idman">
-  <title>Последняя схватка</title>
- </programme>
- <programme start="20261226230000 +0300" stop="20261227010000 +0300" channel="idman">
-  <title>⋗ Футбол. Чемпионат Англии Бетис – Расинг</title>
- </programme>
- <programme start="20261227010000 +0300" stop="20261227030000 +0300" channel="idman">
-  <title>Баскетбол</title>
-  <desc>Основными темами в баскетболе Евролиги и ФИБА являются результаты проведенных игр, выступления команд и изменения в турнирной таблице. Предоставляется подробная информация о важных моментах в матчах, отличившихся игроках и событиях, которые могут повлиять на следующий этап.</desc>
- </programme>
- <programme start="20261227030000 +0300" stop="20261227040000 +0300" channel="idman">
-  <title>Про бык</title>
-  <desc>Рассматривается динамичный и рискованный мир родео. Подробно освещается борьба профессиональных участников на быках, выступления, требующие скорости, ловкости и равновесия. Результаты соревнований, важные встречи, тактические методы спортсменов и самые запоминающиеся моменты представлены в репортажах и аналитических материалах. Также даётся познавательная информация о правилах, требованиях безопасности и уникальных особенностях этого вида спорта</desc>
- </programme>
- <programme start="20261227040000 +0300" stop="20261227053000 +0300" channel="idman">
-  <title>Чемпионат мира (1990)</title>
-  <desc>Финальный этап одного из крупнейших международных футбольных турниров 1966 года запомнился напряжённой конкуренцией на поле, неожиданными результатами и запоминающимися встречами. Тактическая борьба команд, решающие голы и эпизоды, меняющие судьбу турнира, воссоздают футбольную атмосферу того времени. Исторические игры, восторг болельщиков и самые важные моменты соревнования объединяют интересные страницы истории футбола</desc>
- </programme>
- <programme start="20261227053000 +0300" stop="20261227060000 +0300" channel="idman">
-  <title>д/ф Братья Хьюбер</title>
-  <desc>Александр и Томас Хубер – братья, известные в мире экстремального альпинизма. Они выбирают маршрут «Карма» в Альпах как личное испытание. Это особенно крутая и сложная скала, которую они до сих пор не смогли полностью пройти. Подготовка к предстоящему восхождению длится месяцами. Братья тренируются по-разному, испытывая свои физические и психологические силы. На пути к вершине решающую роль играют риск, упорство и братская поддержка. Германия</desc>
- </programme>
- <programme start="20261227060000 +0300" stop="20261227080000 +0300" channel="idman">
-  <title>Баскетбол. Чемпионат Азербайджана</title>
- </programme>
- <programme start="20261227080000 +0300" stop="20261227100000 +0300" channel="idman">
-  <title>Футбол. Чемпионат Англии Бетис – Расинг</title>
- </programme>
- <programme start="20261227100000 +0300" stop="20261227103000 +0300" channel="idman">
-  <title>Топ 10</title>
-  <desc>На основе результатов голосования зрителей в список включены десять лучших клипов, представляющих различные стили музыкального мира. Запоминающиеся мелодии, энергичные выступления и запоминающиеся визуальные образы позволяют зрителям пересматривать любимые песни, открывать новых фаворитов и сравнивать набирающие популярность клипы</desc>
- </programme>
- <programme start="20261227103000 +0300" stop="20261227110000 +0300" channel="idman">
-  <title>Формула-1. Гран-при Азербайджана. Финал</title>
- </programme>
- <programme start="20261227110000 +0300" stop="20261227113000 +0300" channel="idman">
-  <title>Спортивные новости</title>
-  <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
- </programme>
  <programme start="20261225050000 +0300" stop="20261225050500 +0300" channel="kazsport">
   <title>Гимн</title>
   <desc>Звучит Государственный Гимн</desc>
@@ -126173,6 +126095,622 @@
  <programme start="20270110170000 +0300" stop="20270110190000 +0300" channel="S.Sport.Plus.10.tr">
   <title lang="tr">Fiorentina – Lecce</title>
   <desc lang="tr">İtalya Serie A. Devam eden: Alaves – Real Sociedad (İspanya La Liga).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225040000 +0300" stop="20261225050000 +0300" channel="idman">
+  <title lang="az">Sağ qalmaq</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225050000 +0300" stop="20261225060000 +0300" channel="idman">
+  <title lang="az">Almaniya çempionatının icmalı</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225060000 +0300" stop="20261225073000 +0300" channel="idman">
+  <title lang="az">Batut gimnastikası. Dünya kuboku</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225073000 +0300" stop="20261225090000 +0300" channel="idman">
+  <title lang="az">İdman Səhər (Canlı)</title>
+  <desc lang="tr">Canlı yayın.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225090000 +0300" stop="20261225110000 +0300" channel="idman">
+  <title lang="az">Basketbol. FİBA Gəncə - Rilski</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225110000 +0300" stop="20261225113000 +0300" channel="idman">
+  <title lang="az">İdman xəbər</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225113000 +0300" stop="20261225133000 +0300" channel="idman">
+  <title lang="az">Futbol. İspaniya çempionatı</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225133000 +0300" stop="20261225140000 +0300" channel="idman">
+  <title lang="az">Təhlükəli əyləncə</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225140000 +0300" stop="20261225150000 +0300" channel="idman">
+  <title lang="az">Almaniya çempionatının icmalı</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225150000 +0300" stop="20261225153000 +0300" channel="idman">
+  <title lang="az">İdman xəbər</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225153000 +0300" stop="20261225160000 +0300" channel="idman">
+  <title lang="az">Ribaund (Canlı)</title>
+  <desc lang="tr">Canlı yayın.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225160000 +0300" stop="20261225180000 +0300" channel="idman">
+  <title lang="az">Basketbol. Azərbaycan çempionatı NTD - Landau Lions (Canlı)</title>
+  <desc lang="tr">Canlı yayın.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225180000 +0300" stop="20261225183000 +0300" channel="idman">
+  <title lang="az">İdman xəbər</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225183000 +0300" stop="20261225190000 +0300" channel="idman">
+  <title lang="az">Sonuncu qarşıdurma</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225190000 +0300" stop="20261225210000 +0300" channel="idman">
+  <title lang="az">Basketbol. Azərbaycan çempionatı Naxçıvan - Sumqayıt (Canlı)</title>
+  <desc lang="tr">Canlı yayın.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225210000 +0300" stop="20261225220000 +0300" channel="idman">
+  <title lang="az">İngiltərə çempionatının icmalı</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225220000 +0300" stop="20261225223000 +0300" channel="idman">
+  <title lang="az">Monster. Avtomobil şousu</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225223000 +0300" stop="20261226003000 +0300" channel="idman">
+  <title lang="az">Futbol. Almaniya çempionatı Hamburq - Şalke (Canlı)</title>
+  <desc lang="tr">Canlı yayın.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226003000 +0300" stop="20261226012000 +0300" channel="idman">
+  <title lang="az">MMA. Döyüş gecəsi</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226012000 +0300" stop="20261226020000 +0300" channel="idman">
+  <title lang="az">Sağ qalmaq</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226020000 +0300" stop="20261226040000 +0300" channel="idman">
+  <title lang="az">BasketBOL</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226153000 +0300" stop="20261226173000 +0300" channel="idman">
+  <title lang="tr">Aston Villa – Leeds United (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226180000 +0300" stop="20261226200000 +0300" channel="idman">
+  <title lang="tr">Tottenham Hotspur – AFC Bournemouth (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226203000 +0300" stop="20261226223000 +0300" channel="idman">
+  <title lang="tr">Hull City – Liverpool (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226230000 +0300" stop="20261227010000 +0300" channel="idman">
+  <title lang="tr">Newcastle United – Manchester City (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261227170000 +0300" stop="20261227190000 +0300" channel="idman">
+  <title lang="tr">Coventry City – Chelsea (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261227193000 +0300" stop="20261227213000 +0300" channel="idman">
+  <title lang="tr">Manchester United – Nottingham Forest (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261227220000 +0300" stop="20261228000000 +0300" channel="idman">
+  <title lang="tr">Crystal Palace – Arsenal (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225040000 +0300" stop="20261225050000 +0300" channel="Idman.az">
+  <title lang="az">Sağ qalmaq</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225050000 +0300" stop="20261225060000 +0300" channel="Idman.az">
+  <title lang="az">Almaniya çempionatının icmalı</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225060000 +0300" stop="20261225073000 +0300" channel="Idman.az">
+  <title lang="az">Batut gimnastikası. Dünya kuboku</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225073000 +0300" stop="20261225090000 +0300" channel="Idman.az">
+  <title lang="az">İdman Səhər (Canlı)</title>
+  <desc lang="tr">Canlı yayın.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225090000 +0300" stop="20261225110000 +0300" channel="Idman.az">
+  <title lang="az">Basketbol. FİBA Gəncə - Rilski</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225110000 +0300" stop="20261225113000 +0300" channel="Idman.az">
+  <title lang="az">İdman xəbər</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225113000 +0300" stop="20261225133000 +0300" channel="Idman.az">
+  <title lang="az">Futbol. İspaniya çempionatı</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225133000 +0300" stop="20261225140000 +0300" channel="Idman.az">
+  <title lang="az">Təhlükəli əyləncə</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225140000 +0300" stop="20261225150000 +0300" channel="Idman.az">
+  <title lang="az">Almaniya çempionatının icmalı</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225150000 +0300" stop="20261225153000 +0300" channel="Idman.az">
+  <title lang="az">İdman xəbər</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225153000 +0300" stop="20261225160000 +0300" channel="Idman.az">
+  <title lang="az">Ribaund (Canlı)</title>
+  <desc lang="tr">Canlı yayın.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225160000 +0300" stop="20261225180000 +0300" channel="Idman.az">
+  <title lang="az">Basketbol. Azərbaycan çempionatı NTD - Landau Lions (Canlı)</title>
+  <desc lang="tr">Canlı yayın.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225180000 +0300" stop="20261225183000 +0300" channel="Idman.az">
+  <title lang="az">İdman xəbər</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225183000 +0300" stop="20261225190000 +0300" channel="Idman.az">
+  <title lang="az">Sonuncu qarşıdurma</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225190000 +0300" stop="20261225210000 +0300" channel="Idman.az">
+  <title lang="az">Basketbol. Azərbaycan çempionatı Naxçıvan - Sumqayıt (Canlı)</title>
+  <desc lang="tr">Canlı yayın.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225210000 +0300" stop="20261225220000 +0300" channel="Idman.az">
+  <title lang="az">İngiltərə çempionatının icmalı</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225220000 +0300" stop="20261225223000 +0300" channel="Idman.az">
+  <title lang="az">Monster. Avtomobil şousu</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225223000 +0300" stop="20261226003000 +0300" channel="Idman.az">
+  <title lang="az">Futbol. Almaniya çempionatı Hamburq - Şalke (Canlı)</title>
+  <desc lang="tr">Canlı yayın.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226003000 +0300" stop="20261226012000 +0300" channel="Idman.az">
+  <title lang="az">MMA. Döyüş gecəsi</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226012000 +0300" stop="20261226020000 +0300" channel="Idman.az">
+  <title lang="az">Sağ qalmaq</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226020000 +0300" stop="20261226040000 +0300" channel="Idman.az">
+  <title lang="az">BasketBOL</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226153000 +0300" stop="20261226173000 +0300" channel="Idman.az">
+  <title lang="tr">Aston Villa – Leeds United (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226180000 +0300" stop="20261226200000 +0300" channel="Idman.az">
+  <title lang="tr">Tottenham Hotspur – AFC Bournemouth (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226203000 +0300" stop="20261226223000 +0300" channel="Idman.az">
+  <title lang="tr">Hull City – Liverpool (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226230000 +0300" stop="20261227010000 +0300" channel="Idman.az">
+  <title lang="tr">Newcastle United – Manchester City (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261227170000 +0300" stop="20261227190000 +0300" channel="Idman.az">
+  <title lang="tr">Coventry City – Chelsea (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261227193000 +0300" stop="20261227213000 +0300" channel="Idman.az">
+  <title lang="tr">Manchester United – Nottingham Forest (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261227220000 +0300" stop="20261228000000 +0300" channel="Idman.az">
+  <title lang="tr">Crystal Palace – Arsenal (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225040000 +0300" stop="20261225050000 +0300" channel="IdmanTV.az">
+  <title lang="az">Sağ qalmaq</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225050000 +0300" stop="20261225060000 +0300" channel="IdmanTV.az">
+  <title lang="az">Almaniya çempionatının icmalı</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225060000 +0300" stop="20261225073000 +0300" channel="IdmanTV.az">
+  <title lang="az">Batut gimnastikası. Dünya kuboku</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225073000 +0300" stop="20261225090000 +0300" channel="IdmanTV.az">
+  <title lang="az">İdman Səhər (Canlı)</title>
+  <desc lang="tr">Canlı yayın.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225090000 +0300" stop="20261225110000 +0300" channel="IdmanTV.az">
+  <title lang="az">Basketbol. FİBA Gəncə - Rilski</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225110000 +0300" stop="20261225113000 +0300" channel="IdmanTV.az">
+  <title lang="az">İdman xəbər</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225113000 +0300" stop="20261225133000 +0300" channel="IdmanTV.az">
+  <title lang="az">Futbol. İspaniya çempionatı</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225133000 +0300" stop="20261225140000 +0300" channel="IdmanTV.az">
+  <title lang="az">Təhlükəli əyləncə</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225140000 +0300" stop="20261225150000 +0300" channel="IdmanTV.az">
+  <title lang="az">Almaniya çempionatının icmalı</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225150000 +0300" stop="20261225153000 +0300" channel="IdmanTV.az">
+  <title lang="az">İdman xəbər</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225153000 +0300" stop="20261225160000 +0300" channel="IdmanTV.az">
+  <title lang="az">Ribaund (Canlı)</title>
+  <desc lang="tr">Canlı yayın.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225160000 +0300" stop="20261225180000 +0300" channel="IdmanTV.az">
+  <title lang="az">Basketbol. Azərbaycan çempionatı NTD - Landau Lions (Canlı)</title>
+  <desc lang="tr">Canlı yayın.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225180000 +0300" stop="20261225183000 +0300" channel="IdmanTV.az">
+  <title lang="az">İdman xəbər</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225183000 +0300" stop="20261225190000 +0300" channel="IdmanTV.az">
+  <title lang="az">Sonuncu qarşıdurma</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225190000 +0300" stop="20261225210000 +0300" channel="IdmanTV.az">
+  <title lang="az">Basketbol. Azərbaycan çempionatı Naxçıvan - Sumqayıt (Canlı)</title>
+  <desc lang="tr">Canlı yayın.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225210000 +0300" stop="20261225220000 +0300" channel="IdmanTV.az">
+  <title lang="az">İngiltərə çempionatının icmalı</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225220000 +0300" stop="20261225223000 +0300" channel="IdmanTV.az">
+  <title lang="az">Monster. Avtomobil şousu</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225223000 +0300" stop="20261226003000 +0300" channel="IdmanTV.az">
+  <title lang="az">Futbol. Almaniya çempionatı Hamburq - Şalke (Canlı)</title>
+  <desc lang="tr">Canlı yayın.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226003000 +0300" stop="20261226012000 +0300" channel="IdmanTV.az">
+  <title lang="az">MMA. Döyüş gecəsi</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226012000 +0300" stop="20261226020000 +0300" channel="IdmanTV.az">
+  <title lang="az">Sağ qalmaq</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226020000 +0300" stop="20261226040000 +0300" channel="IdmanTV.az">
+  <title lang="az">BasketBOL</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226153000 +0300" stop="20261226173000 +0300" channel="IdmanTV.az">
+  <title lang="tr">Aston Villa – Leeds United (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226180000 +0300" stop="20261226200000 +0300" channel="IdmanTV.az">
+  <title lang="tr">Tottenham Hotspur – AFC Bournemouth (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226203000 +0300" stop="20261226223000 +0300" channel="IdmanTV.az">
+  <title lang="tr">Hull City – Liverpool (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226230000 +0300" stop="20261227010000 +0300" channel="IdmanTV.az">
+  <title lang="tr">Newcastle United – Manchester City (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261227170000 +0300" stop="20261227190000 +0300" channel="IdmanTV.az">
+  <title lang="tr">Coventry City – Chelsea (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261227193000 +0300" stop="20261227213000 +0300" channel="IdmanTV.az">
+  <title lang="tr">Manchester United – Nottingham Forest (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261227220000 +0300" stop="20261228000000 +0300" channel="IdmanTV.az">
+  <title lang="tr">Crystal Palace – Arsenal (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225040000 +0300" stop="20261225050000 +0300" channel="idman-tv">
+  <title lang="az">Sağ qalmaq</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225050000 +0300" stop="20261225060000 +0300" channel="idman-tv">
+  <title lang="az">Almaniya çempionatının icmalı</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225060000 +0300" stop="20261225073000 +0300" channel="idman-tv">
+  <title lang="az">Batut gimnastikası. Dünya kuboku</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225073000 +0300" stop="20261225090000 +0300" channel="idman-tv">
+  <title lang="az">İdman Səhər (Canlı)</title>
+  <desc lang="tr">Canlı yayın.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225090000 +0300" stop="20261225110000 +0300" channel="idman-tv">
+  <title lang="az">Basketbol. FİBA Gəncə - Rilski</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225110000 +0300" stop="20261225113000 +0300" channel="idman-tv">
+  <title lang="az">İdman xəbər</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225113000 +0300" stop="20261225133000 +0300" channel="idman-tv">
+  <title lang="az">Futbol. İspaniya çempionatı</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225133000 +0300" stop="20261225140000 +0300" channel="idman-tv">
+  <title lang="az">Təhlükəli əyləncə</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225140000 +0300" stop="20261225150000 +0300" channel="idman-tv">
+  <title lang="az">Almaniya çempionatının icmalı</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225150000 +0300" stop="20261225153000 +0300" channel="idman-tv">
+  <title lang="az">İdman xəbər</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225153000 +0300" stop="20261225160000 +0300" channel="idman-tv">
+  <title lang="az">Ribaund (Canlı)</title>
+  <desc lang="tr">Canlı yayın.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225160000 +0300" stop="20261225180000 +0300" channel="idman-tv">
+  <title lang="az">Basketbol. Azərbaycan çempionatı NTD - Landau Lions (Canlı)</title>
+  <desc lang="tr">Canlı yayın.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225180000 +0300" stop="20261225183000 +0300" channel="idman-tv">
+  <title lang="az">İdman xəbər</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225183000 +0300" stop="20261225190000 +0300" channel="idman-tv">
+  <title lang="az">Sonuncu qarşıdurma</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225190000 +0300" stop="20261225210000 +0300" channel="idman-tv">
+  <title lang="az">Basketbol. Azərbaycan çempionatı Naxçıvan - Sumqayıt (Canlı)</title>
+  <desc lang="tr">Canlı yayın.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225210000 +0300" stop="20261225220000 +0300" channel="idman-tv">
+  <title lang="az">İngiltərə çempionatının icmalı</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225220000 +0300" stop="20261225223000 +0300" channel="idman-tv">
+  <title lang="az">Monster. Avtomobil şousu</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261225223000 +0300" stop="20261226003000 +0300" channel="idman-tv">
+  <title lang="az">Futbol. Almaniya çempionatı Hamburq - Şalke (Canlı)</title>
+  <desc lang="tr">Canlı yayın.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226003000 +0300" stop="20261226012000 +0300" channel="idman-tv">
+  <title lang="az">MMA. Döyüş gecəsi</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226012000 +0300" stop="20261226020000 +0300" channel="idman-tv">
+  <title lang="az">Sağ qalmaq</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226020000 +0300" stop="20261226040000 +0300" channel="idman-tv">
+  <title lang="az">BasketBOL</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226153000 +0300" stop="20261226173000 +0300" channel="idman-tv">
+  <title lang="tr">Aston Villa – Leeds United (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226180000 +0300" stop="20261226200000 +0300" channel="idman-tv">
+  <title lang="tr">Tottenham Hotspur – AFC Bournemouth (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226203000 +0300" stop="20261226223000 +0300" channel="idman-tv">
+  <title lang="tr">Hull City – Liverpool (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226230000 +0300" stop="20261227010000 +0300" channel="idman-tv">
+  <title lang="tr">Newcastle United – Manchester City (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261227170000 +0300" stop="20261227190000 +0300" channel="idman-tv">
+  <title lang="tr">Coventry City – Chelsea (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261227193000 +0300" stop="20261227213000 +0300" channel="idman-tv">
+  <title lang="tr">Manchester United – Nottingham Forest (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261227220000 +0300" stop="20261228000000 +0300" channel="idman-tv">
+  <title lang="tr">Crystal Palace – Arsenal (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270122150000 +0300" stop="20270122170000 +0300" channel="cbc-sport">
+  <title lang="tr">Qabala – Sumqayıt (Canlı)</title>
+  <desc lang="tr">Azerbaycan Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270122180000 +0300" stop="20270122200000 +0300" channel="cbc-sport">
+  <title lang="tr">Kapaz – Araz (Canlı)</title>
+  <desc lang="tr">Azerbaycan Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270123130000 +0300" stop="20270123150000 +0300" channel="cbc-sport">
+  <title lang="tr">Shamakhi – Zira (Canlı)</title>
+  <desc lang="tr">Azerbaycan Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270123180000 +0300" stop="20270123200000 +0300" channel="cbc-sport">
+  <title lang="tr">Sabah – Neftçi (Canlı)</title>
+  <desc lang="tr">Azerbaycan Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270124140000 +0300" stop="20270124160000 +0300" channel="cbc-sport">
+  <title lang="tr">Qarabağ – Mil-Muğan (Canlı)</title>
+  <desc lang="tr">Azerbaycan Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270124163000 +0300" stop="20270124183000 +0300" channel="cbc-sport">
+  <title lang="tr">Turan-T – Safa Baku (Canlı)</title>
+  <desc lang="tr">Azerbaycan Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270122150000 +0300" stop="20270122170000 +0300" channel="CBCSport.az">
+  <title lang="tr">Qabala – Sumqayıt (Canlı)</title>
+  <desc lang="tr">Azerbaycan Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270122180000 +0300" stop="20270122200000 +0300" channel="CBCSport.az">
+  <title lang="tr">Kapaz – Araz (Canlı)</title>
+  <desc lang="tr">Azerbaycan Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270123130000 +0300" stop="20270123150000 +0300" channel="CBCSport.az">
+  <title lang="tr">Shamakhi – Zira (Canlı)</title>
+  <desc lang="tr">Azerbaycan Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270123180000 +0300" stop="20270123200000 +0300" channel="CBCSport.az">
+  <title lang="tr">Sabah – Neftçi (Canlı)</title>
+  <desc lang="tr">Azerbaycan Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270124140000 +0300" stop="20270124160000 +0300" channel="CBCSport.az">
+  <title lang="tr">Qarabağ – Mil-Muğan (Canlı)</title>
+  <desc lang="tr">Azerbaycan Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270124163000 +0300" stop="20270124183000 +0300" channel="CBCSport.az">
+  <title lang="tr">Turan-T – Safa Baku (Canlı)</title>
+  <desc lang="tr">Azerbaycan Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270122150000 +0300" stop="20270122170000 +0300" channel="CBC.Sport.az">
+  <title lang="tr">Qabala – Sumqayıt (Canlı)</title>
+  <desc lang="tr">Azerbaycan Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270122180000 +0300" stop="20270122200000 +0300" channel="CBC.Sport.az">
+  <title lang="tr">Kapaz – Araz (Canlı)</title>
+  <desc lang="tr">Azerbaycan Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270123130000 +0300" stop="20270123150000 +0300" channel="CBC.Sport.az">
+  <title lang="tr">Shamakhi – Zira (Canlı)</title>
+  <desc lang="tr">Azerbaycan Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270123180000 +0300" stop="20270123200000 +0300" channel="CBC.Sport.az">
+  <title lang="tr">Sabah – Neftçi (Canlı)</title>
+  <desc lang="tr">Azerbaycan Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270124140000 +0300" stop="20270124160000 +0300" channel="CBC.Sport.az">
+  <title lang="tr">Qarabağ – Mil-Muğan (Canlı)</title>
+  <desc lang="tr">Azerbaycan Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270124163000 +0300" stop="20270124183000 +0300" channel="CBC.Sport.az">
+  <title lang="tr">Turan-T – Safa Baku (Canlı)</title>
+  <desc lang="tr">Azerbaycan Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270122150000 +0300" stop="20270122170000 +0300" channel="cbcsport">
+  <title lang="tr">Qabala – Sumqayıt (Canlı)</title>
+  <desc lang="tr">Azerbaycan Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270122180000 +0300" stop="20270122200000 +0300" channel="cbcsport">
+  <title lang="tr">Kapaz – Araz (Canlı)</title>
+  <desc lang="tr">Azerbaycan Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270123130000 +0300" stop="20270123150000 +0300" channel="cbcsport">
+  <title lang="tr">Shamakhi – Zira (Canlı)</title>
+  <desc lang="tr">Azerbaycan Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270123180000 +0300" stop="20270123200000 +0300" channel="cbcsport">
+  <title lang="tr">Sabah – Neftçi (Canlı)</title>
+  <desc lang="tr">Azerbaycan Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270124140000 +0300" stop="20270124160000 +0300" channel="cbcsport">
+  <title lang="tr">Qarabağ – Mil-Muğan (Canlı)</title>
+  <desc lang="tr">Azerbaycan Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270124163000 +0300" stop="20270124183000 +0300" channel="cbcsport">
+  <title lang="tr">Turan-T – Safa Baku (Canlı)</title>
+  <desc lang="tr">Azerbaycan Premier Lig (Canlı Yayın).</desc>
   <category lang="tr">Sport</category>
  </programme>
 </tv>

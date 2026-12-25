@@ -200,7 +200,11 @@ TOPLU_HARIC = {
 # gorulurse (18:00-21:00 arasinda hic satir yok, 21:00-24:00 arasinda var) satirlar uc saat ileri
 # alinir. Kaynak duzelirse kosul saglanmaz ve saatlere dokunulmaz. Yalniz bu kanallara bakilir.
 KAYMA_DENETIMI = ("beINMOVIESPREMIERE.tr", "beINMOVIESSTARS.tr", "beINSPORTS5.tr",
-                  "beINSERIES1.tr", "beINSERIES2.tr")
+                  "beINSERIES1.tr", "beINSERIES2.tr",
+                  # "Diger butun kanallar" arasindaki Digiturk kanallari: 25 Aralik 2026'da bu yedisinde
+                  # ayni iz goruldu (gunun ilk satiri 21:00'de basliyor, 18:00-21:00 arasi bos).
+                  "beIN.tr", "beINHAndE.tr", "CBeebies.tr", "RAI1.tr", "MEZZO.tr",
+                  "ALJAZEERACHANNEL.tr", "MCMTOP.tr")
 KAYMA = dt.timedelta(hours=3)
 
 KLASOR = os.path.dirname(os.path.abspath(__file__))

@@ -113058,10 +113058,6 @@
   <sub-title>Motosurf Dünya Şampiyonası Tekrar</sub-title>
   <desc>Motosurf Dünya Şampiyonası "Tekrar"</desc>
  </programme>
- <programme start="20261224180000 +0000" stop="20261224183000 +0000" channel="SSport.tr">
-  <title>Racemax</title>
-  <desc>Racemax</desc>
- </programme>
  <programme start="20261224183000 +0000" stop="20261224203000 +0000" channel="SSport.tr">
   <title>EuroLeague Özetler</title>
   <desc>EuroLeague Özetler</desc>
@@ -120753,23 +120749,33 @@
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261227210000 +0300" stop="20261227220000 +0300" channel="S.Sport.Plus.tr">
-  <title lang="tr">NFL Red Zone</title>
-  <desc lang="tr">Spor Programi.</desc>
+  <title lang="tr">Pittsburgh Steelers – Carolina Panthers</title>
+  <desc lang="tr">NFL. Aynı saatte: NFL Red Zone (Spor Programi).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261227220000 +0300" stop="20261227233000 +0300" channel="S.Sport.Plus.tr">
   <title lang="tr">PDC Dünya Dart Şampiyonasi: Yayın 20</title>
-  <desc lang="tr">Dart.</desc>
+  <desc lang="tr">Dart. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227233000 +0300" stop="20261228014500 +0300" channel="S.Sport.Plus.tr">
+ <programme start="20261227233000 +0300" stop="20261228002500 +0300" channel="S.Sport.Plus.tr">
   <title lang="tr">Houston Rockets – OKC Thunder</title>
-  <desc lang="tr">NBA. Devam eden: PDC Dünya Dart Şampiyonasi: Yayın 20 (Dart).</desc>
+  <desc lang="tr">NBA. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); PDC Dünya Dart Şampiyonasi: Yayın 20 (Dart).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261228153000 +0300" stop="20261228193000 +0300" channel="S.Sport.Plus.tr">
+ <programme start="20261228002500 +0300" stop="20261228035500 +0300" channel="S.Sport.Plus.tr">
+  <title lang="tr">Kansas Chiefs – SF 49ers</title>
+  <desc lang="tr">NFL. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); PDC Dünya Dart Şampiyonasi: Yayın 20 (Dart); Houston Rockets – OKC Thunder (NBA).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261228153000 +0300" stop="20261228180000 +0300" channel="S.Sport.Plus.tr">
   <title lang="tr">PDC Dünya Dart Şampiyonasi: Yayın 21</title>
   <desc lang="tr">Dart.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261228180000 +0300" stop="20261228190000 +0300" channel="S.Sport.Plus.tr">
+  <title lang="tr">Globe Soccer Awards 2026</title>
+  <desc lang="tr">Ödül Töreni. Devam eden: PDC Dünya Dart Şampiyonasi: Yayın 21 (Dart).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228220000 +0300" stop="20261229020000 +0300" channel="S.Sport.Plus.tr">
@@ -121182,21 +121188,6 @@
   <desc lang="tr">İspanya La Liga. Devam eden: Bologna – Genoa (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270110143000 +0300" stop="20270110160000 +0300" channel="S.Sport.Plus.tr">
-  <title lang="tr">Como – Lazio</title>
-  <desc lang="tr">İtalya Serie A.</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270110160000 +0300" stop="20270110170000 +0300" channel="S.Sport.Plus.tr">
-  <title lang="tr">Alaves – Real Sociedad</title>
-  <desc lang="tr">İspanya La Liga. Devam eden: Como – Lazio (İtalya Serie A).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270110170000 +0300" stop="20270110190000 +0300" channel="S.Sport.Plus.tr">
-  <title lang="tr">Fiorentina – Lecce</title>
-  <desc lang="tr">İtalya Serie A. Devam eden: Alaves – Real Sociedad (İspanya La Liga).</desc>
-  <category lang="tr">Sport</category>
- </programme>
  <programme start="20261225200000 +0300" stop="20261225221500 +0300" channel="S.Sport.Plus.1.tr">
   <title lang="tr">New York Knicks – SA Spurs</title>
   <desc lang="tr">NBA.</desc>
@@ -121243,23 +121234,33 @@
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261227210000 +0300" stop="20261227220000 +0300" channel="S.Sport.Plus.1.tr">
-  <title lang="tr">NFL Red Zone</title>
-  <desc lang="tr">Spor Programi.</desc>
+  <title lang="tr">Pittsburgh Steelers – Carolina Panthers</title>
+  <desc lang="tr">NFL. Aynı saatte: NFL Red Zone (Spor Programi).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261227220000 +0300" stop="20261227233000 +0300" channel="S.Sport.Plus.1.tr">
   <title lang="tr">PDC Dünya Dart Şampiyonasi: Yayın 20</title>
-  <desc lang="tr">Dart.</desc>
+  <desc lang="tr">Dart. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227233000 +0300" stop="20261228014500 +0300" channel="S.Sport.Plus.1.tr">
+ <programme start="20261227233000 +0300" stop="20261228002500 +0300" channel="S.Sport.Plus.1.tr">
   <title lang="tr">Houston Rockets – OKC Thunder</title>
-  <desc lang="tr">NBA. Devam eden: PDC Dünya Dart Şampiyonasi: Yayın 20 (Dart).</desc>
+  <desc lang="tr">NBA. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); PDC Dünya Dart Şampiyonasi: Yayın 20 (Dart).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261228153000 +0300" stop="20261228193000 +0300" channel="S.Sport.Plus.1.tr">
+ <programme start="20261228002500 +0300" stop="20261228035500 +0300" channel="S.Sport.Plus.1.tr">
+  <title lang="tr">Kansas Chiefs – SF 49ers</title>
+  <desc lang="tr">NFL. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); PDC Dünya Dart Şampiyonasi: Yayın 20 (Dart); Houston Rockets – OKC Thunder (NBA).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261228153000 +0300" stop="20261228180000 +0300" channel="S.Sport.Plus.1.tr">
   <title lang="tr">PDC Dünya Dart Şampiyonasi: Yayın 21</title>
   <desc lang="tr">Dart.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261228180000 +0300" stop="20261228190000 +0300" channel="S.Sport.Plus.1.tr">
+  <title lang="tr">Globe Soccer Awards 2026</title>
+  <desc lang="tr">Ödül Töreni. Devam eden: PDC Dünya Dart Şampiyonasi: Yayın 21 (Dart).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228220000 +0300" stop="20261229020000 +0300" channel="S.Sport.Plus.1.tr">
@@ -121672,21 +121673,6 @@
   <desc lang="tr">İspanya La Liga. Devam eden: Bologna – Genoa (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270110143000 +0300" stop="20270110160000 +0300" channel="S.Sport.Plus.1.tr">
-  <title lang="tr">Como – Lazio</title>
-  <desc lang="tr">İtalya Serie A.</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270110160000 +0300" stop="20270110170000 +0300" channel="S.Sport.Plus.1.tr">
-  <title lang="tr">Alaves – Real Sociedad</title>
-  <desc lang="tr">İspanya La Liga. Devam eden: Como – Lazio (İtalya Serie A).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270110170000 +0300" stop="20270110190000 +0300" channel="S.Sport.Plus.1.tr">
-  <title lang="tr">Fiorentina – Lecce</title>
-  <desc lang="tr">İtalya Serie A. Devam eden: Alaves – Real Sociedad (İspanya La Liga).</desc>
-  <category lang="tr">Sport</category>
- </programme>
  <programme start="20261225200000 +0300" stop="20261225221500 +0300" channel="S.Sport.Plus.2.tr">
   <title lang="tr">New York Knicks – SA Spurs</title>
   <desc lang="tr">NBA.</desc>
@@ -121733,23 +121719,33 @@
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261227210000 +0300" stop="20261227220000 +0300" channel="S.Sport.Plus.2.tr">
-  <title lang="tr">NFL Red Zone</title>
-  <desc lang="tr">Spor Programi.</desc>
+  <title lang="tr">Pittsburgh Steelers – Carolina Panthers</title>
+  <desc lang="tr">NFL. Aynı saatte: NFL Red Zone (Spor Programi).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261227220000 +0300" stop="20261227233000 +0300" channel="S.Sport.Plus.2.tr">
   <title lang="tr">PDC Dünya Dart Şampiyonasi: Yayın 20</title>
-  <desc lang="tr">Dart.</desc>
+  <desc lang="tr">Dart. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227233000 +0300" stop="20261228014500 +0300" channel="S.Sport.Plus.2.tr">
+ <programme start="20261227233000 +0300" stop="20261228002500 +0300" channel="S.Sport.Plus.2.tr">
   <title lang="tr">Houston Rockets – OKC Thunder</title>
-  <desc lang="tr">NBA. Devam eden: PDC Dünya Dart Şampiyonasi: Yayın 20 (Dart).</desc>
+  <desc lang="tr">NBA. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); PDC Dünya Dart Şampiyonasi: Yayın 20 (Dart).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261228153000 +0300" stop="20261228193000 +0300" channel="S.Sport.Plus.2.tr">
+ <programme start="20261228002500 +0300" stop="20261228035500 +0300" channel="S.Sport.Plus.2.tr">
+  <title lang="tr">Kansas Chiefs – SF 49ers</title>
+  <desc lang="tr">NFL. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); PDC Dünya Dart Şampiyonasi: Yayın 20 (Dart); Houston Rockets – OKC Thunder (NBA).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261228153000 +0300" stop="20261228180000 +0300" channel="S.Sport.Plus.2.tr">
   <title lang="tr">PDC Dünya Dart Şampiyonasi: Yayın 21</title>
   <desc lang="tr">Dart.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261228180000 +0300" stop="20261228190000 +0300" channel="S.Sport.Plus.2.tr">
+  <title lang="tr">Globe Soccer Awards 2026</title>
+  <desc lang="tr">Ödül Töreni. Devam eden: PDC Dünya Dart Şampiyonasi: Yayın 21 (Dart).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228220000 +0300" stop="20261229020000 +0300" channel="S.Sport.Plus.2.tr">
@@ -122162,21 +122158,6 @@
   <desc lang="tr">İspanya La Liga. Devam eden: Bologna – Genoa (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270110143000 +0300" stop="20270110160000 +0300" channel="S.Sport.Plus.2.tr">
-  <title lang="tr">Como – Lazio</title>
-  <desc lang="tr">İtalya Serie A.</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270110160000 +0300" stop="20270110170000 +0300" channel="S.Sport.Plus.2.tr">
-  <title lang="tr">Alaves – Real Sociedad</title>
-  <desc lang="tr">İspanya La Liga. Devam eden: Como – Lazio (İtalya Serie A).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270110170000 +0300" stop="20270110190000 +0300" channel="S.Sport.Plus.2.tr">
-  <title lang="tr">Fiorentina – Lecce</title>
-  <desc lang="tr">İtalya Serie A. Devam eden: Alaves – Real Sociedad (İspanya La Liga).</desc>
-  <category lang="tr">Sport</category>
- </programme>
  <programme start="20261225200000 +0300" stop="20261225221500 +0300" channel="S.Sport.Plus.3.tr">
   <title lang="tr">New York Knicks – SA Spurs</title>
   <desc lang="tr">NBA.</desc>
@@ -122223,23 +122204,33 @@
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261227210000 +0300" stop="20261227220000 +0300" channel="S.Sport.Plus.3.tr">
-  <title lang="tr">NFL Red Zone</title>
-  <desc lang="tr">Spor Programi.</desc>
+  <title lang="tr">Pittsburgh Steelers – Carolina Panthers</title>
+  <desc lang="tr">NFL. Aynı saatte: NFL Red Zone (Spor Programi).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261227220000 +0300" stop="20261227233000 +0300" channel="S.Sport.Plus.3.tr">
   <title lang="tr">PDC Dünya Dart Şampiyonasi: Yayın 20</title>
-  <desc lang="tr">Dart.</desc>
+  <desc lang="tr">Dart. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227233000 +0300" stop="20261228014500 +0300" channel="S.Sport.Plus.3.tr">
+ <programme start="20261227233000 +0300" stop="20261228002500 +0300" channel="S.Sport.Plus.3.tr">
   <title lang="tr">Houston Rockets – OKC Thunder</title>
-  <desc lang="tr">NBA. Devam eden: PDC Dünya Dart Şampiyonasi: Yayın 20 (Dart).</desc>
+  <desc lang="tr">NBA. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); PDC Dünya Dart Şampiyonasi: Yayın 20 (Dart).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261228153000 +0300" stop="20261228193000 +0300" channel="S.Sport.Plus.3.tr">
+ <programme start="20261228002500 +0300" stop="20261228035500 +0300" channel="S.Sport.Plus.3.tr">
+  <title lang="tr">Kansas Chiefs – SF 49ers</title>
+  <desc lang="tr">NFL. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); PDC Dünya Dart Şampiyonasi: Yayın 20 (Dart); Houston Rockets – OKC Thunder (NBA).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261228153000 +0300" stop="20261228180000 +0300" channel="S.Sport.Plus.3.tr">
   <title lang="tr">PDC Dünya Dart Şampiyonasi: Yayın 21</title>
   <desc lang="tr">Dart.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261228180000 +0300" stop="20261228190000 +0300" channel="S.Sport.Plus.3.tr">
+  <title lang="tr">Globe Soccer Awards 2026</title>
+  <desc lang="tr">Ödül Töreni. Devam eden: PDC Dünya Dart Şampiyonasi: Yayın 21 (Dart).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228220000 +0300" stop="20261229020000 +0300" channel="S.Sport.Plus.3.tr">
@@ -122652,21 +122643,6 @@
   <desc lang="tr">İspanya La Liga. Devam eden: Bologna – Genoa (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270110143000 +0300" stop="20270110160000 +0300" channel="S.Sport.Plus.3.tr">
-  <title lang="tr">Como – Lazio</title>
-  <desc lang="tr">İtalya Serie A.</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270110160000 +0300" stop="20270110170000 +0300" channel="S.Sport.Plus.3.tr">
-  <title lang="tr">Alaves – Real Sociedad</title>
-  <desc lang="tr">İspanya La Liga. Devam eden: Como – Lazio (İtalya Serie A).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270110170000 +0300" stop="20270110190000 +0300" channel="S.Sport.Plus.3.tr">
-  <title lang="tr">Fiorentina – Lecce</title>
-  <desc lang="tr">İtalya Serie A. Devam eden: Alaves – Real Sociedad (İspanya La Liga).</desc>
-  <category lang="tr">Sport</category>
- </programme>
  <programme start="20261225200000 +0300" stop="20261225221500 +0300" channel="S.Sport.Plus.4.tr">
   <title lang="tr">New York Knicks – SA Spurs</title>
   <desc lang="tr">NBA.</desc>
@@ -122713,23 +122689,33 @@
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261227210000 +0300" stop="20261227220000 +0300" channel="S.Sport.Plus.4.tr">
-  <title lang="tr">NFL Red Zone</title>
-  <desc lang="tr">Spor Programi.</desc>
+  <title lang="tr">Pittsburgh Steelers – Carolina Panthers</title>
+  <desc lang="tr">NFL. Aynı saatte: NFL Red Zone (Spor Programi).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261227220000 +0300" stop="20261227233000 +0300" channel="S.Sport.Plus.4.tr">
   <title lang="tr">PDC Dünya Dart Şampiyonasi: Yayın 20</title>
-  <desc lang="tr">Dart.</desc>
+  <desc lang="tr">Dart. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227233000 +0300" stop="20261228014500 +0300" channel="S.Sport.Plus.4.tr">
+ <programme start="20261227233000 +0300" stop="20261228002500 +0300" channel="S.Sport.Plus.4.tr">
   <title lang="tr">Houston Rockets – OKC Thunder</title>
-  <desc lang="tr">NBA. Devam eden: PDC Dünya Dart Şampiyonasi: Yayın 20 (Dart).</desc>
+  <desc lang="tr">NBA. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); PDC Dünya Dart Şampiyonasi: Yayın 20 (Dart).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261228153000 +0300" stop="20261228193000 +0300" channel="S.Sport.Plus.4.tr">
+ <programme start="20261228002500 +0300" stop="20261228035500 +0300" channel="S.Sport.Plus.4.tr">
+  <title lang="tr">Kansas Chiefs – SF 49ers</title>
+  <desc lang="tr">NFL. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); PDC Dünya Dart Şampiyonasi: Yayın 20 (Dart); Houston Rockets – OKC Thunder (NBA).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261228153000 +0300" stop="20261228180000 +0300" channel="S.Sport.Plus.4.tr">
   <title lang="tr">PDC Dünya Dart Şampiyonasi: Yayın 21</title>
   <desc lang="tr">Dart.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261228180000 +0300" stop="20261228190000 +0300" channel="S.Sport.Plus.4.tr">
+  <title lang="tr">Globe Soccer Awards 2026</title>
+  <desc lang="tr">Ödül Töreni. Devam eden: PDC Dünya Dart Şampiyonasi: Yayın 21 (Dart).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228220000 +0300" stop="20261229020000 +0300" channel="S.Sport.Plus.4.tr">
@@ -123142,21 +123128,6 @@
   <desc lang="tr">İspanya La Liga. Devam eden: Bologna – Genoa (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270110143000 +0300" stop="20270110160000 +0300" channel="S.Sport.Plus.4.tr">
-  <title lang="tr">Como – Lazio</title>
-  <desc lang="tr">İtalya Serie A.</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270110160000 +0300" stop="20270110170000 +0300" channel="S.Sport.Plus.4.tr">
-  <title lang="tr">Alaves – Real Sociedad</title>
-  <desc lang="tr">İspanya La Liga. Devam eden: Como – Lazio (İtalya Serie A).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270110170000 +0300" stop="20270110190000 +0300" channel="S.Sport.Plus.4.tr">
-  <title lang="tr">Fiorentina – Lecce</title>
-  <desc lang="tr">İtalya Serie A. Devam eden: Alaves – Real Sociedad (İspanya La Liga).</desc>
-  <category lang="tr">Sport</category>
- </programme>
  <programme start="20261225200000 +0300" stop="20261225221500 +0300" channel="S.Sport.Plus.5.tr">
   <title lang="tr">New York Knicks – SA Spurs</title>
   <desc lang="tr">NBA.</desc>
@@ -123203,23 +123174,33 @@
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261227210000 +0300" stop="20261227220000 +0300" channel="S.Sport.Plus.5.tr">
-  <title lang="tr">NFL Red Zone</title>
-  <desc lang="tr">Spor Programi.</desc>
+  <title lang="tr">Pittsburgh Steelers – Carolina Panthers</title>
+  <desc lang="tr">NFL. Aynı saatte: NFL Red Zone (Spor Programi).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261227220000 +0300" stop="20261227233000 +0300" channel="S.Sport.Plus.5.tr">
   <title lang="tr">PDC Dünya Dart Şampiyonasi: Yayın 20</title>
-  <desc lang="tr">Dart.</desc>
+  <desc lang="tr">Dart. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227233000 +0300" stop="20261228014500 +0300" channel="S.Sport.Plus.5.tr">
+ <programme start="20261227233000 +0300" stop="20261228002500 +0300" channel="S.Sport.Plus.5.tr">
   <title lang="tr">Houston Rockets – OKC Thunder</title>
-  <desc lang="tr">NBA. Devam eden: PDC Dünya Dart Şampiyonasi: Yayın 20 (Dart).</desc>
+  <desc lang="tr">NBA. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); PDC Dünya Dart Şampiyonasi: Yayın 20 (Dart).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261228153000 +0300" stop="20261228193000 +0300" channel="S.Sport.Plus.5.tr">
+ <programme start="20261228002500 +0300" stop="20261228035500 +0300" channel="S.Sport.Plus.5.tr">
+  <title lang="tr">Kansas Chiefs – SF 49ers</title>
+  <desc lang="tr">NFL. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); PDC Dünya Dart Şampiyonasi: Yayın 20 (Dart); Houston Rockets – OKC Thunder (NBA).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261228153000 +0300" stop="20261228180000 +0300" channel="S.Sport.Plus.5.tr">
   <title lang="tr">PDC Dünya Dart Şampiyonasi: Yayın 21</title>
   <desc lang="tr">Dart.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261228180000 +0300" stop="20261228190000 +0300" channel="S.Sport.Plus.5.tr">
+  <title lang="tr">Globe Soccer Awards 2026</title>
+  <desc lang="tr">Ödül Töreni. Devam eden: PDC Dünya Dart Şampiyonasi: Yayın 21 (Dart).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228220000 +0300" stop="20261229020000 +0300" channel="S.Sport.Plus.5.tr">
@@ -123632,21 +123613,6 @@
   <desc lang="tr">İspanya La Liga. Devam eden: Bologna – Genoa (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270110143000 +0300" stop="20270110160000 +0300" channel="S.Sport.Plus.5.tr">
-  <title lang="tr">Como – Lazio</title>
-  <desc lang="tr">İtalya Serie A.</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270110160000 +0300" stop="20270110170000 +0300" channel="S.Sport.Plus.5.tr">
-  <title lang="tr">Alaves – Real Sociedad</title>
-  <desc lang="tr">İspanya La Liga. Devam eden: Como – Lazio (İtalya Serie A).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270110170000 +0300" stop="20270110190000 +0300" channel="S.Sport.Plus.5.tr">
-  <title lang="tr">Fiorentina – Lecce</title>
-  <desc lang="tr">İtalya Serie A. Devam eden: Alaves – Real Sociedad (İspanya La Liga).</desc>
-  <category lang="tr">Sport</category>
- </programme>
  <programme start="20261225200000 +0300" stop="20261225221500 +0300" channel="S.Sport.Plus.6.tr">
   <title lang="tr">New York Knicks – SA Spurs</title>
   <desc lang="tr">NBA.</desc>
@@ -123693,23 +123659,33 @@
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261227210000 +0300" stop="20261227220000 +0300" channel="S.Sport.Plus.6.tr">
-  <title lang="tr">NFL Red Zone</title>
-  <desc lang="tr">Spor Programi.</desc>
+  <title lang="tr">Pittsburgh Steelers – Carolina Panthers</title>
+  <desc lang="tr">NFL. Aynı saatte: NFL Red Zone (Spor Programi).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261227220000 +0300" stop="20261227233000 +0300" channel="S.Sport.Plus.6.tr">
   <title lang="tr">PDC Dünya Dart Şampiyonasi: Yayın 20</title>
-  <desc lang="tr">Dart.</desc>
+  <desc lang="tr">Dart. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227233000 +0300" stop="20261228014500 +0300" channel="S.Sport.Plus.6.tr">
+ <programme start="20261227233000 +0300" stop="20261228002500 +0300" channel="S.Sport.Plus.6.tr">
   <title lang="tr">Houston Rockets – OKC Thunder</title>
-  <desc lang="tr">NBA. Devam eden: PDC Dünya Dart Şampiyonasi: Yayın 20 (Dart).</desc>
+  <desc lang="tr">NBA. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); PDC Dünya Dart Şampiyonasi: Yayın 20 (Dart).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261228153000 +0300" stop="20261228193000 +0300" channel="S.Sport.Plus.6.tr">
+ <programme start="20261228002500 +0300" stop="20261228035500 +0300" channel="S.Sport.Plus.6.tr">
+  <title lang="tr">Kansas Chiefs – SF 49ers</title>
+  <desc lang="tr">NFL. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); PDC Dünya Dart Şampiyonasi: Yayın 20 (Dart); Houston Rockets – OKC Thunder (NBA).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261228153000 +0300" stop="20261228180000 +0300" channel="S.Sport.Plus.6.tr">
   <title lang="tr">PDC Dünya Dart Şampiyonasi: Yayın 21</title>
   <desc lang="tr">Dart.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261228180000 +0300" stop="20261228190000 +0300" channel="S.Sport.Plus.6.tr">
+  <title lang="tr">Globe Soccer Awards 2026</title>
+  <desc lang="tr">Ödül Töreni. Devam eden: PDC Dünya Dart Şampiyonasi: Yayın 21 (Dart).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228220000 +0300" stop="20261229020000 +0300" channel="S.Sport.Plus.6.tr">
@@ -124122,21 +124098,6 @@
   <desc lang="tr">İspanya La Liga. Devam eden: Bologna – Genoa (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270110143000 +0300" stop="20270110160000 +0300" channel="S.Sport.Plus.6.tr">
-  <title lang="tr">Como – Lazio</title>
-  <desc lang="tr">İtalya Serie A.</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270110160000 +0300" stop="20270110170000 +0300" channel="S.Sport.Plus.6.tr">
-  <title lang="tr">Alaves – Real Sociedad</title>
-  <desc lang="tr">İspanya La Liga. Devam eden: Como – Lazio (İtalya Serie A).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270110170000 +0300" stop="20270110190000 +0300" channel="S.Sport.Plus.6.tr">
-  <title lang="tr">Fiorentina – Lecce</title>
-  <desc lang="tr">İtalya Serie A. Devam eden: Alaves – Real Sociedad (İspanya La Liga).</desc>
-  <category lang="tr">Sport</category>
- </programme>
  <programme start="20261225200000 +0300" stop="20261225221500 +0300" channel="S.Sport.Plus.7.tr">
   <title lang="tr">New York Knicks – SA Spurs</title>
   <desc lang="tr">NBA.</desc>
@@ -124183,23 +124144,33 @@
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261227210000 +0300" stop="20261227220000 +0300" channel="S.Sport.Plus.7.tr">
-  <title lang="tr">NFL Red Zone</title>
-  <desc lang="tr">Spor Programi.</desc>
+  <title lang="tr">Pittsburgh Steelers – Carolina Panthers</title>
+  <desc lang="tr">NFL. Aynı saatte: NFL Red Zone (Spor Programi).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261227220000 +0300" stop="20261227233000 +0300" channel="S.Sport.Plus.7.tr">
   <title lang="tr">PDC Dünya Dart Şampiyonasi: Yayın 20</title>
-  <desc lang="tr">Dart.</desc>
+  <desc lang="tr">Dart. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227233000 +0300" stop="20261228014500 +0300" channel="S.Sport.Plus.7.tr">
+ <programme start="20261227233000 +0300" stop="20261228002500 +0300" channel="S.Sport.Plus.7.tr">
   <title lang="tr">Houston Rockets – OKC Thunder</title>
-  <desc lang="tr">NBA. Devam eden: PDC Dünya Dart Şampiyonasi: Yayın 20 (Dart).</desc>
+  <desc lang="tr">NBA. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); PDC Dünya Dart Şampiyonasi: Yayın 20 (Dart).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261228153000 +0300" stop="20261228193000 +0300" channel="S.Sport.Plus.7.tr">
+ <programme start="20261228002500 +0300" stop="20261228035500 +0300" channel="S.Sport.Plus.7.tr">
+  <title lang="tr">Kansas Chiefs – SF 49ers</title>
+  <desc lang="tr">NFL. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); PDC Dünya Dart Şampiyonasi: Yayın 20 (Dart); Houston Rockets – OKC Thunder (NBA).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261228153000 +0300" stop="20261228180000 +0300" channel="S.Sport.Plus.7.tr">
   <title lang="tr">PDC Dünya Dart Şampiyonasi: Yayın 21</title>
   <desc lang="tr">Dart.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261228180000 +0300" stop="20261228190000 +0300" channel="S.Sport.Plus.7.tr">
+  <title lang="tr">Globe Soccer Awards 2026</title>
+  <desc lang="tr">Ödül Töreni. Devam eden: PDC Dünya Dart Şampiyonasi: Yayın 21 (Dart).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228220000 +0300" stop="20261229020000 +0300" channel="S.Sport.Plus.7.tr">
@@ -124612,21 +124583,6 @@
   <desc lang="tr">İspanya La Liga. Devam eden: Bologna – Genoa (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270110143000 +0300" stop="20270110160000 +0300" channel="S.Sport.Plus.7.tr">
-  <title lang="tr">Como – Lazio</title>
-  <desc lang="tr">İtalya Serie A.</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270110160000 +0300" stop="20270110170000 +0300" channel="S.Sport.Plus.7.tr">
-  <title lang="tr">Alaves – Real Sociedad</title>
-  <desc lang="tr">İspanya La Liga. Devam eden: Como – Lazio (İtalya Serie A).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270110170000 +0300" stop="20270110190000 +0300" channel="S.Sport.Plus.7.tr">
-  <title lang="tr">Fiorentina – Lecce</title>
-  <desc lang="tr">İtalya Serie A. Devam eden: Alaves – Real Sociedad (İspanya La Liga).</desc>
-  <category lang="tr">Sport</category>
- </programme>
  <programme start="20261225200000 +0300" stop="20261225221500 +0300" channel="S.Sport.Plus.8.tr">
   <title lang="tr">New York Knicks – SA Spurs</title>
   <desc lang="tr">NBA.</desc>
@@ -124673,23 +124629,33 @@
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261227210000 +0300" stop="20261227220000 +0300" channel="S.Sport.Plus.8.tr">
-  <title lang="tr">NFL Red Zone</title>
-  <desc lang="tr">Spor Programi.</desc>
+  <title lang="tr">Pittsburgh Steelers – Carolina Panthers</title>
+  <desc lang="tr">NFL. Aynı saatte: NFL Red Zone (Spor Programi).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261227220000 +0300" stop="20261227233000 +0300" channel="S.Sport.Plus.8.tr">
   <title lang="tr">PDC Dünya Dart Şampiyonasi: Yayın 20</title>
-  <desc lang="tr">Dart.</desc>
+  <desc lang="tr">Dart. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227233000 +0300" stop="20261228014500 +0300" channel="S.Sport.Plus.8.tr">
+ <programme start="20261227233000 +0300" stop="20261228002500 +0300" channel="S.Sport.Plus.8.tr">
   <title lang="tr">Houston Rockets – OKC Thunder</title>
-  <desc lang="tr">NBA. Devam eden: PDC Dünya Dart Şampiyonasi: Yayın 20 (Dart).</desc>
+  <desc lang="tr">NBA. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); PDC Dünya Dart Şampiyonasi: Yayın 20 (Dart).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261228153000 +0300" stop="20261228193000 +0300" channel="S.Sport.Plus.8.tr">
+ <programme start="20261228002500 +0300" stop="20261228035500 +0300" channel="S.Sport.Plus.8.tr">
+  <title lang="tr">Kansas Chiefs – SF 49ers</title>
+  <desc lang="tr">NFL. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); PDC Dünya Dart Şampiyonasi: Yayın 20 (Dart); Houston Rockets – OKC Thunder (NBA).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261228153000 +0300" stop="20261228180000 +0300" channel="S.Sport.Plus.8.tr">
   <title lang="tr">PDC Dünya Dart Şampiyonasi: Yayın 21</title>
   <desc lang="tr">Dart.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261228180000 +0300" stop="20261228190000 +0300" channel="S.Sport.Plus.8.tr">
+  <title lang="tr">Globe Soccer Awards 2026</title>
+  <desc lang="tr">Ödül Töreni. Devam eden: PDC Dünya Dart Şampiyonasi: Yayın 21 (Dart).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228220000 +0300" stop="20261229020000 +0300" channel="S.Sport.Plus.8.tr">
@@ -125102,21 +125068,6 @@
   <desc lang="tr">İspanya La Liga. Devam eden: Bologna – Genoa (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270110143000 +0300" stop="20270110160000 +0300" channel="S.Sport.Plus.8.tr">
-  <title lang="tr">Como – Lazio</title>
-  <desc lang="tr">İtalya Serie A.</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270110160000 +0300" stop="20270110170000 +0300" channel="S.Sport.Plus.8.tr">
-  <title lang="tr">Alaves – Real Sociedad</title>
-  <desc lang="tr">İspanya La Liga. Devam eden: Como – Lazio (İtalya Serie A).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270110170000 +0300" stop="20270110190000 +0300" channel="S.Sport.Plus.8.tr">
-  <title lang="tr">Fiorentina – Lecce</title>
-  <desc lang="tr">İtalya Serie A. Devam eden: Alaves – Real Sociedad (İspanya La Liga).</desc>
-  <category lang="tr">Sport</category>
- </programme>
  <programme start="20261225200000 +0300" stop="20261225221500 +0300" channel="S.Sport.Plus.9.tr">
   <title lang="tr">New York Knicks – SA Spurs</title>
   <desc lang="tr">NBA.</desc>
@@ -125163,23 +125114,33 @@
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261227210000 +0300" stop="20261227220000 +0300" channel="S.Sport.Plus.9.tr">
-  <title lang="tr">NFL Red Zone</title>
-  <desc lang="tr">Spor Programi.</desc>
+  <title lang="tr">Pittsburgh Steelers – Carolina Panthers</title>
+  <desc lang="tr">NFL. Aynı saatte: NFL Red Zone (Spor Programi).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261227220000 +0300" stop="20261227233000 +0300" channel="S.Sport.Plus.9.tr">
   <title lang="tr">PDC Dünya Dart Şampiyonasi: Yayın 20</title>
-  <desc lang="tr">Dart.</desc>
+  <desc lang="tr">Dart. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227233000 +0300" stop="20261228014500 +0300" channel="S.Sport.Plus.9.tr">
+ <programme start="20261227233000 +0300" stop="20261228002500 +0300" channel="S.Sport.Plus.9.tr">
   <title lang="tr">Houston Rockets – OKC Thunder</title>
-  <desc lang="tr">NBA. Devam eden: PDC Dünya Dart Şampiyonasi: Yayın 20 (Dart).</desc>
+  <desc lang="tr">NBA. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); PDC Dünya Dart Şampiyonasi: Yayın 20 (Dart).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261228153000 +0300" stop="20261228193000 +0300" channel="S.Sport.Plus.9.tr">
+ <programme start="20261228002500 +0300" stop="20261228035500 +0300" channel="S.Sport.Plus.9.tr">
+  <title lang="tr">Kansas Chiefs – SF 49ers</title>
+  <desc lang="tr">NFL. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); PDC Dünya Dart Şampiyonasi: Yayın 20 (Dart); Houston Rockets – OKC Thunder (NBA).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261228153000 +0300" stop="20261228180000 +0300" channel="S.Sport.Plus.9.tr">
   <title lang="tr">PDC Dünya Dart Şampiyonasi: Yayın 21</title>
   <desc lang="tr">Dart.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261228180000 +0300" stop="20261228190000 +0300" channel="S.Sport.Plus.9.tr">
+  <title lang="tr">Globe Soccer Awards 2026</title>
+  <desc lang="tr">Ödül Töreni. Devam eden: PDC Dünya Dart Şampiyonasi: Yayın 21 (Dart).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228220000 +0300" stop="20261229020000 +0300" channel="S.Sport.Plus.9.tr">
@@ -125592,21 +125553,6 @@
   <desc lang="tr">İspanya La Liga. Devam eden: Bologna – Genoa (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270110143000 +0300" stop="20270110160000 +0300" channel="S.Sport.Plus.9.tr">
-  <title lang="tr">Como – Lazio</title>
-  <desc lang="tr">İtalya Serie A.</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270110160000 +0300" stop="20270110170000 +0300" channel="S.Sport.Plus.9.tr">
-  <title lang="tr">Alaves – Real Sociedad</title>
-  <desc lang="tr">İspanya La Liga. Devam eden: Como – Lazio (İtalya Serie A).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270110170000 +0300" stop="20270110190000 +0300" channel="S.Sport.Plus.9.tr">
-  <title lang="tr">Fiorentina – Lecce</title>
-  <desc lang="tr">İtalya Serie A. Devam eden: Alaves – Real Sociedad (İspanya La Liga).</desc>
-  <category lang="tr">Sport</category>
- </programme>
  <programme start="20261225200000 +0300" stop="20261225221500 +0300" channel="S.Sport.Plus.10.tr">
   <title lang="tr">New York Knicks – SA Spurs</title>
   <desc lang="tr">NBA.</desc>
@@ -125653,23 +125599,33 @@
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261227210000 +0300" stop="20261227220000 +0300" channel="S.Sport.Plus.10.tr">
-  <title lang="tr">NFL Red Zone</title>
-  <desc lang="tr">Spor Programi.</desc>
+  <title lang="tr">Pittsburgh Steelers – Carolina Panthers</title>
+  <desc lang="tr">NFL. Aynı saatte: NFL Red Zone (Spor Programi).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261227220000 +0300" stop="20261227233000 +0300" channel="S.Sport.Plus.10.tr">
   <title lang="tr">PDC Dünya Dart Şampiyonasi: Yayın 20</title>
-  <desc lang="tr">Dart.</desc>
+  <desc lang="tr">Dart. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227233000 +0300" stop="20261228014500 +0300" channel="S.Sport.Plus.10.tr">
+ <programme start="20261227233000 +0300" stop="20261228002500 +0300" channel="S.Sport.Plus.10.tr">
   <title lang="tr">Houston Rockets – OKC Thunder</title>
-  <desc lang="tr">NBA. Devam eden: PDC Dünya Dart Şampiyonasi: Yayın 20 (Dart).</desc>
+  <desc lang="tr">NBA. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); PDC Dünya Dart Şampiyonasi: Yayın 20 (Dart).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261228153000 +0300" stop="20261228193000 +0300" channel="S.Sport.Plus.10.tr">
+ <programme start="20261228002500 +0300" stop="20261228035500 +0300" channel="S.Sport.Plus.10.tr">
+  <title lang="tr">Kansas Chiefs – SF 49ers</title>
+  <desc lang="tr">NFL. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); PDC Dünya Dart Şampiyonasi: Yayın 20 (Dart); Houston Rockets – OKC Thunder (NBA).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261228153000 +0300" stop="20261228180000 +0300" channel="S.Sport.Plus.10.tr">
   <title lang="tr">PDC Dünya Dart Şampiyonasi: Yayın 21</title>
   <desc lang="tr">Dart.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261228180000 +0300" stop="20261228190000 +0300" channel="S.Sport.Plus.10.tr">
+  <title lang="tr">Globe Soccer Awards 2026</title>
+  <desc lang="tr">Ödül Töreni. Devam eden: PDC Dünya Dart Şampiyonasi: Yayın 21 (Dart).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228220000 +0300" stop="20261229020000 +0300" channel="S.Sport.Plus.10.tr">
@@ -126080,21 +126036,6 @@
  <programme start="20270109230000 +0300" stop="20270110010000 +0300" channel="S.Sport.Plus.10.tr">
   <title lang="tr">Real Madrid – Levante</title>
   <desc lang="tr">İspanya La Liga. Devam eden: Bologna – Genoa (İtalya Serie A).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270110143000 +0300" stop="20270110160000 +0300" channel="S.Sport.Plus.10.tr">
-  <title lang="tr">Como – Lazio</title>
-  <desc lang="tr">İtalya Serie A.</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270110160000 +0300" stop="20270110170000 +0300" channel="S.Sport.Plus.10.tr">
-  <title lang="tr">Alaves – Real Sociedad</title>
-  <desc lang="tr">İspanya La Liga. Devam eden: Como – Lazio (İtalya Serie A).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270110170000 +0300" stop="20270110190000 +0300" channel="S.Sport.Plus.10.tr">
-  <title lang="tr">Fiorentina – Lecce</title>
-  <desc lang="tr">İtalya Serie A. Devam eden: Alaves – Real Sociedad (İspanya La Liga).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261225040000 +0300" stop="20261225050000 +0300" channel="idman">

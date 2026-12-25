@@ -1,9 +1,9 @@
-Son calisma (UTC): 2026-12-25 11:27 (ara calisma: yalniz web sayfalari okundu)
+Son calisma (UTC): 2026-12-25 18:40 (ara calisma: yalniz web sayfalari okundu)
 
 [open-epg Turkiye] atlandi (ara calisma; onceki dosyadaki satirlar tasindi)
   SporSmart.tr           Smart Spor             33 satir (onceki dosyadan)  20261224220000 +0000  ->  20261227060000 +0000
   SporSmart2.tr          Smart Spor 2           35 satir (onceki dosyadan)  20261224213000 +0000  ->  20261227050000 +0000
-  SSport.tr              S Sport                42 satir (onceki dosyadan)  20261224180000 +0000  ->  20261227050000 +0000
+  SSport.tr              S Sport                41 satir (onceki dosyadan)  20261224183000 +0000  ->  20261227050000 +0000
   SSport2.tr             S Sport 2              42 satir (onceki dosyadan)  20261224190000 +0000  ->  20261227063000 +0000
   TabiiSpor.tr           tabii Spor             30 satir (onceki dosyadan)  20261224220000 +0000  ->  20261226210000 +0000
   beINMOVIESTURK.tr      beIN MOVIES TURK       52 satir (onceki dosyadan)  20261224223000 +0000  ->  20261227060000 +0000
@@ -349,9 +349,9 @@ Son calisma (UTC): 2026-12-25 11:27 (ara calisma: yalniz web sayfalari okundu)
   EUROSPORT.2.TR.HD.tr   Eurosport 2            53 satir (onceki dosyadan)  20261225000000 +0300  ->  20261227230500 +0300
   + ayni 53 satir su kimlikle de yazildi: EUROSPORT.2.tr
 
-[sporekrani S Sport Plus] tamam (120 yayin, 98 satir, sayfa verisinden)
-  S.Sport.Plus.tr        S Sport Plus           98 satir (yeni)  20261225200000 +0300  ->  20270110170000 +0300
-  + S.Sport.Plus.1.tr ... S.Sport.Plus.10.tr: ayni 98 satir, 10 kanala yazildi
+[sporekrani S Sport Plus] tamam (120 yayin, 97 satir, sayfa verisinden)
+  S.Sport.Plus.tr        S Sport Plus           97 satir (yeni)  20261225200000 +0300  ->  20270109230000 +0300
+  + S.Sport.Plus.1.tr ... S.Sport.Plus.10.tr: ayni 97 satir, 10 kanala yazildi
 
 [sporekrani tabii Spor 1-7] tamam (sayfada 67 yayin, bu kanallara 0 satir)
   TabiiSpor1.tr          tabii Spor 1            0 satir (mac yok)
@@ -370,5 +370,5 @@ Son calisma (UTC): 2026-12-25 11:27 (ara calisma: yalniz web sayfalari okundu)
   cbc-sport              CBC Sport               6 satir (yeni)  20270122150000 +0300  ->  20270124163000 +0300
   + ayni 6 satir su kimlikle de yazildi: CBCSport.az, CBC.Sport.az, cbcsport
 
-Toplam: 368 kanal (10'i numarali kopya, 22'i es kimlik, 302'i open-epg'nin diger kanallari), 31292 satir (kaynaklardan 132 yeni)
-Acilmis dosya: 9461074 bayt (sinir 11534336 bayt)
+Toplam: 368 kanal (10'i numarali kopya, 22'i es kimlik, 302'i open-epg'nin diger kanallari), 31280 satir (kaynaklardan 131 yeni)
+Acilmis dosya: 9461308 bayt (sinir 11534336 bayt)

@@ -1,7 +1,11 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Uc XMLTV kaynagindan ve iki web sayfasindan yalniz secili kanallari alir, tek dosyada birlestirir.
+Uc XMLTV kaynagindan ve web sayfalarindan secili kanallari alir, tek dosyada birlestirir.
+İdman TV yayinlari tv.mail.ru Baku sayfasindan Azerbaycan Turkcesi (Latin) basliklarla okunur,
+gelecek gunlerin canli maclari LiveSoccerTV'den eklenir ve epgx.net yedekte tutulur.
+CBC Sport icin epgx.net uzerindeki cbc-sport kimligi yedekte tutulurken LiveSoccerTV uzerindeki
+canli mac fiksturu (Serie A, UEFA kupalari, Azerbaycan Premier Ligi) okunur.
 S Sport Plus yayinlari sporekrani.com'daki kanal sayfasindan okunur ve ayrica numarali
 S Sport Plus kanallarinin (1, 2, 3 ...) hepsine yazilir.
 tabii Spor 1-7 maclari da sporekrani.com'dan okunur; sayfa her macin hangi numarali kanalda
@@ -23,6 +27,7 @@ import copy
 import datetime as dt
 import gzip
 import html
+import http.client
 import json
 import os
 import re
@@ -63,10 +68,12 @@ KAYNAKLAR = [
         },
     },
     {
+        # ayni dosyadan idman ve cbc-sport da yedek havuza alinir (ek indirme yapilmaz):
+        # tv.mail.ru acilmazsa idman buradan dolar; epgx.net cbc-sport'u doldurmaya baslarsa otomatik alinir.
         "ad": "epgx.net",
         "adres": "https://epgx.net/epg.xml.gz",
+        "yedek_oku": ("idman", "cbc-sport"),
         "kanallar": {
-            "idman": "İdman TV",
             "kazsport": "Qazsport",
         },
     },
@@ -111,6 +118,31 @@ KAYNAKLAR = [
             "TabiiSpor7.tr": "tabii Spor 7",
         },
     },
+    {
+        # İdman TV: tv.mail.ru Baku sayfasi Azerbaycan Turkcesi (Latin) tam gunluk akisi verir;
+        # ek_mac_adres ile gelecek gunlerin canli futbol maclari LiveSoccerTV'den eklenir,
+        # sayfa acilmazsa epgx.net uzerindeki idman yedegi kullanilir.
+        "ad": "tv.mail.ru İdman TV",
+        "tur": "tvmail",
+        "adres": "https://tv.mail.ru/baku/channel/3122/",
+        "ek_mac_adres": "https://www.livesoccertv.com/tr/channels/idman-azerbaijan-tv/",
+        "epgx_yedek": "idman",
+        "kanallar": {
+            "idman": "İdman TV",
+        },
+    },
+    {
+        # CBC Sport: Azerbaycan kablo operatorleri acik EPG vermedigi ve XMLTV kaynaklari su an bos
+        # dondugu icin LiveSoccerTV canli mac fiksturu okunur; epgx.net cbc-sport yedekte tutulur
+        # ve kaynak tekrar veri basmaya basladiginda bos saatleri otomatik doldurur.
+        "ad": "LiveSoccerTV CBC Sport",
+        "tur": "livesoccertv",
+        "adres": "https://www.livesoccertv.com/tr/channels/cbc-sport-azerbaijan/",
+        "epgx_yedek": "cbc-sport",
+        "kanallar": {
+            "cbc-sport": "CBC Sport",
+        },
+    },
 ]
 
 # Tek kanallik bir akisi, ayni adla baslayan numarali kanallara da yazar.
@@ -132,7 +164,8 @@ EK_ADLAR = {
     "SporSmart2.tr": ["Spor Smart 2"],
     "SSport.tr": ["S Sport 1"],
     "TabiiSpor.tr": ["Tabii Spor"],
-    "idman": ["Idman TV", "İdman", "Idman"],
+    "idman": ["Idman TV", "İdman", "Idman", "İdman TV HD", "Idman TV HD", "AzTV Idman", "AzTV Idman HD", "AzTV Idman [AZ]", "İdman Azərbaycan", "AZ: İdman TV"],
+    "cbc-sport": ["CBC Sport HD", "CBC SPORT", "CBC SPORT HD", "CBC Sport AZ", "CBC Sport Azerbaijan", "AZ: CBC Sport", "AZ: CBC Sport HD"],
     "kazsport": ["QazSport", "Kazsport", "Qazsport TV"],
     "S.Sport.Plus.tr": ["S Sport+", "SSport Plus"],
 }
@@ -184,6 +217,8 @@ ES_KIMLIK = {
     "beINSPORTSMAX2.tr": ["beIN.SPORTS.MAX.2.tr"],
     "beINSERIES1.tr": ["beIN.SERIES.1.tr"],
     "beINSERIES2.tr": ["beIN.SERIES.2.tr"],
+    "idman": ["Idman.az", "IdmanTV.az", "idman-tv"],
+    "cbc-sport": ["CBCSport.az", "CBC.Sport.az", "cbcsport"],
 }
 
 # open-epg Turkiye dosyasindan "diger butun kanallar" alinirken disarida tutulacaklar.
@@ -272,14 +307,28 @@ PROGRAM_SPORLARI = ("programlar", "belgesel")
 def indir(adres):
     """Kaynagi gecici bir dosyaya indirir, yolunu dondurur."""
     if YEREL_KLASOR:
-        yol = os.path.join(YEREL_KLASOR, os.path.basename(adres))
+        yol = os.path.join(YEREL_KLASOR, os.path.basename(adres.rstrip("/")))
         if not os.path.exists(yol):
             raise FileNotFoundError(yol)
         return yol, False
-    istek = urllib.request.Request(adres, headers={"User-Agent": "Mozilla/5.0 (compatible; epg-birlestir/1.0)"})
+    ua = os.environ.get("EPG_USER_AGENT", "").strip() or (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+        "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+        if ("tv.mail.ru" in adres or "livesoccertv.com" in adres)
+        else "Mozilla/5.0 (compatible; epg-birlestir/1.0)"
+    )
+    istek = urllib.request.Request(
+        adres,
+        headers={"User-Agent": ua, "Accept-Language": "tr-TR,tr;q=0.9,az;q=0.8,en;q=0.7"},
+    )
     gecici = tempfile.NamedTemporaryFile(delete=False, suffix=".indirilen")
     with urllib.request.urlopen(istek, timeout=180) as yanit, gecici:
-        shutil.copyfileobj(yanit, gecici)
+        try:
+            shutil.copyfileobj(yanit, gecici)
+        except http.client.IncompleteRead as e:
+            if adres.endswith(".gz"):
+                raise
+            gecici.write(e.partial)
     return gecici.name, True
 
 
@@ -292,10 +341,11 @@ def ac(yol):
     return open(yol, "rb")
 
 
-def oku(yol, istenen, hepsi=False):
+def oku(yol, istenen, hepsi=False, ek_kimlikler=()):
     """XMLTV dosyasini akis halinde okur; yalniz istenen kanallari tutar (hepsi=True ise tumunu)."""
+    hedef = set(istenen) | set(ek_kimlikler)
     kanallar = {}
-    programlar = {k: [] for k in istenen}
+    programlar = {k: [] for k in hedef}
     with ac(yol) as akis:
         kok = None
         for olay, eleman in ET.iterparse(akis, events=("start", "end")):
@@ -305,12 +355,12 @@ def oku(yol, istenen, hepsi=False):
                 continue
             if eleman.tag == "channel":
                 kimlik = eleman.get("id")
-                if kimlik in istenen or (hepsi and kimlik):
+                if kimlik in hedef or (hepsi and kimlik):
                     kanallar[kimlik] = copy.deepcopy(eleman)
                 kok.clear()
             elif eleman.tag == "programme":
                 kimlik = eleman.get("channel")
-                if kimlik in istenen:
+                if kimlik in hedef:
                     programlar[kimlik].append(copy.deepcopy(eleman))
                 elif hepsi and kimlik:
                     programlar.setdefault(kimlik, []).append(copy.deepcopy(eleman))
@@ -568,6 +618,250 @@ def sporekrani_kanalli_oku(yol, istenen):
         yazilan += len(programlar[kimlik])
     bilgi = "sayfada %d yayin, bu kanallara %d satir" % (len(yayinlar), yazilan)
     return {}, programlar, bilgi
+
+
+# --- tv.mail.ru (Baku) ve LiveSoccerTV okuyuculari ---
+ULKE_BAYRAK = {
+    "azerbaijan": "Azerbaycan",
+    "england": "İngiltere",
+    "italy": "İtalya",
+    "germany": "Almanya",
+    "spain": "İspanya",
+    "france": "Fransa",
+    "turkey": "Türkiye",
+    "portugal": "Portekiz",
+    "netherlands": "Hollanda",
+}
+
+LSTV_SATIR_RE = re.compile(r'<tr\b[^>]*class=["\'][^"\']*\bmatchrow\b[^"\']*["\'][^>]*>(.*?)</tr>', re.S)
+LSTV_DV_RE = re.compile(r"\bdv=['\"](\d{10,13})['\"]")
+LSTV_MAC_RE = re.compile(r'<td[^>]*class=["\'][^"\']*\bmatchcol\b[^"\']*["\'][^>]*>.*?<a\b[^>]*>(.*?)</a>', re.S)
+LSTV_LIG_RE = re.compile(
+    r'<td[^>]*class=["\'][^"\']*\bcompcell_right\b[^"\']*["\'][^>]*>.*?'
+    r'(?:<a\b([^>]*)>(.*?)</a>|<span\b([^>]*)>(.*?)</span>)',
+    re.S,
+)
+LD_JSON_RE = re.compile(r'<script[^>]*type=["\']application/ld\+json["\'][^>]*>(.*?)</script>', re.S)
+
+
+def tvmail_baslik_temizle(ad):
+    """tv.mail.ru Azerbaycan Turkcesi basliklarindaki Rusca canli yayin ekini Turkcelestirir."""
+    ad = duz(ad)
+    canli = False
+    for ek in (". Прямая трансляция", "Прямая трансляция"):
+        if ek in ad:
+            ad = ad.replace(ek, "").strip(" .,-")
+            canli = True
+    ad = re.sub(r"\.([A-ZÇƏĞİÖŞÜ])", r". \1", ad)
+    if canli and "(Canlı)" not in ad:
+        ad = ad + " (Canlı)"
+    return ad, canli
+
+
+def tvmail_oku(yol, istenen):
+    """tv.mail.ru/baku kanal sayfasindan Azerbaycan Turkcesi (Latin) tam gunluk yayin akisini okur."""
+    with ac(yol) as akis:
+        metin = akis.read().decode("utf-8", "replace")
+
+    kayitlar = []
+    nereden = ""
+    isaret = "kinotv-preload-script"
+    yer = metin.find(isaret)
+    if yer >= 0:
+        basi = metin.find("{", yer)
+        sonu = metin.find("</script>", yer)
+        if 0 <= basi < sonu:
+            try:
+                veri, _ = json.JSONDecoder().raw_decode(metin[basi:sonu], 0)
+                olaylar = ((veri.get("page_data") or {}).get("events")) or []
+                for o in olaylar:
+                    if not isinstance(o, dict):
+                        continue
+                    b_ts, s_ts = o.get("start_ts"), o.get("stop_ts")
+                    ad, canli = tvmail_baslik_temizle(o.get("name") or "")
+                    if not (isinstance(b_ts, (int, float)) and isinstance(s_ts, (int, float)) and s_ts > b_ts and ad):
+                        continue
+                    bas = dt.datetime.fromtimestamp(b_ts, tz=dt.timezone.utc).astimezone(TR_SAATI)
+                    bit = dt.datetime.fromtimestamp(s_ts, tz=dt.timezone.utc).astimezone(TR_SAATI)
+                    kayitlar.append((bas, bit, ad, "Canlı yayın." if canli else ""))
+                if kayitlar:
+                    nereden = "sayfa verisinden"
+            except (ValueError, TypeError):
+                kayitlar = []
+
+    if not kayitlar:
+        for blok in LD_JSON_RE.findall(metin):
+            try:
+                dizi = json.loads(blok.strip())
+            except ValueError:
+                continue
+            if not isinstance(dizi, list):
+                continue
+            for o in dizi:
+                if not isinstance(o, dict) or o.get("@type") != "Event":
+                    continue
+                try:
+                    bas = dt.datetime.fromisoformat(str(o.get("startDate")).replace("Z", "+00:00")).astimezone(TR_SAATI)
+                    bit = dt.datetime.fromisoformat(str(o.get("endDate")).replace("Z", "+00:00")).astimezone(TR_SAATI)
+                except ValueError:
+                    continue
+                ad, canli = tvmail_baslik_temizle(o.get("name") or "")
+                if ad and bit > bas:
+                    kayitlar.append((bas, bit, ad, "Canlı yayın." if canli else ""))
+            if kayitlar:
+                nereden = "schema.org verisinden"
+                break
+
+    if not kayitlar:
+        raise ValueError("tv.mail.ru sayfasinda yayin bulunamadi")
+
+    kayitlar.sort(key=lambda x: x[0])
+    programlar = {}
+    for kimlik in istenen:
+        programlar[kimlik] = []
+        for bas, bit, ad, aciklama in kayitlar:
+            p = ET.Element("programme", {"start": xmltv_zamani(bas), "stop": xmltv_zamani(bit), "channel": kimlik})
+            ET.SubElement(p, "title", {"lang": "az"}).text = ad
+            if aciklama:
+                ET.SubElement(p, "desc", {"lang": "tr"}).text = aciklama
+            ET.SubElement(p, "category", {"lang": "tr"}).text = "Sport"
+            programlar[kimlik].append(p)
+    bilgi = "%d satir, %s" % (len(kayitlar), nereden)
+    return {}, programlar, bilgi
+
+
+def livesoccertv_maclari_ayikla(metin):
+    """LiveSoccerTV kanal sayfasindan (baslangic_tr, baslik, etiket, canli) listesi dondurur."""
+    maclar = []
+    nereden = ""
+    for satir_html in LSTV_SATIR_RE.findall(metin):
+        dv_m = LSTV_DV_RE.search(satir_html)
+        mac_m = LSTV_MAC_RE.search(satir_html)
+        if not (dv_m and mac_m):
+            continue
+        ham_ts = int(dv_m.group(1))
+        if ham_ts > 10**11:
+            ham_ts = ham_ts // 1000
+        bas = dt.datetime.fromtimestamp(ham_ts, tz=dt.timezone.utc).astimezone(TR_SAATI)
+        ad = duz(re.sub(r"<[^>]+>", "", mac_m.group(1))).replace(" vs ", " – ").replace(" - ", " – ")
+        if not ad:
+            continue
+        canli = "livecell live" in satir_html
+        etiket = ""
+        lig_m = LSTV_LIG_RE.search(satir_html)
+        if lig_m:
+            ozellik = lig_m.group(1) or lig_m.group(3) or ""
+            lig_adi = duz(re.sub(r"<[^>]+>", "", lig_m.group(2) or lig_m.group(4) or ""))
+            bayrak_m = re.search(r'class=["\'][^"\']*\bflag\s+([a-z0-9_-]+)', ozellik)
+            ulke = ULKE_BAYRAK.get(bayrak_m.group(1), "") if bayrak_m else ""
+            if ulke and lig_adi and sade(ulke) not in sade(lig_adi) and "uefa" not in sade(lig_adi):
+                etiket = ulke + " " + lig_adi
+            else:
+                etiket = lig_adi
+        maclar.append((bas, ad, etiket, canli))
+    if maclar:
+        nereden = "tablo satirlarindan"
+        return maclar, nereden
+
+    # Tablo yapisi degisirse gomulu Schema.org BroadcastEvent yedegi
+    for blok in LD_JSON_RE.findall(metin):
+        try:
+            veri = json.loads(blok.strip())
+        except ValueError:
+            continue
+        graf = veri.get("@graph") if isinstance(veri, dict) else None
+        for dugum in graf if isinstance(graf, list) else []:
+            if not isinstance(dugum, dict) or dugum.get("@type") != "ItemList":
+                continue
+            for oge in dugum.get("itemListElement") or []:
+                yayin = oge.get("item") if isinstance(oge, dict) else None
+                if not isinstance(yayin, dict) or yayin.get("@type") != "BroadcastEvent":
+                    continue
+                try:
+                    bas = dt.datetime.fromisoformat(str(yayin.get("startDate")).replace("Z", "+00:00")).astimezone(TR_SAATI)
+                except ValueError:
+                    continue
+                ad = duz(yayin.get("name") or "").split(",")[0].replace(" vs ", " – ")
+                if ad:
+                    maclar.append((bas, ad, "", bool(yayin.get("isLiveBroadcast"))))
+    if maclar:
+        nereden = "schema.org verisinden"
+    return maclar, nereden
+
+
+def livesoccertv_oku(yol, istenen):
+    """LiveSoccerTV kanal sayfasindaki yaklasan maclari XMLTV rehber satirlarina cevirir.
+
+    Futbol kislik ara donemlerinde veya mac olmayan haftalarda sayfa 0 mac donebilir;
+    tabii Spor 1-7 gibi bu da olagandir, hata sayilmaz.
+    """
+    with ac(yol) as akis:
+        metin = akis.read().decode("utf-8", "replace")
+    if "Live Soccer TV" not in metin and "livesoccertv" not in metin.lower():
+        raise ValueError("LiveSoccerTV sayfasi dogrulanamadi")
+
+    maclar, nereden = livesoccertv_maclari_ayikla(metin)
+    maclar.sort(key=lambda x: x[0])
+
+    satirlar = []
+    i = 0
+    while i < len(maclar):
+        j = i + 1
+        while j < len(maclar) and maclar[j][0] == maclar[i][0]:
+            j += 1
+        grup = maclar[i:j]
+        bas, ad, etiket, canli = grup[0]
+        if canli and "(Canlı)" not in ad:
+            gorunen_ad = ad + " (Canlı)"
+        else:
+            gorunen_ad = ad
+        bit = bas + dt.timedelta(minutes=SPOR_SURE["futbol"][0])
+        if j < len(maclar):
+            bit = min(bit, maclar[j][0])
+        parcalar = []
+        if etiket:
+            parcalar.append(etiket + (" (Canlı Yayın)." if canli else "."))
+        elif canli:
+            parcalar.append("Canlı Yayın.")
+        yaninda = [g[1] + (" (" + g[2] + ")" if g[2] else "") for g in grup[1:] if sade(g[1]) != sade(ad)]
+        if yaninda:
+            parcalar.append("Aynı saatte: " + "; ".join(yaninda) + ".")
+        if bit > bas:
+            satirlar.append((bas, bit, gorunen_ad, " ".join(parcalar)))
+        i = j
+
+    programlar = {}
+    for kimlik in istenen:
+        programlar[kimlik] = []
+        for bas, bit, baslik, aciklama in satirlar:
+            p = ET.Element("programme", {"start": xmltv_zamani(bas), "stop": xmltv_zamani(bit), "channel": kimlik})
+            ET.SubElement(p, "title", {"lang": "tr"}).text = baslik
+            if aciklama:
+                ET.SubElement(p, "desc", {"lang": "tr"}).text = aciklama
+            ET.SubElement(p, "category", {"lang": "tr"}).text = "Sport"
+            programlar[kimlik].append(p)
+    bilgi = "%d mac%s" % (len(satirlar), (", " + nereden) if nereden else "")
+    return {}, programlar, bilgi
+
+
+def katman_birlestir(ust_satirlar, alt_satirlar, kimlik):
+    """Ust katmandaki yayinlarla cakismayan bos saat araliklarini alt katmandan tamamlar."""
+    birlesik = list(ust_satirlar)
+    araliklar = [(zaman(p.get("start")), zaman(p.get("stop"))) for p in birlesik]
+    eklenen = 0
+    for ham in alt_satirlar:
+        bas, bit = zaman(ham.get("start")), zaman(ham.get("stop"))
+        if bas is None or bit is None or bit <= bas:
+            continue
+        if any(mb is not None and ms is not None and (min(bit, ms) - max(bas, mb)).total_seconds() >= 600
+               for mb, ms in araliklar):
+            continue
+        k = copy.deepcopy(ham)
+        k.set("channel", kimlik)
+        birlesik.append(k)
+        araliklar.append((bas, bit))
+        eklenen += 1
+    return birlesik, eklenen
 
 
 def zaman(metin):
@@ -917,6 +1211,7 @@ def main():
     kopya_kanal = 0
     es_kanal = 0
     toplu_kanallar, toplu_programlar = [], []
+    epgx_yedek_havuzu = {}
 
     for kaynak in KAYNAKLAR:
         istenen = kaynak["kanallar"]
@@ -931,8 +1226,33 @@ def main():
                     kanallar, programlar, bilgi = sporekrani_oku(yol, istenen)
                 elif tur == "sporekrani_kanalli":
                     kanallar, programlar, bilgi = sporekrani_kanalli_oku(yol, istenen)
+                elif tur == "tvmail":
+                    kanallar, programlar, bilgi = tvmail_oku(yol, istenen)
+                    ek_mac_adres = kaynak.get("ek_mac_adres")
+                    if ek_mac_adres:
+                        ek_yol, ek_sil = None, False
+                        try:
+                            ek_yol, ek_sil = indir(ek_mac_adres)
+                            _, ek_prog, _ = livesoccertv_oku(ek_yol, istenen)
+                            for k_id in istenen:
+                                programlar[k_id], ek_sayi = katman_birlestir(
+                                    programlar.get(k_id, []), ek_prog.get(k_id, []), k_id)
+                                if ek_sayi:
+                                    bilgi += ", LiveSoccerTV'den +%d gelecek mac" % ek_sayi
+                        except Exception:
+                            pass
+                        finally:
+                            if ek_sil and ek_yol and os.path.exists(ek_yol):
+                                os.remove(ek_yol)
+                elif tur == "livesoccertv":
+                    kanallar, programlar, bilgi = livesoccertv_oku(yol, istenen)
                 else:
-                    kanallar, programlar = oku(yol, istenen, hepsi=bool(kaynak.get("toplu")))
+                    yedek_oku = kaynak.get("yedek_oku") or ()
+                    kanallar, okunan = oku(yol, istenen, hepsi=bool(kaynak.get("toplu")), ek_kimlikler=yedek_oku)
+                    for yk in yedek_oku:
+                        if okunan.get(yk):
+                            epgx_yedek_havuzu[yk] = okunan[yk]
+                    programlar = okunan
             except Exception as e:  # kaynak acilmadiysa digerleriyle devam et
                 hata = "%s: %s" % (type(e).__name__, e)
             finally:
@@ -956,17 +1276,45 @@ def main():
                         p.set("stop", kaydir(p.get("stop"), KAYMA))
                 not_ = "yeni; kaynak 3 saat erken yazmis, saatler duzeltildi"
             sinir = simdi - dt.timedelta(days=ESKI_SATIR_GUN)
-            if tur == "sporekrani_kanalli" and not hata:
+            yedek_anahtar = kaynak.get("epgx_yedek")
+            yedek_satirlar = epgx_yedek_havuzu.get(yedek_anahtar, []) if yedek_anahtar else []
+
+            if tur in ("sporekrani_kanalli", "livesoccertv") and not hata:
                 # Mac kanali: bos olmasi olagandir. Baslamis maclar onceki dosyadan tasinir.
                 yeni_satir += len(satirlar)
                 tasinan = baslamis_olanlar(eski.get(kimlik, []), satirlar, simdi, sinir)
+                notlar = []
                 if tasinan:
-                    not_ = "%d yeni, %d baslamis mac onceki dosyadan" % (len(satirlar), len(tasinan))
+                    notlar.append("%d baslamis mac onceki dosyadan" % len(tasinan))
                 satirlar = tasinan + satirlar
+                # epgx.net uzerindeki yedek kimlik (ornek: cbc-sport) veri basmaya baslarsa bos saatleri tamamla
+                if yedek_satirlar:
+                    satirlar, ek_y = katman_birlestir(satirlar, yedek_satirlar, kimlik)
+                    if ek_y:
+                        yeni_satir += ek_y
+                        notlar.append("epgx.net'ten +%d satir" % ek_y)
+                elif HAFIF and eski.get(kimlik):
+                    # Ara calismada onceki tam calismadan kalan epgx satirlari varsa silinmesin
+                    gelecek_eski = [p for p in eski.get(kimlik, []) if (zaman(p.get("stop")) or simdi) > simdi]
+                    satirlar, ek_e = katman_birlestir(satirlar, gelecek_eski, kimlik)
+                    if ek_e:
+                        notlar.append("onceki dosyadan +%d satir" % ek_e)
                 if not satirlar:
                     not_ = "mac yok"
+                elif notlar:
+                    not_ = "%d yeni, %s" % (len(programlar.get(kimlik) or []), ", ".join(notlar))
             elif satirlar:
                 yeni_satir += len(satirlar)
+                if tur == "tvmail" and HAFIF and eski.get(kimlik):
+                    # Ara calismada gelecek gunlerin onceden yazilmis satirlari korunsun
+                    gelecek_eski = [p for p in eski.get(kimlik, []) if (zaman(p.get("start")) or simdi) > simdi]
+                    satirlar, _ = katman_birlestir(satirlar, gelecek_eski, kimlik)
+            elif yedek_satirlar:
+                satirlar = [copy.deepcopy(p) for p in yedek_satirlar]
+                for p in satirlar:
+                    p.set("channel", kimlik)
+                yeni_satir += len(satirlar)
+                not_ = "epgx.net yedeginden"
             else:
                 satirlar = [p for p in eski.get(kimlik, [])
                             if (zaman(p.get("stop")) or zaman(p.get("start")) or simdi) >= sinir]

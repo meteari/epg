@@ -216,6 +216,12 @@ DURUM = os.path.join(KLASOR, "durum.txt")
 # Dosya adi adresin son parcasidir (sporekrani sayfasi icin: s-sport-plus).
 YEREL_KLASOR = os.environ.get("EPG_YEREL_KLASOR", "")
 ESKI_SATIR_GUN = 1  # onceki ciktidan tasinan satirlarda bundan eski olanlar atilir
+# Bu dosyayi okuyan TV uygulamasi acilmis halini 12 MiB'ta keser ve o noktada dosyanin tamamini
+# reddeder; o zaman listelerdeki kanallarin rehberi de yenilenmez. Acilmis dosya asagidaki siniri gecerse
+# yalniz "diger butun kanallar"in satirlari azaltilir: once bitmis yayinlar (en eskisinden baslayarak),
+# sonra en ileri tarihli satirlar. Listelerdeki kanallarin satirlarina ve kanal kayitlarina dokunulmaz.
+# Deneme icin EPG_BOYUT_SINIRI ile baska bir sinir (bayt) verilebilir.
+BOYUT_SINIRI = int(os.environ.get("EPG_BOYUT_SINIRI", "") or 11 * 1024 * 1024)
 # Ara calisma: XMLTV dosyalari indirilmez, yalniz web sayfalari yeniden okunur.
 HAFIF = os.environ.get("EPG_HAFIF", "") not in ("", "0")
 # Deneme icin: "simdi" yerine kullanilacak an, ornek 2026-12-09T18:30:00+00:00
@@ -841,6 +847,65 @@ def toplu_ekle(kanallar, programlar, istenen, okundu, hafif, eski, eski_kanallar
     return list(kap), tum_satirlar, yeni_satir
 
 
+def sigdir(tv, toplu_kanallar, toplu_programlar, simdi, rapor):
+    """Acilmis dosyayi BOYUT_SINIRI'nin altinda tutar; yazilacak veriyi, kalan toplu kanallari ve satirlari verir.
+
+    Sinirin altindaysa hicbir seye dokunmaz. Ustundeyse yalniz open-epg'nin diger kanallarinin
+    satirlarindan atar: once bitmis yayinlar (en eskisi once), sonra en ileri tarihli satirlar.
+    Butun satirlari atilan bir kanalin kaydi da yazilmaz (satiri olmayan kanal bu dosyada yer almaz).
+    """
+    def yaz():
+        ET.indent(tv, space=" ")
+        return ET.tostring(tv, encoding="utf-8", xml_declaration=True)
+
+    veri = yaz()
+    ilk_boyut = len(veri)
+    if ilk_boyut <= BOYUT_SINIRI or not toplu_programlar:
+        if ilk_boyut > BOYUT_SINIRI:
+            rapor.append("[boyut siniri] UYARI: acilmis dosya %d bayt, sinir %d bayt; atilabilecek satir yok."
+                         % (ilk_boyut, BOYUT_SINIRI))
+        return veri, toplu_kanallar, toplu_programlar
+
+    def sira(p):
+        bas = zaman(p.get("start"))
+        if bas is None:
+            return (0, 0.0)
+        bit = zaman(p.get("stop")) or bas
+        if bit <= simdi:
+            return (0, bas.timestamp())
+        return (1, -bas.timestamp())
+
+    adaylar = sorted(toplu_programlar, key=sira)
+    atilan, bitmis, ileri, konum = set(), 0, 0, 0
+    while len(veri) > BOYUT_SINIRI and konum < len(adaylar):
+        fazla, kazanc = len(veri) - BOYUT_SINIRI, 0
+        while konum < len(adaylar) and kazanc < fazla:
+            p = adaylar[konum]
+            konum += 1
+            kazanc += len(ET.tostring(p, encoding="utf-8"))
+            atilan.add(id(p))
+            if sira(p)[0] == 0:
+                bitmis += 1
+            else:
+                ileri += 1
+        tv[:] = [e for e in tv if id(e) not in atilan]
+        veri = yaz()
+    kalan = [p for p in toplu_programlar if id(p) not in atilan]
+    dolu = {p.get("channel") for p in kalan}
+    bos = {id(k) for k in toplu_kanallar if k.get("id") not in dolu}
+    kalan_kanallar = [k for k in toplu_kanallar if id(k) not in bos]
+    if bos:
+        tv[:] = [e for e in tv if id(e) not in bos]
+        veri = yaz()
+    rapor.append("[boyut siniri] Acilmis dosya %d bayt olacakti, sinir %d bayt. open-epg'nin diger kanallarindan "
+                 "%d satir yazilmadi (%d'i bitmis yayin, %d'i en ileri tarihli)%s. Yazilan dosya %d bayt.%s"
+                 % (ilk_boyut, BOYUT_SINIRI, len(atilan), bitmis, ileri,
+                    "; satiri kalmayan %d kanalin kaydi da yazilmadi" % len(bos) if bos else "", len(veri),
+                    "" if len(veri) <= BOYUT_SINIRI else " UYARI: dosya hala sinirin ustunde."))
+    rapor.append("")
+    return veri, kalan_kanallar, kalan
+
+
 def main():
     simdi = simdiki_an()
     eski, eski_kanallar = onceki_cikti()
@@ -980,8 +1045,7 @@ def main():
     for p in tum_programlar:
         tv.append(p)
     temizle(tv)
-    ET.indent(tv, space=" ")
-    veri = ET.tostring(tv, encoding="utf-8", xml_declaration=True)
+    veri, toplu_kanallar, toplu_programlar = sigdir(tv, toplu_kanallar, toplu_programlar, simdi, rapor)
     with open(CIKTI, "wb") as f:
         f.write(veri)
     with gzip.GzipFile(CIKTI_GZ, "wb", mtime=0) as f:
@@ -991,6 +1055,7 @@ def main():
                  "%d satir (kaynaklardan %d yeni)" % (
                      len(tv.findall("channel")), kopya_kanal, es_kanal, len(toplu_kanallar),
                      len(tum_programlar) + len(toplu_programlar), yeni_satir))
+    rapor.append("Acilmis dosya: %d bayt (sinir %d bayt)" % (len(veri), BOYUT_SINIRI))
     with open(DURUM, "w", encoding="utf-8") as f:
         f.write("\n".join(rapor) + "\n")
     print("\n".join(rapor))

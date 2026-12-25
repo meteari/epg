@@ -6,6 +6,8 @@ S Sport Plus yayinlari sporekrani.com'daki kanal sayfasindan okunur ve ayrica nu
 S Sport Plus kanallarinin (1, 2, 3 ...) hepsine yazilir.
 tabii Spor 1-7 maclari da sporekrani.com'dan okunur; sayfa her macin hangi numarali kanalda
 oldugunu yazdigi icin her kanala yalniz kendi maclari yazilir.
+open-epg Turkiye dosyasindaki diger butun kanallar da oldugu gibi eklenir; asagidaki listelerde
+zaten bulunan kanallar bunun disinda tutulur ve onlarin kaynagi, kimligi, satirlari degismez.
 
 Cikti: epg.xml, epg.xml.gz ve durum.txt (bu betigin yanina yazilir).
 Yalniz Python 3 standart kutuphanesini kullanir.
@@ -35,6 +37,8 @@ KAYNAKLAR = [
     {
         "ad": "open-epg Turkiye",
         "adres": "https://www.open-epg.com/files/turkey.xml.gz",
+        # Bu dosyadaki diger butun kanallar da eklenir (toplu_ekle). Dosya yine gunde bir kez iner.
+        "toplu": True,
         "kanallar": {
             "SporSmart.tr": "Smart Spor",
             "SporSmart2.tr": "Smart Spor 2",
@@ -182,6 +186,13 @@ ES_KIMLIK = {
     "beINSERIES2.tr": ["beIN.SERIES.2.tr"],
 }
 
+# open-epg Turkiye dosyasindan "diger butun kanallar" alinirken disarida tutulacaklar.
+# Listelerde zaten bulunan kanallar kendiliginden disarida kalir: kimligi ayni olanlar ve adi
+# (buyuk-kucuk harf, bosluk, nokta, sondaki .tr ve HD eki sayilmadan) ayni olanlar.
+# Bunlarin disinda bir kanali disarida tutmak icin buraya "open-epg kimligi": "neden" yazilir.
+TOPLU_HARIC = {
+}
+
 # open-epg, Digiturk'un rehberinden gelen bazi kanallari uc saat erken yaziyor (Aralik 2026'da
 # beIN MOVIES STARS ve beIN SERIES 1-2 boyle: Digiturk'te 20:00'de baslayan yayin dosyada 17:00'de gorunuyor).
 # Digiturk'un rehberi 21:00-24:00 arasinda baslayan satir vermedigi icin, saatleri dogru yazilmis
@@ -271,8 +282,8 @@ def ac(yol):
     return open(yol, "rb")
 
 
-def oku(yol, istenen):
-    """XMLTV dosyasini akis halinde okur; yalniz istenen kanallari tutar."""
+def oku(yol, istenen, hepsi=False):
+    """XMLTV dosyasini akis halinde okur; yalniz istenen kanallari tutar (hepsi=True ise tumunu)."""
     kanallar = {}
     programlar = {k: [] for k in istenen}
     with ac(yol) as akis:
@@ -284,13 +295,15 @@ def oku(yol, istenen):
                 continue
             if eleman.tag == "channel":
                 kimlik = eleman.get("id")
-                if kimlik in istenen:
+                if kimlik in istenen or (hepsi and kimlik):
                     kanallar[kimlik] = copy.deepcopy(eleman)
                 kok.clear()
             elif eleman.tag == "programme":
                 kimlik = eleman.get("channel")
                 if kimlik in istenen:
                     programlar[kimlik].append(copy.deepcopy(eleman))
+                elif hepsi and kimlik:
+                    programlar.setdefault(kimlik, []).append(copy.deepcopy(eleman))
                 kok.clear()
     return kanallar, programlar
 
@@ -678,6 +691,152 @@ def kopyala(satirlar, yeni_kimlik):
     return kopyalar
 
 
+SON_EKLER = ("tr", "hd", "fhd", "uhd", "sd")
+
+
+def anahtar(metin):
+    """Iki adin ayni kanal olup olmadigini anlamak icin sade anahtar.
+
+    Buyuk-kucuk harf, bosluk, nokta, bastaki "TR:" ve sondaki .tr / HD ekleri sayilmaz:
+    "beIN SPORTS 1.tr", "TR: beIN SPORTS 1 HD" ve "Bein Sports 1" ayni anahtari verir.
+    """
+    parcalar = re.findall(r"[a-z0-9]+", sade(metin))
+    if len(parcalar) > 1 and parcalar[0] == "tr":
+        parcalar = parcalar[1:]
+    while len(parcalar) > 1 and parcalar[-1] in SON_EKLER:
+        parcalar.pop()
+    return "".join(parcalar)
+
+
+def sabit_kimlikler():
+    """Yukaridaki listelerden cikan butun kanal kimlikleri (es kimlikler ve numarali kopyalar dahil)."""
+    kimlikler = set()
+    for kaynak in KAYNAKLAR:
+        for kimlik in kaynak["kanallar"]:
+            kimlikler.add(kimlik)
+            kimlikler.update(ES_KIMLIK.get(kimlik, []))
+            cogalt = COGALT.get(kimlik)
+            if cogalt:
+                kimlikler.update(cogalt["kimlik"].format(n=n)
+                                 for n in range(cogalt["ilk"], cogalt["son"] + 1))
+    return kimlikler
+
+
+def mevcut_anahtarlar():
+    """Listelerde zaten bulunan kanallarin adlarindan cikan anahtarlar."""
+    anahtarlar = set()
+    for kaynak in KAYNAKLAR:
+        for kimlik, ad in kaynak["kanallar"].items():
+            for metin in [ad] + EK_ADLAR.get(kimlik, []) + ES_KIMLIK.get(kimlik, []):
+                anahtarlar.add(anahtar(metin))
+            cogalt = COGALT.get(kimlik)
+            if cogalt:
+                for n in range(cogalt["ilk"], cogalt["son"] + 1):
+                    for metin in [cogalt["kimlik"]] + cogalt["adlar"]:
+                        anahtarlar.add(anahtar(metin.format(n=n)))
+    anahtarlar.discard("")
+    return anahtarlar
+
+
+def temiz_ad(ad):
+    """open-epg kanal adlarinin sonundaki .tr ekini atar: "TRT 1.tr" -> "TRT 1"."""
+    ad = (ad or "").strip()
+    return ad[:-3].strip() if ad.lower().endswith(".tr") and len(ad) > 3 else ad
+
+
+def toplu_ekle(kanallar, programlar, istenen, okundu, hafif, eski, eski_kanallar, simdi, rapor):
+    """Kaynaktaki diger butun kanallari hazirlar: (kanal kayitlari, satirlar, yeni satir sayisi).
+
+    Listelerde zaten bulunan kanallar atlanir. Kaynak okunamadiysa ya da ara calismaysa, onceki
+    dosyadaki ayni kanallar tasinir. Ara calismada satirlar hic degistirilmeden tasinir; boylece
+    dosyanin bu bolumu ayni kalir ve depo gereksiz buyumez.
+    """
+    sabit, mevcut = sabit_kimlikler(), mevcut_anahtarlar()
+    sinir = simdi - dt.timedelta(days=ESKI_SATIR_GUN)
+
+    def tasinan(kimlik, suz):
+        eskiler = eski.get(kimlik, [])
+        if not suz:
+            return list(eskiler)
+        return [p for p in eskiler
+                if (zaman(p.get("stop")) or zaman(p.get("start")) or simdi) >= sinir]
+
+    adaylar, haric = [], []  # aday: (kimlik, kanal kaydi, satirlar, not, kaynaktan mi)
+    if okundu:
+        for kimlik, kayit in kanallar.items():
+            if kimlik in istenen:
+                continue
+            adlar = [(dn.text or "").strip() for dn in kayit.findall("display-name")]
+            neden = TOPLU_HARIC.get(kimlik)
+            if not neden and kimlik in sabit:
+                neden = "ayni kimlik"
+            if not neden and any(anahtar(m) in mevcut for m in [kimlik] + adlar):
+                neden = "ayni ad"
+            if neden:
+                haric.append("%s (%s)" % (kimlik, temiz_ad(adlar[0]) if adlar and adlar[0] else neden))
+                continue
+            satirlar, not_ = programlar.get(kimlik) or [], "yeni"
+            if kimlik in KAYMA_DENETIMI and uc_saat_erken_mi(satirlar):
+                for p in satirlar:
+                    p.set("start", kaydir(p.get("start"), KAYMA))
+                    if p.get("stop"):
+                        p.set("stop", kaydir(p.get("stop"), KAYMA))
+                not_ = "yeni; kaynak 3 saat erken yazmis, saatler duzeltildi"
+            if not satirlar:
+                satirlar, not_ = tasinan(kimlik, True), "onceki dosyadan"
+            adaylar.append((kimlik, kayit, satirlar, not_, True))
+        # Onceki dosyada olup kaynaktan cikmis kanallar: kalan satirlari eskiyene kadar tasinir.
+        for kimlik, kayit in eski_kanallar.items():
+            if kimlik not in sabit and kimlik not in kanallar:
+                adaylar.append((kimlik, kayit, tasinan(kimlik, True), "onceki dosyadan", False))
+    else:
+        for kimlik, kayit in eski_kanallar.items():
+            if kimlik not in sabit:
+                adaylar.append((kimlik, kayit, tasinan(kimlik, not hafif), "onceki dosyadan", False))
+
+    kap = ET.Element("tv")  # kanal kayitlari gecici olarak burada toplanir
+    tum_satirlar, satirlar_rapor, yeni_satir, bos = [], [], 0, 0
+    en_uzak = dt.datetime.max.replace(tzinfo=dt.timezone.utc)
+    for kimlik, kayit, satirlar, not_, kaynaktan in adaylar:
+        gorulen, tekil = set(), []
+        for p in satirlar:
+            ayirt = (p.get("start"), p.get("stop"), (p.findtext("title") or ""))
+            if ayirt in gorulen:
+                continue
+            gorulen.add(ayirt)
+            tekil.append(p)
+        if not tekil:
+            bos += 1
+            continue
+        tekil.sort(key=lambda p: zaman(p.get("start")) or en_uzak)
+        adlar = []
+        if kaynaktan:
+            adlar = [temiz_ad(dn.text) for dn in kayit.findall("display-name")]
+        kanal = kanal_ekle(kap, kimlik, adlar, kayit)
+        if not_.startswith("yeni"):
+            yeni_satir += len(tekil)
+        tum_satirlar.extend(tekil)
+        gorunen = kanal.findtext("display-name") or kimlik
+        satirlar_rapor.append("  %-26s %-24s %4d satir%s" % (
+            kimlik, gorunen[:24], len(tekil), "" if not_ == "yeni" else " (" + not_ + ")"))
+
+    if okundu:
+        durum = "kaynaktan okundu"
+    elif hafif:
+        durum = "ara calisma; onceki dosyadaki satirlar oldugu gibi tasindi"
+    else:
+        durum = "kaynak acilamadi; onceki dosyadaki satirlar tasindi"
+    rapor.append("")
+    rapor.append("[open-epg Turkiye: diger butun kanallar] %d kanal, %d satir (%s)" % (
+        len(kap), len(tum_satirlar), durum))
+    rapor.extend(satirlar_rapor)
+    if haric:
+        rapor.append("  disarida tutulan, listede zaten var (%d): %s" % (len(haric), ", ".join(haric)))
+    if bos:
+        rapor.append("  satiri olmadigi icin yazilmayan: %d kanal" % bos)
+    return list(kap), tum_satirlar, yeni_satir
+
+
 def main():
     simdi = simdiki_an()
     eski, eski_kanallar = onceki_cikti()
@@ -688,6 +847,7 @@ def main():
     yeni_satir = 0
     kopya_kanal = 0
     es_kanal = 0
+    toplu_kanallar, toplu_programlar = [], []
 
     for kaynak in KAYNAKLAR:
         istenen = kaynak["kanallar"]
@@ -703,7 +863,7 @@ def main():
                 elif tur == "sporekrani_kanalli":
                     kanallar, programlar, bilgi = sporekrani_kanalli_oku(yol, istenen)
                 else:
-                    kanallar, programlar = oku(yol, istenen)
+                    kanallar, programlar = oku(yol, istenen, hepsi=bool(kaynak.get("toplu")))
             except Exception as e:  # kaynak acilmadiysa digerleriyle devam et
                 hata = "%s: %s" % (type(e).__name__, e)
             finally:
@@ -790,13 +950,29 @@ def main():
                 es_kanal += 1
             if esler:
                 rapor.append("  + ayni %d satir su kimlikle de yazildi: %s" % (len(tekil), ", ".join(esler)))
+
+        # ayni dosyadaki diger butun kanallar
+        if kaynak.get("toplu"):
+            ek_kanallar, ek_satirlar, ek_yeni = toplu_ekle(
+                kanallar, programlar, istenen, not atlandi and not hata, HAFIF,
+                eski, eski_kanallar, simdi, rapor)
+            toplu_kanallar.extend(ek_kanallar)
+            toplu_programlar.extend(ek_satirlar)
+            yeni_satir += ek_yeni
         rapor.append("")
 
-    if not tum_programlar:
+    if not tum_programlar and not toplu_programlar:
         print("\n".join(rapor))
         print("Hicbir kanal icin satir yok; eski dosyaya dokunulmadi.", file=sys.stderr)
         return 1
 
+    # Kanal kayitlari: once listelerdeki kanallar, sonra open-epg'nin diger kanallari.
+    # Satirlar: once diger kanallar (ara calismalarda degismez), sonra listelerdeki kanallar;
+    # en sik degisen sayfa kaynaklari en sonda kalir, boylece ara calismalarda dosyanin basi ayni kalir.
+    for k in toplu_kanallar:
+        tv.append(k)
+    for p in toplu_programlar:
+        tv.append(p)
     for p in tum_programlar:
         tv.append(p)
     temizle(tv)
@@ -807,8 +983,10 @@ def main():
     with gzip.GzipFile(CIKTI_GZ, "wb", mtime=0) as f:
         f.write(veri)
 
-    rapor.append("Toplam: %d kanal (%d'i numarali kopya, %d'i es kimlik), %d satir (kaynaklardan %d yeni)" % (
-        len(tv.findall("channel")), kopya_kanal, es_kanal, len(tum_programlar), yeni_satir))
+    rapor.append("Toplam: %d kanal (%d'i numarali kopya, %d'i es kimlik, %d'i open-epg'nin diger kanallari), "
+                 "%d satir (kaynaklardan %d yeni)" % (
+                     len(tv.findall("channel")), kopya_kanal, es_kanal, len(toplu_kanallar),
+                     len(tum_programlar) + len(toplu_programlar), yeni_satir))
     with open(DURUM, "w", encoding="utf-8") as f:
         f.write("\n".join(rapor) + "\n")
     print("\n".join(rapor))

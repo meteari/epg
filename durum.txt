@@ -1,4 +1,4 @@
-Son calisma (UTC): 2026-12-25 07:35
+Son calisma (UTC): 2026-12-25 07:38
 
 [open-epg Turkiye] tamam
   SporSmart.tr           Smart Spor             33 satir (yeni)  20261224220000 +0000  ->  20261227060000 +0000
@@ -36,7 +36,7 @@ Son calisma (UTC): 2026-12-25 07:35
   ALEMFM.tr                  ALEM FM                    14 satir
   AlJazeera.tr               Al Jazeera                 96 satir
   ALJAZEERAARABIC.tr         AL JAZEERA ARABIC          87 satir
-  ALJAZEERACHANNEL.tr        AL JAZEERA CHANNEL         87 satir
+  ALJAZEERACHANNEL.tr        AL JAZEERA CHANNEL         87 satir (yeni; kaynak 3 saat erken yazmis, saatler duzeltildi)
   ALJAZEERAENGLISH.tr        AL JAZEERA ENGLISH         89 satir
   ALJAZEERAINTERNATIONAL.tr  AL JAZEERA INTERNATIONAL  127 satir
   ALJAZEERANOW.tr            AL JAZEERA NOW             21 satir
@@ -57,9 +57,9 @@ Son calisma (UTC): 2026-12-25 07:35
   BBCFIRST.tr                BBC FIRST                  99 satir
   BBCNews.tr                 BBC News                  110 satir
   BBCWorldNews.tr            BBC World News            112 satir
-  beIN.tr                    beIN                       65 satir
+  beIN.tr                    beIN                       65 satir (yeni; kaynak 3 saat erken yazmis, saatler duzeltildi)
   beINGURME.tr               beIN GURME                166 satir
-  beINHAndE.tr               beIN HAndE                110 satir
+  beINHAndE.tr               beIN HAndE                110 satir (yeni; kaynak 3 saat erken yazmis, saatler duzeltildi)
   beINIZ.tr                  beIN İZ                   180 satir
   beINSPORTSINT.tr           beIN SPORTS INT            34 satir
   BENGUTURK.tr               BENGÜ TÜRK                 29 satir
@@ -78,7 +78,7 @@ Son calisma (UTC): 2026-12-25 07:35
   CALISIRKEN.tr              ÇALIŞIRKEN                 28 satir
   Cartoonito.tr              Cartoonito                433 satir
   CartoonNetwork.tr          Cartoon Network           376 satir
-  CBeebies.tr                CBeebies                  323 satir
+  CBeebies.tr                CBeebies                  323 satir (yeni; kaynak 3 saat erken yazmis, saatler duzeltildi)
   Cctv4.tr                   Cctv 4                    100 satir
   CGTN.tr                    CGTN                      111 satir
   CGTNDocumentary.tr         CGTN Documentary           85 satir
@@ -183,9 +183,9 @@ Son calisma (UTC): 2026-12-25 07:35
   Lingotoons.tr              Lingotoons                350 satir
   LoungeLaGuneMerhaba.tr     Lounge'la Güne Merhaba     28 satir
   LoveNature.tr              Love Nature                64 satir
-  MCMTOP.tr                  MCM TOP                    17 satir
+  MCMTOP.tr                  MCM TOP                    17 satir (yeni; kaynak 3 saat erken yazmis, saatler duzeltildi)
   MELTEMTV.tr                MELTEM TV                  42 satir
-  MEZZO.tr                   MEZZO                      44 satir
+  MEZZO.tr                   MEZZO                      44 satir (yeni; kaynak 3 saat erken yazmis, saatler duzeltildi)
   MinikaCocuk.tr             Minika Çocuk              280 satir
   MinikaGO.tr                Minika GO                 397 satir
   Moonbug.tr                 Moonbug                   106 satir
@@ -217,7 +217,7 @@ Son calisma (UTC): 2026-12-25 07:35
   PowerTurk.tr               Power Türk                 47 satir
   PowerTV.tr                 Power TV                   15 satir
   RADYOVIVA.tr               RADYO VİVA                 13 satir
-  RAI1.tr                    RAI1                       73 satir
+  RAI1.tr                    RAI1                       73 satir (yeni; kaynak 3 saat erken yazmis, saatler duzeltildi)
   RetroSabahlar.tr           Retro Sabahlar             28 satir
   RTARABIC.tr                RT ARABIC                 140 satir
   RTRPLANETA.tr              RTR PLANETA                46 satir

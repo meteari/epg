@@ -1,30 +1,30 @@
-Son calisma (UTC): 2026-12-27 16:55 (ara calisma: yalniz web sayfalari okundu)
+Son calisma (UTC): 2026-12-27 22:08 (ara calisma: yalniz web sayfalari okundu)
 
 [open-epg Turkiye] atlandi (ara calisma; onceki dosyadaki satirlar tasindi)
-  SporSmart.tr           Smart Spor             31 satir (onceki dosyadan)  20261226163000 +0000  ->  20261228160000 +0000
-  SporSmart2.tr          Smart Spor 2           29 satir (onceki dosyadan)  20261226150000 +0000  ->  20261228161500 +0000
-  SSport.tr              S Sport                33 satir (onceki dosyadan)  20261226153000 +0000  ->  20261228160000 +0000
-  SSport2.tr             S Sport 2              34 satir (onceki dosyadan)  20261226153000 +0000  ->  20261228150000 +0000
-  TabiiSpor.tr           tabii Spor             22 satir (onceki dosyadan)  20261226152000 +0000  ->  20261227210000 +0000
-  beINMOVIESTURK.tr      beIN MOVIES TURK       54 satir (onceki dosyadan)  20261226164800 +0000  ->  20261228145000 +0000
-  + ayni 54 satir su kimlikle de yazildi: beIN.MOVIES.TURK.tr
-  MovieSmartTurk.tr      MovieSmart Türk        27 satir (onceki dosyadan)  20261226151000 +0000  ->  20261228150000 +0000
-  MovieSmartClassic.tr   MovieSmart Classic     51 satir (onceki dosyadan)  20261226165500 +0000  ->  20261228164400 +0000
-  DiziSmartMax.tr        DiziSmart Max          23 satir (onceki dosyadan)  20261226151500 +0000  ->  20261228162000 +0000
-  beINMOVIESPREMIERE.tr  beIN MOVIES PREMIERE   43 satir (onceki dosyadan)  20261226153900 +0000  ->  20261228154500 +0000
-  + ayni 43 satir su kimlikle de yazildi: beIN.MOVIES.PREMIERE.tr
-  beINMOVIESSTARS.tr     beIN MOVIES STARS      42 satir (onceki dosyadan)  20261226164300 +0000  ->  20261228170000 +0000
-  + ayni 42 satir su kimlikle de yazildi: beIN.MOVIES.STARS.tr
-  beINSPORTS5.tr         beIN SPORTS 5          40 satir (onceki dosyadan)  20261226150000 +0000  ->  20261228160000 +0000
-  + ayni 40 satir su kimlikle de yazildi: beIN.SPORTS.5.tr
-  beINSPORTSMAX1.tr      beIN SPORTS MAX 1      15 satir (onceki dosyadan)  20261226150000 +0000  ->  20261227190000 +0000
-  + ayni 15 satir su kimlikle de yazildi: beIN.SPORTS.MAX.1.tr
-  beINSPORTSMAX2.tr      beIN SPORTS MAX 2      16 satir (onceki dosyadan)  20261226150000 +0000  ->  20261227190000 +0000
-  + ayni 16 satir su kimlikle de yazildi: beIN.SPORTS.MAX.2.tr
-  beINSERIES1.tr         beIN SERIES 1          87 satir (onceki dosyadan)  20261226164300 +0000  ->  20261228174800 +0000
-  + ayni 87 satir su kimlikle de yazildi: beIN.SERIES.1.tr
-  beINSERIES2.tr         beIN SERIES 2         102 satir (onceki dosyadan)  20261226164300 +0000  ->  20261228174100 +0000
-  + ayni 102 satir su kimlikle de yazildi: beIN.SERIES.2.tr
+  SporSmart.tr           Smart Spor             29 satir (onceki dosyadan)  20261226203000 +0000  ->  20261228160000 +0000
+  SporSmart2.tr          Smart Spor 2           26 satir (onceki dosyadan)  20261226210000 +0000  ->  20261228161500 +0000
+  SSport.tr              S Sport                30 satir (onceki dosyadan)  20261226220000 +0000  ->  20261228160000 +0000
+  SSport2.tr             S Sport 2              30 satir (onceki dosyadan)  20261226203000 +0000  ->  20261228150000 +0000
+  TabiiSpor.tr           tabii Spor             17 satir (onceki dosyadan)  20261226210000 +0000  ->  20261227210000 +0000
+  beINMOVIESTURK.tr      beIN MOVIES TURK       49 satir (onceki dosyadan)  20261226210400 +0000  ->  20261228145000 +0000
+  + ayni 49 satir su kimlikle de yazildi: beIN.MOVIES.TURK.tr
+  MovieSmartTurk.tr      MovieSmart Türk        24 satir (onceki dosyadan)  20261226204000 +0000  ->  20261228150000 +0000
+  MovieSmartClassic.tr   MovieSmart Classic     46 satir (onceki dosyadan)  20261226213500 +0000  ->  20261228164400 +0000
+  DiziSmartMax.tr        DiziSmart Max          21 satir (onceki dosyadan)  20261226214500 +0000  ->  20261228162000 +0000
+  beINMOVIESPREMIERE.tr  beIN MOVIES PREMIERE   41 satir (onceki dosyadan)  20261226210000 +0000  ->  20261228154500 +0000
+  + ayni 41 satir su kimlikle de yazildi: beIN.MOVIES.PREMIERE.tr
+  beINMOVIESSTARS.tr     beIN MOVIES STARS      40 satir (onceki dosyadan)  20261226210000 +0000  ->  20261228170000 +0000
+  + ayni 40 satir su kimlikle de yazildi: beIN.MOVIES.STARS.tr
+  beINSPORTS5.tr         beIN SPORTS 5          36 satir (onceki dosyadan)  20261226214500 +0000  ->  20261228160000 +0000
+  + ayni 36 satir su kimlikle de yazildi: beIN.SPORTS.5.tr
+  beINSPORTSMAX1.tr      beIN SPORTS MAX 1      12 satir (onceki dosyadan)  20261226210000 +0000  ->  20261227190000 +0000
+  + ayni 12 satir su kimlikle de yazildi: beIN.SPORTS.MAX.1.tr
+  beINSPORTSMAX2.tr      beIN SPORTS MAX 2      13 satir (onceki dosyadan)  20261226210000 +0000  ->  20261227190000 +0000
+  + ayni 13 satir su kimlikle de yazildi: beIN.SPORTS.MAX.2.tr
+  beINSERIES1.tr         beIN SERIES 1          82 satir (onceki dosyadan)  20261226220100 +0000  ->  20261228174800 +0000
+  + ayni 82 satir su kimlikle de yazildi: beIN.SERIES.1.tr
+  beINSERIES2.tr         beIN SERIES 2          97 satir (onceki dosyadan)  20261226220000 +0000  ->  20261228174100 +0000
+  + ayni 97 satir su kimlikle de yazildi: beIN.SERIES.2.tr
 
 [open-epg Turkiye: diger butun kanallar] 302 kanal, 33613 satir (ara calisma; onceki dosyadaki satirlar oldugu gibi tasindi)
   24.tr                      24                         85 satir (onceki dosyadan)
@@ -331,26 +331,26 @@ Son calisma (UTC): 2026-12-27 16:55 (ara calisma: yalniz web sayfalari okundu)
   YABANTV.tr                 YABAN TV                   78 satir (onceki dosyadan)
 
 [epgx.net] atlandi (ara calisma; onceki dosyadaki satirlar tasindi)
-  kazsport               Qazsport               23 satir (onceki dosyadan)  20261226192000 +0300  ->  20261227201500 +0300
+  kazsport               Qazsport               19 satir (onceki dosyadan)  20261226230500 +0300  ->  20261227201500 +0300
 
 [epgshare01 TR1] atlandi (ara calisma; onceki dosyadaki satirlar tasindi)
-  Beinsports.tr          beIN SPORTS 1          37 satir (onceki dosyadan)  20261226183000 +0300  ->  20261229220000 +0300
-  + ayni 37 satir su kimlikle de yazildi: beIN.SPORTS.1.tr
-  Beinsports.2.tr        beIN SPORTS 2          36 satir (onceki dosyadan)  20261226180000 +0300  ->  20261229210000 +0300
-  + ayni 36 satir su kimlikle de yazildi: beIN.SPORTS.2.tr
-  Beinsports.3.tr        beIN SPORTS 3          38 satir (onceki dosyadan)  20261226190000 +0300  ->  20261229202000 +0300
-  + ayni 38 satir su kimlikle de yazildi: beIN.SPORTS.3.tr
-  Beinsports.4.tr        beIN SPORTS 4          47 satir (onceki dosyadan)  20261226180000 +0300  ->  20261229234000 +0300
-  + ayni 47 satir su kimlikle de yazildi: beIN.SPORTS.4.tr
-  Bein.Sports.Haber.tr   beIN SPORTS HABER      61 satir (onceki dosyadan)  20261226190000 +0300  ->  20261229223000 +0300
-  + ayni 61 satir su kimlikle de yazildi: beIN.SPORTS.HABER.tr, beIN.SPORTS.HABER.HD.tr
-  EUROSPORT.1.HD.tr      Eurosport 1            50 satir (onceki dosyadan)  20261226183000 +0300  ->  20261228220000 +0300
-  + ayni 50 satir su kimlikle de yazildi: EUROSPORT.1.tr
-  EUROSPORT.2.TR.HD.tr   Eurosport 2            34 satir (onceki dosyadan)  20261226190000 +0300  ->  20261228231500 +0300
-  + ayni 34 satir su kimlikle de yazildi: EUROSPORT.2.tr
+  Beinsports.tr          beIN SPORTS 1          34 satir (onceki dosyadan)  20261226234500 +0300  ->  20261229220000 +0300
+  + ayni 34 satir su kimlikle de yazildi: beIN.SPORTS.1.tr
+  Beinsports.2.tr        beIN SPORTS 2          33 satir (onceki dosyadan)  20261226233000 +0300  ->  20261229210000 +0300
+  + ayni 33 satir su kimlikle de yazildi: beIN.SPORTS.2.tr
+  Beinsports.3.tr        beIN SPORTS 3          34 satir (onceki dosyadan)  20261226233000 +0300  ->  20261229202000 +0300
+  + ayni 34 satir su kimlikle de yazildi: beIN.SPORTS.3.tr
+  Beinsports.4.tr        beIN SPORTS 4          42 satir (onceki dosyadan)  20261226230000 +0300  ->  20261229234000 +0300
+  + ayni 42 satir su kimlikle de yazildi: beIN.SPORTS.4.tr
+  Bein.Sports.Haber.tr   beIN SPORTS HABER      55 satir (onceki dosyadan)  20261226233000 +0300  ->  20261229223000 +0300
+  + ayni 55 satir su kimlikle de yazildi: beIN.SPORTS.HABER.tr, beIN.SPORTS.HABER.HD.tr
+  EUROSPORT.1.HD.tr      Eurosport 1            43 satir (onceki dosyadan)  20261227010000 +0300  ->  20261228220000 +0300
+  + ayni 43 satir su kimlikle de yazildi: EUROSPORT.1.tr
+  EUROSPORT.2.TR.HD.tr   Eurosport 2            29 satir (onceki dosyadan)  20261227000000 +0300  ->  20261228231500 +0300
+  + ayni 29 satir su kimlikle de yazildi: EUROSPORT.2.tr
 
 [sporekrani S Sport Plus] tamam (120 yayin, 97 satir, sayfa verisinden)
-  S.Sport.Plus.tr        S Sport Plus           97 satir (yeni)  20261227150000 +0300  ->  20270109181500 +0300
+  S.Sport.Plus.tr        S Sport Plus           97 satir (yeni)  20261228002500 +0300  ->  20270110173000 +0300
   + S.Sport.Plus.1.tr ... S.Sport.Plus.10.tr: ayni 97 satir, 10 kanala yazildi
 
 [sporekrani tabii Spor 1-7] tamam (sayfada 66 yayin, bu kanallara 0 satir)
@@ -362,13 +362,13 @@ Son calisma (UTC): 2026-12-27 16:55 (ara calisma: yalniz web sayfalari okundu)
   TabiiSpor6.tr          tabii Spor 6            0 satir (mac yok)
   TabiiSpor7.tr          tabii Spor 7            0 satir (mac yok)
 
-[tv.mail.ru İdman TV] tamam (21 satir, sayfa verisinden)
-  idman                  İdman TV               21 satir (yeni)  20261227040000 +0300  ->  20261228030000 +0300
-  + ayni 21 satir su kimlikle de yazildi: Idman.az, IdmanTV.az, idman-tv
+[tv.mail.ru İdman TV] tamam (21 satir, sayfa verisinden, LiveSoccerTV'den +17 gelecek mac)
+  idman                  İdman TV               38 satir (yeni)  20261213193000 +0300  ->  20261228030000 +0300
+  + ayni 38 satir su kimlikle de yazildi: Idman.az, IdmanTV.az, idman-tv
 
 [LiveSoccerTV CBC Sport] tamam (6 mac, tablo satirlarindan)
   cbc-sport              CBC Sport               6 satir (yeni)  20270122150000 +0300  ->  20270124163000 +0300
   + ayni 6 satir su kimlikle de yazildi: CBCSport.az, CBC.Sport.az, cbcsport
 
-Toplam: 368 kanal (10'i numarali kopya, 22'i es kimlik, 302'i open-epg'nin diger kanallari), 36526 satir (kaynaklardan 124 yeni)
-Acilmis dosya: 11252118 bayt (sinir 11534336 bayt)
+Toplam: 368 kanal (10'i numarali kopya, 22'i es kimlik, 302'i open-epg'nin diger kanallari), 36433 satir (kaynaklardan 141 yeni)
+Acilmis dosya: 11234426 bayt (sinir 11534336 bayt)

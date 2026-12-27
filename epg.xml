@@ -135506,16 +135506,6 @@
   <title>Ustalardan</title>
   <desc>Usta Avcı Süleyman Şişman'ın, Uçar Avcılığı Serüvenleri.</desc>
  </programme>
- <programme start="20261226163000 +0000" stop="20261226183000 +0000" channel="SporSmart.tr">
-  <title>Al Sadd - Air Force Tekrar</title>
-  <sub-title>Asya Şampiyonlar Ligi Elit</sub-title>
-  <desc>Asya Şampiyonlar Ligi Elit</desc>
- </programme>
- <programme start="20261226183000 +0000" stop="20261226203000 +0000" channel="SporSmart.tr">
-  <title>Unicaja - Joventut Canlı</title>
-  <sub-title>İspanya Basketbol Ligi</sub-title>
-  <desc>İspanya Basketbol Ligi</desc>
- </programme>
  <programme start="20261226203000 +0000" stop="20261226223000 +0000" channel="SporSmart.tr">
   <title>Al Ahli - Shabab Al Ahli Tkr</title>
   <sub-title>Asya Şampiyonlar Ligi Elite</sub-title>
@@ -135658,21 +135648,6 @@
   <sub-title>Highlight</sub-title>
   <desc>Highlight</desc>
  </programme>
- <programme start="20261226150000 +0000" stop="20261226170000 +0000" channel="SporSmart2.tr">
-  <title>Open Golf Turnuvası Tekrar</title>
-  <sub-title>Open Golf Turnuvası</sub-title>
-  <desc>Open Golf Turnuvası</desc>
- </programme>
- <programme start="20261226170000 +0000" stop="20261226190000 +0000" channel="SporSmart2.tr">
-  <title>Murcia - Burgos Canlı</title>
-  <sub-title>İspanya Basketbol Ligi</sub-title>
-  <desc>İspanya Basketbol Ligi</desc>
- </programme>
- <programme start="20261226190000 +0000" stop="20261226210000 +0000" channel="SporSmart2.tr">
-  <title>River Plate - R.Central Tekrar</title>
-  <sub-title>Arjantin Clasura</sub-title>
-  <desc>Arjantin Clasura</desc>
- </programme>
  <programme start="20261226210000 +0000" stop="20261226221500 +0000" channel="SporSmart2.tr">
   <title>Alp'in Sahası Tekrar</title>
   <sub-title>Stüdyo Programı</sub-title>
@@ -135797,18 +135772,6 @@
   <sub-title>Asya Şampiyonlar Ligi Elit</sub-title>
   <desc>Asya Şampiyonlar Ligi Elit</desc>
  </programme>
- <programme start="20261226153000 +0000" stop="20261226173000 +0000" channel="SSport.tr">
-  <title>Basketbol: Euroleague</title>
-  <desc>Basketbol: Euroleague</desc>
- </programme>
- <programme start="20261226173000 +0000" stop="20261226200000 +0000" channel="SSport.tr">
-  <title>Basketbol: NBA</title>
-  <desc>Basketbol: NBA</desc>
- </programme>
- <programme start="20261226200000 +0000" stop="20261226220000 +0000" channel="SSport.tr">
-  <title>Futbol: İspanya La Liga</title>
-  <desc>Futbol: İspanya La Liga</desc>
- </programme>
  <programme start="20261226220000 +0000" stop="20261226230000 +0000" channel="SSport.tr">
   <title>Bundesliga Haftanın Golleri</title>
   <desc>Bundesliga Haftanın Golleri</desc>
@@ -135928,22 +135891,6 @@
  <programme start="20261228160000 +0000" stop="20261228180000 +0000" channel="SSport.tr">
   <title>Futbol: İspanya La Liga</title>
   <desc>Futbol: İspanya La Liga</desc>
- </programme>
- <programme start="20261226153000 +0000" stop="20261226173000 +0000" channel="SSport2.tr">
-  <title>Futbol: Serie A</title>
-  <desc>Futbol: Serie A</desc>
- </programme>
- <programme start="20261226173000 +0000" stop="20261226180000 +0000" channel="SSport2.tr">
-  <title>Basketbol: Euroleague</title>
-  <desc>Basketbol: Euroleague</desc>
- </programme>
- <programme start="20261226180000 +0000" stop="20261226183000 +0000" channel="SSport2.tr">
-  <title>Toprak Razgatlıoğlu: Leap Of Faith</title>
-  <desc>Toprak Razgatlıoğlu: Leap Of Faith</desc>
- </programme>
- <programme start="20261226183000 +0000" stop="20261226203000 +0000" channel="SSport2.tr">
-  <title>Basketbol: Euroleague</title>
-  <desc>Basketbol: Euroleague</desc>
  </programme>
  <programme start="20261226203000 +0000" stop="20261226223000 +0000" channel="SSport2.tr">
   <title>Basketbol: NBA</title>
@@ -136065,26 +136012,6 @@
   <title>Basketbol: NBA</title>
   <desc>Basketbol: NBA</desc>
  </programme>
- <programme start="20261226152000 +0000" stop="20261226170000 +0000" channel="TabiiSpor.tr">
-  <title>Liverpool - Porto</title>
-  <desc>Uefa Şampiyonlar Ligi Futbol Karşılaşması</desc>
- </programme>
- <programme start="20261226170000 +0000" stop="20261226172500 +0000" channel="TabiiSpor.tr">
-  <title>UEFA Şampiyonlar Ligi Magazin</title>
-  <desc>Geçmişten günümüze ilginç bilgiler, Şampiyonlar Ligi'nde mücadele etmiş oyuncuların hikayeleri, takımların turnuva serüvenleri ekrana geliyor.</desc>
- </programme>
- <programme start="20261226172500 +0000" stop="20261226190500 +0000" channel="TabiiSpor.tr">
-  <title>AEK - Galatasaray</title>
-  <desc>Uefa Şampiyonlar Ligi Futbol Karşılaşması</desc>
- </programme>
- <programme start="20261226190500 +0000" stop="20261226192000 +0000" channel="TabiiSpor.tr">
-  <title>Uefa Konferans Ligi Özetler</title>
-  <desc>Uefa Konferans Ligi maçlarından özet görüntüler ekrana geliyor.</desc>
- </programme>
- <programme start="20261226192000 +0000" stop="20261226210000 +0000" channel="TabiiSpor.tr">
-  <title>Lask - Fenerbahçe</title>
-  <desc>Karşılaşma Avusturya'nın Linz kentindeki Raiffeisen Arena'da oynanıyor.</desc>
- </programme>
  <programme start="20261226210000 +0000" stop="20261227063000 +0000" channel="TabiiSpor.tr">
   <title>TRT Spor Yıldız Ortak Yayın</title>
  </programme>
@@ -136142,26 +136069,6 @@
  </programme>
  <programme start="20261227210000 +0000" stop="20261227230000 +0000" channel="TabiiSpor.tr">
   <title>TRT Spor Yıldız Ortak Yayın</title>
- </programme>
- <programme start="20261226164800 +0000" stop="20261226170500 +0000" channel="beINMOVIESTURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261226170500 +0000" stop="20261226183700 +0000" channel="beINMOVIESTURK.tr">
-  <title>Büyük Kuşatma</title>
-  <desc>Ünlü bir akademisyen olan Berna Tuna'nın ölümü, kocası Macit için geçmişteki hatalarıyla yüzleşmek ve yıllardır ihmal ettiği kızı İpek ile ilişkisini pekiştirmek için bir fırsattır</desc>
- </programme>
- <programme start="20261226183700 +0000" stop="20261226190000 +0000" channel="beINMOVIESTURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261226190000 +0000" stop="20261226205900 +0000" channel="beINMOVIESTURK.tr">
-  <title>Kendi Yolumda</title>
-  <desc>Ömer Faruk Sorak'ın yönettiği, Athena Gökhan adıyla tanıdığımız Gökhan Özoğuz'un başrolünü üstlendiği 2020 yapımı film.</desc>
- </programme>
- <programme start="20261226205900 +0000" stop="20261226210400 +0000" channel="beINMOVIESTURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
  </programme>
  <programme start="20261226210400 +0000" stop="20261226223600 +0000" channel="beINMOVIESTURK.tr">
   <title>Tanrıya Feryat</title>
@@ -136359,26 +136266,6 @@
   <title>Ceylin</title>
   <desc>Çadır kentte yaşayan 14 yaşındaki Ceylin, ne kadar çok okula gitmek istese de babasının zoruyla mevsimlik işçi olarak çalıştırılır. Bilge adında bir belgeselci durumu farkeder.</desc>
  </programme>
- <programme start="20261226164800 +0000" stop="20261226170500 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261226170500 +0000" stop="20261226183700 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Büyük Kuşatma</title>
-  <desc>Ünlü bir akademisyen olan Berna Tuna'nın ölümü, kocası Macit için geçmişteki hatalarıyla yüzleşmek ve yıllardır ihmal ettiği kızı İpek ile ilişkisini pekiştirmek için bir fırsattır</desc>
- </programme>
- <programme start="20261226183700 +0000" stop="20261226190000 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261226190000 +0000" stop="20261226205900 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Kendi Yolumda</title>
-  <desc>Ömer Faruk Sorak'ın yönettiği, Athena Gökhan adıyla tanıdığımız Gökhan Özoğuz'un başrolünü üstlendiği 2020 yapımı film.</desc>
- </programme>
- <programme start="20261226205900 +0000" stop="20261226210400 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
  <programme start="20261226210400 +0000" stop="20261226223600 +0000" channel="beIN.MOVIES.TURK.tr">
   <title>Tanrıya Feryat</title>
   <desc>Ünlü bir müzik sanatçısı olan Ferdi’yi dinlemeye gelen milyoner sanayici Memduh Bey’in kızı Selda ona aşık olmuştur. Tanışır ve evlenirler. Mutlu bir yuvaları vardır.</desc>
@@ -136575,18 +136462,6 @@
   <title>Ceylin</title>
   <desc>Çadır kentte yaşayan 14 yaşındaki Ceylin, ne kadar çok okula gitmek istese de babasının zoruyla mevsimlik işçi olarak çalıştırılır. Bilge adında bir belgeselci durumu farkeder.</desc>
  </programme>
- <programme start="20261226151000 +0000" stop="20261226170000 +0000" channel="MovieSmartTurk.tr">
-  <title>Dügün Dernek</title>
-  <desc>İsmail ve arkadaşları, köydeki düğünü unutulmaz kılmak için seferber olur; komik olaylar ve kaos eksik olmaz!</desc>
- </programme>
- <programme start="20261226170000 +0000" stop="20261226185000 +0000" channel="MovieSmartTurk.tr">
-  <title>Deli Aşk</title>
-  <desc>Dondurmacı Ekrem'in sevdiği kız Neşe'nin kalbini kazanmak için giriştiği eğlenceli ve absürt maceraları anlatan romantik komedi filmidir</desc>
- </programme>
- <programme start="20261226185000 +0000" stop="20261226204000 +0000" channel="MovieSmartTurk.tr">
-  <title>Osmanlı Cumhuriyeti</title>
-  <desc>Kurtuluş Savaşı gerçekleşmemiş ve Türkiye Cumhuriyeti kurulmamıştır. Bununla birlikte Mustafa Kemal Atatürk adında bir önder de ortaya çıkmamıştır. Osmanlı, 2008 yılına kadar gelmiştir...</desc>
- </programme>
  <programme start="20261226204000 +0000" stop="20261226223000 +0000" channel="MovieSmartTurk.tr">
   <title>Her Şey Aşktan</title>
   <desc>HER ŞEY AŞKTAN, bir alışveriş merkezinde çalışan Pelin'in (Hande Doğandemir) hayatının aşkı ve aynı zamanda bir playboy olarak tanınan İlker (Mithat Can Özer) tarafından evlilik hazırlığındayken aldatılmasıyla gelişen trajikomik olayları konu alıyor. Pelin'e yaşadığı hayal kırıklıkları ve intikam dolu serüveninde ise, yakışıklı bir rock davulcusu olan Burak (Şükrü Özyıldız) yol arkadaşlığı yapıyor.</desc>
@@ -136682,24 +136557,6 @@
  <programme start="20261228150000 +0000" stop="20261228170000 +0000" channel="MovieSmartTurk.tr">
   <title>Ulak</title>
   <desc>Düzeni yekten bozulmuş bir köye, bir seyyahın, Zekeriya'nın gelişiyle ve beraberinde getirdiği sırlarla başlar film. Zekeriya ile gelen sırlar köye, geri dönülmez bir değişim yaşatacaktır...</desc>
- </programme>
- <programme start="20261226165500 +0000" stop="20261226182300 +0000" channel="MovieSmartClassic.tr">
-  <title>İnleyen Nağmeler</title>
-  <desc>Eşinin ölümünden sonra inzivaya çekilen ünlü bir şarkıcının genç bir kızla kesişen hayatı.</desc>
- </programme>
- <programme start="20261226182300 +0000" stop="20261226183000 +0000" channel="MovieSmartClassic.tr">
-  <title>Az Sonra</title>
- </programme>
- <programme start="20261226183000 +0000" stop="20261226195100 +0000" channel="MovieSmartClassic.tr">
-  <title>Fatma Bacı</title>
-  <desc>Fatma, kocası kan davasından öldürülünce İstanbul’a göç eder. Burada bir apartmanda kapıcılık yapmaya başlar. Büyük kızı Halime, zengin ve evli bir adam olan Rıza’yla ilişki yaşamaktadır. Oğlu Yusuf ise babasının intikamını almanın peşindedir. Bu yüzden babasını öldüren Mahmut’un hapisten çıkmasını bekler. Fatma bir yandan kızlarını korumaya çalışırken diğer yandan da Yusuf’u kan davasından vazgeçirmeye uğraşır.</desc>
- </programme>
- <programme start="20261226195100 +0000" stop="20261226200000 +0000" channel="MovieSmartClassic.tr">
-  <title>Az Sonra</title>
- </programme>
- <programme start="20261226200000 +0000" stop="20261226213500 +0000" channel="MovieSmartClassic.tr">
-  <title>Sen ve Ben</title>
-  <desc>Ünlü sinema oyuncusu Serpil, bir film çekimi sırasında Mehmet adında bir gençle tanışır. İkili kısa sürede duygusal olarak yakınlaşır. Ancak ikilinin yaşadığı ilişki basına yansıyınca tepkiler gelir. Mehmet’in arkadaş çevresi çiftin ilişkisini onaylamaz. Öte yandan ailesi de Mehmet’i Serpil’den ayırmaya çalışır.</desc>
  </programme>
  <programme start="20261226213500 +0000" stop="20261226224000 +0000" channel="MovieSmartClassic.tr">
   <title>Kara Tren</title>
@@ -136868,14 +136725,6 @@
  <programme start="20261228164400 +0000" stop="20261228165500 +0000" channel="MovieSmartClassic.tr">
   <title>Az Sonra</title>
  </programme>
- <programme start="20261226151500 +0000" stop="20261226194500 +0000" channel="DiziSmartMax.tr">
-  <title>Hayatımın Aşkı</title>
-  <desc>Beklenmedik bir karşılaşma, iki kişinin kalplerini ve hayatlarını sonsuza dek değiştiren bir aşk hikâyesi başlatır.</desc>
- </programme>
- <programme start="20261226194500 +0000" stop="20261226214500 +0000" channel="DiziSmartMax.tr">
-  <title>Güllerin Savaşı</title>
-  <desc>Program açıklaması bulunmuyor.</desc>
- </programme>
  <programme start="20261226214500 +0000" stop="20261226235500 +0000" channel="DiziSmartMax.tr">
   <title>Aşkın Tarifi</title>
   <desc>Aşkı ve tutkuyu yemekle harmanlayan bir şef, kalbinin tarifini keşfederken duygusal bir yolculuğa çıkar.</desc>
@@ -136959,14 +136808,6 @@
  <programme start="20261228162000 +0000" stop="20261228193000 +0000" channel="DiziSmartMax.tr">
   <title>Hakan Gence ile Sıkı Muhabbet</title>
   <desc>Hakan Gence, gündemin sıcak konularını ve popüler meseleleri konuklarıyla samimi bir sohbet ortamında tartışıyor.</desc>
- </programme>
- <programme start="20261226153900 +0000" stop="20261226174200 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>One of Them Days (2025)</title>
-  <desc>Saate Karşı</desc>
- </programme>
- <programme start="20261226174200 +0000" stop="20261226180500 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
  </programme>
  <programme start="20261226210000 +0000" stop="20261226223700 +0000" channel="beINMOVIESPREMIERE.tr">
   <title>Tarot (2024)</title>
@@ -137132,14 +136973,6 @@
   <title>Penguin Lessons, The (2024)</title>
   <desc>Penguen Dersleri</desc>
  </programme>
- <programme start="20261226153900 +0000" stop="20261226174200 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>One of Them Days (2025)</title>
-  <desc>Saate Karşı</desc>
- </programme>
- <programme start="20261226174200 +0000" stop="20261226180500 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
  <programme start="20261226210000 +0000" stop="20261226223700 +0000" channel="beIN.MOVIES.PREMIERE.tr">
   <title>Tarot (2024)</title>
   <desc>Tarot: Ölüm Kartı</desc>
@@ -137304,14 +137137,6 @@
   <title>Penguin Lessons, The (2024)</title>
   <desc>Penguen Dersleri</desc>
  </programme>
- <programme start="20261226164300 +0000" stop="20261226170000 +0000" channel="beINMOVIESSTARS.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261226170000 +0000" stop="20261226184800 +0000" channel="beINMOVIESSTARS.tr">
-  <title>Venom (2018)</title>
-  <desc>Venom: Zehirli Öfke</desc>
- </programme>
  <programme start="20261226210000 +0000" stop="20261226224200 +0000" channel="beINMOVIESSTARS.tr">
   <title>RESI EVIL: THE FINAL CHAPTER (2016)</title>
   <desc>Resident Evil: Son Bölüm</desc>
@@ -137471,14 +137296,6 @@
  <programme start="20261228170000 +0000" stop="20261228183500 +0000" channel="beINMOVIESSTARS.tr">
   <title>Thunderbirds (2004)</title>
   <desc>Thunderbirds</desc>
- </programme>
- <programme start="20261226164300 +0000" stop="20261226170000 +0000" channel="beIN.MOVIES.STARS.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261226170000 +0000" stop="20261226184800 +0000" channel="beIN.MOVIES.STARS.tr">
-  <title>Venom (2018)</title>
-  <desc>Venom: Zehirli Öfke</desc>
  </programme>
  <programme start="20261226210000 +0000" stop="20261226224200 +0000" channel="beIN.MOVIES.STARS.tr">
   <title>RESI EVIL: THE FINAL CHAPTER (2016)</title>
@@ -137640,22 +137457,6 @@
   <title>Thunderbirds (2004)</title>
   <desc>Thunderbirds</desc>
  </programme>
- <programme start="20261226150000 +0000" stop="20261226170000 +0000" channel="beINSPORTS5.tr">
-  <title>BSL (26-27) 13.Hafta Beşiktaş Fuzul - Körfez Basket / Canlı</title>
-  <desc>Beşiktaş - Körfez Basket</desc>
- </programme>
- <programme start="20261226170000 +0000" stop="20261226171000 +0000" channel="beINSPORTS5.tr">
-  <title>Basketbol Süper Ligi Maç Sonu 10 DK / Canlı</title>
-  <desc>Maç Sonu</desc>
- </programme>
- <programme start="20261226171000 +0000" stop="20261226173000 +0000" channel="beINSPORTS5.tr">
-  <title>Basketbol Süper Ligi Maç Başlıyor 20 DK / Canlı</title>
-  <desc>Maç Başlıyor</desc>
- </programme>
- <programme start="20261226173000 +0000" stop="20261226193000 +0000" channel="beINSPORTS5.tr">
-  <title>BSL (26-27) 13.Hafta Çayırova Belediyesi - Anadolu Efes / Canlı</title>
-  <desc>Çayırova Bld. - Anadolu Efes</desc>
- </programme>
  <programme start="20261226214500 +0000" stop="20261226232500 +0000" channel="beINSPORTS5.tr">
   <title>BSL (26-27) 13.Hafta Galatasaray - Türk Telekom / Bant</title>
   <desc>Galatasaray - Türk Telekom</desc>
@@ -137799,22 +137600,6 @@
  <programme start="20261228160000 +0000" stop="20261228180000 +0000" channel="beINSPORTS5.tr">
   <title>BSL (26-27) 13.Hafta Bursaspor Basketbol - Aliağa Petkim / Canlı</title>
   <desc>Bursaspor - Aliağa</desc>
- </programme>
- <programme start="20261226150000 +0000" stop="20261226170000 +0000" channel="beIN.SPORTS.5.tr">
-  <title>BSL (26-27) 13.Hafta Beşiktaş Fuzul - Körfez Basket / Canlı</title>
-  <desc>Beşiktaş - Körfez Basket</desc>
- </programme>
- <programme start="20261226170000 +0000" stop="20261226171000 +0000" channel="beIN.SPORTS.5.tr">
-  <title>Basketbol Süper Ligi Maç Sonu 10 DK / Canlı</title>
-  <desc>Maç Sonu</desc>
- </programme>
- <programme start="20261226171000 +0000" stop="20261226173000 +0000" channel="beIN.SPORTS.5.tr">
-  <title>Basketbol Süper Ligi Maç Başlıyor 20 DK / Canlı</title>
-  <desc>Maç Başlıyor</desc>
- </programme>
- <programme start="20261226173000 +0000" stop="20261226193000 +0000" channel="beIN.SPORTS.5.tr">
-  <title>BSL (26-27) 13.Hafta Çayırova Belediyesi - Anadolu Efes / Canlı</title>
-  <desc>Çayırova Bld. - Anadolu Efes</desc>
  </programme>
  <programme start="20261226214500 +0000" stop="20261226232500 +0000" channel="beIN.SPORTS.5.tr">
   <title>BSL (26-27) 13.Hafta Galatasaray - Türk Telekom / Bant</title>
@@ -137960,18 +137745,6 @@
   <title>BSL (26-27) 13.Hafta Bursaspor Basketbol - Aliağa Petkim / Canlı</title>
   <desc>Bursaspor - Aliağa</desc>
  </programme>
- <programme start="20261226150000 +0000" stop="20261226170000 +0000" channel="beINSPORTSMAX1.tr">
-  <title>Everton - Sunderland</title>
-  <desc>İngiltere Premier Lig 17. Hafta Maçı /Canlı.</desc>
- </programme>
- <programme start="20261226170000 +0000" stop="20261226190000 +0000" channel="beINSPORTSMAX1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261226190000 +0000" stop="20261226210000 +0000" channel="beINSPORTSMAX1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
  <programme start="20261226210000 +0000" stop="20261226230000 +0000" channel="beINSPORTSMAX1.tr">
   <title>beIN Sports Max 1</title>
   <desc>Maç heyecanı beIN SPORTS'ta!</desc>
@@ -138017,18 +137790,6 @@
   <desc>Maç heyecanı beIN SPORTS'ta!</desc>
  </programme>
  <programme start="20261227190000 +0000" stop="20261227210000 +0000" channel="beINSPORTSMAX1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261226150000 +0000" stop="20261226170000 +0000" channel="beIN.SPORTS.MAX.1.tr">
-  <title>Everton - Sunderland</title>
-  <desc>İngiltere Premier Lig 17. Hafta Maçı /Canlı.</desc>
- </programme>
- <programme start="20261226170000 +0000" stop="20261226190000 +0000" channel="beIN.SPORTS.MAX.1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261226190000 +0000" stop="20261226210000 +0000" channel="beIN.SPORTS.MAX.1.tr">
   <title>beIN Sports Max 1</title>
   <desc>Maç heyecanı beIN SPORTS'ta!</desc>
  </programme>
@@ -138078,18 +137839,6 @@
  </programme>
  <programme start="20261227190000 +0000" stop="20261227210000 +0000" channel="beIN.SPORTS.MAX.1.tr">
   <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261226150000 +0000" stop="20261226170000 +0000" channel="beINSPORTSMAX2.tr">
-  <title>Ipswich Town - Brentford</title>
-  <desc>İngiltere Premier Ligi 17. Hafta Maçı /Canlı.</desc>
- </programme>
- <programme start="20261226170000 +0000" stop="20261226190000 +0000" channel="beINSPORTSMAX2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261226190000 +0000" stop="20261226210000 +0000" channel="beINSPORTSMAX2.tr">
-  <title>beIN Sports Max 2</title>
   <desc>Maç heyecanı beIN SPORTS'ta!</desc>
  </programme>
  <programme start="20261226210000 +0000" stop="20261226230000 +0000" channel="beINSPORTSMAX2.tr">
@@ -138144,18 +137893,6 @@
   <title>beIN Sports Max 2</title>
   <desc>Maç heyecanı beIN SPORTS'ta!</desc>
  </programme>
- <programme start="20261226150000 +0000" stop="20261226170000 +0000" channel="beIN.SPORTS.MAX.2.tr">
-  <title>Ipswich Town - Brentford</title>
-  <desc>İngiltere Premier Ligi 17. Hafta Maçı /Canlı.</desc>
- </programme>
- <programme start="20261226170000 +0000" stop="20261226190000 +0000" channel="beIN.SPORTS.MAX.2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261226190000 +0000" stop="20261226210000 +0000" channel="beIN.SPORTS.MAX.2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
  <programme start="20261226210000 +0000" stop="20261226230000 +0000" channel="beIN.SPORTS.MAX.2.tr">
   <title>beIN Sports Max 2</title>
   <desc>Maç heyecanı beIN SPORTS'ta!</desc>
@@ -138207,28 +137944,6 @@
  <programme start="20261227190000 +0000" stop="20261227210000 +0000" channel="beIN.SPORTS.MAX.2.tr">
   <title>beIN Sports Max 2</title>
   <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261226164300 +0000" stop="20261226170000 +0000" channel="beINSERIES1.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261226170000 +0000" stop="20261226174300 +0000" channel="beINSERIES1.tr">
-  <title>NCIS S24 Ep 4</title>
-  <desc>NCIS S24</desc>
-  <episode-num system="xmltv_ns">23.3.0</episode-num>
- </programme>
- <programme start="20261226174300 +0000" stop="20261226180000 +0000" channel="beINSERIES1.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261226210000 +0000" stop="20261226215000 +0000" channel="beINSERIES1.tr">
-  <title>Day of the Jackal, The S1 Ep 6</title>
-  <desc>Day of the Jackal S1, The</desc>
-  <episode-num system="xmltv_ns">0.5.0</episode-num>
- </programme>
- <programme start="20261226215000 +0000" stop="20261226220100 +0000" channel="beINSERIES1.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
  </programme>
  <programme start="20261226220100 +0000" stop="20261226224700 +0000" channel="beINSERIES1.tr">
   <title>Day of the Jackal, The S1 Ep 7</title>
@@ -138599,28 +138314,6 @@
   <title>Az sonra...</title>
   <desc>Az sonra...</desc>
  </programme>
- <programme start="20261226164300 +0000" stop="20261226170000 +0000" channel="beIN.SERIES.1.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261226170000 +0000" stop="20261226174300 +0000" channel="beIN.SERIES.1.tr">
-  <title>NCIS S24 Ep 4</title>
-  <desc>NCIS S24</desc>
-  <episode-num system="xmltv_ns">23.3.0</episode-num>
- </programme>
- <programme start="20261226174300 +0000" stop="20261226180000 +0000" channel="beIN.SERIES.1.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261226210000 +0000" stop="20261226215000 +0000" channel="beIN.SERIES.1.tr">
-  <title>Day of the Jackal, The S1 Ep 6</title>
-  <desc>Day of the Jackal S1, The</desc>
-  <episode-num system="xmltv_ns">0.5.0</episode-num>
- </programme>
- <programme start="20261226215000 +0000" stop="20261226220100 +0000" channel="beIN.SERIES.1.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
  <programme start="20261226220100 +0000" stop="20261226224700 +0000" channel="beIN.SERIES.1.tr">
   <title>Day of the Jackal, The S1 Ep 7</title>
   <desc>Day of the Jackal S1, The</desc>
@@ -138987,28 +138680,6 @@
   <episode-num system="xmltv_ns">0.8.0</episode-num>
  </programme>
  <programme start="20261228174800 +0000" stop="20261228175700 +0000" channel="beIN.SERIES.1.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261226164300 +0000" stop="20261226170100 +0000" channel="beINSERIES2.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261226170100 +0000" stop="20261226174400 +0000" channel="beINSERIES2.tr">
-  <title>Doc S3 Ep 3</title>
-  <desc>Doc S3</desc>
-  <episode-num system="xmltv_ns">2.2.0</episode-num>
- </programme>
- <programme start="20261226174400 +0000" stop="20261226180000 +0000" channel="beINSERIES2.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261226210000 +0000" stop="20261226214200 +0000" channel="beINSERIES2.tr">
-  <title>Bull S6 Ep 17</title>
-  <desc>Bull S6</desc>
-  <episode-num system="xmltv_ns">5.16.0</episode-num>
- </programme>
- <programme start="20261226214200 +0000" stop="20261226220000 +0000" channel="beINSERIES2.tr">
   <title>Az sonra...</title>
   <desc>Az sonra...</desc>
  </programme>
@@ -139433,28 +139104,6 @@
   <title>Az sonra...</title>
   <desc>Az sonra...</desc>
  </programme>
- <programme start="20261226164300 +0000" stop="20261226170100 +0000" channel="beIN.SERIES.2.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261226170100 +0000" stop="20261226174400 +0000" channel="beIN.SERIES.2.tr">
-  <title>Doc S3 Ep 3</title>
-  <desc>Doc S3</desc>
-  <episode-num system="xmltv_ns">2.2.0</episode-num>
- </programme>
- <programme start="20261226174400 +0000" stop="20261226180000 +0000" channel="beIN.SERIES.2.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261226210000 +0000" stop="20261226214200 +0000" channel="beIN.SERIES.2.tr">
-  <title>Bull S6 Ep 17</title>
-  <desc>Bull S6</desc>
-  <episode-num system="xmltv_ns">5.16.0</episode-num>
- </programme>
- <programme start="20261226214200 +0000" stop="20261226220000 +0000" channel="beIN.SERIES.2.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
  <programme start="20261226220000 +0000" stop="20261226224200 +0000" channel="beIN.SERIES.2.tr">
   <title>Bull S6 Ep 18</title>
   <desc>Bull S6</desc>
@@ -139876,20 +139525,6 @@
   <title>Az sonra...</title>
   <desc>Az sonra...</desc>
  </programme>
- <programme start="20261226192000 +0300" stop="20261226202000 +0300" channel="kazsport">
-  <title>⋗ ШАХМАТ. Чемпионат мира. Рапид</title>
- </programme>
- <programme start="20261226202000 +0300" stop="20261226204500 +0300" channel="kazsport">
-  <title>Информационно-аналитическая программа Sport review</title>
-  <desc>Важные новости профессионального и любительского спорта, результаты международных соревнований и памятные события анализируются с экспертной точки зрения. Подробно рассматривается ход захватывающих соревнований, подготовка команд, достижения и показатели спортсменов. Представлены актуальные мнения о соревнованиях, оценки специалистов и вопросы, привлекающие внимание болельщиков, а также делается всесторонний обзор последних изменений в мире спорта. Казахстан</desc>
- </programme>
- <programme start="20261226204500 +0300" stop="20261226223500 +0300" channel="kazsport">
-  <title>Футбол. ЛК. 4 тур. Кайрат (Казахстан) – Мьельбю (Швеция)</title>
- </programme>
- <programme start="20261226223500 +0300" stop="20261226230500 +0300" channel="kazsport">
-  <title>Футбол. Обзор Лиги Европы и Лиги Конференций УЕФА</title>
-  <desc>Еуропалық клубтар арасындағы тартысты кездесулердің негізгі оқиғалары ұсынылады. Ойын нәтижелері, шешуші голдар, қауіпті шабуылдар мен қақпашылардың шеберлігі талданып, командалардың тактикалық таңдауы сараланады. Турнир кестесіндегі өзгерістер, келесі кезеңге өту мүмкіндігі және жарыстағы фавориттердің жағдайы сарапшылар пікірімен бағаланады</desc>
- </programme>
  <programme start="20261226230500 +0300" stop="20261227050000 +0300" channel="kazsport">
   <title>Гимн</title>
   <desc>Звучит Государственный Гимн</desc>
@@ -139956,15 +139591,6 @@
  </programme>
  <programme start="20261227201500 +0300" stop="20261227221000 +0300" channel="kazsport">
   <title>Футбол. ЛЧ. 6 тур. Ливерпуль (Англия) – Порту (Португалия)</title>
- </programme>
- <programme start="20261226183000 +0300" stop="20261226201700 +0300" channel="Beinsports.tr">
-  <title lang="tr">Başakşehir FK - Fenerbahçe</title>
- </programme>
- <programme start="20261226201700 +0300" stop="20261226220000 +0300" channel="Beinsports.tr">
-  <title lang="tr">Beşiktaş - Samsunspor</title>
- </programme>
- <programme start="20261226220000 +0300" stop="20261226234500 +0300" channel="Beinsports.tr">
-  <title lang="tr">Trabzonspor - A. Çorum FK</title>
  </programme>
  <programme start="20261226234500 +0300" stop="20261227103000 +0300" channel="Beinsports.tr">
   <title lang="tr">Süper Lig Haftanın Golleri</title>
@@ -140068,15 +139694,6 @@
  <programme start="20261229220000 +0300" stop="20261229234500 +0300" channel="Beinsports.tr">
   <title lang="tr">Galatasaray - C. Alanyaspor</title>
  </programme>
- <programme start="20261226183000 +0300" stop="20261226201700 +0300" channel="beIN.SPORTS.1.tr">
-  <title lang="tr">Başakşehir FK - Fenerbahçe</title>
- </programme>
- <programme start="20261226201700 +0300" stop="20261226220000 +0300" channel="beIN.SPORTS.1.tr">
-  <title lang="tr">Beşiktaş - Samsunspor</title>
- </programme>
- <programme start="20261226220000 +0300" stop="20261226234500 +0300" channel="beIN.SPORTS.1.tr">
-  <title lang="tr">Trabzonspor - A. Çorum FK</title>
- </programme>
  <programme start="20261226234500 +0300" stop="20261227103000 +0300" channel="beIN.SPORTS.1.tr">
   <title lang="tr">Süper Lig Haftanın Golleri</title>
  </programme>
@@ -140179,15 +139796,6 @@
  <programme start="20261229220000 +0300" stop="20261229234500 +0300" channel="beIN.SPORTS.1.tr">
   <title lang="tr">Galatasaray - C. Alanyaspor</title>
  </programme>
- <programme start="20261226180000 +0300" stop="20261226200100 +0300" channel="Beinsports.2.tr">
-  <title lang="tr">Tottenham - Bournemouth</title>
- </programme>
- <programme start="20261226200100 +0300" stop="20261226214500 +0300" channel="Beinsports.2.tr">
-  <title lang="tr">Manisa FK - Bandırmaspor</title>
- </programme>
- <programme start="20261226214500 +0300" stop="20261226233000 +0300" channel="Beinsports.2.tr">
-  <title lang="tr">İstanbulspor - Ümraniyespor</title>
- </programme>
  <programme start="20261226233000 +0300" stop="20261227081500 +0300" channel="Beinsports.2.tr">
   <title lang="tr">Kayserispor - Bodrum FK</title>
  </programme>
@@ -140287,15 +139895,6 @@
  <programme start="20261229210000 +0300" stop="20261229224500 +0300" channel="Beinsports.2.tr">
   <title lang="tr">Bursaspor - Ümraniyespor</title>
  </programme>
- <programme start="20261226180000 +0300" stop="20261226200100 +0300" channel="beIN.SPORTS.2.tr">
-  <title lang="tr">Tottenham - Bournemouth</title>
- </programme>
- <programme start="20261226200100 +0300" stop="20261226214500 +0300" channel="beIN.SPORTS.2.tr">
-  <title lang="tr">Manisa FK - Bandırmaspor</title>
- </programme>
- <programme start="20261226214500 +0300" stop="20261226233000 +0300" channel="beIN.SPORTS.2.tr">
-  <title lang="tr">İstanbulspor - Ümraniyespor</title>
- </programme>
  <programme start="20261226233000 +0300" stop="20261227081500 +0300" channel="beIN.SPORTS.2.tr">
   <title lang="tr">Kayserispor - Bodrum FK</title>
  </programme>
@@ -140394,18 +139993,6 @@
  </programme>
  <programme start="20261229210000 +0300" stop="20261229224500 +0300" channel="beIN.SPORTS.2.tr">
   <title lang="tr">Bursaspor - Ümraniyespor</title>
- </programme>
- <programme start="20261226190000 +0300" stop="20261226202000 +0300" channel="Beinsports.3.tr">
-  <title lang="tr">beIN Premier League Maç Önü</title>
- </programme>
- <programme start="20261226202000 +0300" stop="20261226203000 +0300" channel="Beinsports.3.tr">
-  <title lang="tr">Maç Önü</title>
- </programme>
- <programme start="20261226203000 +0300" stop="20261226223000 +0300" channel="Beinsports.3.tr">
-  <title lang="tr">Hull City - Liverpool</title>
- </programme>
- <programme start="20261226223000 +0300" stop="20261226233000 +0300" channel="Beinsports.3.tr">
-  <title lang="tr">beIN Premier League Maç Sonu</title>
  </programme>
  <programme start="20261226233000 +0300" stop="20261227071500 +0300" channel="Beinsports.3.tr">
   <title lang="tr">Özel Röportaj</title>
@@ -140509,18 +140096,6 @@
  <programme start="20261229202000 +0300" stop="20261229220500 +0300" channel="Beinsports.3.tr">
   <title lang="tr">Man City - Hull City</title>
  </programme>
- <programme start="20261226190000 +0300" stop="20261226202000 +0300" channel="beIN.SPORTS.3.tr">
-  <title lang="tr">beIN Premier League Maç Önü</title>
- </programme>
- <programme start="20261226202000 +0300" stop="20261226203000 +0300" channel="beIN.SPORTS.3.tr">
-  <title lang="tr">Maç Önü</title>
- </programme>
- <programme start="20261226203000 +0300" stop="20261226223000 +0300" channel="beIN.SPORTS.3.tr">
-  <title lang="tr">Hull City - Liverpool</title>
- </programme>
- <programme start="20261226223000 +0300" stop="20261226233000 +0300" channel="beIN.SPORTS.3.tr">
-  <title lang="tr">beIN Premier League Maç Sonu</title>
- </programme>
  <programme start="20261226233000 +0300" stop="20261227071500 +0300" channel="beIN.SPORTS.3.tr">
   <title lang="tr">Özel Röportaj</title>
  </programme>
@@ -140622,21 +140197,6 @@
  </programme>
  <programme start="20261229202000 +0300" stop="20261229220500 +0300" channel="beIN.SPORTS.3.tr">
   <title lang="tr">Man City - Hull City</title>
- </programme>
- <programme start="20261226180000 +0300" stop="20261226200200 +0300" channel="Beinsports.4.tr">
-  <title lang="tr">Fulham - Brighton</title>
- </programme>
- <programme start="20261226200200 +0300" stop="20261226214500 +0300" channel="Beinsports.4.tr">
-  <title lang="tr">Valenciennes - Lille</title>
- </programme>
- <programme start="20261226214500 +0300" stop="20261226222800 +0300" channel="Beinsports.4.tr">
-  <title lang="tr">Coupe De France Golleri</title>
- </programme>
- <programme start="20261226222800 +0300" stop="20261226225000 +0300" channel="Beinsports.4.tr">
-  <title lang="tr">FIFA Intercontinental Cup Özet</title>
- </programme>
- <programme start="20261226225000 +0300" stop="20261226230000 +0300" channel="Beinsports.4.tr">
-  <title lang="tr">Maç Önü</title>
  </programme>
  <programme start="20261226230000 +0300" stop="20261227063000 +0300" channel="Beinsports.4.tr">
   <title lang="tr">Newcastle - Man City</title>
@@ -140764,21 +140324,6 @@
  <programme start="20261229234000 +0300" stop="20261229234500 +0300" channel="Beinsports.4.tr">
   <title lang="tr">Maç Önü</title>
  </programme>
- <programme start="20261226180000 +0300" stop="20261226200200 +0300" channel="beIN.SPORTS.4.tr">
-  <title lang="tr">Fulham - Brighton</title>
- </programme>
- <programme start="20261226200200 +0300" stop="20261226214500 +0300" channel="beIN.SPORTS.4.tr">
-  <title lang="tr">Valenciennes - Lille</title>
- </programme>
- <programme start="20261226214500 +0300" stop="20261226222800 +0300" channel="beIN.SPORTS.4.tr">
-  <title lang="tr">Coupe De France Golleri</title>
- </programme>
- <programme start="20261226222800 +0300" stop="20261226225000 +0300" channel="beIN.SPORTS.4.tr">
-  <title lang="tr">FIFA Intercontinental Cup Özet</title>
- </programme>
- <programme start="20261226225000 +0300" stop="20261226230000 +0300" channel="beIN.SPORTS.4.tr">
-  <title lang="tr">Maç Önü</title>
- </programme>
  <programme start="20261226230000 +0300" stop="20261227063000 +0300" channel="beIN.SPORTS.4.tr">
   <title lang="tr">Newcastle - Man City</title>
  </programme>
@@ -140904,24 +140449,6 @@
  </programme>
  <programme start="20261229234000 +0300" stop="20261229234500 +0300" channel="beIN.SPORTS.4.tr">
   <title lang="tr">Maç Önü</title>
- </programme>
- <programme start="20261226190000 +0300" stop="20261226203000 +0300" channel="Bein.Sports.Haber.tr">
-  <title lang="tr">Bela : King Of Padel</title>
- </programme>
- <programme start="20261226203000 +0300" stop="20261226210000 +0300" channel="Bein.Sports.Haber.tr">
-  <title lang="tr">The Sports Rundown</title>
- </programme>
- <programme start="20261226210000 +0300" stop="20261226213000 +0300" channel="Bein.Sports.Haber.tr">
-  <title lang="tr">Haber</title>
- </programme>
- <programme start="20261226213000 +0300" stop="20261226220000 +0300" channel="Bein.Sports.Haber.tr">
-  <title lang="tr">Ligue 1 İlk Yarının Ardından</title>
- </programme>
- <programme start="20261226220000 +0300" stop="20261226230000 +0300" channel="Bein.Sports.Haber.tr">
-  <title lang="tr">Süper Lig Maç Özetleri</title>
- </programme>
- <programme start="20261226230000 +0300" stop="20261226233000 +0300" channel="Bein.Sports.Haber.tr">
-  <title lang="tr">Haber</title>
  </programme>
  <programme start="20261226233000 +0300" stop="20261227070000 +0300" channel="Bein.Sports.Haber.tr">
   <title lang="tr">TFF 1.Lig Maç Özetleri</title>
@@ -141088,24 +140615,6 @@
  <programme start="20261229223000 +0300" stop="20261229230000 +0300" channel="Bein.Sports.Haber.tr">
   <title lang="tr">Süper Lig Raporu</title>
  </programme>
- <programme start="20261226190000 +0300" stop="20261226203000 +0300" channel="beIN.SPORTS.HABER.tr">
-  <title lang="tr">Bela : King Of Padel</title>
- </programme>
- <programme start="20261226203000 +0300" stop="20261226210000 +0300" channel="beIN.SPORTS.HABER.tr">
-  <title lang="tr">The Sports Rundown</title>
- </programme>
- <programme start="20261226210000 +0300" stop="20261226213000 +0300" channel="beIN.SPORTS.HABER.tr">
-  <title lang="tr">Haber</title>
- </programme>
- <programme start="20261226213000 +0300" stop="20261226220000 +0300" channel="beIN.SPORTS.HABER.tr">
-  <title lang="tr">Ligue 1 İlk Yarının Ardından</title>
- </programme>
- <programme start="20261226220000 +0300" stop="20261226230000 +0300" channel="beIN.SPORTS.HABER.tr">
-  <title lang="tr">Süper Lig Maç Özetleri</title>
- </programme>
- <programme start="20261226230000 +0300" stop="20261226233000 +0300" channel="beIN.SPORTS.HABER.tr">
-  <title lang="tr">Haber</title>
- </programme>
  <programme start="20261226233000 +0300" stop="20261227070000 +0300" channel="beIN.SPORTS.HABER.tr">
   <title lang="tr">TFF 1.Lig Maç Özetleri</title>
  </programme>
@@ -141270,24 +140779,6 @@
  </programme>
  <programme start="20261229223000 +0300" stop="20261229230000 +0300" channel="beIN.SPORTS.HABER.tr">
   <title lang="tr">Süper Lig Raporu</title>
- </programme>
- <programme start="20261226190000 +0300" stop="20261226203000 +0300" channel="beIN.SPORTS.HABER.HD.tr">
-  <title lang="tr">Bela : King Of Padel</title>
- </programme>
- <programme start="20261226203000 +0300" stop="20261226210000 +0300" channel="beIN.SPORTS.HABER.HD.tr">
-  <title lang="tr">The Sports Rundown</title>
- </programme>
- <programme start="20261226210000 +0300" stop="20261226213000 +0300" channel="beIN.SPORTS.HABER.HD.tr">
-  <title lang="tr">Haber</title>
- </programme>
- <programme start="20261226213000 +0300" stop="20261226220000 +0300" channel="beIN.SPORTS.HABER.HD.tr">
-  <title lang="tr">Ligue 1 İlk Yarının Ardından</title>
- </programme>
- <programme start="20261226220000 +0300" stop="20261226230000 +0300" channel="beIN.SPORTS.HABER.HD.tr">
-  <title lang="tr">Süper Lig Maç Özetleri</title>
- </programme>
- <programme start="20261226230000 +0300" stop="20261226233000 +0300" channel="beIN.SPORTS.HABER.HD.tr">
-  <title lang="tr">Haber</title>
  </programme>
  <programme start="20261226233000 +0300" stop="20261227070000 +0300" channel="beIN.SPORTS.HABER.HD.tr">
   <title lang="tr">TFF 1.Lig Maç Özetleri</title>
@@ -141454,27 +140945,6 @@
  <programme start="20261229223000 +0300" stop="20261229230000 +0300" channel="beIN.SPORTS.HABER.HD.tr">
   <title lang="tr">Süper Lig Raporu</title>
  </programme>
- <programme start="20261226183000 +0300" stop="20261226200000 +0300" channel="EUROSPORT.1.HD.tr">
-  <title lang="tr">UCI World Tour Highlights</title>
- </programme>
- <programme start="20261226200000 +0300" stop="20261226210000 +0300" channel="EUROSPORT.1.HD.tr">
-  <title lang="tr">Alp Disiplini</title>
- </programme>
- <programme start="20261226210000 +0300" stop="20261226213000 +0300" channel="EUROSPORT.1.HD.tr">
-  <title lang="tr">Alp Disiplini</title>
- </programme>
- <programme start="20261226213000 +0300" stop="20261226220000 +0300" channel="EUROSPORT.1.HD.tr">
-  <title lang="tr">Alp Disiplini</title>
- </programme>
- <programme start="20261226220000 +0300" stop="20261226230000 +0300" channel="EUROSPORT.1.HD.tr">
-  <title lang="tr">Binicilik: Londra'da Longines FEI Engel Atlama Dünya Kupası</title>
- </programme>
- <programme start="20261226230000 +0300" stop="20261227000000 +0300" channel="EUROSPORT.1.HD.tr">
-  <title lang="tr">Snooker: Birleşik Krallık Şampiyonası</title>
- </programme>
- <programme start="20261227000000 +0300" stop="20261227010000 +0300" channel="EUROSPORT.1.HD.tr">
-  <title lang="tr">Bisikletli Kros: Dünya Kupası: Gavere</title>
- </programme>
  <programme start="20261227010000 +0300" stop="20261227020000 +0300" channel="EUROSPORT.1.HD.tr">
   <title lang="tr">Darkfest Mountain Bike Festival</title>
  </programme>
@@ -141603,27 +141073,6 @@
  </programme>
  <programme start="20261228220000 +0300" stop="20261229000000 +0300" channel="EUROSPORT.1.HD.tr">
   <title lang="tr">Snooker: İngiltere Açık</title>
- </programme>
- <programme start="20261226183000 +0300" stop="20261226200000 +0300" channel="EUROSPORT.1.tr">
-  <title lang="tr">UCI World Tour Highlights</title>
- </programme>
- <programme start="20261226200000 +0300" stop="20261226210000 +0300" channel="EUROSPORT.1.tr">
-  <title lang="tr">Alp Disiplini</title>
- </programme>
- <programme start="20261226210000 +0300" stop="20261226213000 +0300" channel="EUROSPORT.1.tr">
-  <title lang="tr">Alp Disiplini</title>
- </programme>
- <programme start="20261226213000 +0300" stop="20261226220000 +0300" channel="EUROSPORT.1.tr">
-  <title lang="tr">Alp Disiplini</title>
- </programme>
- <programme start="20261226220000 +0300" stop="20261226230000 +0300" channel="EUROSPORT.1.tr">
-  <title lang="tr">Binicilik: Londra'da Longines FEI Engel Atlama Dünya Kupası</title>
- </programme>
- <programme start="20261226230000 +0300" stop="20261227000000 +0300" channel="EUROSPORT.1.tr">
-  <title lang="tr">Snooker: Birleşik Krallık Şampiyonası</title>
- </programme>
- <programme start="20261227000000 +0300" stop="20261227010000 +0300" channel="EUROSPORT.1.tr">
-  <title lang="tr">Bisikletli Kros: Dünya Kupası: Gavere</title>
  </programme>
  <programme start="20261227010000 +0300" stop="20261227020000 +0300" channel="EUROSPORT.1.tr">
   <title lang="tr">Darkfest Mountain Bike Festival</title>
@@ -141754,21 +141203,6 @@
  <programme start="20261228220000 +0300" stop="20261229000000 +0300" channel="EUROSPORT.1.tr">
   <title lang="tr">Snooker: İngiltere Açık</title>
  </programme>
- <programme start="20261226190000 +0300" stop="20261226200000 +0300" channel="EUROSPORT.2.TR.HD.tr">
-  <title lang="tr">Tenis: Roland Garros</title>
- </programme>
- <programme start="20261226200000 +0300" stop="20261226210000 +0300" channel="EUROSPORT.2.TR.HD.tr">
-  <title lang="tr">Snooker: Birleşik Krallık Şampiyonası</title>
- </programme>
- <programme start="20261226210000 +0300" stop="20261226220000 +0300" channel="EUROSPORT.2.TR.HD.tr">
-  <title lang="tr">Darkfest Mountain Bike Festival</title>
- </programme>
- <programme start="20261226220000 +0300" stop="20261226230000 +0300" channel="EUROSPORT.2.TR.HD.tr">
-  <title lang="tr">Cyclocross: Dünya Kupası Kadınlar Besançon</title>
- </programme>
- <programme start="20261226230000 +0300" stop="20261227000000 +0300" channel="EUROSPORT.2.TR.HD.tr">
-  <title lang="tr">Cyclocross: Dünya Kupası Erkekler Besançon</title>
- </programme>
  <programme start="20261227000000 +0300" stop="20261227020000 +0300" channel="EUROSPORT.2.TR.HD.tr">
   <title lang="tr">Snooker: Birleşik Krallık Şampiyonası</title>
  </programme>
@@ -141855,21 +141289,6 @@
  </programme>
  <programme start="20261228231500 +0300" stop="20261229000000 +0300" channel="EUROSPORT.2.TR.HD.tr">
   <title lang="tr">Tırmanış Dünya Serisi</title>
- </programme>
- <programme start="20261226190000 +0300" stop="20261226200000 +0300" channel="EUROSPORT.2.tr">
-  <title lang="tr">Tenis: Roland Garros</title>
- </programme>
- <programme start="20261226200000 +0300" stop="20261226210000 +0300" channel="EUROSPORT.2.tr">
-  <title lang="tr">Snooker: Birleşik Krallık Şampiyonası</title>
- </programme>
- <programme start="20261226210000 +0300" stop="20261226220000 +0300" channel="EUROSPORT.2.tr">
-  <title lang="tr">Darkfest Mountain Bike Festival</title>
- </programme>
- <programme start="20261226220000 +0300" stop="20261226230000 +0300" channel="EUROSPORT.2.tr">
-  <title lang="tr">Cyclocross: Dünya Kupası Kadınlar Besançon</title>
- </programme>
- <programme start="20261226230000 +0300" stop="20261227000000 +0300" channel="EUROSPORT.2.tr">
-  <title lang="tr">Cyclocross: Dünya Kupası Erkekler Besançon</title>
  </programme>
  <programme start="20261227000000 +0300" stop="20261227020000 +0300" channel="EUROSPORT.2.tr">
   <title lang="tr">Snooker: Birleşik Krallık Şampiyonası</title>
@@ -141958,54 +141377,14 @@
  <programme start="20261228231500 +0300" stop="20261229000000 +0300" channel="EUROSPORT.2.tr">
   <title lang="tr">Tırmanış Dünya Serisi</title>
  </programme>
- <programme start="20261227150000 +0300" stop="20261227153000 +0300" channel="S.Sport.Plus.tr">
-  <title lang="tr">Hearts – Hibernian</title>
-  <desc lang="tr">İskoçya Premier Lig.</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261227153000 +0300" stop="20261227163000 +0300" channel="S.Sport.Plus.tr">
-  <title lang="tr">A.Gawlas – J.Wattimena</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Hearts – Hibernian (İskoçya Premier Lig).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261227171500 +0300" stop="20261227181500 +0300" channel="S.Sport.Plus.tr">
-  <title lang="tr">C.Dekker – K.Doets</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261227184500 +0300" stop="20261227194500 +0300" channel="S.Sport.Plus.tr">
-  <title lang="tr">C.Rydz – R.Cross</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261227210000 +0300" stop="20261227220000 +0300" channel="S.Sport.Plus.tr">
-  <title lang="tr">Pittsburgh Steelers – Carolina Panthers</title>
-  <desc lang="tr">NFL. Aynı saatte: NFL Red Zone (Spor Programi).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261227220000 +0300" stop="20261227230000 +0300" channel="S.Sport.Plus.tr">
-  <title lang="tr">M.Schindler – K.Ratajski</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261227233000 +0300" stop="20261227234500 +0300" channel="S.Sport.Plus.tr">
-  <title lang="tr">Houston Rockets – OKC Thunder</title>
-  <desc lang="tr">NBA. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20261227234500 +0300" stop="20261228002500 +0300" channel="S.Sport.Plus.tr">
-  <title lang="tr">B.Greaves – J.Drayton</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); Houston Rockets – OKC Thunder (NBA).</desc>
-  <category lang="tr">Sport</category>
- </programme>
  <programme start="20261228002500 +0300" stop="20261228011500 +0300" channel="S.Sport.Plus.tr">
   <title lang="tr">Kansas Chiefs – SF 49ers</title>
-  <desc lang="tr">NFL. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); Houston Rockets – OKC Thunder (NBA); B.Greaves – J.Drayton (PDC Dünya Dart Şampiyonasi).</desc>
+  <desc lang="tr">NFL.</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228011500 +0300" stop="20261228021500 +0300" channel="S.Sport.Plus.tr">
   <title lang="tr">L.Littler – S.Williams</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Houston Rockets – OKC Thunder (NBA); Kansas Chiefs – SF 49ers (NFL).</desc>
+  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Kansas Chiefs – SF 49ers (NFL).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228153000 +0300" stop="20261228163000 +0300" channel="S.Sport.Plus.tr">
@@ -142438,59 +141817,59 @@
   <desc lang="tr">Almanya Bundesliga. Aynı saatte: Eintracht Frankfurt – Schalke 04 (Almanya Bundesliga); Hoffenheim – Elversberg (Almanya Bundesliga); Paderborn – Leipzig (Almanya Bundesliga); Stuttgart – Augsburg (Almanya Bundesliga). Devam eden: Atletico Madrid – Racing Santander (İspanya La Liga); Monza – Frosinone (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270109181500 +0300" stop="20270109201500 +0300" channel="S.Sport.Plus.tr">
+ <programme start="20270109181500 +0300" stop="20270109200000 +0300" channel="S.Sport.Plus.tr">
   <title lang="tr">Deportivo – Rayo Vallecano</title>
   <desc lang="tr">İspanya La Liga. Devam eden: Monza – Frosinone (İtalya Serie A); Köln – Freiburg (Almanya Bundesliga); Eintracht Frankfurt – Schalke 04 (Almanya Bundesliga); Hoffenheim – Elversberg (Almanya Bundesliga); Paderborn – Leipzig (Almanya Bundesliga); Stuttgart – Augsburg (Almanya Bundesliga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227150000 +0300" stop="20261227153000 +0300" channel="S.Sport.Plus.1.tr">
-  <title lang="tr">Hearts – Hibernian</title>
-  <desc lang="tr">İskoçya Premier Lig.</desc>
+ <programme start="20270109200000 +0300" stop="20270109203000 +0300" channel="S.Sport.Plus.tr">
+  <title lang="tr">Roma – Milan</title>
+  <desc lang="tr">İtalya Serie A. Devam eden: Deportivo – Rayo Vallecano (İspanya La Liga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227153000 +0300" stop="20261227163000 +0300" channel="S.Sport.Plus.1.tr">
-  <title lang="tr">A.Gawlas – J.Wattimena</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Hearts – Hibernian (İskoçya Premier Lig).</desc>
+ <programme start="20270109203000 +0300" stop="20270109223000 +0300" channel="S.Sport.Plus.tr">
+  <title lang="tr">Monchengladbach – Bayern Münih</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Roma – Milan (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227171500 +0300" stop="20261227181500 +0300" channel="S.Sport.Plus.1.tr">
-  <title lang="tr">C.Dekker – K.Doets</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270109224500 +0300" stop="20270109230000 +0300" channel="S.Sport.Plus.tr">
+  <title lang="tr">Bologna – Genoa</title>
+  <desc lang="tr">İtalya Serie A.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227184500 +0300" stop="20261227194500 +0300" channel="S.Sport.Plus.1.tr">
-  <title lang="tr">C.Rydz – R.Cross</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270109230000 +0300" stop="20270110010000 +0300" channel="S.Sport.Plus.tr">
+  <title lang="tr">Real Madrid – Levante</title>
+  <desc lang="tr">İspanya La Liga. Devam eden: Bologna – Genoa (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227210000 +0300" stop="20261227220000 +0300" channel="S.Sport.Plus.1.tr">
-  <title lang="tr">Pittsburgh Steelers – Carolina Panthers</title>
-  <desc lang="tr">NFL. Aynı saatte: NFL Red Zone (Spor Programi).</desc>
+ <programme start="20270110143000 +0300" stop="20270110160000 +0300" channel="S.Sport.Plus.tr">
+  <title lang="tr">Como – Lazio</title>
+  <desc lang="tr">İtalya Serie A.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227220000 +0300" stop="20261227230000 +0300" channel="S.Sport.Plus.1.tr">
-  <title lang="tr">M.Schindler – K.Ratajski</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL).</desc>
+ <programme start="20270110160000 +0300" stop="20270110170000 +0300" channel="S.Sport.Plus.tr">
+  <title lang="tr">Alaves – Real Sociedad</title>
+  <desc lang="tr">İspanya La Liga. Devam eden: Como – Lazio (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227233000 +0300" stop="20261227234500 +0300" channel="S.Sport.Plus.1.tr">
-  <title lang="tr">Houston Rockets – OKC Thunder</title>
-  <desc lang="tr">NBA. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL).</desc>
+ <programme start="20270110170000 +0300" stop="20270110173000 +0300" channel="S.Sport.Plus.tr">
+  <title lang="tr">Fiorentina – Lecce</title>
+  <desc lang="tr">İtalya Serie A. Aynı saatte: Parma – Venezia (İtalya Serie A). Devam eden: Alaves – Real Sociedad (İspanya La Liga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227234500 +0300" stop="20261228002500 +0300" channel="S.Sport.Plus.1.tr">
-  <title lang="tr">B.Greaves – J.Drayton</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); Houston Rockets – OKC Thunder (NBA).</desc>
+ <programme start="20270110173000 +0300" stop="20270110193000 +0300" channel="S.Sport.Plus.tr">
+  <title lang="tr">Werder Bremen – Union Berlin</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Alaves – Real Sociedad (İspanya La Liga); Fiorentina – Lecce (İtalya Serie A); Parma – Venezia (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228002500 +0300" stop="20261228011500 +0300" channel="S.Sport.Plus.1.tr">
   <title lang="tr">Kansas Chiefs – SF 49ers</title>
-  <desc lang="tr">NFL. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); Houston Rockets – OKC Thunder (NBA); B.Greaves – J.Drayton (PDC Dünya Dart Şampiyonasi).</desc>
+  <desc lang="tr">NFL.</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228011500 +0300" stop="20261228021500 +0300" channel="S.Sport.Plus.1.tr">
   <title lang="tr">L.Littler – S.Williams</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Houston Rockets – OKC Thunder (NBA); Kansas Chiefs – SF 49ers (NFL).</desc>
+  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Kansas Chiefs – SF 49ers (NFL).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228153000 +0300" stop="20261228163000 +0300" channel="S.Sport.Plus.1.tr">
@@ -142923,59 +142302,59 @@
   <desc lang="tr">Almanya Bundesliga. Aynı saatte: Eintracht Frankfurt – Schalke 04 (Almanya Bundesliga); Hoffenheim – Elversberg (Almanya Bundesliga); Paderborn – Leipzig (Almanya Bundesliga); Stuttgart – Augsburg (Almanya Bundesliga). Devam eden: Atletico Madrid – Racing Santander (İspanya La Liga); Monza – Frosinone (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270109181500 +0300" stop="20270109201500 +0300" channel="S.Sport.Plus.1.tr">
+ <programme start="20270109181500 +0300" stop="20270109200000 +0300" channel="S.Sport.Plus.1.tr">
   <title lang="tr">Deportivo – Rayo Vallecano</title>
   <desc lang="tr">İspanya La Liga. Devam eden: Monza – Frosinone (İtalya Serie A); Köln – Freiburg (Almanya Bundesliga); Eintracht Frankfurt – Schalke 04 (Almanya Bundesliga); Hoffenheim – Elversberg (Almanya Bundesliga); Paderborn – Leipzig (Almanya Bundesliga); Stuttgart – Augsburg (Almanya Bundesliga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227150000 +0300" stop="20261227153000 +0300" channel="S.Sport.Plus.2.tr">
-  <title lang="tr">Hearts – Hibernian</title>
-  <desc lang="tr">İskoçya Premier Lig.</desc>
+ <programme start="20270109200000 +0300" stop="20270109203000 +0300" channel="S.Sport.Plus.1.tr">
+  <title lang="tr">Roma – Milan</title>
+  <desc lang="tr">İtalya Serie A. Devam eden: Deportivo – Rayo Vallecano (İspanya La Liga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227153000 +0300" stop="20261227163000 +0300" channel="S.Sport.Plus.2.tr">
-  <title lang="tr">A.Gawlas – J.Wattimena</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Hearts – Hibernian (İskoçya Premier Lig).</desc>
+ <programme start="20270109203000 +0300" stop="20270109223000 +0300" channel="S.Sport.Plus.1.tr">
+  <title lang="tr">Monchengladbach – Bayern Münih</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Roma – Milan (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227171500 +0300" stop="20261227181500 +0300" channel="S.Sport.Plus.2.tr">
-  <title lang="tr">C.Dekker – K.Doets</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270109224500 +0300" stop="20270109230000 +0300" channel="S.Sport.Plus.1.tr">
+  <title lang="tr">Bologna – Genoa</title>
+  <desc lang="tr">İtalya Serie A.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227184500 +0300" stop="20261227194500 +0300" channel="S.Sport.Plus.2.tr">
-  <title lang="tr">C.Rydz – R.Cross</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270109230000 +0300" stop="20270110010000 +0300" channel="S.Sport.Plus.1.tr">
+  <title lang="tr">Real Madrid – Levante</title>
+  <desc lang="tr">İspanya La Liga. Devam eden: Bologna – Genoa (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227210000 +0300" stop="20261227220000 +0300" channel="S.Sport.Plus.2.tr">
-  <title lang="tr">Pittsburgh Steelers – Carolina Panthers</title>
-  <desc lang="tr">NFL. Aynı saatte: NFL Red Zone (Spor Programi).</desc>
+ <programme start="20270110143000 +0300" stop="20270110160000 +0300" channel="S.Sport.Plus.1.tr">
+  <title lang="tr">Como – Lazio</title>
+  <desc lang="tr">İtalya Serie A.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227220000 +0300" stop="20261227230000 +0300" channel="S.Sport.Plus.2.tr">
-  <title lang="tr">M.Schindler – K.Ratajski</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL).</desc>
+ <programme start="20270110160000 +0300" stop="20270110170000 +0300" channel="S.Sport.Plus.1.tr">
+  <title lang="tr">Alaves – Real Sociedad</title>
+  <desc lang="tr">İspanya La Liga. Devam eden: Como – Lazio (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227233000 +0300" stop="20261227234500 +0300" channel="S.Sport.Plus.2.tr">
-  <title lang="tr">Houston Rockets – OKC Thunder</title>
-  <desc lang="tr">NBA. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL).</desc>
+ <programme start="20270110170000 +0300" stop="20270110173000 +0300" channel="S.Sport.Plus.1.tr">
+  <title lang="tr">Fiorentina – Lecce</title>
+  <desc lang="tr">İtalya Serie A. Aynı saatte: Parma – Venezia (İtalya Serie A). Devam eden: Alaves – Real Sociedad (İspanya La Liga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227234500 +0300" stop="20261228002500 +0300" channel="S.Sport.Plus.2.tr">
-  <title lang="tr">B.Greaves – J.Drayton</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); Houston Rockets – OKC Thunder (NBA).</desc>
+ <programme start="20270110173000 +0300" stop="20270110193000 +0300" channel="S.Sport.Plus.1.tr">
+  <title lang="tr">Werder Bremen – Union Berlin</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Alaves – Real Sociedad (İspanya La Liga); Fiorentina – Lecce (İtalya Serie A); Parma – Venezia (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228002500 +0300" stop="20261228011500 +0300" channel="S.Sport.Plus.2.tr">
   <title lang="tr">Kansas Chiefs – SF 49ers</title>
-  <desc lang="tr">NFL. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); Houston Rockets – OKC Thunder (NBA); B.Greaves – J.Drayton (PDC Dünya Dart Şampiyonasi).</desc>
+  <desc lang="tr">NFL.</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228011500 +0300" stop="20261228021500 +0300" channel="S.Sport.Plus.2.tr">
   <title lang="tr">L.Littler – S.Williams</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Houston Rockets – OKC Thunder (NBA); Kansas Chiefs – SF 49ers (NFL).</desc>
+  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Kansas Chiefs – SF 49ers (NFL).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228153000 +0300" stop="20261228163000 +0300" channel="S.Sport.Plus.2.tr">
@@ -143408,59 +142787,59 @@
   <desc lang="tr">Almanya Bundesliga. Aynı saatte: Eintracht Frankfurt – Schalke 04 (Almanya Bundesliga); Hoffenheim – Elversberg (Almanya Bundesliga); Paderborn – Leipzig (Almanya Bundesliga); Stuttgart – Augsburg (Almanya Bundesliga). Devam eden: Atletico Madrid – Racing Santander (İspanya La Liga); Monza – Frosinone (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270109181500 +0300" stop="20270109201500 +0300" channel="S.Sport.Plus.2.tr">
+ <programme start="20270109181500 +0300" stop="20270109200000 +0300" channel="S.Sport.Plus.2.tr">
   <title lang="tr">Deportivo – Rayo Vallecano</title>
   <desc lang="tr">İspanya La Liga. Devam eden: Monza – Frosinone (İtalya Serie A); Köln – Freiburg (Almanya Bundesliga); Eintracht Frankfurt – Schalke 04 (Almanya Bundesliga); Hoffenheim – Elversberg (Almanya Bundesliga); Paderborn – Leipzig (Almanya Bundesliga); Stuttgart – Augsburg (Almanya Bundesliga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227150000 +0300" stop="20261227153000 +0300" channel="S.Sport.Plus.3.tr">
-  <title lang="tr">Hearts – Hibernian</title>
-  <desc lang="tr">İskoçya Premier Lig.</desc>
+ <programme start="20270109200000 +0300" stop="20270109203000 +0300" channel="S.Sport.Plus.2.tr">
+  <title lang="tr">Roma – Milan</title>
+  <desc lang="tr">İtalya Serie A. Devam eden: Deportivo – Rayo Vallecano (İspanya La Liga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227153000 +0300" stop="20261227163000 +0300" channel="S.Sport.Plus.3.tr">
-  <title lang="tr">A.Gawlas – J.Wattimena</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Hearts – Hibernian (İskoçya Premier Lig).</desc>
+ <programme start="20270109203000 +0300" stop="20270109223000 +0300" channel="S.Sport.Plus.2.tr">
+  <title lang="tr">Monchengladbach – Bayern Münih</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Roma – Milan (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227171500 +0300" stop="20261227181500 +0300" channel="S.Sport.Plus.3.tr">
-  <title lang="tr">C.Dekker – K.Doets</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270109224500 +0300" stop="20270109230000 +0300" channel="S.Sport.Plus.2.tr">
+  <title lang="tr">Bologna – Genoa</title>
+  <desc lang="tr">İtalya Serie A.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227184500 +0300" stop="20261227194500 +0300" channel="S.Sport.Plus.3.tr">
-  <title lang="tr">C.Rydz – R.Cross</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270109230000 +0300" stop="20270110010000 +0300" channel="S.Sport.Plus.2.tr">
+  <title lang="tr">Real Madrid – Levante</title>
+  <desc lang="tr">İspanya La Liga. Devam eden: Bologna – Genoa (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227210000 +0300" stop="20261227220000 +0300" channel="S.Sport.Plus.3.tr">
-  <title lang="tr">Pittsburgh Steelers – Carolina Panthers</title>
-  <desc lang="tr">NFL. Aynı saatte: NFL Red Zone (Spor Programi).</desc>
+ <programme start="20270110143000 +0300" stop="20270110160000 +0300" channel="S.Sport.Plus.2.tr">
+  <title lang="tr">Como – Lazio</title>
+  <desc lang="tr">İtalya Serie A.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227220000 +0300" stop="20261227230000 +0300" channel="S.Sport.Plus.3.tr">
-  <title lang="tr">M.Schindler – K.Ratajski</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL).</desc>
+ <programme start="20270110160000 +0300" stop="20270110170000 +0300" channel="S.Sport.Plus.2.tr">
+  <title lang="tr">Alaves – Real Sociedad</title>
+  <desc lang="tr">İspanya La Liga. Devam eden: Como – Lazio (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227233000 +0300" stop="20261227234500 +0300" channel="S.Sport.Plus.3.tr">
-  <title lang="tr">Houston Rockets – OKC Thunder</title>
-  <desc lang="tr">NBA. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL).</desc>
+ <programme start="20270110170000 +0300" stop="20270110173000 +0300" channel="S.Sport.Plus.2.tr">
+  <title lang="tr">Fiorentina – Lecce</title>
+  <desc lang="tr">İtalya Serie A. Aynı saatte: Parma – Venezia (İtalya Serie A). Devam eden: Alaves – Real Sociedad (İspanya La Liga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227234500 +0300" stop="20261228002500 +0300" channel="S.Sport.Plus.3.tr">
-  <title lang="tr">B.Greaves – J.Drayton</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); Houston Rockets – OKC Thunder (NBA).</desc>
+ <programme start="20270110173000 +0300" stop="20270110193000 +0300" channel="S.Sport.Plus.2.tr">
+  <title lang="tr">Werder Bremen – Union Berlin</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Alaves – Real Sociedad (İspanya La Liga); Fiorentina – Lecce (İtalya Serie A); Parma – Venezia (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228002500 +0300" stop="20261228011500 +0300" channel="S.Sport.Plus.3.tr">
   <title lang="tr">Kansas Chiefs – SF 49ers</title>
-  <desc lang="tr">NFL. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); Houston Rockets – OKC Thunder (NBA); B.Greaves – J.Drayton (PDC Dünya Dart Şampiyonasi).</desc>
+  <desc lang="tr">NFL.</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228011500 +0300" stop="20261228021500 +0300" channel="S.Sport.Plus.3.tr">
   <title lang="tr">L.Littler – S.Williams</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Houston Rockets – OKC Thunder (NBA); Kansas Chiefs – SF 49ers (NFL).</desc>
+  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Kansas Chiefs – SF 49ers (NFL).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228153000 +0300" stop="20261228163000 +0300" channel="S.Sport.Plus.3.tr">
@@ -143893,59 +143272,59 @@
   <desc lang="tr">Almanya Bundesliga. Aynı saatte: Eintracht Frankfurt – Schalke 04 (Almanya Bundesliga); Hoffenheim – Elversberg (Almanya Bundesliga); Paderborn – Leipzig (Almanya Bundesliga); Stuttgart – Augsburg (Almanya Bundesliga). Devam eden: Atletico Madrid – Racing Santander (İspanya La Liga); Monza – Frosinone (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270109181500 +0300" stop="20270109201500 +0300" channel="S.Sport.Plus.3.tr">
+ <programme start="20270109181500 +0300" stop="20270109200000 +0300" channel="S.Sport.Plus.3.tr">
   <title lang="tr">Deportivo – Rayo Vallecano</title>
   <desc lang="tr">İspanya La Liga. Devam eden: Monza – Frosinone (İtalya Serie A); Köln – Freiburg (Almanya Bundesliga); Eintracht Frankfurt – Schalke 04 (Almanya Bundesliga); Hoffenheim – Elversberg (Almanya Bundesliga); Paderborn – Leipzig (Almanya Bundesliga); Stuttgart – Augsburg (Almanya Bundesliga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227150000 +0300" stop="20261227153000 +0300" channel="S.Sport.Plus.4.tr">
-  <title lang="tr">Hearts – Hibernian</title>
-  <desc lang="tr">İskoçya Premier Lig.</desc>
+ <programme start="20270109200000 +0300" stop="20270109203000 +0300" channel="S.Sport.Plus.3.tr">
+  <title lang="tr">Roma – Milan</title>
+  <desc lang="tr">İtalya Serie A. Devam eden: Deportivo – Rayo Vallecano (İspanya La Liga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227153000 +0300" stop="20261227163000 +0300" channel="S.Sport.Plus.4.tr">
-  <title lang="tr">A.Gawlas – J.Wattimena</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Hearts – Hibernian (İskoçya Premier Lig).</desc>
+ <programme start="20270109203000 +0300" stop="20270109223000 +0300" channel="S.Sport.Plus.3.tr">
+  <title lang="tr">Monchengladbach – Bayern Münih</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Roma – Milan (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227171500 +0300" stop="20261227181500 +0300" channel="S.Sport.Plus.4.tr">
-  <title lang="tr">C.Dekker – K.Doets</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270109224500 +0300" stop="20270109230000 +0300" channel="S.Sport.Plus.3.tr">
+  <title lang="tr">Bologna – Genoa</title>
+  <desc lang="tr">İtalya Serie A.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227184500 +0300" stop="20261227194500 +0300" channel="S.Sport.Plus.4.tr">
-  <title lang="tr">C.Rydz – R.Cross</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270109230000 +0300" stop="20270110010000 +0300" channel="S.Sport.Plus.3.tr">
+  <title lang="tr">Real Madrid – Levante</title>
+  <desc lang="tr">İspanya La Liga. Devam eden: Bologna – Genoa (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227210000 +0300" stop="20261227220000 +0300" channel="S.Sport.Plus.4.tr">
-  <title lang="tr">Pittsburgh Steelers – Carolina Panthers</title>
-  <desc lang="tr">NFL. Aynı saatte: NFL Red Zone (Spor Programi).</desc>
+ <programme start="20270110143000 +0300" stop="20270110160000 +0300" channel="S.Sport.Plus.3.tr">
+  <title lang="tr">Como – Lazio</title>
+  <desc lang="tr">İtalya Serie A.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227220000 +0300" stop="20261227230000 +0300" channel="S.Sport.Plus.4.tr">
-  <title lang="tr">M.Schindler – K.Ratajski</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL).</desc>
+ <programme start="20270110160000 +0300" stop="20270110170000 +0300" channel="S.Sport.Plus.3.tr">
+  <title lang="tr">Alaves – Real Sociedad</title>
+  <desc lang="tr">İspanya La Liga. Devam eden: Como – Lazio (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227233000 +0300" stop="20261227234500 +0300" channel="S.Sport.Plus.4.tr">
-  <title lang="tr">Houston Rockets – OKC Thunder</title>
-  <desc lang="tr">NBA. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL).</desc>
+ <programme start="20270110170000 +0300" stop="20270110173000 +0300" channel="S.Sport.Plus.3.tr">
+  <title lang="tr">Fiorentina – Lecce</title>
+  <desc lang="tr">İtalya Serie A. Aynı saatte: Parma – Venezia (İtalya Serie A). Devam eden: Alaves – Real Sociedad (İspanya La Liga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227234500 +0300" stop="20261228002500 +0300" channel="S.Sport.Plus.4.tr">
-  <title lang="tr">B.Greaves – J.Drayton</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); Houston Rockets – OKC Thunder (NBA).</desc>
+ <programme start="20270110173000 +0300" stop="20270110193000 +0300" channel="S.Sport.Plus.3.tr">
+  <title lang="tr">Werder Bremen – Union Berlin</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Alaves – Real Sociedad (İspanya La Liga); Fiorentina – Lecce (İtalya Serie A); Parma – Venezia (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228002500 +0300" stop="20261228011500 +0300" channel="S.Sport.Plus.4.tr">
   <title lang="tr">Kansas Chiefs – SF 49ers</title>
-  <desc lang="tr">NFL. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); Houston Rockets – OKC Thunder (NBA); B.Greaves – J.Drayton (PDC Dünya Dart Şampiyonasi).</desc>
+  <desc lang="tr">NFL.</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228011500 +0300" stop="20261228021500 +0300" channel="S.Sport.Plus.4.tr">
   <title lang="tr">L.Littler – S.Williams</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Houston Rockets – OKC Thunder (NBA); Kansas Chiefs – SF 49ers (NFL).</desc>
+  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Kansas Chiefs – SF 49ers (NFL).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228153000 +0300" stop="20261228163000 +0300" channel="S.Sport.Plus.4.tr">
@@ -144378,59 +143757,59 @@
   <desc lang="tr">Almanya Bundesliga. Aynı saatte: Eintracht Frankfurt – Schalke 04 (Almanya Bundesliga); Hoffenheim – Elversberg (Almanya Bundesliga); Paderborn – Leipzig (Almanya Bundesliga); Stuttgart – Augsburg (Almanya Bundesliga). Devam eden: Atletico Madrid – Racing Santander (İspanya La Liga); Monza – Frosinone (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270109181500 +0300" stop="20270109201500 +0300" channel="S.Sport.Plus.4.tr">
+ <programme start="20270109181500 +0300" stop="20270109200000 +0300" channel="S.Sport.Plus.4.tr">
   <title lang="tr">Deportivo – Rayo Vallecano</title>
   <desc lang="tr">İspanya La Liga. Devam eden: Monza – Frosinone (İtalya Serie A); Köln – Freiburg (Almanya Bundesliga); Eintracht Frankfurt – Schalke 04 (Almanya Bundesliga); Hoffenheim – Elversberg (Almanya Bundesliga); Paderborn – Leipzig (Almanya Bundesliga); Stuttgart – Augsburg (Almanya Bundesliga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227150000 +0300" stop="20261227153000 +0300" channel="S.Sport.Plus.5.tr">
-  <title lang="tr">Hearts – Hibernian</title>
-  <desc lang="tr">İskoçya Premier Lig.</desc>
+ <programme start="20270109200000 +0300" stop="20270109203000 +0300" channel="S.Sport.Plus.4.tr">
+  <title lang="tr">Roma – Milan</title>
+  <desc lang="tr">İtalya Serie A. Devam eden: Deportivo – Rayo Vallecano (İspanya La Liga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227153000 +0300" stop="20261227163000 +0300" channel="S.Sport.Plus.5.tr">
-  <title lang="tr">A.Gawlas – J.Wattimena</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Hearts – Hibernian (İskoçya Premier Lig).</desc>
+ <programme start="20270109203000 +0300" stop="20270109223000 +0300" channel="S.Sport.Plus.4.tr">
+  <title lang="tr">Monchengladbach – Bayern Münih</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Roma – Milan (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227171500 +0300" stop="20261227181500 +0300" channel="S.Sport.Plus.5.tr">
-  <title lang="tr">C.Dekker – K.Doets</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270109224500 +0300" stop="20270109230000 +0300" channel="S.Sport.Plus.4.tr">
+  <title lang="tr">Bologna – Genoa</title>
+  <desc lang="tr">İtalya Serie A.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227184500 +0300" stop="20261227194500 +0300" channel="S.Sport.Plus.5.tr">
-  <title lang="tr">C.Rydz – R.Cross</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270109230000 +0300" stop="20270110010000 +0300" channel="S.Sport.Plus.4.tr">
+  <title lang="tr">Real Madrid – Levante</title>
+  <desc lang="tr">İspanya La Liga. Devam eden: Bologna – Genoa (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227210000 +0300" stop="20261227220000 +0300" channel="S.Sport.Plus.5.tr">
-  <title lang="tr">Pittsburgh Steelers – Carolina Panthers</title>
-  <desc lang="tr">NFL. Aynı saatte: NFL Red Zone (Spor Programi).</desc>
+ <programme start="20270110143000 +0300" stop="20270110160000 +0300" channel="S.Sport.Plus.4.tr">
+  <title lang="tr">Como – Lazio</title>
+  <desc lang="tr">İtalya Serie A.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227220000 +0300" stop="20261227230000 +0300" channel="S.Sport.Plus.5.tr">
-  <title lang="tr">M.Schindler – K.Ratajski</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL).</desc>
+ <programme start="20270110160000 +0300" stop="20270110170000 +0300" channel="S.Sport.Plus.4.tr">
+  <title lang="tr">Alaves – Real Sociedad</title>
+  <desc lang="tr">İspanya La Liga. Devam eden: Como – Lazio (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227233000 +0300" stop="20261227234500 +0300" channel="S.Sport.Plus.5.tr">
-  <title lang="tr">Houston Rockets – OKC Thunder</title>
-  <desc lang="tr">NBA. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL).</desc>
+ <programme start="20270110170000 +0300" stop="20270110173000 +0300" channel="S.Sport.Plus.4.tr">
+  <title lang="tr">Fiorentina – Lecce</title>
+  <desc lang="tr">İtalya Serie A. Aynı saatte: Parma – Venezia (İtalya Serie A). Devam eden: Alaves – Real Sociedad (İspanya La Liga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227234500 +0300" stop="20261228002500 +0300" channel="S.Sport.Plus.5.tr">
-  <title lang="tr">B.Greaves – J.Drayton</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); Houston Rockets – OKC Thunder (NBA).</desc>
+ <programme start="20270110173000 +0300" stop="20270110193000 +0300" channel="S.Sport.Plus.4.tr">
+  <title lang="tr">Werder Bremen – Union Berlin</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Alaves – Real Sociedad (İspanya La Liga); Fiorentina – Lecce (İtalya Serie A); Parma – Venezia (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228002500 +0300" stop="20261228011500 +0300" channel="S.Sport.Plus.5.tr">
   <title lang="tr">Kansas Chiefs – SF 49ers</title>
-  <desc lang="tr">NFL. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); Houston Rockets – OKC Thunder (NBA); B.Greaves – J.Drayton (PDC Dünya Dart Şampiyonasi).</desc>
+  <desc lang="tr">NFL.</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228011500 +0300" stop="20261228021500 +0300" channel="S.Sport.Plus.5.tr">
   <title lang="tr">L.Littler – S.Williams</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Houston Rockets – OKC Thunder (NBA); Kansas Chiefs – SF 49ers (NFL).</desc>
+  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Kansas Chiefs – SF 49ers (NFL).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228153000 +0300" stop="20261228163000 +0300" channel="S.Sport.Plus.5.tr">
@@ -144863,59 +144242,59 @@
   <desc lang="tr">Almanya Bundesliga. Aynı saatte: Eintracht Frankfurt – Schalke 04 (Almanya Bundesliga); Hoffenheim – Elversberg (Almanya Bundesliga); Paderborn – Leipzig (Almanya Bundesliga); Stuttgart – Augsburg (Almanya Bundesliga). Devam eden: Atletico Madrid – Racing Santander (İspanya La Liga); Monza – Frosinone (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270109181500 +0300" stop="20270109201500 +0300" channel="S.Sport.Plus.5.tr">
+ <programme start="20270109181500 +0300" stop="20270109200000 +0300" channel="S.Sport.Plus.5.tr">
   <title lang="tr">Deportivo – Rayo Vallecano</title>
   <desc lang="tr">İspanya La Liga. Devam eden: Monza – Frosinone (İtalya Serie A); Köln – Freiburg (Almanya Bundesliga); Eintracht Frankfurt – Schalke 04 (Almanya Bundesliga); Hoffenheim – Elversberg (Almanya Bundesliga); Paderborn – Leipzig (Almanya Bundesliga); Stuttgart – Augsburg (Almanya Bundesliga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227150000 +0300" stop="20261227153000 +0300" channel="S.Sport.Plus.6.tr">
-  <title lang="tr">Hearts – Hibernian</title>
-  <desc lang="tr">İskoçya Premier Lig.</desc>
+ <programme start="20270109200000 +0300" stop="20270109203000 +0300" channel="S.Sport.Plus.5.tr">
+  <title lang="tr">Roma – Milan</title>
+  <desc lang="tr">İtalya Serie A. Devam eden: Deportivo – Rayo Vallecano (İspanya La Liga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227153000 +0300" stop="20261227163000 +0300" channel="S.Sport.Plus.6.tr">
-  <title lang="tr">A.Gawlas – J.Wattimena</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Hearts – Hibernian (İskoçya Premier Lig).</desc>
+ <programme start="20270109203000 +0300" stop="20270109223000 +0300" channel="S.Sport.Plus.5.tr">
+  <title lang="tr">Monchengladbach – Bayern Münih</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Roma – Milan (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227171500 +0300" stop="20261227181500 +0300" channel="S.Sport.Plus.6.tr">
-  <title lang="tr">C.Dekker – K.Doets</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270109224500 +0300" stop="20270109230000 +0300" channel="S.Sport.Plus.5.tr">
+  <title lang="tr">Bologna – Genoa</title>
+  <desc lang="tr">İtalya Serie A.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227184500 +0300" stop="20261227194500 +0300" channel="S.Sport.Plus.6.tr">
-  <title lang="tr">C.Rydz – R.Cross</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270109230000 +0300" stop="20270110010000 +0300" channel="S.Sport.Plus.5.tr">
+  <title lang="tr">Real Madrid – Levante</title>
+  <desc lang="tr">İspanya La Liga. Devam eden: Bologna – Genoa (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227210000 +0300" stop="20261227220000 +0300" channel="S.Sport.Plus.6.tr">
-  <title lang="tr">Pittsburgh Steelers – Carolina Panthers</title>
-  <desc lang="tr">NFL. Aynı saatte: NFL Red Zone (Spor Programi).</desc>
+ <programme start="20270110143000 +0300" stop="20270110160000 +0300" channel="S.Sport.Plus.5.tr">
+  <title lang="tr">Como – Lazio</title>
+  <desc lang="tr">İtalya Serie A.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227220000 +0300" stop="20261227230000 +0300" channel="S.Sport.Plus.6.tr">
-  <title lang="tr">M.Schindler – K.Ratajski</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL).</desc>
+ <programme start="20270110160000 +0300" stop="20270110170000 +0300" channel="S.Sport.Plus.5.tr">
+  <title lang="tr">Alaves – Real Sociedad</title>
+  <desc lang="tr">İspanya La Liga. Devam eden: Como – Lazio (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227233000 +0300" stop="20261227234500 +0300" channel="S.Sport.Plus.6.tr">
-  <title lang="tr">Houston Rockets – OKC Thunder</title>
-  <desc lang="tr">NBA. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL).</desc>
+ <programme start="20270110170000 +0300" stop="20270110173000 +0300" channel="S.Sport.Plus.5.tr">
+  <title lang="tr">Fiorentina – Lecce</title>
+  <desc lang="tr">İtalya Serie A. Aynı saatte: Parma – Venezia (İtalya Serie A). Devam eden: Alaves – Real Sociedad (İspanya La Liga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227234500 +0300" stop="20261228002500 +0300" channel="S.Sport.Plus.6.tr">
-  <title lang="tr">B.Greaves – J.Drayton</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); Houston Rockets – OKC Thunder (NBA).</desc>
+ <programme start="20270110173000 +0300" stop="20270110193000 +0300" channel="S.Sport.Plus.5.tr">
+  <title lang="tr">Werder Bremen – Union Berlin</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Alaves – Real Sociedad (İspanya La Liga); Fiorentina – Lecce (İtalya Serie A); Parma – Venezia (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228002500 +0300" stop="20261228011500 +0300" channel="S.Sport.Plus.6.tr">
   <title lang="tr">Kansas Chiefs – SF 49ers</title>
-  <desc lang="tr">NFL. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); Houston Rockets – OKC Thunder (NBA); B.Greaves – J.Drayton (PDC Dünya Dart Şampiyonasi).</desc>
+  <desc lang="tr">NFL.</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228011500 +0300" stop="20261228021500 +0300" channel="S.Sport.Plus.6.tr">
   <title lang="tr">L.Littler – S.Williams</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Houston Rockets – OKC Thunder (NBA); Kansas Chiefs – SF 49ers (NFL).</desc>
+  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Kansas Chiefs – SF 49ers (NFL).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228153000 +0300" stop="20261228163000 +0300" channel="S.Sport.Plus.6.tr">
@@ -145348,59 +144727,59 @@
   <desc lang="tr">Almanya Bundesliga. Aynı saatte: Eintracht Frankfurt – Schalke 04 (Almanya Bundesliga); Hoffenheim – Elversberg (Almanya Bundesliga); Paderborn – Leipzig (Almanya Bundesliga); Stuttgart – Augsburg (Almanya Bundesliga). Devam eden: Atletico Madrid – Racing Santander (İspanya La Liga); Monza – Frosinone (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270109181500 +0300" stop="20270109201500 +0300" channel="S.Sport.Plus.6.tr">
+ <programme start="20270109181500 +0300" stop="20270109200000 +0300" channel="S.Sport.Plus.6.tr">
   <title lang="tr">Deportivo – Rayo Vallecano</title>
   <desc lang="tr">İspanya La Liga. Devam eden: Monza – Frosinone (İtalya Serie A); Köln – Freiburg (Almanya Bundesliga); Eintracht Frankfurt – Schalke 04 (Almanya Bundesliga); Hoffenheim – Elversberg (Almanya Bundesliga); Paderborn – Leipzig (Almanya Bundesliga); Stuttgart – Augsburg (Almanya Bundesliga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227150000 +0300" stop="20261227153000 +0300" channel="S.Sport.Plus.7.tr">
-  <title lang="tr">Hearts – Hibernian</title>
-  <desc lang="tr">İskoçya Premier Lig.</desc>
+ <programme start="20270109200000 +0300" stop="20270109203000 +0300" channel="S.Sport.Plus.6.tr">
+  <title lang="tr">Roma – Milan</title>
+  <desc lang="tr">İtalya Serie A. Devam eden: Deportivo – Rayo Vallecano (İspanya La Liga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227153000 +0300" stop="20261227163000 +0300" channel="S.Sport.Plus.7.tr">
-  <title lang="tr">A.Gawlas – J.Wattimena</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Hearts – Hibernian (İskoçya Premier Lig).</desc>
+ <programme start="20270109203000 +0300" stop="20270109223000 +0300" channel="S.Sport.Plus.6.tr">
+  <title lang="tr">Monchengladbach – Bayern Münih</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Roma – Milan (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227171500 +0300" stop="20261227181500 +0300" channel="S.Sport.Plus.7.tr">
-  <title lang="tr">C.Dekker – K.Doets</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270109224500 +0300" stop="20270109230000 +0300" channel="S.Sport.Plus.6.tr">
+  <title lang="tr">Bologna – Genoa</title>
+  <desc lang="tr">İtalya Serie A.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227184500 +0300" stop="20261227194500 +0300" channel="S.Sport.Plus.7.tr">
-  <title lang="tr">C.Rydz – R.Cross</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270109230000 +0300" stop="20270110010000 +0300" channel="S.Sport.Plus.6.tr">
+  <title lang="tr">Real Madrid – Levante</title>
+  <desc lang="tr">İspanya La Liga. Devam eden: Bologna – Genoa (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227210000 +0300" stop="20261227220000 +0300" channel="S.Sport.Plus.7.tr">
-  <title lang="tr">Pittsburgh Steelers – Carolina Panthers</title>
-  <desc lang="tr">NFL. Aynı saatte: NFL Red Zone (Spor Programi).</desc>
+ <programme start="20270110143000 +0300" stop="20270110160000 +0300" channel="S.Sport.Plus.6.tr">
+  <title lang="tr">Como – Lazio</title>
+  <desc lang="tr">İtalya Serie A.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227220000 +0300" stop="20261227230000 +0300" channel="S.Sport.Plus.7.tr">
-  <title lang="tr">M.Schindler – K.Ratajski</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL).</desc>
+ <programme start="20270110160000 +0300" stop="20270110170000 +0300" channel="S.Sport.Plus.6.tr">
+  <title lang="tr">Alaves – Real Sociedad</title>
+  <desc lang="tr">İspanya La Liga. Devam eden: Como – Lazio (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227233000 +0300" stop="20261227234500 +0300" channel="S.Sport.Plus.7.tr">
-  <title lang="tr">Houston Rockets – OKC Thunder</title>
-  <desc lang="tr">NBA. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL).</desc>
+ <programme start="20270110170000 +0300" stop="20270110173000 +0300" channel="S.Sport.Plus.6.tr">
+  <title lang="tr">Fiorentina – Lecce</title>
+  <desc lang="tr">İtalya Serie A. Aynı saatte: Parma – Venezia (İtalya Serie A). Devam eden: Alaves – Real Sociedad (İspanya La Liga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227234500 +0300" stop="20261228002500 +0300" channel="S.Sport.Plus.7.tr">
-  <title lang="tr">B.Greaves – J.Drayton</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); Houston Rockets – OKC Thunder (NBA).</desc>
+ <programme start="20270110173000 +0300" stop="20270110193000 +0300" channel="S.Sport.Plus.6.tr">
+  <title lang="tr">Werder Bremen – Union Berlin</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Alaves – Real Sociedad (İspanya La Liga); Fiorentina – Lecce (İtalya Serie A); Parma – Venezia (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228002500 +0300" stop="20261228011500 +0300" channel="S.Sport.Plus.7.tr">
   <title lang="tr">Kansas Chiefs – SF 49ers</title>
-  <desc lang="tr">NFL. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); Houston Rockets – OKC Thunder (NBA); B.Greaves – J.Drayton (PDC Dünya Dart Şampiyonasi).</desc>
+  <desc lang="tr">NFL.</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228011500 +0300" stop="20261228021500 +0300" channel="S.Sport.Plus.7.tr">
   <title lang="tr">L.Littler – S.Williams</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Houston Rockets – OKC Thunder (NBA); Kansas Chiefs – SF 49ers (NFL).</desc>
+  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Kansas Chiefs – SF 49ers (NFL).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228153000 +0300" stop="20261228163000 +0300" channel="S.Sport.Plus.7.tr">
@@ -145833,59 +145212,59 @@
   <desc lang="tr">Almanya Bundesliga. Aynı saatte: Eintracht Frankfurt – Schalke 04 (Almanya Bundesliga); Hoffenheim – Elversberg (Almanya Bundesliga); Paderborn – Leipzig (Almanya Bundesliga); Stuttgart – Augsburg (Almanya Bundesliga). Devam eden: Atletico Madrid – Racing Santander (İspanya La Liga); Monza – Frosinone (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270109181500 +0300" stop="20270109201500 +0300" channel="S.Sport.Plus.7.tr">
+ <programme start="20270109181500 +0300" stop="20270109200000 +0300" channel="S.Sport.Plus.7.tr">
   <title lang="tr">Deportivo – Rayo Vallecano</title>
   <desc lang="tr">İspanya La Liga. Devam eden: Monza – Frosinone (İtalya Serie A); Köln – Freiburg (Almanya Bundesliga); Eintracht Frankfurt – Schalke 04 (Almanya Bundesliga); Hoffenheim – Elversberg (Almanya Bundesliga); Paderborn – Leipzig (Almanya Bundesliga); Stuttgart – Augsburg (Almanya Bundesliga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227150000 +0300" stop="20261227153000 +0300" channel="S.Sport.Plus.8.tr">
-  <title lang="tr">Hearts – Hibernian</title>
-  <desc lang="tr">İskoçya Premier Lig.</desc>
+ <programme start="20270109200000 +0300" stop="20270109203000 +0300" channel="S.Sport.Plus.7.tr">
+  <title lang="tr">Roma – Milan</title>
+  <desc lang="tr">İtalya Serie A. Devam eden: Deportivo – Rayo Vallecano (İspanya La Liga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227153000 +0300" stop="20261227163000 +0300" channel="S.Sport.Plus.8.tr">
-  <title lang="tr">A.Gawlas – J.Wattimena</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Hearts – Hibernian (İskoçya Premier Lig).</desc>
+ <programme start="20270109203000 +0300" stop="20270109223000 +0300" channel="S.Sport.Plus.7.tr">
+  <title lang="tr">Monchengladbach – Bayern Münih</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Roma – Milan (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227171500 +0300" stop="20261227181500 +0300" channel="S.Sport.Plus.8.tr">
-  <title lang="tr">C.Dekker – K.Doets</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270109224500 +0300" stop="20270109230000 +0300" channel="S.Sport.Plus.7.tr">
+  <title lang="tr">Bologna – Genoa</title>
+  <desc lang="tr">İtalya Serie A.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227184500 +0300" stop="20261227194500 +0300" channel="S.Sport.Plus.8.tr">
-  <title lang="tr">C.Rydz – R.Cross</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270109230000 +0300" stop="20270110010000 +0300" channel="S.Sport.Plus.7.tr">
+  <title lang="tr">Real Madrid – Levante</title>
+  <desc lang="tr">İspanya La Liga. Devam eden: Bologna – Genoa (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227210000 +0300" stop="20261227220000 +0300" channel="S.Sport.Plus.8.tr">
-  <title lang="tr">Pittsburgh Steelers – Carolina Panthers</title>
-  <desc lang="tr">NFL. Aynı saatte: NFL Red Zone (Spor Programi).</desc>
+ <programme start="20270110143000 +0300" stop="20270110160000 +0300" channel="S.Sport.Plus.7.tr">
+  <title lang="tr">Como – Lazio</title>
+  <desc lang="tr">İtalya Serie A.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227220000 +0300" stop="20261227230000 +0300" channel="S.Sport.Plus.8.tr">
-  <title lang="tr">M.Schindler – K.Ratajski</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL).</desc>
+ <programme start="20270110160000 +0300" stop="20270110170000 +0300" channel="S.Sport.Plus.7.tr">
+  <title lang="tr">Alaves – Real Sociedad</title>
+  <desc lang="tr">İspanya La Liga. Devam eden: Como – Lazio (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227233000 +0300" stop="20261227234500 +0300" channel="S.Sport.Plus.8.tr">
-  <title lang="tr">Houston Rockets – OKC Thunder</title>
-  <desc lang="tr">NBA. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL).</desc>
+ <programme start="20270110170000 +0300" stop="20270110173000 +0300" channel="S.Sport.Plus.7.tr">
+  <title lang="tr">Fiorentina – Lecce</title>
+  <desc lang="tr">İtalya Serie A. Aynı saatte: Parma – Venezia (İtalya Serie A). Devam eden: Alaves – Real Sociedad (İspanya La Liga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227234500 +0300" stop="20261228002500 +0300" channel="S.Sport.Plus.8.tr">
-  <title lang="tr">B.Greaves – J.Drayton</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); Houston Rockets – OKC Thunder (NBA).</desc>
+ <programme start="20270110173000 +0300" stop="20270110193000 +0300" channel="S.Sport.Plus.7.tr">
+  <title lang="tr">Werder Bremen – Union Berlin</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Alaves – Real Sociedad (İspanya La Liga); Fiorentina – Lecce (İtalya Serie A); Parma – Venezia (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228002500 +0300" stop="20261228011500 +0300" channel="S.Sport.Plus.8.tr">
   <title lang="tr">Kansas Chiefs – SF 49ers</title>
-  <desc lang="tr">NFL. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); Houston Rockets – OKC Thunder (NBA); B.Greaves – J.Drayton (PDC Dünya Dart Şampiyonasi).</desc>
+  <desc lang="tr">NFL.</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228011500 +0300" stop="20261228021500 +0300" channel="S.Sport.Plus.8.tr">
   <title lang="tr">L.Littler – S.Williams</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Houston Rockets – OKC Thunder (NBA); Kansas Chiefs – SF 49ers (NFL).</desc>
+  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Kansas Chiefs – SF 49ers (NFL).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228153000 +0300" stop="20261228163000 +0300" channel="S.Sport.Plus.8.tr">
@@ -146318,59 +145697,59 @@
   <desc lang="tr">Almanya Bundesliga. Aynı saatte: Eintracht Frankfurt – Schalke 04 (Almanya Bundesliga); Hoffenheim – Elversberg (Almanya Bundesliga); Paderborn – Leipzig (Almanya Bundesliga); Stuttgart – Augsburg (Almanya Bundesliga). Devam eden: Atletico Madrid – Racing Santander (İspanya La Liga); Monza – Frosinone (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270109181500 +0300" stop="20270109201500 +0300" channel="S.Sport.Plus.8.tr">
+ <programme start="20270109181500 +0300" stop="20270109200000 +0300" channel="S.Sport.Plus.8.tr">
   <title lang="tr">Deportivo – Rayo Vallecano</title>
   <desc lang="tr">İspanya La Liga. Devam eden: Monza – Frosinone (İtalya Serie A); Köln – Freiburg (Almanya Bundesliga); Eintracht Frankfurt – Schalke 04 (Almanya Bundesliga); Hoffenheim – Elversberg (Almanya Bundesliga); Paderborn – Leipzig (Almanya Bundesliga); Stuttgart – Augsburg (Almanya Bundesliga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227150000 +0300" stop="20261227153000 +0300" channel="S.Sport.Plus.9.tr">
-  <title lang="tr">Hearts – Hibernian</title>
-  <desc lang="tr">İskoçya Premier Lig.</desc>
+ <programme start="20270109200000 +0300" stop="20270109203000 +0300" channel="S.Sport.Plus.8.tr">
+  <title lang="tr">Roma – Milan</title>
+  <desc lang="tr">İtalya Serie A. Devam eden: Deportivo – Rayo Vallecano (İspanya La Liga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227153000 +0300" stop="20261227163000 +0300" channel="S.Sport.Plus.9.tr">
-  <title lang="tr">A.Gawlas – J.Wattimena</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Hearts – Hibernian (İskoçya Premier Lig).</desc>
+ <programme start="20270109203000 +0300" stop="20270109223000 +0300" channel="S.Sport.Plus.8.tr">
+  <title lang="tr">Monchengladbach – Bayern Münih</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Roma – Milan (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227171500 +0300" stop="20261227181500 +0300" channel="S.Sport.Plus.9.tr">
-  <title lang="tr">C.Dekker – K.Doets</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270109224500 +0300" stop="20270109230000 +0300" channel="S.Sport.Plus.8.tr">
+  <title lang="tr">Bologna – Genoa</title>
+  <desc lang="tr">İtalya Serie A.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227184500 +0300" stop="20261227194500 +0300" channel="S.Sport.Plus.9.tr">
-  <title lang="tr">C.Rydz – R.Cross</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270109230000 +0300" stop="20270110010000 +0300" channel="S.Sport.Plus.8.tr">
+  <title lang="tr">Real Madrid – Levante</title>
+  <desc lang="tr">İspanya La Liga. Devam eden: Bologna – Genoa (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227210000 +0300" stop="20261227220000 +0300" channel="S.Sport.Plus.9.tr">
-  <title lang="tr">Pittsburgh Steelers – Carolina Panthers</title>
-  <desc lang="tr">NFL. Aynı saatte: NFL Red Zone (Spor Programi).</desc>
+ <programme start="20270110143000 +0300" stop="20270110160000 +0300" channel="S.Sport.Plus.8.tr">
+  <title lang="tr">Como – Lazio</title>
+  <desc lang="tr">İtalya Serie A.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227220000 +0300" stop="20261227230000 +0300" channel="S.Sport.Plus.9.tr">
-  <title lang="tr">M.Schindler – K.Ratajski</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL).</desc>
+ <programme start="20270110160000 +0300" stop="20270110170000 +0300" channel="S.Sport.Plus.8.tr">
+  <title lang="tr">Alaves – Real Sociedad</title>
+  <desc lang="tr">İspanya La Liga. Devam eden: Como – Lazio (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227233000 +0300" stop="20261227234500 +0300" channel="S.Sport.Plus.9.tr">
-  <title lang="tr">Houston Rockets – OKC Thunder</title>
-  <desc lang="tr">NBA. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL).</desc>
+ <programme start="20270110170000 +0300" stop="20270110173000 +0300" channel="S.Sport.Plus.8.tr">
+  <title lang="tr">Fiorentina – Lecce</title>
+  <desc lang="tr">İtalya Serie A. Aynı saatte: Parma – Venezia (İtalya Serie A). Devam eden: Alaves – Real Sociedad (İspanya La Liga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227234500 +0300" stop="20261228002500 +0300" channel="S.Sport.Plus.9.tr">
-  <title lang="tr">B.Greaves – J.Drayton</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); Houston Rockets – OKC Thunder (NBA).</desc>
+ <programme start="20270110173000 +0300" stop="20270110193000 +0300" channel="S.Sport.Plus.8.tr">
+  <title lang="tr">Werder Bremen – Union Berlin</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Alaves – Real Sociedad (İspanya La Liga); Fiorentina – Lecce (İtalya Serie A); Parma – Venezia (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228002500 +0300" stop="20261228011500 +0300" channel="S.Sport.Plus.9.tr">
   <title lang="tr">Kansas Chiefs – SF 49ers</title>
-  <desc lang="tr">NFL. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); Houston Rockets – OKC Thunder (NBA); B.Greaves – J.Drayton (PDC Dünya Dart Şampiyonasi).</desc>
+  <desc lang="tr">NFL.</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228011500 +0300" stop="20261228021500 +0300" channel="S.Sport.Plus.9.tr">
   <title lang="tr">L.Littler – S.Williams</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Houston Rockets – OKC Thunder (NBA); Kansas Chiefs – SF 49ers (NFL).</desc>
+  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Kansas Chiefs – SF 49ers (NFL).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228153000 +0300" stop="20261228163000 +0300" channel="S.Sport.Plus.9.tr">
@@ -146803,59 +146182,59 @@
   <desc lang="tr">Almanya Bundesliga. Aynı saatte: Eintracht Frankfurt – Schalke 04 (Almanya Bundesliga); Hoffenheim – Elversberg (Almanya Bundesliga); Paderborn – Leipzig (Almanya Bundesliga); Stuttgart – Augsburg (Almanya Bundesliga). Devam eden: Atletico Madrid – Racing Santander (İspanya La Liga); Monza – Frosinone (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270109181500 +0300" stop="20270109201500 +0300" channel="S.Sport.Plus.9.tr">
+ <programme start="20270109181500 +0300" stop="20270109200000 +0300" channel="S.Sport.Plus.9.tr">
   <title lang="tr">Deportivo – Rayo Vallecano</title>
   <desc lang="tr">İspanya La Liga. Devam eden: Monza – Frosinone (İtalya Serie A); Köln – Freiburg (Almanya Bundesliga); Eintracht Frankfurt – Schalke 04 (Almanya Bundesliga); Hoffenheim – Elversberg (Almanya Bundesliga); Paderborn – Leipzig (Almanya Bundesliga); Stuttgart – Augsburg (Almanya Bundesliga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227150000 +0300" stop="20261227153000 +0300" channel="S.Sport.Plus.10.tr">
-  <title lang="tr">Hearts – Hibernian</title>
-  <desc lang="tr">İskoçya Premier Lig.</desc>
+ <programme start="20270109200000 +0300" stop="20270109203000 +0300" channel="S.Sport.Plus.9.tr">
+  <title lang="tr">Roma – Milan</title>
+  <desc lang="tr">İtalya Serie A. Devam eden: Deportivo – Rayo Vallecano (İspanya La Liga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227153000 +0300" stop="20261227163000 +0300" channel="S.Sport.Plus.10.tr">
-  <title lang="tr">A.Gawlas – J.Wattimena</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Hearts – Hibernian (İskoçya Premier Lig).</desc>
+ <programme start="20270109203000 +0300" stop="20270109223000 +0300" channel="S.Sport.Plus.9.tr">
+  <title lang="tr">Monchengladbach – Bayern Münih</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Roma – Milan (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227171500 +0300" stop="20261227181500 +0300" channel="S.Sport.Plus.10.tr">
-  <title lang="tr">C.Dekker – K.Doets</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270109224500 +0300" stop="20270109230000 +0300" channel="S.Sport.Plus.9.tr">
+  <title lang="tr">Bologna – Genoa</title>
+  <desc lang="tr">İtalya Serie A.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227184500 +0300" stop="20261227194500 +0300" channel="S.Sport.Plus.10.tr">
-  <title lang="tr">C.Rydz – R.Cross</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
+ <programme start="20270109230000 +0300" stop="20270110010000 +0300" channel="S.Sport.Plus.9.tr">
+  <title lang="tr">Real Madrid – Levante</title>
+  <desc lang="tr">İspanya La Liga. Devam eden: Bologna – Genoa (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227210000 +0300" stop="20261227220000 +0300" channel="S.Sport.Plus.10.tr">
-  <title lang="tr">Pittsburgh Steelers – Carolina Panthers</title>
-  <desc lang="tr">NFL. Aynı saatte: NFL Red Zone (Spor Programi).</desc>
+ <programme start="20270110143000 +0300" stop="20270110160000 +0300" channel="S.Sport.Plus.9.tr">
+  <title lang="tr">Como – Lazio</title>
+  <desc lang="tr">İtalya Serie A.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227220000 +0300" stop="20261227230000 +0300" channel="S.Sport.Plus.10.tr">
-  <title lang="tr">M.Schindler – K.Ratajski</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL).</desc>
+ <programme start="20270110160000 +0300" stop="20270110170000 +0300" channel="S.Sport.Plus.9.tr">
+  <title lang="tr">Alaves – Real Sociedad</title>
+  <desc lang="tr">İspanya La Liga. Devam eden: Como – Lazio (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227233000 +0300" stop="20261227234500 +0300" channel="S.Sport.Plus.10.tr">
-  <title lang="tr">Houston Rockets – OKC Thunder</title>
-  <desc lang="tr">NBA. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL).</desc>
+ <programme start="20270110170000 +0300" stop="20270110173000 +0300" channel="S.Sport.Plus.9.tr">
+  <title lang="tr">Fiorentina – Lecce</title>
+  <desc lang="tr">İtalya Serie A. Aynı saatte: Parma – Venezia (İtalya Serie A). Devam eden: Alaves – Real Sociedad (İspanya La Liga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261227234500 +0300" stop="20261228002500 +0300" channel="S.Sport.Plus.10.tr">
-  <title lang="tr">B.Greaves – J.Drayton</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); Houston Rockets – OKC Thunder (NBA).</desc>
+ <programme start="20270110173000 +0300" stop="20270110193000 +0300" channel="S.Sport.Plus.9.tr">
+  <title lang="tr">Werder Bremen – Union Berlin</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Alaves – Real Sociedad (İspanya La Liga); Fiorentina – Lecce (İtalya Serie A); Parma – Venezia (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228002500 +0300" stop="20261228011500 +0300" channel="S.Sport.Plus.10.tr">
   <title lang="tr">Kansas Chiefs – SF 49ers</title>
-  <desc lang="tr">NFL. Devam eden: Pittsburgh Steelers – Carolina Panthers (NFL); Houston Rockets – OKC Thunder (NBA); B.Greaves – J.Drayton (PDC Dünya Dart Şampiyonasi).</desc>
+  <desc lang="tr">NFL.</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228011500 +0300" stop="20261228021500 +0300" channel="S.Sport.Plus.10.tr">
   <title lang="tr">L.Littler – S.Williams</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Houston Rockets – OKC Thunder (NBA); Kansas Chiefs – SF 49ers (NFL).</desc>
+  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Kansas Chiefs – SF 49ers (NFL).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261228153000 +0300" stop="20261228163000 +0300" channel="S.Sport.Plus.10.tr">
@@ -147288,9 +146667,134 @@
   <desc lang="tr">Almanya Bundesliga. Aynı saatte: Eintracht Frankfurt – Schalke 04 (Almanya Bundesliga); Hoffenheim – Elversberg (Almanya Bundesliga); Paderborn – Leipzig (Almanya Bundesliga); Stuttgart – Augsburg (Almanya Bundesliga). Devam eden: Atletico Madrid – Racing Santander (İspanya La Liga); Monza – Frosinone (İtalya Serie A).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270109181500 +0300" stop="20270109201500 +0300" channel="S.Sport.Plus.10.tr">
+ <programme start="20270109181500 +0300" stop="20270109200000 +0300" channel="S.Sport.Plus.10.tr">
   <title lang="tr">Deportivo – Rayo Vallecano</title>
   <desc lang="tr">İspanya La Liga. Devam eden: Monza – Frosinone (İtalya Serie A); Köln – Freiburg (Almanya Bundesliga); Eintracht Frankfurt – Schalke 04 (Almanya Bundesliga); Hoffenheim – Elversberg (Almanya Bundesliga); Paderborn – Leipzig (Almanya Bundesliga); Stuttgart – Augsburg (Almanya Bundesliga).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270109200000 +0300" stop="20270109203000 +0300" channel="S.Sport.Plus.10.tr">
+  <title lang="tr">Roma – Milan</title>
+  <desc lang="tr">İtalya Serie A. Devam eden: Deportivo – Rayo Vallecano (İspanya La Liga).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270109203000 +0300" stop="20270109223000 +0300" channel="S.Sport.Plus.10.tr">
+  <title lang="tr">Monchengladbach – Bayern Münih</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Roma – Milan (İtalya Serie A).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270109224500 +0300" stop="20270109230000 +0300" channel="S.Sport.Plus.10.tr">
+  <title lang="tr">Bologna – Genoa</title>
+  <desc lang="tr">İtalya Serie A.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270109230000 +0300" stop="20270110010000 +0300" channel="S.Sport.Plus.10.tr">
+  <title lang="tr">Real Madrid – Levante</title>
+  <desc lang="tr">İspanya La Liga. Devam eden: Bologna – Genoa (İtalya Serie A).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270110143000 +0300" stop="20270110160000 +0300" channel="S.Sport.Plus.10.tr">
+  <title lang="tr">Como – Lazio</title>
+  <desc lang="tr">İtalya Serie A.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270110160000 +0300" stop="20270110170000 +0300" channel="S.Sport.Plus.10.tr">
+  <title lang="tr">Alaves – Real Sociedad</title>
+  <desc lang="tr">İspanya La Liga. Devam eden: Como – Lazio (İtalya Serie A).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270110170000 +0300" stop="20270110173000 +0300" channel="S.Sport.Plus.10.tr">
+  <title lang="tr">Fiorentina – Lecce</title>
+  <desc lang="tr">İtalya Serie A. Aynı saatte: Parma – Venezia (İtalya Serie A). Devam eden: Alaves – Real Sociedad (İspanya La Liga).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270110173000 +0300" stop="20270110193000 +0300" channel="S.Sport.Plus.10.tr">
+  <title lang="tr">Werder Bremen – Union Berlin</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Alaves – Real Sociedad (İspanya La Liga); Fiorentina – Lecce (İtalya Serie A); Parma – Venezia (İtalya Serie A).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261213193000 +0300" stop="20261213213000 +0300" channel="idman">
+  <title lang="tr">Coventry City 0 – 6 Aston Villa</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261213220000 +0300" stop="20261213230000 +0300" channel="idman">
+  <title lang="tr">Crystal Palace 2 – 1 Manchester United</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261213230000 +0300" stop="20261214010000 +0300" channel="idman">
+  <title lang="tr">Real Madrid 5 – 0 Osasuna</title>
+  <desc lang="tr">İspanya LaLiga.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261218223000 +0300" stop="20261219003000 +0300" channel="idman">
+  <title lang="tr">Bayern München 2 – 0 Werder Bremen</title>
+  <desc lang="tr">Almanya Bundesliga.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261219153000 +0300" stop="20261219173000 +0300" channel="idman">
+  <title lang="tr">Brentford 1 – 4 Newcastle United</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261219181500 +0300" stop="20261219201500 +0300" channel="idman">
+  <title lang="tr">Valencia 0 – 2 Espanyol</title>
+  <desc lang="tr">İspanya LaLiga.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261219203000 +0300" stop="20261219223000 +0300" channel="idman">
+  <title lang="tr">Liverpool 2 – 1 Tottenham Hotspur</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261219230000 +0300" stop="20261220010000 +0300" channel="idman">
+  <title lang="tr">Barcelona 3 – 0 Real Sociedad</title>
+  <desc lang="tr">İspanya LaLiga.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261220140000 +0300" stop="20261220160000 +0300" channel="idman">
+  <title lang="tr">Zira 2 – 1 Turan-T</title>
+  <desc lang="tr">Azerbaycan Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261220170000 +0300" stop="20261220190000 +0300" channel="idman">
+  <title lang="tr">Brighton &amp; Hove Albion 4 – 0 Ipswich Town</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261220193000 +0300" stop="20261220213000 +0300" channel="idman">
+  <title lang="tr">Arsenal 3 – 2 Manchester United</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261220230000 +0300" stop="20261221010000 +0300" channel="idman">
+  <title lang="tr">Deportivo La Coruña 0 – 3 Real Madrid</title>
+  <desc lang="tr">İspanya LaLiga.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261221230000 +0300" stop="20261222010000 +0300" channel="idman">
+  <title lang="tr">Chelsea 0 – 2 Aston Villa</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226153000 +0300" stop="20261226173000 +0300" channel="idman">
+  <title lang="tr">Aston Villa 2 – 0 Leeds United</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226180000 +0300" stop="20261226200000 +0300" channel="idman">
+  <title lang="tr">Tottenham Hotspur 1 – 0 AFC Bournemouth</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226203000 +0300" stop="20261226223000 +0300" channel="idman">
+  <title lang="tr">Hull City 1 – 1 Liverpool</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226230000 +0300" stop="20261227010000 +0300" channel="idman">
+  <title lang="tr">Newcastle United 1 – 2 Manchester City</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261227040000 +0300" stop="20261227053000 +0300" channel="idman">
@@ -147380,6 +146884,91 @@
   <title lang="az">BasketBOL</title>
   <category lang="tr">Sport</category>
  </programme>
+ <programme start="20261213193000 +0300" stop="20261213213000 +0300" channel="Idman.az">
+  <title lang="tr">Coventry City 0 – 6 Aston Villa</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261213220000 +0300" stop="20261213230000 +0300" channel="Idman.az">
+  <title lang="tr">Crystal Palace 2 – 1 Manchester United</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261213230000 +0300" stop="20261214010000 +0300" channel="Idman.az">
+  <title lang="tr">Real Madrid 5 – 0 Osasuna</title>
+  <desc lang="tr">İspanya LaLiga.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261218223000 +0300" stop="20261219003000 +0300" channel="Idman.az">
+  <title lang="tr">Bayern München 2 – 0 Werder Bremen</title>
+  <desc lang="tr">Almanya Bundesliga.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261219153000 +0300" stop="20261219173000 +0300" channel="Idman.az">
+  <title lang="tr">Brentford 1 – 4 Newcastle United</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261219181500 +0300" stop="20261219201500 +0300" channel="Idman.az">
+  <title lang="tr">Valencia 0 – 2 Espanyol</title>
+  <desc lang="tr">İspanya LaLiga.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261219203000 +0300" stop="20261219223000 +0300" channel="Idman.az">
+  <title lang="tr">Liverpool 2 – 1 Tottenham Hotspur</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261219230000 +0300" stop="20261220010000 +0300" channel="Idman.az">
+  <title lang="tr">Barcelona 3 – 0 Real Sociedad</title>
+  <desc lang="tr">İspanya LaLiga.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261220140000 +0300" stop="20261220160000 +0300" channel="Idman.az">
+  <title lang="tr">Zira 2 – 1 Turan-T</title>
+  <desc lang="tr">Azerbaycan Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261220170000 +0300" stop="20261220190000 +0300" channel="Idman.az">
+  <title lang="tr">Brighton &amp; Hove Albion 4 – 0 Ipswich Town</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261220193000 +0300" stop="20261220213000 +0300" channel="Idman.az">
+  <title lang="tr">Arsenal 3 – 2 Manchester United</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261220230000 +0300" stop="20261221010000 +0300" channel="Idman.az">
+  <title lang="tr">Deportivo La Coruña 0 – 3 Real Madrid</title>
+  <desc lang="tr">İspanya LaLiga.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261221230000 +0300" stop="20261222010000 +0300" channel="Idman.az">
+  <title lang="tr">Chelsea 0 – 2 Aston Villa</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226153000 +0300" stop="20261226173000 +0300" channel="Idman.az">
+  <title lang="tr">Aston Villa 2 – 0 Leeds United</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226180000 +0300" stop="20261226200000 +0300" channel="Idman.az">
+  <title lang="tr">Tottenham Hotspur 1 – 0 AFC Bournemouth</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226203000 +0300" stop="20261226223000 +0300" channel="Idman.az">
+  <title lang="tr">Hull City 1 – 1 Liverpool</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226230000 +0300" stop="20261227010000 +0300" channel="Idman.az">
+  <title lang="tr">Newcastle United 1 – 2 Manchester City</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
  <programme start="20261227040000 +0300" stop="20261227053000 +0300" channel="Idman.az">
   <title lang="az">Dünya Çempionatı (1990)</title>
   <category lang="tr">Sport</category>
@@ -147467,6 +147056,91 @@
   <title lang="az">BasketBOL</title>
   <category lang="tr">Sport</category>
  </programme>
+ <programme start="20261213193000 +0300" stop="20261213213000 +0300" channel="IdmanTV.az">
+  <title lang="tr">Coventry City 0 – 6 Aston Villa</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261213220000 +0300" stop="20261213230000 +0300" channel="IdmanTV.az">
+  <title lang="tr">Crystal Palace 2 – 1 Manchester United</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261213230000 +0300" stop="20261214010000 +0300" channel="IdmanTV.az">
+  <title lang="tr">Real Madrid 5 – 0 Osasuna</title>
+  <desc lang="tr">İspanya LaLiga.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261218223000 +0300" stop="20261219003000 +0300" channel="IdmanTV.az">
+  <title lang="tr">Bayern München 2 – 0 Werder Bremen</title>
+  <desc lang="tr">Almanya Bundesliga.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261219153000 +0300" stop="20261219173000 +0300" channel="IdmanTV.az">
+  <title lang="tr">Brentford 1 – 4 Newcastle United</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261219181500 +0300" stop="20261219201500 +0300" channel="IdmanTV.az">
+  <title lang="tr">Valencia 0 – 2 Espanyol</title>
+  <desc lang="tr">İspanya LaLiga.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261219203000 +0300" stop="20261219223000 +0300" channel="IdmanTV.az">
+  <title lang="tr">Liverpool 2 – 1 Tottenham Hotspur</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261219230000 +0300" stop="20261220010000 +0300" channel="IdmanTV.az">
+  <title lang="tr">Barcelona 3 – 0 Real Sociedad</title>
+  <desc lang="tr">İspanya LaLiga.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261220140000 +0300" stop="20261220160000 +0300" channel="IdmanTV.az">
+  <title lang="tr">Zira 2 – 1 Turan-T</title>
+  <desc lang="tr">Azerbaycan Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261220170000 +0300" stop="20261220190000 +0300" channel="IdmanTV.az">
+  <title lang="tr">Brighton &amp; Hove Albion 4 – 0 Ipswich Town</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261220193000 +0300" stop="20261220213000 +0300" channel="IdmanTV.az">
+  <title lang="tr">Arsenal 3 – 2 Manchester United</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261220230000 +0300" stop="20261221010000 +0300" channel="IdmanTV.az">
+  <title lang="tr">Deportivo La Coruña 0 – 3 Real Madrid</title>
+  <desc lang="tr">İspanya LaLiga.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261221230000 +0300" stop="20261222010000 +0300" channel="IdmanTV.az">
+  <title lang="tr">Chelsea 0 – 2 Aston Villa</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226153000 +0300" stop="20261226173000 +0300" channel="IdmanTV.az">
+  <title lang="tr">Aston Villa 2 – 0 Leeds United</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226180000 +0300" stop="20261226200000 +0300" channel="IdmanTV.az">
+  <title lang="tr">Tottenham Hotspur 1 – 0 AFC Bournemouth</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226203000 +0300" stop="20261226223000 +0300" channel="IdmanTV.az">
+  <title lang="tr">Hull City 1 – 1 Liverpool</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226230000 +0300" stop="20261227010000 +0300" channel="IdmanTV.az">
+  <title lang="tr">Newcastle United 1 – 2 Manchester City</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
  <programme start="20261227040000 +0300" stop="20261227053000 +0300" channel="IdmanTV.az">
   <title lang="az">Dünya Çempionatı (1990)</title>
   <category lang="tr">Sport</category>
@@ -147552,6 +147226,91 @@
  </programme>
  <programme start="20261228030000 +0300" stop="20261228050000 +0300" channel="IdmanTV.az">
   <title lang="az">BasketBOL</title>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261213193000 +0300" stop="20261213213000 +0300" channel="idman-tv">
+  <title lang="tr">Coventry City 0 – 6 Aston Villa</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261213220000 +0300" stop="20261213230000 +0300" channel="idman-tv">
+  <title lang="tr">Crystal Palace 2 – 1 Manchester United</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261213230000 +0300" stop="20261214010000 +0300" channel="idman-tv">
+  <title lang="tr">Real Madrid 5 – 0 Osasuna</title>
+  <desc lang="tr">İspanya LaLiga.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261218223000 +0300" stop="20261219003000 +0300" channel="idman-tv">
+  <title lang="tr">Bayern München 2 – 0 Werder Bremen</title>
+  <desc lang="tr">Almanya Bundesliga.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261219153000 +0300" stop="20261219173000 +0300" channel="idman-tv">
+  <title lang="tr">Brentford 1 – 4 Newcastle United</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261219181500 +0300" stop="20261219201500 +0300" channel="idman-tv">
+  <title lang="tr">Valencia 0 – 2 Espanyol</title>
+  <desc lang="tr">İspanya LaLiga.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261219203000 +0300" stop="20261219223000 +0300" channel="idman-tv">
+  <title lang="tr">Liverpool 2 – 1 Tottenham Hotspur</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261219230000 +0300" stop="20261220010000 +0300" channel="idman-tv">
+  <title lang="tr">Barcelona 3 – 0 Real Sociedad</title>
+  <desc lang="tr">İspanya LaLiga.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261220140000 +0300" stop="20261220160000 +0300" channel="idman-tv">
+  <title lang="tr">Zira 2 – 1 Turan-T</title>
+  <desc lang="tr">Azerbaycan Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261220170000 +0300" stop="20261220190000 +0300" channel="idman-tv">
+  <title lang="tr">Brighton &amp; Hove Albion 4 – 0 Ipswich Town</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261220193000 +0300" stop="20261220213000 +0300" channel="idman-tv">
+  <title lang="tr">Arsenal 3 – 2 Manchester United</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261220230000 +0300" stop="20261221010000 +0300" channel="idman-tv">
+  <title lang="tr">Deportivo La Coruña 0 – 3 Real Madrid</title>
+  <desc lang="tr">İspanya LaLiga.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261221230000 +0300" stop="20261222010000 +0300" channel="idman-tv">
+  <title lang="tr">Chelsea 0 – 2 Aston Villa</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226153000 +0300" stop="20261226173000 +0300" channel="idman-tv">
+  <title lang="tr">Aston Villa 2 – 0 Leeds United</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226180000 +0300" stop="20261226200000 +0300" channel="idman-tv">
+  <title lang="tr">Tottenham Hotspur 1 – 0 AFC Bournemouth</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226203000 +0300" stop="20261226223000 +0300" channel="idman-tv">
+  <title lang="tr">Hull City 1 – 1 Liverpool</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20261226230000 +0300" stop="20261227010000 +0300" channel="idman-tv">
+  <title lang="tr">Newcastle United 1 – 2 Manchester City</title>
+  <desc lang="tr">İngiltere Premier Lig.</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20261227040000 +0300" stop="20261227053000 +0300" channel="idman-tv">

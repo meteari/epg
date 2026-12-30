@@ -21,6 +21,8 @@ SORULAR = [
     ("Film", "Bugün: 30 Aralık 2026 Çarşamba\nAçık sekme: Film\nİzleyicinin yazdığı: 90'lardan türk komedi filmleri"),
     ("Kanal", "Bugün: 30 Aralık 2026 Çarşamba\nAçık sekme: Kanal\nİzleyicinin yazdığı: galatasaray maçı hangi kanalda"),
     ("Tümü", "Bugün: 30 Aralık 2026 Çarşamba\nAçık sekme: Tümü\nİzleyicinin yazdığı: uzayda geçen zaman yolculuklu film christopher nolan"),
+    # TV'de arama penceresi cogu zaman "Kanal" sekmesinde acilir: film cumlesi o sekmeden de film olarak anlasilmali.
+    ("Kanal", "Bugün: 30 Aralık 2026 Çarşamba\nAçık sekme: Kanal\nİzleyicinin yazdığı: uzayda geçen zaman yolculuklu film"),
 ]
 
 

@@ -49,8 +49,9 @@ CIKTI = os.path.join(KOK, "spor-dunya.tsv.gz")
 
 MODEL = "claude-sonnet-5-6"
 # Model ya da yonerge degisince artar: onbellekteki eski surum sonuclar yeniden islenir (bkz. guncel()).
-# 1: Haiku 5.5.  2: Sonnet 5.6, ilk yonerge.  3: Sonnet 5.6; iki tarafi olmayan yayinlarda baslik yarisma adini tasir.
-SURUM = 3
+# 1: Haiku 5.5.  2: Sonnet 5.6, ilk yonerge.  3: iki tarafi olmayan yayinlarda baslik yarisma adini tasir.
+# 4: yabanci dildeki program adlari Turkceye cevrilir.
+SURUM = 4
 # Dolar / milyon belirtec (Anthropic fiyat sayfasi, 30 Aralik 2026): girdi, cikti, onbellekten okuma carpani.
 # Toplu islem yari fiyat. Eski model yalniz daha once gonderilmis toplu isin ucretini dogru saymak icin durur.
 FIYATLAR = {"claude-sonnet-5-6": (2.0, 10.0, 0.05), "claude-haiku-5-5": (0.10, 0.50, 0.10)}
@@ -99,7 +100,7 @@ Her satır için:
 - tr: TV'de görünecek Türkçe başlık, kısa ve rehber diliyle.
   - Karşılaşmalarda başlık "Ev - Deplasman" ile başlar ve ev ile dep alanlarındaki yazımın aynısını kullanır. Spor dalının adı ("Futbol:", "Košarka -", "Fußball") ve lig alanına yazdığın yarışma adı başlıkta tekrarlanmaz, çünkü uygulama onları kendi alanlarından gösterir. Hafta, tur, maç numarası, "Final", "Özet" gibi ek bilgi varsa virgülle sona eklenir: "Auxerre - Toulouse, 14. hafta". Lig alanını boş bıraktıysan başlıktaki yarışma ya da ülke bilgisini silme, virgülle sona ekle.
   - İki tarafı olmayan yarış, etap, tur ya da turnuva günü yayınlarında başlık yarışmanın adıyla başlar ve lig alanındaki yazımı kullanır: "ATP Hamburg: Final", "Formula 1: Monako GP, Sıralama Turları", "Mauritius Open: 4. Gün". Başlık tek başına okunduğunda ne olduğu anlaşılmalıdır; "Final" ya da "4. Gün" gibi bir başlık yalnız bırakılmaz.
-  - Diğer programlarda başlığın doğal Türkçesini yaz. Baştaki spor dalı etiketi yalnızca tekrar ise kaldırılır ("Futbol: Premier Lig Özetleri" için "Premier Lig Özetleri"). Program özel adlarını çevirme. Başlık zaten Türkçe ya da yalnız özel adsa olduğu gibi bırak.
+  - Diğer programlarda (haber, magazin, stüdyo, belgesel, özet) başlığı Türkçeye çevir, çünkü Türkiye'deki izleyici Sırpça, Yunanca, Almanca, İtalyanca ya da İngilizce bir program adını anlamayabilir: "Oni žive za fudbal" için "Futbol İçin Yaşayanlar", "Torparade, 14. Spieltag" için "Gol Geçidi, 14. Hafta", "Sport bez granica: Kinball" için "Sınır Tanımayan Spor: Kinball", "Calciomercato" için "Transfer Haberleri", "The Big Interview" için "Büyük Röportaj". Çevrilmeyenler: kanal ve marka adları (MUTV, Motorvision, NBA TV, Sky Sport News), kişi adları ve özgün adıyla bilinen film, dizi, belgesel ve oyun adları ("No Crossover: The Trial of Allen Iverson", "Fortnite"). Baştaki spor dalı etiketi yalnızca tekrar ise kaldırılır ("Futbol: Premier Lig Özetleri" için "Premier Lig Özetleri"). Başlık zaten Türkçe ya da yalnız özel adsa olduğu gibi bırak.
   - Başlıkta ve açıklamada olmayan bir bilgi ekleme.
 - canli: metin yayının canlı olduğunu açıkça söylüyorsa "canli" (LIVE, DIRECT, EN DIRECT, DIRETTA, ΖΩΝΤΑΝΑ, UŽIVO, مباشر gibi işaretler). Tekrar, bant yayın ya da özet olduğunu söylüyorsa "tekrar" (replay, repeat, highlights, snimak, repriza, μαγνητοσκοπημένο, özet, (R) gibi). İkisi de yazmıyorsa "belirsiz". Uygulama bu alana güvenerek "canlı" rozeti gösterir; bu yüzden yalnız metinde yazana bak, maç olduğu için canlı sayma.
 
@@ -108,8 +109,8 @@ Lig adları (lig alanı):
 - Şu yarışmalar her zaman tam olarak böyle yazılır.
   Futbol: Premier Lig, Championship, FA Cup, İngiltere Lig Kupası, La Liga, Kral Kupası, Serie A, İtalya Kupası, Bundesliga, 2. Bundesliga, Almanya Kupası, Ligue 1, Ligue 2, Fransa Kupası, Eredivisie, Süper Lig, Türkiye Kupası, MLS, Şampiyonlar Ligi, Avrupa Ligi, Konferans Ligi, UEFA Süper Kupa, Uluslar Ligi, Dünya Kupası, Dünya Kupası Elemeleri, Avrupa Şampiyonası, Avrupa Şampiyonası Elemeleri, Afrika Uluslar Kupası, Copa Libertadores, Copa Sudamericana, CAF Şampiyonlar Ligi, CAF Konfederasyon Kupası, AFC Şampiyonlar Ligi Elit, AFC Şampiyonlar Ligi 2, Kulüpler Dünya Kupası, Kadınlar Şampiyonlar Ligi.
   Basketbol: NBA, EuroLeague, EuroCup, FIBA Şampiyonlar Ligi, ABA Ligi, ABA 2. Ligi, VTB Ligi, NCAA.
-  Diğer dallar: NFL, NHL, MLB, Formula 1, Formula 2, Formula 3, MotoGP, Moto2, Moto3, WRC, DTM, NASCAR, IndyCar, UFC, EHF Şampiyonlar Ligi, EHF Avrupa Ligi, CEV Şampiyonlar Ligi, Elmas Ligi, Wimbledon, Roland Garros, ABD Açık, Avustralya Açık, ATP Finalleri, WTA Finalleri.
-- Listede olmayan ülke yarışmalarında ülkenin Türkçe adıyla şu kalıplar kullanılır: futbolda en üst lig "Yunanistan Ligi", ikinci lig "Yunanistan 2. Ligi", kupa "Yunanistan Kupası", süper kupa "Yunanistan Süper Kupası"; diğer dallarda "İspanya Basketbol Ligi", "İtalya Voleybol Ligi", "Almanya Hentbol Ligi", "Sırbistan Basketbol Kupası". Yerel adlar (Liga Portugal, HNL, Super liga Srbije, Liga ACB, Stoiximan Super League, Ekstraklasa) bu kalıba çevrilir. UEFA, FIFA gibi ön ekler yalnız yukarıdaki listede yazıyorsa kullanılır.
+  Diğer dallar: NFL, NHL, MLB, Formula 1, Formula 2, Formula 3, MotoGP, Moto2, Moto3, WRC, DTM, NASCAR, IndyCar, UFC, EHF Şampiyonlar Ligi, EHF Avrupa Ligi, CEV Şampiyonlar Ligi, Elmas Ligi, Wimbledon, Roland Garros, ABD Açık, Avustralya Açık, ATP Finalleri, WTA Finalleri, Next Gen ATP Finalleri.
+- Listede olmayan ülke yarışmalarında ülkenin Türkçe adıyla şu kalıplar kullanılır: futbolda en üst lig "Yunanistan Ligi", ikinci lig "Yunanistan 2. Ligi", kupa "Yunanistan Kupası", süper kupa "Yunanistan Süper Kupası"; diğer dallarda "İspanya Basketbol Ligi", "İtalya Voleybol Ligi", "Almanya Hentbol Ligi", "Sırbistan Basketbol Kupası". Yerel adlar (Liga Portugal, HNL, Super liga Srbije, Liga ACB, Stoiximan Super League, Ekstraklasa) bu kalıba çevrilir. Kıbrıs Rum kesiminin yarışmalarında ülke adı "Güney Kıbrıs" yazılır ("Güney Kıbrıs Ligi", "Güney Kıbrıs Basketbol Ligi"). UEFA, FIFA gibi ön ekler yalnız yukarıdaki listede yazıyorsa kullanılır.
 - Tenis turnuvalarında dizi ve şehir yazılır: "ATP Şanghay", "WTA Pekin", "ATP Paris". Liste dışı diğer turnuva ve organizasyonlarda Türkiye'de bilinen adı, yoksa kendi özel adını yaz.
 
 Takım ve sporcu adları (ev, dep ve başlık):
@@ -348,6 +349,9 @@ LIG_ADLARI = {
     "dfb-pokal": "Almanya Kupası", "dfb pokal": "Almanya Kupası",
     "liga acb": "İspanya Basketbol Ligi", "acb ligi": "İspanya Basketbol Ligi", "acb": "İspanya Basketbol Ligi",
     "aba 2. lig": "ABA 2. Ligi", "2. aba ligi": "ABA 2. Ligi", "aba ligi 2": "ABA 2. Ligi", "aba lig": "ABA Ligi",
+    "kıbrıs ligi": "Güney Kıbrıs Ligi", "kıbrıs 1. ligi": "Güney Kıbrıs Ligi", "kıbrıs birinci ligi": "Güney Kıbrıs Ligi",
+    "kıbrıs 2. ligi": "Güney Kıbrıs 2. Ligi", "kıbrıs kupası": "Güney Kıbrıs Kupası",
+    "kıbrıs basketbol ligi": "Güney Kıbrıs Basketbol Ligi", "next gen atp finals": "Next Gen ATP Finalleri",
     "fifa dünya kupası": "Dünya Kupası", "fifa kulüpler dünya kupası": "Kulüpler Dünya Kupası",
     "f1": "Formula 1", "f2": "Formula 2", "f3": "Formula 3", "dünya ralli şampiyonası": "WRC",
     "us open": "ABD Açık", "amerika açık": "ABD Açık", "australian open": "Avustralya Açık",
@@ -383,10 +387,11 @@ def sade(metin):
 
 
 def guncel(kayit):
-    """Onbellekteki sonuc yeniden islenmeden kullanilir mi? Surum 2 yalniz iki tarafi olmayan ve ligi yazilmis
-    yayinlarda basligi fazla kisaltiyordu ("ATP Hamburg: Final" yerine "Final"); kalan satirlari surum 3 ile aynidir."""
+    """Onbellekteki sonuc yeniden islenmeden kullanilir mi? Surum 2, 3 ve 4 yonergeleri karsilasmalarda (iki tarafi
+    yazilmis satirlar) aynidir; surum 3 ve 4 yalniz diger yayinlarin basligini degistirdi ("Final" yerine
+    "ATP Hamburg: Final"; "Torparade" yerine "Gol Gecidi"). Bu yuzden eski Sonnet sonuclarindan yalniz onlar yenilenir."""
     m = kayit.get("m", 1)
-    return m >= SURUM or (m == 2 and not (kayit.get("lig") and not kayit.get("ev")))
+    return m >= SURUM or (m in (2, 3) and bool(kayit.get("ev")))
 
 
 def kucuk(metin):

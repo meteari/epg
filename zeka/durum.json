@@ -5,5 +5,38 @@
  "girdi": 1232703,
  "istek": 240,
  "mikro": 4977262,
- "toplu": []
+ "toplu": [
+  {
+   "an": 1798628186765,
+   "ayrilan": 87709,
+   "id": "msgbatch_01KDNxddYudFAVmizhLTpZRp",
+   "model": "claude-sonnet-5-6",
+   "parcalar": {
+    "p0000": [
+     "39600cb6762b2cb3903e",
+     "24144c2e931caf313c96",
+     "a171edbd78d1a47cce7f",
+     "cd84da78006b4c594396",
+     "514fac9981e7c396d7e6",
+     "bca43d8856810095d4ba",
+     "6c8fae380756d739cc06",
+     "d35379b28943d87b3a47",
+     "efb9ea9d54e1b235c475",
+     "e549997d0b705cfc0d67",
+     "636d9f76cef61c7888d5",
+     "38954dafca3dadcd8f3f",
+     "6ab614f771502dcfe5b9",
+     "36ab171a9ed42f6f14e8",
+     "52e7b705009304a5b76b",
+     "1dee8e23d9c5cad0050b",
+     "175fd7a569d46bf422b0",
+     "a86a1bb4a4966823016d",
+     "b72a3546d06ca914266e",
+     "498c1afdb855df761bea",
+     "ebcf5fa067fe5a3f0475"
+    ]
+   },
+   "surum": 4
+  }
+ ]
 }

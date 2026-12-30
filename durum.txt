@@ -1,354 +1,352 @@
-Son calisma (UTC): 2026-12-30 00:52
+Son calisma (UTC): 2026-12-30 06:06 (ara calisma: yalniz web sayfalari okundu)
 
-[open-epg Turkiye] tamam
-  SporSmart.tr           Smart Spor             39 satir (yeni)  20261228210000 +0000  ->  20261231073000 +0000
-  SporSmart2.tr          Smart Spor 2           37 satir (yeni)  20261228221500 +0000  ->  20261231080000 +0000
-  SSport.tr              S Sport                44 satir (yeni)  20261228180000 +0000  ->  20261231083000 +0000
-  SSport2.tr             S Sport 2              44 satir (yeni)  20261228190000 +0000  ->  20261231080000 +0000
-  TabiiSpor.tr           tabii Spor             31 satir (yeni)  20261228210000 +0000  ->  20261230210000 +0000
-  beINMOVIESTURK.tr      beIN MOVIES TURK       70 satir (yeni)  20261228110000 +0000  ->  20261231064500 +0000
-  + ayni 70 satir su kimlikle de yazildi: beIN.MOVIES.TURK.tr
-  MovieSmartTurk.tr      MovieSmart Türk        42 satir (yeni)  20261228093000 +0000  ->  20261231071000 +0000
-  MovieSmartClassic.tr   MovieSmart Classic     49 satir (yeni)  20261228213500 +0000  ->  20261231072000 +0000
-  DiziSmartMax.tr        DiziSmart Max          35 satir (yeni)  20261228092000 +0000  ->  20261231075000 +0000
-  beINMOVIESPREMIERE.tr  beIN MOVIES PREMIERE   52 satir (yeni)  20261228095800 +0000  ->  20261231082300 +0000
-  + ayni 52 satir su kimlikle de yazildi: beIN.MOVIES.PREMIERE.tr
-  beINMOVIESSTARS.tr     beIN MOVIES STARS      55 satir (yeni; kaynak 3 saat erken yazmis, saatler duzeltildi)  20261228224000 +0000  ->  20261231110500 +0000
-  + ayni 55 satir su kimlikle de yazildi: beIN.MOVIES.STARS.tr
-  beINSPORTS5.tr         beIN SPORTS 5          48 satir (yeni)  20261228104500 +0000  ->  20261231073000 +0000
-  + ayni 48 satir su kimlikle de yazildi: beIN.SPORTS.5.tr
-  beINSPORTSMAX1.tr      beIN SPORTS MAX 1      29 satir (yeni)  20261228110000 +0000  ->  20261230190000 +0000
-  + ayni 29 satir su kimlikle de yazildi: beIN.SPORTS.MAX.1.tr
-  beINSPORTSMAX2.tr      beIN SPORTS MAX 2      30 satir (yeni)  20261228110000 +0000  ->  20261230190000 +0000
-  + ayni 30 satir su kimlikle de yazildi: beIN.SPORTS.MAX.2.tr
-  beINSERIES1.tr         beIN SERIES 1         113 satir (yeni; kaynak 3 saat erken yazmis, saatler duzeltildi)  20261228210000 +0000  ->  20261231110000 +0000
-  + ayni 113 satir su kimlikle de yazildi: beIN.SERIES.1.tr
-  beINSERIES2.tr         beIN SERIES 2         135 satir (yeni; kaynak 3 saat erken yazmis, saatler duzeltildi)  20261228210000 +0000  ->  20261231113000 +0000
-  + ayni 135 satir su kimlikle de yazildi: beIN.SERIES.2.tr
+[open-epg Turkiye] atlandi (ara calisma; onceki dosyadaki satirlar tasindi)
+  SporSmart.tr           Smart Spor             34 satir (onceki dosyadan)  20261229050000 +0000  ->  20261231073000 +0000
+  SporSmart2.tr          Smart Spor 2           34 satir (onceki dosyadan)  20261229050000 +0000  ->  20261231080000 +0000
+  SSport.tr              S Sport                36 satir (onceki dosyadan)  20261229053000 +0000  ->  20261231083000 +0000
+  SSport2.tr             S Sport 2              37 satir (onceki dosyadan)  20261229060000 +0000  ->  20261231080000 +0000
+  TabiiSpor.tr           tabii Spor             31 satir (onceki dosyadan)  20261228210000 +0000  ->  20261230210000 +0000
+  beINMOVIESTURK.tr      beIN MOVIES TURK       52 satir (onceki dosyadan)  20261229055000 +0000  ->  20261231064500 +0000
+  + ayni 52 satir su kimlikle de yazildi: beIN.MOVIES.TURK.tr
+  MovieSmartTurk.tr      MovieSmart Türk        30 satir (onceki dosyadan)  20261229055000 +0000  ->  20261231071000 +0000
+  MovieSmartClassic.tr   MovieSmart Classic     41 satir (onceki dosyadan)  20261229060500 +0000  ->  20261231072000 +0000
+  DiziSmartMax.tr        DiziSmart Max          26 satir (onceki dosyadan)  20261229054500 +0000  ->  20261231075000 +0000
+  beINMOVIESPREMIERE.tr  beIN MOVIES PREMIERE   41 satir (onceki dosyadan)  20261229055500 +0000  ->  20261231082300 +0000
+  + ayni 41 satir su kimlikle de yazildi: beIN.MOVIES.PREMIERE.tr
+  beINMOVIESSTARS.tr     beIN MOVIES STARS      48 satir (onceki dosyadan)  20261229052500 +0000  ->  20261231110500 +0000
+  + ayni 48 satir su kimlikle de yazildi: beIN.MOVIES.STARS.tr
+  beINSPORTS5.tr         beIN SPORTS 5          35 satir (onceki dosyadan)  20261229060000 +0000  ->  20261231073000 +0000
+  + ayni 35 satir su kimlikle de yazildi: beIN.SPORTS.5.tr
+  beINSPORTSMAX1.tr      beIN SPORTS MAX 1      20 satir (onceki dosyadan)  20261229050000 +0000  ->  20261230190000 +0000
+  + ayni 20 satir su kimlikle de yazildi: beIN.SPORTS.MAX.1.tr
+  beINSPORTSMAX2.tr      beIN SPORTS MAX 2      20 satir (onceki dosyadan)  20261229050000 +0000  ->  20261230190000 +0000
+  + ayni 20 satir su kimlikle de yazildi: beIN.SPORTS.MAX.2.tr
+  beINSERIES1.tr         beIN SERIES 1          95 satir (onceki dosyadan)  20261229060000 +0000  ->  20261231110000 +0000
+  + ayni 95 satir su kimlikle de yazildi: beIN.SERIES.1.tr
+  beINSERIES2.tr         beIN SERIES 2         115 satir (onceki dosyadan)  20261229060100 +0000  ->  20261231113000 +0000
+  + ayni 115 satir su kimlikle de yazildi: beIN.SERIES.2.tr
 
-[open-epg Turkiye: diger butun kanallar] 301 kanal, 29573 satir (kaynaktan okundu)
-  24.tr                      24                         67 satir
-  360.tr                     360                        41 satir
-  A2.tr                      A2                         28 satir
-  agro.tr                    Agro TV                    51 satir
-  AHaber.tr                  A Haber                    54 satir
-  Akit.tr                    Akit                       38 satir
-  ALEMFM.tr                  ALEM FM                    19 satir
-  AlJazeera.tr               Al Jazeera                 99 satir
-  ALJAZEERAARABIC.tr         AL JAZEERA ARABIC         108 satir
-  ALJAZEERACHANNEL.tr        AL JAZEERA CHANNEL         90 satir (yeni; kaynak 3 saat erken yazmis, saatler duzeltildi)
-  ALJAZEERAENGLISH.tr        AL JAZEERA ENGLISH        110 satir
-  ALJAZEERAINTERNATIONAL.tr  AL JAZEERA INTERNATIONAL  130 satir
-  ALJAZEERANOW.tr            AL JAZEERA NOW             21 satir
-  AlQuranAlKareem.tr         Al Quran Al Kareem         67 satir
-  AlSunnahAlNabawiya.tr      Al Sunnah Al Nabawiya      24 satir
-  ANews.tr                   A News                    258 satir
-  APara.tr                   A Para                     94 satir
-  ArabeskSabahlar.tr         Arabesk Sabahlar           28 satir
-  Arirang.tr                 Arirang                   140 satir
-  AS.tr                      AS                         13 satir
-  ASpor.tr                   A Spor                     30 satir
-  atv.tr                     atv                        30 satir
-  Azoomee.tr                 Azoomee                   403 satir
-  AzTV.tr                    Az TV                      35 satir
-  BabyTV.tr                  Baby TV                   911 satir
-  BadAltitude.tr             Bad Altitude              135 satir
-  BBCEarth.tr                BBC Earth                  68 satir
-  BBCFIRST.tr                BBC FIRST                 102 satir
-  BBCNews.tr                 BBC News                  114 satir
-  BBCWorldNews.tr            BBC World News            140 satir
-  beIN.tr                    beIN                       68 satir (yeni; kaynak 3 saat erken yazmis, saatler duzeltildi)
-  beINGURME.tr               beIN GURME                206 satir
-  beINHAndE.tr               beIN HAndE                113 satir (yeni; kaynak 3 saat erken yazmis, saatler duzeltildi)
-  beINIZ.tr                  beIN İZ                   226 satir
-  beINSPORTSINT.tr           beIN SPORTS INT            45 satir
-  BENGUTURK.tr               BENGÜ TÜRK                 36 satir
-  BeyazTV.tr                 Beyaz TV                   38 satir
-  BEYKENTTV.tr               BEYKENT TV                125 satir
-  BiKanal.tr                 Bi Kanal                   56 satir
-  BirTV.tr                   Bir TV                    140 satir
-  BIZIMEVTV.tr               BİZİM EV TV               157 satir
-  BloombergHT.tr             Bloomberg HT               80 satir
-  BloombergNewEconomyThrivingInAnAgeOfExtr.tr Bloomberg New Economy: T  110 satir
-  BLOOMBERGTV.tr             BLOOMBERG TV               63 satir
-  BluesLuSabahlar.tr         Blues'lu Sabahlar          28 satir
-  Brt1.tr                    Brt 1                      61 satir
-  BRT2.tr                    BRT 2                      72 satir
-  BursaTVON6.tr              Bursa, TVON6               98 satir
-  CALISIRKEN.tr              ÇALIŞIRKEN                 28 satir
-  Cartoonito.tr              Cartoonito                320 satir
-  CartoonNetwork.tr          Cartoon Network           279 satir
-  CBeebies.tr                CBeebies                  339 satir (yeni; kaynak 3 saat erken yazmis, saatler duzeltildi)
-  Cctv4.tr                   Cctv 4                    106 satir
-  CGTN.tr                    CGTN                      116 satir
-  CGTNDocumentary.tr         CGTN Documentary           95 satir
-  CIFTCITV.tr                ÇİFTÇİ TV                  70 satir
-  ClassicalHarmony.tr        Classical Harmony        1181 satir
-  CNBC.tr                    CNBC                      135 satir
-  CNBCE.tr                   CNBC-e                    106 satir
-  CNNInternational.tr        CNN International          59 satir
-  CNNTurk.tr                 CNN Türk                  140 satir
-  CocukSmart.tr              Çocuk Smart               122 satir
-  COP31.tr                   COP31                      24 satir
-  CosmoEN.tr                 Cosmo EN                  135 satir
-  CosmoSports.tr             Cosmo Sports               96 satir
-  DaVinci.tr                 Da Vinci                  312 satir
-  DaVinciLearning.tr         Da Vinci Learning         272 satir
-  DEUTSCHEWELLE.tr           DEUTSCHE WELLE            266 satir
-  DEUTSCHEWELLEENGLISH.tr    DEUTSCHE WELLE ENGLISH    212 satir
-  DINIMUSIKI.tr              DİNİ MUSİKİ                28 satir
-  DiscoveryChannel.tr        DISCOVERY CHANNEL          84 satir
-  DiscoveryID.tr             Discovery ID               67 satir
-  DISNEYCHANNEL.tr           DISNEY CHANNEL            242 satir
-  DisneyJunior.tr            Disney Junior             249 satir
-  DiyanetTV.tr               Diyanet TV                115 satir
-  DMAX.tr                    DMAX                       82 satir
-  DOCUBOX.tr                 DOCUBOX                   105 satir
-  DocuScreen.tr              Docu Screen               122 satir
-  dost.tr                    DOST TV                   107 satir
-  DreamTurk.tr               Dream Türk                 28 satir
-  DREAMTURKTV.tr             DREAM TÜRK TV              19 satir
-  DreamTV.tr                 Dream TV                   16 satir
-  DuckTV.tr                  Duck TV                  1266 satir
-  DwTv.tr                    Dw Tv                     198 satir
-  EkolSports.tr              Ekol Sports                15 satir
-  EkolTV.tr                  Ekol TV                    15 satir
-  Ekoturk.tr                 Ekotürk                    71 satir
-  EKOTURKTV.tr               EKOTÜRK TV                 73 satir
-  EMTV.tr                    EM TV                      57 satir
-  EnglishClubTV.tr           English Club TV           470 satir
-  EpicDrama.tr               Epic Drama                 69 satir
-  EuroD.tr                   Euro D                     46 satir
-  EURONEWS.tr                EURONEWS                  274 satir
-  FashionTV.tr               Fashion TV                140 satir
-  FASTANDFUN.tr              FAST AND FUN               15 satir
-  FBTV.tr                    FB TV                      82 satir
-  FIGHTBOX.tr                FIGHTBOX                   78 satir
-  FIGHTNETWORK.tr            FIGHT NETWORK              56 satir
-  FILMBOX.tr                 FILMBOX                    28 satir
-  FILMMUZIKLERI.tr           FİLM MÜZİKLERİ             28 satir
-  FilmScreen.tr              Film Screen                35 satir
-  FilmScreenInternational.tr FilmScreen International   42 satir
-  FlashHaber.tr              Flash Haber               290 satir
-  FlashTv.tr                 Flash Tv                  290 satir
-  FMTV.tr                    FM TV                      16 satir
-  FOXLIFE.tr                 FOX LIFE                   69 satir
-  FOXSPORTS.tr               FOX SPORTS                106 satir
-  France24.tr                France 24                 227 satir
-  FRANCE24ARABIC.tr          FRANCE 24 ARABIC          263 satir
-  France24English.tr         France 24 English         281 satir
-  Freedom.tr                 Freedom                   124 satir
-  FX.tr                      FX                        100 satir
-  Gunaydin90Lar.tr           Günaydın 90'lar            28 satir
-  GZTTV.tr                   GZT TV                    143 satir
-  HABERGLOBAL.tr             HABER GLOBAL               41 satir
-  HABERTURKTV.tr             HABERTÜRK TV               47 satir
-  HABITATTV.tr               HABİTAT TV                201 satir
-  HalkTV.tr                  Halk TV                    27 satir
-  Hayat2.tr                  Hayat 2                    84 satir
-  HAYATPLUS.tr               HAYAT PLUS                 75 satir
-  HTSpor.tr                  HT Spor                   131 satir
-  ID.tr                      ID                         80 satir
-  JazzLiSabahlar.tr          Jazz'lı Sabahlar           28 satir
-  JOYFM.tr                   JOY FM                     13 satir
-  KabloInfo.tr               Kablo Info                 13 satir
-  KADIRGATV.tr               KADIRGA TV                 61 satir
-  KAFARADYO.tr               KAFA RADYO                 34 satir
-  KANAL16.tr                 KANAL 16                  120 satir
-  KANAL23.tr                 KANAL 23                   39 satir
-  KANAL26.tr                 KANAL 26                   37 satir
-  KANAL33.tr                 KANAL 33                   56 satir
-  kanal7.tr                  KANAL 7                    39 satir
-  KanalB.tr                  Kanal B                    60 satir
-  KanalD.tr                  Kanal D                    33 satir
-  KANALT.tr                  KANAL T                    12 satir
-  KANALV.tr                  KANAL V                   140 satir
-  KAZAKHTV.tr                KAZAKH TV                 131 satir
-  KBSTV.tr                   KBS TV                     77 satir
-  KbsWorld.tr                Kbs World                  83 satir
-  KIBRISADATV.tr             KIBRIS ADA TV              71 satir
-  KibrisGencTV.tr            Kibris Genç TV             73 satir
-  KIBRISTV.tr                KIBRIS TV                  12 satir
-  KLASIKMUZIK.tr             KLASİK MÜZİK               28 satir
-  KonTV.tr                   Kon TV                     76 satir
-  KRALFM.tr                  KRAL FM                    26 satir
-  KralPop.tr                 KralPop                    49 satir
-  KRALPOPRADYO.tr            KRAL POP RADYO             24 satir
-  KRT.tr                     KRT                        25 satir
-  KRTTV.tr                   KRT TV                     30 satir
-  Lalegul.tr                 Lâlegül                    46 satir
-  Langlab.tr                 Langlab                   359 satir
-  LiderHaber.tr              LIDER HABER                51 satir
-  LIFETIME.tr                LIFETIME                   64 satir
-  Lingotoons.tr              Lingotoons                363 satir
-  LoungeLaGuneMerhaba.tr     Lounge'la Güne Merhaba     28 satir
-  LoveNature.tr              Love Nature                79 satir
-  MCMTOP.tr                  MCM TOP                    17 satir (yeni; kaynak 3 saat erken yazmis, saatler duzeltildi)
-  MELTEMTV.tr                MELTEM TV                  53 satir
-  MEZZO.tr                   MEZZO                      36 satir (yeni; kaynak 3 saat erken yazmis, saatler duzeltildi)
-  MinikaCocuk.tr             Minika Çocuk              294 satir
-  MinikaGO.tr                Minika GO                 290 satir
-  Moonbug.tr                 Moonbug                   127 satir
-  MoonbugKids.tr             Moonbug Kids              116 satir
-  MOONBUGKIDSTV.tr           MOONBUG KIDS TV           105 satir
-  MutluSabahlar.tr           Mutlu Sabahlar             28 satir
-  MyZENTV.tr                 MyZEN TV                   83 satir
-  NatGeoWild.tr              Nat Geo Wild               92 satir
-  NationalGeographic.tr      National Geographic        68 satir
-  NHK.tr                     NHK                       297 satir
-  NhkWorld.tr                Nhk World                 262 satir
-  NHKWorldEnglish.tr         NHK World English         240 satir
-  NHKWORLDJAPAN.tr           NHK WORLD-JAPAN           216 satir
-  Nickelodeon.tr             Nickelodeon               164 satir
-  NickJr.tr                  Nick Jr                   186 satir
-  NICKTOONS.tr               NICKTOONS                 166 satir
-  NOW.tr                     NOW                        30 satir
-  NR1DAMAR.tr                NR1 DAMAR                  13 satir
-  NR1RAP.tr                  NR1 RAP                    15 satir
-  NTV.tr                     NTV                       217 satir
-  NUMBER1TURK.tr             NUMBER1 TÜRK               70 satir
-  NUMBER1TV.tr               NUMBER1 TV                 47 satir
-  OlayTurk.tr                OlayTürk                   13 satir
-  OLAYTV.tr                  OLAY TV                    69 satir
-  OLDIES.tr                  OLDIES                     28 satir
-  ON6.tr                     ON6                       106 satir
-  ON6TV.tr                   ON6 TV                    106 satir
-  PlanetaRTR.tr              Planeta RTR                33 satir
-  PowerTurk.tr               Power Türk                 48 satir
-  PowerTV.tr                 Power TV                   16 satir
-  RADYOVIVA.tr               RADYO VİVA                 16 satir
-  RAI1.tr                    RAI1                       73 satir (yeni; kaynak 3 saat erken yazmis, saatler duzeltildi)
-  RetroSabahlar.tr           Retro Sabahlar             28 satir
-  RTARABIC.tr                RT ARABIC                 169 satir
-  RTRPLANETA.tr              RTR PLANETA                25 satir
-  Russia24.tr                Russia 24                 280 satir
-  SEMERKAND.tr               SEMERKAND                  64 satir
-  ShowMax.tr                 ShowMax                    27 satir
-  SHOWRADYO.tr               SHOW RADYO                 18 satir
-  SHOWTURK.tr                SHOW TURK                  35 satir
-  ShowTV.tr                  Show TV                    29 satir
-  SINEMA1001.tr              SİNEMA 1001                40 satir
-  SINEMA1002.tr              SİNEMA 1002                28 satir
-  SINEMAAILE.tr              SİNEMA AİLE                42 satir
-  SINEMAAILE2.tr             SİNEMA AİLE 2              35 satir
-  SINEMAAKSIYON.tr           SİNEMA AKSİYON             44 satir
-  SINEMAAKSIYON2.tr          SİNEMA AKSİYON 2           30 satir
-  SINEMAKOMEDI.tr            SİNEMA KOMEDİ              36 satir
-  SINEMAKOMEDI2.tr           SİNEMA KOMEDİ 2            42 satir
-  SINEMATV.tr                SİNEMA TV                  35 satir
-  SinemaTV1002.tr            Sinema TV 1002             34 satir
-  SINEMATV2.tr               SİNEMA TV 2                28 satir
-  SinemaTVAile.tr            Sinema TV Aile             37 satir
-  SinemaTVAile2.tr           Sinema TV Aile 2           37 satir
-  SINEMATVAKSIYON.tr         SİNEMA TV AKSİYON          30 satir
-  SinemaTVAksiyon2.tr        Sinema TV Aksiyon 2        36 satir
-  SinemaTVComedy.tr          Sinema TV Comedy           36 satir
-  SinemaTVComedy2.tr         Sinema TV Comedy 2         36 satir
-  SINEMAYERLI.tr             SİNEMA YERLİ               36 satir
-  SINEMAYERLI2.tr            SİNEMA YERLİ 2             36 satir
-  SKYNEWSARABIA.tr           SKY NEWS ARABIA           108 satir
-  SLOWTURK.tr                SLOW TURK                  35 satir
-  SOZCUTV.tr                 SÖZCÜ TV                   29 satir
-  Spacetoon.tr               Spacetoon                 149 satir
-  SportsTV.tr                Sports TV                  45 satir
-  StarTV.tr                  Star TV                    27 satir
-  StingrayNaturescape.tr     Stingray Naturescape       20 satir
-  SZC.tr                     SZC                        24 satir
-  TabiiTV.tr                 tabii TV                   54 satir
-  TARIHTV.tr                 TARİH TV                   66 satir
-  TARIMTV.tr                 TARIM TV                   18 satir
-  TASPLAK.tr                 TAŞ PLAK                   28 satir
-  TayTV.tr                   Tay TV                     29 satir
-  TELE1.tr                   TELE 1                     21 satir
-  TGRTHaber.tr               TGRT Haber                 84 satir
-  Tinyteen.tr                Tinyteen                  427 satir
-  TIVIBUCOCUK.tr             TİVİBU ÇOCUK               28 satir
-  tivibuSPOR.tr              tivibu SPOR                46 satir
-  tivibuSPOR1.tr             tivibu SPOR 1              43 satir
-  tivibuSPOR2.tr             tivibu SPOR 2              16 satir
-  tivibuSPOR3.tr             tivibu SPOR 3              16 satir
-  tivibuSPOR4.tr             tivibu SPOR 4              16 satir
-  tivibuTANITIM.tr           tivibu TANITIM             28 satir
-  TLC.tr                     TLC                        72 satir
-  Tmb.tr                     Tmb                        45 satir
-  TMBTV.tr                   TMB TV                     49 satir
-  TraceSportStars.tr         Trace Sport Stars         126 satir
-  TraceUrban.tr              Trace Urban                27 satir
-  TREK.tr                    TREK                       67 satir
-  TRT1.tr                    TRT 1                      45 satir
-  TRT2.tr                    TRT 2                     106 satir
-  TRT3.tr                    TRT 3                      61 satir
-  TRT4K.tr                   TRT 4K                     17 satir
-  TRTArabi.tr                TRT Arabi                 102 satir
-  TRTAvaz.tr                 TRT Avaz                   64 satir
-  TRTBelgesel.tr             TRT Belgesel               86 satir
-  TRTCocuk.tr                TRT Çocuk                 200 satir
-  TRTDiyanetCocuk.tr         TRT Diyanet Çocuk         232 satir
-  TRTEba.tr                  TRT Eba                   112 satir
-  TRTElArabiya.tr            TRT El Arabiya            139 satir
-  TRTGenc.tr                 TRT Genç                   74 satir
-  TRTHaber.tr                TRT Haber                  69 satir
-  TRTKurdi.tr                TRT Kurdî                  84 satir
-  TRTMuzik.tr                TRT Müzik                  87 satir
-  TRTSpor.tr                 TRT Spor                   51 satir
-  TRTSporYildiz.tr           TRT Spor Yıldız           117 satir
-  TRTTurk.tr                 TRT Türk                   35 satir
-  TRTWorld.tr                TRT World                 133 satir
-  TURKCEPOP.tr               TÜRKÇE POP                 28 satir
-  TURKCESLOW.tr              TÜRKÇE SLOW                28 satir
-  TURKHABER.tr               TURKHABER                  64 satir
-  TURKHALKMUZIGI.tr          TÜRK HALK MÜZİĞİ           28 satir
-  TurkmeneliTV.tr            Türkmeneli TV              86 satir
-  TURKSANATMUZIGI.tr         TÜRK SANAT MÜZİĞİ          28 satir
-  TV1.tr                     TV1                        13 satir
-  Tv100.tr                   Tv 100                     25 satir
-  TV2.tr                     TV 2                       41 satir
-  TV264.tr                   TV 264                     38 satir
-  TV4.tr                     TV 4                       60 satir
-  TV42.tr                    TV 42                      45 satir
-  TV5.tr                     TV 5                      325 satir
-  TV5MONDE.tr                TV5 MONDE                 138 satir
-  TV5MondeEurope.tr          TV5 Monde Europe          142 satir
-  TV8.tr                     TV 8                       32 satir
-  TV85.tr                    TV 85                      33 satir
-  TVNet.tr                   TV Net                    104 satir
-  TVPlusEkstra.tr            TV+ Ekstra                 17 satir
-  TVPlusInfo.tr              TV+ Info                   19 satir
-  TVT.tr                     TVT                        64 satir
-  TYTTurk.tr                 TYT Türk                   58 satir
-  UCANKUSTV.tr               UÇANKUŞ TV                 45 satir
-  UlkeTV.tr                  Ülke TV                    42 satir
-  UlusalTV.tr                Ulusal TV                  25 satir
-  UnutulmazAkustikler.tr     Unutulmaz Akustikler       28 satir
-  VavTV.tr                   Vav TV                     54 satir
-  ViasatExplore.tr           Viasat Explore             91 satir
-  ViasatHistory.tr           Viasat History             66 satir
-  VIASATNATUREHISTORY.tr     VIASAT NATURE - HISTORY    71 satir
-  WSport.tr                  W-Sport                    54 satir
-  YABANCIPOP.tr              YABANCI POP                28 satir
-  YABANCIROCK.tr             YABANCI ROCK               28 satir
-  YABANTV.tr                 YABAN TV                   67 satir
-  disarida tutulan, listede zaten var (8): beINSPORTS1.tr (beIN SPORTS 1), beINSPORTS2.tr (beIN SPORTS 2), beINSPORTS3.tr (beIN SPORTS 3), beINSPORTS4.tr (beIN SPORTS 4), beINSPORTSHABER.tr (beIN SPORTS HABER), Eurosport1.tr (Eurosport 1), Eurosport2.tr (Eurosport 2), EUROSPORT2TR.tr (EUROSPORT 2 TR)
-  satiri olmadigi icin yazilmayan: 6 kanal
+[open-epg Turkiye: diger butun kanallar] 301 kanal, 29573 satir (ara calisma; onceki dosyadaki satirlar oldugu gibi tasindi)
+  24.tr                      24                         67 satir (onceki dosyadan)
+  360.tr                     360                        41 satir (onceki dosyadan)
+  A2.tr                      A2                         28 satir (onceki dosyadan)
+  agro.tr                    Agro TV                    51 satir (onceki dosyadan)
+  AHaber.tr                  A Haber                    54 satir (onceki dosyadan)
+  Akit.tr                    Akit                       38 satir (onceki dosyadan)
+  ALEMFM.tr                  ALEM FM                    19 satir (onceki dosyadan)
+  AlJazeera.tr               Al Jazeera                 99 satir (onceki dosyadan)
+  ALJAZEERAARABIC.tr         AL JAZEERA ARABIC         108 satir (onceki dosyadan)
+  ALJAZEERACHANNEL.tr        AL JAZEERA CHANNEL         90 satir (onceki dosyadan)
+  ALJAZEERAENGLISH.tr        AL JAZEERA ENGLISH        110 satir (onceki dosyadan)
+  ALJAZEERAINTERNATIONAL.tr  AL JAZEERA INTERNATIONAL  130 satir (onceki dosyadan)
+  ALJAZEERANOW.tr            AL JAZEERA NOW             21 satir (onceki dosyadan)
+  AlQuranAlKareem.tr         Al Quran Al Kareem         67 satir (onceki dosyadan)
+  AlSunnahAlNabawiya.tr      Al Sunnah Al Nabawiya      24 satir (onceki dosyadan)
+  ANews.tr                   A News                    258 satir (onceki dosyadan)
+  APara.tr                   A Para                     94 satir (onceki dosyadan)
+  ArabeskSabahlar.tr         Arabesk Sabahlar           28 satir (onceki dosyadan)
+  Arirang.tr                 Arirang                   140 satir (onceki dosyadan)
+  AS.tr                      AS                         13 satir (onceki dosyadan)
+  ASpor.tr                   A Spor                     30 satir (onceki dosyadan)
+  atv.tr                     atv                        30 satir (onceki dosyadan)
+  Azoomee.tr                 Azoomee                   403 satir (onceki dosyadan)
+  AzTV.tr                    Az TV                      35 satir (onceki dosyadan)
+  BabyTV.tr                  Baby TV                   911 satir (onceki dosyadan)
+  BadAltitude.tr             Bad Altitude              135 satir (onceki dosyadan)
+  BBCEarth.tr                BBC Earth                  68 satir (onceki dosyadan)
+  BBCFIRST.tr                BBC FIRST                 102 satir (onceki dosyadan)
+  BBCNews.tr                 BBC News                  114 satir (onceki dosyadan)
+  BBCWorldNews.tr            BBC World News            140 satir (onceki dosyadan)
+  beIN.tr                    beIN                       68 satir (onceki dosyadan)
+  beINGURME.tr               beIN GURME                206 satir (onceki dosyadan)
+  beINHAndE.tr               beIN HAndE                113 satir (onceki dosyadan)
+  beINIZ.tr                  beIN İZ                   226 satir (onceki dosyadan)
+  beINSPORTSINT.tr           beIN SPORTS INT            45 satir (onceki dosyadan)
+  BENGUTURK.tr               BENGÜ TÜRK                 36 satir (onceki dosyadan)
+  BeyazTV.tr                 Beyaz TV                   38 satir (onceki dosyadan)
+  BEYKENTTV.tr               BEYKENT TV                125 satir (onceki dosyadan)
+  BiKanal.tr                 Bi Kanal                   56 satir (onceki dosyadan)
+  BirTV.tr                   Bir TV                    140 satir (onceki dosyadan)
+  BIZIMEVTV.tr               BİZİM EV TV               157 satir (onceki dosyadan)
+  BloombergHT.tr             Bloomberg HT               80 satir (onceki dosyadan)
+  BloombergNewEconomyThrivingInAnAgeOfExtr.tr Bloomberg New Economy: T  110 satir (onceki dosyadan)
+  BLOOMBERGTV.tr             BLOOMBERG TV               63 satir (onceki dosyadan)
+  BluesLuSabahlar.tr         Blues'lu Sabahlar          28 satir (onceki dosyadan)
+  Brt1.tr                    Brt 1                      61 satir (onceki dosyadan)
+  BRT2.tr                    BRT 2                      72 satir (onceki dosyadan)
+  BursaTVON6.tr              Bursa, TVON6               98 satir (onceki dosyadan)
+  CALISIRKEN.tr              ÇALIŞIRKEN                 28 satir (onceki dosyadan)
+  Cartoonito.tr              Cartoonito                320 satir (onceki dosyadan)
+  CartoonNetwork.tr          Cartoon Network           279 satir (onceki dosyadan)
+  CBeebies.tr                CBeebies                  339 satir (onceki dosyadan)
+  Cctv4.tr                   Cctv 4                    106 satir (onceki dosyadan)
+  CGTN.tr                    CGTN                      116 satir (onceki dosyadan)
+  CGTNDocumentary.tr         CGTN Documentary           95 satir (onceki dosyadan)
+  CIFTCITV.tr                ÇİFTÇİ TV                  70 satir (onceki dosyadan)
+  ClassicalHarmony.tr        Classical Harmony        1181 satir (onceki dosyadan)
+  CNBC.tr                    CNBC                      135 satir (onceki dosyadan)
+  CNBCE.tr                   CNBC-e                    106 satir (onceki dosyadan)
+  CNNInternational.tr        CNN International          59 satir (onceki dosyadan)
+  CNNTurk.tr                 CNN Türk                  140 satir (onceki dosyadan)
+  CocukSmart.tr              Çocuk Smart               122 satir (onceki dosyadan)
+  COP31.tr                   COP31                      24 satir (onceki dosyadan)
+  CosmoEN.tr                 Cosmo EN                  135 satir (onceki dosyadan)
+  CosmoSports.tr             Cosmo Sports               96 satir (onceki dosyadan)
+  DaVinci.tr                 Da Vinci                  312 satir (onceki dosyadan)
+  DaVinciLearning.tr         Da Vinci Learning         272 satir (onceki dosyadan)
+  DEUTSCHEWELLE.tr           DEUTSCHE WELLE            266 satir (onceki dosyadan)
+  DEUTSCHEWELLEENGLISH.tr    DEUTSCHE WELLE ENGLISH    212 satir (onceki dosyadan)
+  DINIMUSIKI.tr              DİNİ MUSİKİ                28 satir (onceki dosyadan)
+  DiscoveryChannel.tr        DISCOVERY CHANNEL          84 satir (onceki dosyadan)
+  DiscoveryID.tr             Discovery ID               67 satir (onceki dosyadan)
+  DISNEYCHANNEL.tr           DISNEY CHANNEL            242 satir (onceki dosyadan)
+  DisneyJunior.tr            Disney Junior             249 satir (onceki dosyadan)
+  DiyanetTV.tr               Diyanet TV                115 satir (onceki dosyadan)
+  DMAX.tr                    DMAX                       82 satir (onceki dosyadan)
+  DOCUBOX.tr                 DOCUBOX                   105 satir (onceki dosyadan)
+  DocuScreen.tr              Docu Screen               122 satir (onceki dosyadan)
+  dost.tr                    DOST TV                   107 satir (onceki dosyadan)
+  DreamTurk.tr               Dream Türk                 28 satir (onceki dosyadan)
+  DREAMTURKTV.tr             DREAM TÜRK TV              19 satir (onceki dosyadan)
+  DreamTV.tr                 Dream TV                   16 satir (onceki dosyadan)
+  DuckTV.tr                  Duck TV                  1266 satir (onceki dosyadan)
+  DwTv.tr                    Dw Tv                     198 satir (onceki dosyadan)
+  EkolSports.tr              Ekol Sports                15 satir (onceki dosyadan)
+  EkolTV.tr                  Ekol TV                    15 satir (onceki dosyadan)
+  Ekoturk.tr                 Ekotürk                    71 satir (onceki dosyadan)
+  EKOTURKTV.tr               EKOTÜRK TV                 73 satir (onceki dosyadan)
+  EMTV.tr                    EM TV                      57 satir (onceki dosyadan)
+  EnglishClubTV.tr           English Club TV           470 satir (onceki dosyadan)
+  EpicDrama.tr               Epic Drama                 69 satir (onceki dosyadan)
+  EuroD.tr                   Euro D                     46 satir (onceki dosyadan)
+  EURONEWS.tr                EURONEWS                  274 satir (onceki dosyadan)
+  FashionTV.tr               Fashion TV                140 satir (onceki dosyadan)
+  FASTANDFUN.tr              FAST AND FUN               15 satir (onceki dosyadan)
+  FBTV.tr                    FB TV                      82 satir (onceki dosyadan)
+  FIGHTBOX.tr                FIGHTBOX                   78 satir (onceki dosyadan)
+  FIGHTNETWORK.tr            FIGHT NETWORK              56 satir (onceki dosyadan)
+  FILMBOX.tr                 FILMBOX                    28 satir (onceki dosyadan)
+  FILMMUZIKLERI.tr           FİLM MÜZİKLERİ             28 satir (onceki dosyadan)
+  FilmScreen.tr              Film Screen                35 satir (onceki dosyadan)
+  FilmScreenInternational.tr FilmScreen International   42 satir (onceki dosyadan)
+  FlashHaber.tr              Flash Haber               290 satir (onceki dosyadan)
+  FlashTv.tr                 Flash Tv                  290 satir (onceki dosyadan)
+  FMTV.tr                    FM TV                      16 satir (onceki dosyadan)
+  FOXLIFE.tr                 FOX LIFE                   69 satir (onceki dosyadan)
+  FOXSPORTS.tr               FOX SPORTS                106 satir (onceki dosyadan)
+  France24.tr                France 24                 227 satir (onceki dosyadan)
+  FRANCE24ARABIC.tr          FRANCE 24 ARABIC          263 satir (onceki dosyadan)
+  France24English.tr         France 24 English         281 satir (onceki dosyadan)
+  Freedom.tr                 Freedom                   124 satir (onceki dosyadan)
+  FX.tr                      FX                        100 satir (onceki dosyadan)
+  Gunaydin90Lar.tr           Günaydın 90'lar            28 satir (onceki dosyadan)
+  GZTTV.tr                   GZT TV                    143 satir (onceki dosyadan)
+  HABERGLOBAL.tr             HABER GLOBAL               41 satir (onceki dosyadan)
+  HABERTURKTV.tr             HABERTÜRK TV               47 satir (onceki dosyadan)
+  HABITATTV.tr               HABİTAT TV                201 satir (onceki dosyadan)
+  HalkTV.tr                  Halk TV                    27 satir (onceki dosyadan)
+  Hayat2.tr                  Hayat 2                    84 satir (onceki dosyadan)
+  HAYATPLUS.tr               HAYAT PLUS                 75 satir (onceki dosyadan)
+  HTSpor.tr                  HT Spor                   131 satir (onceki dosyadan)
+  ID.tr                      ID                         80 satir (onceki dosyadan)
+  JazzLiSabahlar.tr          Jazz'lı Sabahlar           28 satir (onceki dosyadan)
+  JOYFM.tr                   JOY FM                     13 satir (onceki dosyadan)
+  KabloInfo.tr               Kablo Info                 13 satir (onceki dosyadan)
+  KADIRGATV.tr               KADIRGA TV                 61 satir (onceki dosyadan)
+  KAFARADYO.tr               KAFA RADYO                 34 satir (onceki dosyadan)
+  KANAL16.tr                 KANAL 16                  120 satir (onceki dosyadan)
+  KANAL23.tr                 KANAL 23                   39 satir (onceki dosyadan)
+  KANAL26.tr                 KANAL 26                   37 satir (onceki dosyadan)
+  KANAL33.tr                 KANAL 33                   56 satir (onceki dosyadan)
+  kanal7.tr                  KANAL 7                    39 satir (onceki dosyadan)
+  KanalB.tr                  Kanal B                    60 satir (onceki dosyadan)
+  KanalD.tr                  Kanal D                    33 satir (onceki dosyadan)
+  KANALT.tr                  KANAL T                    12 satir (onceki dosyadan)
+  KANALV.tr                  KANAL V                   140 satir (onceki dosyadan)
+  KAZAKHTV.tr                KAZAKH TV                 131 satir (onceki dosyadan)
+  KBSTV.tr                   KBS TV                     77 satir (onceki dosyadan)
+  KbsWorld.tr                Kbs World                  83 satir (onceki dosyadan)
+  KIBRISADATV.tr             KIBRIS ADA TV              71 satir (onceki dosyadan)
+  KibrisGencTV.tr            Kibris Genç TV             73 satir (onceki dosyadan)
+  KIBRISTV.tr                KIBRIS TV                  12 satir (onceki dosyadan)
+  KLASIKMUZIK.tr             KLASİK MÜZİK               28 satir (onceki dosyadan)
+  KonTV.tr                   Kon TV                     76 satir (onceki dosyadan)
+  KRALFM.tr                  KRAL FM                    26 satir (onceki dosyadan)
+  KralPop.tr                 KralPop                    49 satir (onceki dosyadan)
+  KRALPOPRADYO.tr            KRAL POP RADYO             24 satir (onceki dosyadan)
+  KRT.tr                     KRT                        25 satir (onceki dosyadan)
+  KRTTV.tr                   KRT TV                     30 satir (onceki dosyadan)
+  Lalegul.tr                 Lâlegül                    46 satir (onceki dosyadan)
+  Langlab.tr                 Langlab                   359 satir (onceki dosyadan)
+  LiderHaber.tr              LIDER HABER                51 satir (onceki dosyadan)
+  LIFETIME.tr                LIFETIME                   64 satir (onceki dosyadan)
+  Lingotoons.tr              Lingotoons                363 satir (onceki dosyadan)
+  LoungeLaGuneMerhaba.tr     Lounge'la Güne Merhaba     28 satir (onceki dosyadan)
+  LoveNature.tr              Love Nature                79 satir (onceki dosyadan)
+  MCMTOP.tr                  MCM TOP                    17 satir (onceki dosyadan)
+  MELTEMTV.tr                MELTEM TV                  53 satir (onceki dosyadan)
+  MEZZO.tr                   MEZZO                      36 satir (onceki dosyadan)
+  MinikaCocuk.tr             Minika Çocuk              294 satir (onceki dosyadan)
+  MinikaGO.tr                Minika GO                 290 satir (onceki dosyadan)
+  Moonbug.tr                 Moonbug                   127 satir (onceki dosyadan)
+  MoonbugKids.tr             Moonbug Kids              116 satir (onceki dosyadan)
+  MOONBUGKIDSTV.tr           MOONBUG KIDS TV           105 satir (onceki dosyadan)
+  MutluSabahlar.tr           Mutlu Sabahlar             28 satir (onceki dosyadan)
+  MyZENTV.tr                 MyZEN TV                   83 satir (onceki dosyadan)
+  NatGeoWild.tr              Nat Geo Wild               92 satir (onceki dosyadan)
+  NationalGeographic.tr      National Geographic        68 satir (onceki dosyadan)
+  NHK.tr                     NHK                       297 satir (onceki dosyadan)
+  NhkWorld.tr                Nhk World                 262 satir (onceki dosyadan)
+  NHKWorldEnglish.tr         NHK World English         240 satir (onceki dosyadan)
+  NHKWORLDJAPAN.tr           NHK WORLD-JAPAN           216 satir (onceki dosyadan)
+  Nickelodeon.tr             Nickelodeon               164 satir (onceki dosyadan)
+  NickJr.tr                  Nick Jr                   186 satir (onceki dosyadan)
+  NICKTOONS.tr               NICKTOONS                 166 satir (onceki dosyadan)
+  NOW.tr                     NOW                        30 satir (onceki dosyadan)
+  NR1DAMAR.tr                NR1 DAMAR                  13 satir (onceki dosyadan)
+  NR1RAP.tr                  NR1 RAP                    15 satir (onceki dosyadan)
+  NTV.tr                     NTV                       217 satir (onceki dosyadan)
+  NUMBER1TURK.tr             NUMBER1 TÜRK               70 satir (onceki dosyadan)
+  NUMBER1TV.tr               NUMBER1 TV                 47 satir (onceki dosyadan)
+  OlayTurk.tr                OlayTürk                   13 satir (onceki dosyadan)
+  OLAYTV.tr                  OLAY TV                    69 satir (onceki dosyadan)
+  OLDIES.tr                  OLDIES                     28 satir (onceki dosyadan)
+  ON6.tr                     ON6                       106 satir (onceki dosyadan)
+  ON6TV.tr                   ON6 TV                    106 satir (onceki dosyadan)
+  PlanetaRTR.tr              Planeta RTR                33 satir (onceki dosyadan)
+  PowerTurk.tr               Power Türk                 48 satir (onceki dosyadan)
+  PowerTV.tr                 Power TV                   16 satir (onceki dosyadan)
+  RADYOVIVA.tr               RADYO VİVA                 16 satir (onceki dosyadan)
+  RAI1.tr                    RAI1                       73 satir (onceki dosyadan)
+  RetroSabahlar.tr           Retro Sabahlar             28 satir (onceki dosyadan)
+  RTARABIC.tr                RT ARABIC                 169 satir (onceki dosyadan)
+  RTRPLANETA.tr              RTR PLANETA                25 satir (onceki dosyadan)
+  Russia24.tr                Russia 24                 280 satir (onceki dosyadan)
+  SEMERKAND.tr               SEMERKAND                  64 satir (onceki dosyadan)
+  ShowMax.tr                 ShowMax                    27 satir (onceki dosyadan)
+  SHOWRADYO.tr               SHOW RADYO                 18 satir (onceki dosyadan)
+  SHOWTURK.tr                SHOW TURK                  35 satir (onceki dosyadan)
+  ShowTV.tr                  Show TV                    29 satir (onceki dosyadan)
+  SINEMA1001.tr              SİNEMA 1001                40 satir (onceki dosyadan)
+  SINEMA1002.tr              SİNEMA 1002                28 satir (onceki dosyadan)
+  SINEMAAILE.tr              SİNEMA AİLE                42 satir (onceki dosyadan)
+  SINEMAAILE2.tr             SİNEMA AİLE 2              35 satir (onceki dosyadan)
+  SINEMAAKSIYON.tr           SİNEMA AKSİYON             44 satir (onceki dosyadan)
+  SINEMAAKSIYON2.tr          SİNEMA AKSİYON 2           30 satir (onceki dosyadan)
+  SINEMAKOMEDI.tr            SİNEMA KOMEDİ              36 satir (onceki dosyadan)
+  SINEMAKOMEDI2.tr           SİNEMA KOMEDİ 2            42 satir (onceki dosyadan)
+  SINEMATV.tr                SİNEMA TV                  35 satir (onceki dosyadan)
+  SinemaTV1002.tr            Sinema TV 1002             34 satir (onceki dosyadan)
+  SINEMATV2.tr               SİNEMA TV 2                28 satir (onceki dosyadan)
+  SinemaTVAile.tr            Sinema TV Aile             37 satir (onceki dosyadan)
+  SinemaTVAile2.tr           Sinema TV Aile 2           37 satir (onceki dosyadan)
+  SINEMATVAKSIYON.tr         SİNEMA TV AKSİYON          30 satir (onceki dosyadan)
+  SinemaTVAksiyon2.tr        Sinema TV Aksiyon 2        36 satir (onceki dosyadan)
+  SinemaTVComedy.tr          Sinema TV Comedy           36 satir (onceki dosyadan)
+  SinemaTVComedy2.tr         Sinema TV Comedy 2         36 satir (onceki dosyadan)
+  SINEMAYERLI.tr             SİNEMA YERLİ               36 satir (onceki dosyadan)
+  SINEMAYERLI2.tr            SİNEMA YERLİ 2             36 satir (onceki dosyadan)
+  SKYNEWSARABIA.tr           SKY NEWS ARABIA           108 satir (onceki dosyadan)
+  SLOWTURK.tr                SLOW TURK                  35 satir (onceki dosyadan)
+  SOZCUTV.tr                 SÖZCÜ TV                   29 satir (onceki dosyadan)
+  Spacetoon.tr               Spacetoon                 149 satir (onceki dosyadan)
+  SportsTV.tr                Sports TV                  45 satir (onceki dosyadan)
+  StarTV.tr                  Star TV                    27 satir (onceki dosyadan)
+  StingrayNaturescape.tr     Stingray Naturescape       20 satir (onceki dosyadan)
+  SZC.tr                     SZC                        24 satir (onceki dosyadan)
+  TabiiTV.tr                 tabii TV                   54 satir (onceki dosyadan)
+  TARIHTV.tr                 TARİH TV                   66 satir (onceki dosyadan)
+  TARIMTV.tr                 TARIM TV                   18 satir (onceki dosyadan)
+  TASPLAK.tr                 TAŞ PLAK                   28 satir (onceki dosyadan)
+  TayTV.tr                   Tay TV                     29 satir (onceki dosyadan)
+  TELE1.tr                   TELE 1                     21 satir (onceki dosyadan)
+  TGRTHaber.tr               TGRT Haber                 84 satir (onceki dosyadan)
+  Tinyteen.tr                Tinyteen                  427 satir (onceki dosyadan)
+  TIVIBUCOCUK.tr             TİVİBU ÇOCUK               28 satir (onceki dosyadan)
+  tivibuSPOR.tr              tivibu SPOR                46 satir (onceki dosyadan)
+  tivibuSPOR1.tr             tivibu SPOR 1              43 satir (onceki dosyadan)
+  tivibuSPOR2.tr             tivibu SPOR 2              16 satir (onceki dosyadan)
+  tivibuSPOR3.tr             tivibu SPOR 3              16 satir (onceki dosyadan)
+  tivibuSPOR4.tr             tivibu SPOR 4              16 satir (onceki dosyadan)
+  tivibuTANITIM.tr           tivibu TANITIM             28 satir (onceki dosyadan)
+  TLC.tr                     TLC                        72 satir (onceki dosyadan)
+  Tmb.tr                     Tmb                        45 satir (onceki dosyadan)
+  TMBTV.tr                   TMB TV                     49 satir (onceki dosyadan)
+  TraceSportStars.tr         Trace Sport Stars         126 satir (onceki dosyadan)
+  TraceUrban.tr              Trace Urban                27 satir (onceki dosyadan)
+  TREK.tr                    TREK                       67 satir (onceki dosyadan)
+  TRT1.tr                    TRT 1                      45 satir (onceki dosyadan)
+  TRT2.tr                    TRT 2                     106 satir (onceki dosyadan)
+  TRT3.tr                    TRT 3                      61 satir (onceki dosyadan)
+  TRT4K.tr                   TRT 4K                     17 satir (onceki dosyadan)
+  TRTArabi.tr                TRT Arabi                 102 satir (onceki dosyadan)
+  TRTAvaz.tr                 TRT Avaz                   64 satir (onceki dosyadan)
+  TRTBelgesel.tr             TRT Belgesel               86 satir (onceki dosyadan)
+  TRTCocuk.tr                TRT Çocuk                 200 satir (onceki dosyadan)
+  TRTDiyanetCocuk.tr         TRT Diyanet Çocuk         232 satir (onceki dosyadan)
+  TRTEba.tr                  TRT Eba                   112 satir (onceki dosyadan)
+  TRTElArabiya.tr            TRT El Arabiya            139 satir (onceki dosyadan)
+  TRTGenc.tr                 TRT Genç                   74 satir (onceki dosyadan)
+  TRTHaber.tr                TRT Haber                  69 satir (onceki dosyadan)
+  TRTKurdi.tr                TRT Kurdî                  84 satir (onceki dosyadan)
+  TRTMuzik.tr                TRT Müzik                  87 satir (onceki dosyadan)
+  TRTSpor.tr                 TRT Spor                   51 satir (onceki dosyadan)
+  TRTSporYildiz.tr           TRT Spor Yıldız           117 satir (onceki dosyadan)
+  TRTTurk.tr                 TRT Türk                   35 satir (onceki dosyadan)
+  TRTWorld.tr                TRT World                 133 satir (onceki dosyadan)
+  TURKCEPOP.tr               TÜRKÇE POP                 28 satir (onceki dosyadan)
+  TURKCESLOW.tr              TÜRKÇE SLOW                28 satir (onceki dosyadan)
+  TURKHABER.tr               TURKHABER                  64 satir (onceki dosyadan)
+  TURKHALKMUZIGI.tr          TÜRK HALK MÜZİĞİ           28 satir (onceki dosyadan)
+  TurkmeneliTV.tr            Türkmeneli TV              86 satir (onceki dosyadan)
+  TURKSANATMUZIGI.tr         TÜRK SANAT MÜZİĞİ          28 satir (onceki dosyadan)
+  TV1.tr                     TV1                        13 satir (onceki dosyadan)
+  Tv100.tr                   Tv 100                     25 satir (onceki dosyadan)
+  TV2.tr                     TV 2                       41 satir (onceki dosyadan)
+  TV264.tr                   TV 264                     38 satir (onceki dosyadan)
+  TV4.tr                     TV 4                       60 satir (onceki dosyadan)
+  TV42.tr                    TV 42                      45 satir (onceki dosyadan)
+  TV5.tr                     TV 5                      325 satir (onceki dosyadan)
+  TV5MONDE.tr                TV5 MONDE                 138 satir (onceki dosyadan)
+  TV5MondeEurope.tr          TV5 Monde Europe          142 satir (onceki dosyadan)
+  TV8.tr                     TV 8                       32 satir (onceki dosyadan)
+  TV85.tr                    TV 85                      33 satir (onceki dosyadan)
+  TVNet.tr                   TV Net                    104 satir (onceki dosyadan)
+  TVPlusEkstra.tr            TV+ Ekstra                 17 satir (onceki dosyadan)
+  TVPlusInfo.tr              TV+ Info                   19 satir (onceki dosyadan)
+  TVT.tr                     TVT                        64 satir (onceki dosyadan)
+  TYTTurk.tr                 TYT Türk                   58 satir (onceki dosyadan)
+  UCANKUSTV.tr               UÇANKUŞ TV                 45 satir (onceki dosyadan)
+  UlkeTV.tr                  Ülke TV                    42 satir (onceki dosyadan)
+  UlusalTV.tr                Ulusal TV                  25 satir (onceki dosyadan)
+  UnutulmazAkustikler.tr     Unutulmaz Akustikler       28 satir (onceki dosyadan)
+  VavTV.tr                   Vav TV                     54 satir (onceki dosyadan)
+  ViasatExplore.tr           Viasat Explore             91 satir (onceki dosyadan)
+  ViasatHistory.tr           Viasat History             66 satir (onceki dosyadan)
+  VIASATNATUREHISTORY.tr     VIASAT NATURE - HISTORY    71 satir (onceki dosyadan)
+  WSport.tr                  W-Sport                    54 satir (onceki dosyadan)
+  YABANCIPOP.tr              YABANCI POP                28 satir (onceki dosyadan)
+  YABANCIROCK.tr             YABANCI ROCK               28 satir (onceki dosyadan)
+  YABANTV.tr                 YABAN TV                   67 satir (onceki dosyadan)
 
-[epgx.net] tamam
-  kazsport               Qazsport               40 satir (yeni)  20261229050000 +0300  ->  20261231072000 +0300
+[epgx.net] atlandi (ara calisma; onceki dosyadaki satirlar tasindi)
+  kazsport               Qazsport               36 satir (onceki dosyadan)  20261229085000 +0300  ->  20261231072000 +0300
 
-[epgshare01 TR1] tamam
-  Beinsports.tr          beIN SPORTS 1          47 satir (yeni)  20261229094500 +0300  ->  20270101220000 +0300
+[epgshare01 TR1] atlandi (ara calisma; onceki dosyadaki satirlar tasindi)
+  Beinsports.tr          beIN SPORTS 1          47 satir (onceki dosyadan)  20261229094500 +0300  ->  20270101220000 +0300
   + ayni 47 satir su kimlikle de yazildi: beIN.SPORTS.1.tr
-  Beinsports.2.tr        beIN SPORTS 2          31 satir (yeni)  20261229073000 +0300  ->  20261231204500 +0300
+  Beinsports.2.tr        beIN SPORTS 2          31 satir (onceki dosyadan)  20261229073000 +0300  ->  20261231204500 +0300
   + ayni 31 satir su kimlikle de yazildi: beIN.SPORTS.2.tr
-  Beinsports.3.tr        beIN SPORTS 3          35 satir (yeni)  20261229070000 +0300  ->  20261231225000 +0300
-  + ayni 35 satir su kimlikle de yazildi: beIN.SPORTS.3.tr
-  Beinsports.4.tr        beIN SPORTS 4          36 satir (yeni)  20261229051500 +0300  ->  20261231231500 +0300
-  + ayni 36 satir su kimlikle de yazildi: beIN.SPORTS.4.tr
-  Bein.Sports.Haber.tr   beIN SPORTS HABER      85 satir (yeni)  20261229070000 +0300  ->  20270101223000 +0300
-  + ayni 85 satir su kimlikle de yazildi: beIN.SPORTS.HABER.tr, beIN.SPORTS.HABER.HD.tr
-  EUROSPORT.1.HD.tr      Eurosport 1            72 satir (yeni)  20261229001200 +0300  ->  20261231220000 +0300
-  + ayni 72 satir su kimlikle de yazildi: EUROSPORT.1.tr
-  EUROSPORT.2.TR.HD.tr   Eurosport 2            53 satir (yeni)  20261229003000 +0300  ->  20261231231500 +0300
-  + ayni 53 satir su kimlikle de yazildi: EUROSPORT.2.tr
+  Beinsports.3.tr        beIN SPORTS 3          34 satir (onceki dosyadan)  20261229084500 +0300  ->  20261231225000 +0300
+  + ayni 34 satir su kimlikle de yazildi: beIN.SPORTS.3.tr
+  Beinsports.4.tr        beIN SPORTS 4          34 satir (onceki dosyadan)  20261229084800 +0300  ->  20261231231500 +0300
+  + ayni 34 satir su kimlikle de yazildi: beIN.SPORTS.4.tr
+  Bein.Sports.Haber.tr   beIN SPORTS HABER      83 satir (onceki dosyadan)  20261229090000 +0300  ->  20270101223000 +0300
+  + ayni 83 satir su kimlikle de yazildi: beIN.SPORTS.HABER.tr, beIN.SPORTS.HABER.HD.tr
+  EUROSPORT.1.HD.tr      Eurosport 1            63 satir (onceki dosyadan)  20261229083000 +0300  ->  20261231220000 +0300
+  + ayni 63 satir su kimlikle de yazildi: EUROSPORT.1.tr
+  EUROSPORT.2.TR.HD.tr   Eurosport 2            46 satir (onceki dosyadan)  20261229081500 +0300  ->  20261231231500 +0300
+  + ayni 46 satir su kimlikle de yazildi: EUROSPORT.2.tr
 
 [sporekrani S Sport Plus] tamam (120 yayin, 92 satir, sayfa verisinden)
   S.Sport.Plus.tr        S Sport Plus           92 satir (yeni)  20261230011500 +0300  ->  20270112223000 +0300
@@ -363,13 +361,13 @@ Son calisma (UTC): 2026-12-30 00:52
   TabiiSpor6.tr          tabii Spor 6            0 satir (mac yok)
   TabiiSpor7.tr          tabii Spor 7            0 satir (mac yok)
 
-[tv.mail.ru İdman TV] tamam (22 satir, sayfa verisinden, LiveSoccerTV'den +11 gelecek mac)
-  idman                  İdman TV               33 satir (yeni)  20261229050000 +0300  ->  20270103230000 +0300
-  + ayni 33 satir su kimlikle de yazildi: Idman.az, IdmanTV.az, idman-tv
+[tv.mail.ru İdman TV] tamam (21 satir, sayfa verisinden, LiveSoccerTV'den +9 gelecek mac)
+  idman                  İdman TV               30 satir (yeni)  20261230050000 +0300  ->  20270103230000 +0300
+  + ayni 30 satir su kimlikle de yazildi: Idman.az, IdmanTV.az, idman-tv
 
 [LiveSoccerTV CBC Sport] tamam (6 mac, tablo satirlarindan)
   cbc-sport              CBC Sport               6 satir (yeni)  20270122150000 +0300  ->  20270124163000 +0300
   + ayni 6 satir su kimlikle de yazildi: CBCSport.az, CBC.Sport.az, cbcsport
 
-Toplam: 367 kanal (10'i numarali kopya, 22'i es kimlik, 301'i open-epg'nin diger kanallari), 32969 satir (kaynaklardan 30956 yeni)
-Acilmis dosya: 9948156 bayt (sinir 11534336 bayt)
+Toplam: 367 kanal (10'i numarali kopya, 22'i es kimlik, 301'i open-epg'nin diger kanallari), 32645 satir (kaynaklardan 128 yeni)
+Acilmis dosya: 9879195 bayt (sinir 11534336 bayt)

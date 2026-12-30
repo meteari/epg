@@ -1,4 +1,4 @@
-Son calisma (UTC): 2026-12-30 10:11
+Son calisma (UTC): 2026-12-30 10:14
 Model: claude-sonnet-5-6 (surum 4)
 
 Kaynaklar:
@@ -40,10 +40,8 @@ Kaynaklar:
   [okundu]    www.open-epg.com/cyprus.xml.gz                         2 kanal    16 satir
 
 Yapay zeka:
-  toplu is XgsqHYjv bitti (claude-sonnet-5-6): 23 istek, 906 metin, girdi 187578, cikti 120695 belirtec, 0.706 dolar (metin basina 0.00078)
-  rehberde 213 kanal, 2 farkli yeni metin (0 acil, 2 toplu), eski surumden yenilenecek 1492 metin, onbellekte 3583 metin
-  on deneme (hemen): 1 istek, 40 metin, girdi 7996, cikti 4935 belirtec, 0.068 dolar (metin basina 0.00169)
-  toplu is gonderildi: 37 istek, 1454 metin, en cok 3.30 dolar (sonucu sonraki calismada alinir)
+  toplu is LZrzNTp7 bitti (claude-sonnet-5-6): 37 istek, 1454 metin, girdi 307043, cikti 186114 belirtec, 1.084 dolar (metin basina 0.00075)
+  rehberde 213 kanal, 0 farkli yeni metin (0 acil, 0 toplu), eski surumden yenilenecek 0 metin, onbellekte 3585 metin
 
-Cikti: spor-dunya.tsv.gz  213 kanal, 5906 satir, 5906 satir islenmis (%100), bunlarin 3122 tanesi guncel surumle
-Bu ay: 3.89 dolar, 203 istek, girdi 925660, cikti 601713 belirtec (sinir 50 dolar; bekleyen toplu isler icin ayrilan 3.30 dolar)
+Cikti: spor-dunya.tsv.gz  213 kanal, 5906 satir, 5906 satir islenmis (%100), bunlarin 5906 tanesi guncel surumle
+Bu ay: 4.98 dolar, 240 istek, girdi 1232703, cikti 787827 belirtec (sinir 50 dolar; bekleyen toplu isler icin ayrilan 0.00 dolar)

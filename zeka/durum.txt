@@ -1,5 +1,5 @@
-Son calisma (UTC): 2026-12-30 10:05
-Model: claude-sonnet-5-6 (surum 3)
+Son calisma (UTC): 2026-12-30 10:11
+Model: claude-sonnet-5-6 (surum 4)
 
 Kaynaklar:
   [okundu]    epgshare01.online/epg_ripper_AU1.xml.gz                3 kanal   156 satir
@@ -10,15 +10,15 @@ Kaynaklar:
   [okundu]    epgshare01.online/epg_ripper_DE1.xml.gz               17 kanal   448 satir
   [okundu]    epgshare01.online/epg_ripper_FR1.xml.gz                5 kanal   106 satir
   [okundu]    xmltvfr.fr/xmltv_fr.xml.gz                             5 kanal   105 satir
-  [okundu]    epgshare01.online/epg_ripper_IT1.xml.gz               13 kanal   591 satir
-  [okundu]    free-epg.de/it.xml.gz                                 17 kanal   556 satir
+  [okundu]    epgshare01.online/epg_ripper_IT1.xml.gz               13 kanal   589 satir
+  [okundu]    free-epg.de/it.xml.gz                                 17 kanal   554 satir
   [okundu]    www.open-epg.com/italy.xml.gz                          2 kanal    68 satir
   [okundu]    al7omed.github.io/guide.xml                           16 kanal   655 satir
   [okundu]    www.open-epg.com/qatar.xml.gz                         16 kanal   324 satir
   [okundu]    epgshare01.online/epg_ripper_US2.xml.gz                2 kanal   119 satir
   [okundu]    free-epg.de/us.xml.gz                                  2 kanal   105 satir
   [okundu]    epgshare01.online/epg_ripper_RS1.xml.gz               20 kanal  1069 satir
-  [okundu]    free-epg.de/rs.xml.gz                                 29 kanal   713 satir
+  [okundu]    free-epg.de/rs.xml.gz                                 29 kanal   714 satir
   [okundu]    www.open-epg.com/serbia.xml.gz                         9 kanal   120 satir
   [okundu]    www.open-epg.com/bosnia.xml.gz                        15 kanal   426 satir
   [okundu]    www.open-epg.com/montenegro.xml.gz                    13 kanal   400 satir
@@ -26,24 +26,24 @@ Kaynaklar:
   [okundu]    www.open-epg.com/macedonia.xml.gz                     13 kanal   376 satir
   [okundu]    free-epg.de/mk.xml.gz                                 10 kanal   330 satir
   [okundu]    www.open-epg.com/slovenia.xml.gz                      13 kanal   354 satir
-  [okundu]    epgshare01.online/epg_ripper_HR1.xml.gz               14 kanal   353 satir
-  [okundu]    free-epg.de/hr.xml.gz                                 26 kanal   638 satir
+  [okundu]    epgshare01.online/epg_ripper_HR1.xml.gz               14 kanal   354 satir
+  [okundu]    free-epg.de/hr.xml.gz                                 26 kanal   640 satir
   [okundu]    www.open-epg.com/croatia.xml.gz                       13 kanal   284 satir
-  [okundu]    epgshare01.online/epg_ripper_SPORTKLUB1.xml.gz        12 kanal   248 satir
-  [okundu]    epgshare01.online/epg_ripper_GR1.xml.gz               19 kanal   369 satir
-  [okundu]    ext.greektv.app/epg.xml.gz                             9 kanal   289 satir
-  [okundu]    www.open-epg.com/greece.xml.gz                         6 kanal   118 satir
+  [okundu]    epgshare01.online/epg_ripper_SPORTKLUB1.xml.gz        12 kanal   249 satir
+  [okundu]    epgshare01.online/epg_ripper_GR1.xml.gz               19 kanal   368 satir
+  [okundu]    ext.greektv.app/epg.xml.gz                             9 kanal   288 satir
+  [okundu]    www.open-epg.com/greece.xml.gz                         6 kanal   117 satir
   [okundu]    free-epg.de/gr.xml.gz                                 29 kanal   499 satir
   [okundu]    github.com/xmltv_GREECE_el.xml.gz                      1 kanal     1 satir
   [okundu]    epgshare01.online/epg_ripper_CY1.xml.gz               17 kanal   315 satir
-  [okunamadi] free-epg.de/cy.xml.gz                                HTTPError: HTTP Error 503: Service Unavailable
+  [okundu]    free-epg.de/cy.xml.gz                                  0 kanal     0 satir
   [okundu]    www.open-epg.com/cyprus.xml.gz                         2 kanal    16 satir
 
 Yapay zeka:
-  toplu is 9dpFTA7L bitti (claude-sonnet-5-6): 87 istek, 3472 metin, girdi 707727, cikti 461248 belirtec, 2.707 dolar (metin basina 0.00078)
-  rehberde 213 kanal, 30 farkli yeni metin (0 acil, 30 toplu), eski surumden yenilenecek 916 metin, onbellekte 3553 metin
-  on deneme (hemen): 1 istek, 40 metin, girdi 9238, cikti 4833 belirtec, 0.069 dolar (metin basina 0.00172)
-  toplu is gonderildi: 23 istek, 906 metin, en cok 2.05 dolar (sonucu sonraki calismada alinir)
+  toplu is XgsqHYjv bitti (claude-sonnet-5-6): 23 istek, 906 metin, girdi 187578, cikti 120695 belirtec, 0.706 dolar (metin basina 0.00078)
+  rehberde 213 kanal, 2 farkli yeni metin (0 acil, 2 toplu), eski surumden yenilenecek 1492 metin, onbellekte 3583 metin
+  on deneme (hemen): 1 istek, 40 metin, girdi 7996, cikti 4935 belirtec, 0.068 dolar (metin basina 0.00169)
+  toplu is gonderildi: 37 istek, 1454 metin, en cok 3.30 dolar (sonucu sonraki calismada alinir)
 
-Cikti: spor-dunya.tsv.gz  213 kanal, 5906 satir, 5906 satir islenmis (%100), bunlarin 4344 tanesi guncel surumle
-Bu ay: 3.12 dolar, 179 istek, girdi 730086, cikti 476083 belirtec (sinir 50 dolar; bekleyen toplu isler icin ayrilan 2.05 dolar)
+Cikti: spor-dunya.tsv.gz  213 kanal, 5906 satir, 5906 satir islenmis (%100), bunlarin 3122 tanesi guncel surumle
+Bu ay: 3.89 dolar, 203 istek, girdi 925660, cikti 601713 belirtec (sinir 50 dolar; bekleyen toplu isler icin ayrilan 3.30 dolar)

@@ -39,7 +39,9 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python3 zeka/zeka.py 2> zeka/hata.txt || echo "zeka.py hata ile bitti" >> zeka/calisma.txt
 
+      # Yalniz istenince calisir (commit iletisinde "[sinama]" ya da elle baslatma): her calismasi ucretlidir.
       - name: TV istemcisinin istek bicimi (deneme)
+        if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[sinama]')
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python3 zeka/sinama.py || echo "sinama.py hata ile bitti" >> zeka/calisma.txt

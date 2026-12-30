@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Yabanci spor kanallarinin rehberini okur, satirlari Claude (Haiku 5.5) ile Turkcelestirir ve
+Yabanci spor kanallarinin rehberini okur, satirlari Claude (Sonnet 5.6) ile Turkcelestirir ve
 etiketler (spor dali, lig, takimlar, canli mi tekrar mi), sonucu tek kucuk dosya olarak yazar.
 
 Girdi : zeka/kanallar.tsv (Viewmosa'nin 278 spor kanali ve her birinin acik XMLTV kaynaklari)
@@ -16,8 +16,14 @@ Ucret denetimi:
   - Her metin ozetiyle (sha1) onbellekte tutulur; onbellekte olan metin icin istek gonderilmez.
   - ZEKA_ACIL_SAAT (8) saat icinde baslayan yayinlar hemen sorulur; digerleri yari fiyatli toplu
     islemle (Message Batches) gonderilir ve sonucu sonraki calismada toplanir.
-  - Ay ici harcama zeka/durum.json'da sayilir; ZEKA_AYLIK_SINIR (10 dolar) asilacaksa istek gonderilmez.
-  - Bir calismada en cok ZEKA_EN_COK (4000) yeni metin islenir.
+  - Ay ici harcama zeka/durum.json'da sayilir; ZEKA_AYLIK_SINIR (50 dolar) asilacaksa istek gonderilmez.
+    Gonderilmis ama sonucu henuz toplanmamis toplu islerin en pahali hali de bu hesaba katilir.
+  - Bir calismada en cok ZEKA_EN_COK (4000) metin islenir.
+  - Cevabi alinamayan metin once 8 satirlik, sonra tek satirlik istekle yeniden sorulur; ucuncu kez de
+    alinamazsa bir daha sorulmaz (ozgun basligiyla kalir).
+
+Model degisikligi (30 Aralik 2026): satirlar Haiku 5.5 yerine Sonnet 5.6 ile islenir. Onbellekteki eski
+sonuclar, yenisi gelene kadar ciktida kullanilir ve yari fiyatli toplu islemle bir kez yeniden islenir.
 """
 import concurrent.futures
 import datetime as dt
@@ -40,16 +46,24 @@ DURUM_JSON = os.path.join(KLASOR, "durum.json")
 DURUM_TXT = os.path.join(KLASOR, "durum.txt")
 CIKTI = os.path.join(KOK, "spor-dunya.tsv.gz")
 
-MODEL = "claude-haiku-5-5"
-# Dolar / milyon belirtec (Anthropic fiyat sayfasi, 30 Aralik 2026): girdi, cikti. Toplu islem yari fiyat.
-FIYAT = (0.10, 0.50)
-AYLIK_SINIR = float(os.environ.get("ZEKA_AYLIK_SINIR", "10"))
+MODEL = "claude-sonnet-5-6"
+SURUM = 2             # model ya da yonerge degisince artar: onbellekteki eski surum sonuclar yeniden islenir
+# Dolar / milyon belirtec (Anthropic fiyat sayfasi, 30 Aralik 2026): girdi, cikti, onbellekten okuma carpani.
+# Toplu islem yari fiyat. Eski model yalniz daha once gonderilmis toplu isin ucretini dogru saymak icin durur.
+FIYATLAR = {"claude-sonnet-5-6": (2.0, 10.0, 0.05), "claude-haiku-5-5": (0.10, 0.50, 0.10)}
+ESKI_MODEL = "claude-haiku-5-5"
+AYLIK_SINIR = float(os.environ.get("ZEKA_AYLIK_SINIR", "50"))
 EN_COK = int(os.environ.get("ZEKA_EN_COK", "4000"))
 ACIL_SAAT = float(os.environ.get("ZEKA_ACIL_SAAT", "8"))
 PENCERE_GERI = 2 * 3600_000
 PENCERE_ILERI = int(float(os.environ.get("ZEKA_ILERI_SAAT", "48")) * 3600_000)
 PARCA = 40            # bir istekteki satir sayisi
-EN_COK_CIKTI = 12000  # bir istegin cevap siniri (dusunme payi dahil)
+EN_COK_CIKTI = 16000  # bir istegin cevap siniri (dusunme payi dahil)
+ON_DENEME = 5         # bu kadar ya da daha cok istekli toplu is gonderilmeden once bir istek hemen sorulur
+EN_COK_DENEME = 3     # bir metnin cevabi bu kadar kez alinamazsa yeniden sorulmaz
+# Cevabi alinamayan metin sonraki denemede daha kucuk bir istekle sorulur: bozuk tek satir, ayni istekteki
+# diger satirlari da yeniden dusurmesin (deneme sayisi -> istekteki satir sayisi).
+PARCA_DENEME = {0: PARCA, 1: 8, 2: 1}
 ONBELLEK_GUN = 30     # bu kadar gun gorulmeyen metin onbellekten silinir
 SAAT = 3600_000
 GUN = 24 * SAAT
@@ -72,15 +86,33 @@ SEMA = {
             "canli": {"type": "string", "enum": ["canli", "tekrar", "belirsiz"]},
         }}}},
 }
-YONERGE = """Bir TV rehberi editörüsün. Sana yabancı spor kanallarının yayın akışından satırlar verilir: her satırda bir numara, kanalın adı, yayının başlığı ve varsa kısa açıklaması vardır. Satırlar Yunanca, Sırpça, Hırvatça, Arapça, Almanca, İtalyanca, Fransızca ya da İngilizce olabilir. Bu satırları Türkiye'deki bir izleyicinin TV'sinde gösterilecek biçime getiriyorsun; çıktıyı bir uygulama okur.
+YONERGE = """Bir TV rehberi editörüsün. Sana yabancı spor kanallarının yayın akışından satırlar verilir: her satırda bir numara, kanalın adı, yayının başlığı ve varsa kısa açıklaması vardır. Satırlar Yunanca, Sırpça, Hırvatça, Arapça, Almanca, İtalyanca, Fransızca ya da İngilizce olabilir. Bu satırları Türkiye'deki bir izleyicinin TV'sinde gösterilecek biçime getiriyorsun. Çıktıyı bir uygulama okur ve aynı maçı gösteren kanalları lig ve takım adlarından eşleştirir. Bu yüzden aynı lig ve aynı takım her satırda harfi harfine aynı yazılmalıdır: sana verilen satırlar binlerce satırlık bir akışın küçük bir parçasıdır, diğer parçalar da bu kurallarla ayrı ayrı işlenir.
 
 Her satır için:
 - no: satırın numarası, değiştirmeden.
-- tr: başlığın doğal Türkçesi, TV rehberi diliyle ve kısa. Takım, sporcu, turnuva ve program özel adlarını çevirme; Latin harfli değillerse Türkiye'de bilinen Latin yazımıyla yaz ("Ολυμπιακός - ΠΑΟΚ" için "Olympiakos - PAOK", "Црвена звезда" için "Kızılyıldız"). Karşılaşmalarda "Ev sahibi - Deplasman" biçimini koru. Başlık zaten Türkçe ya da yalnız özel adsa olduğu gibi bırak. Başlıkta olmayan bir bilgi ekleme.
 - spor: yayının spor dalı, verilen listeden. Bir karşılaşma ya da yarış değil de haber, magazin, stüdyo, belgesel gibi bir programsa ve dalı belli değilse "diger"; spor yayını hiç değilse "yok".
-- lig: yarışma ya da turnuvanın Türkiye'de bilinen adı ("Premier Lig", "Şampiyonlar Ligi", "Yunanistan Süper Ligi", "NBA", "Formula 1"). Metinden anlaşılmıyorsa boş bırak, tahmin etme.
-- ev, dep: karşılaşmanın iki tarafı, Türkiye'de bilinen Latin yazımıyla. Karşılaşma değilse ya da taraflar yazmıyorsa ikisini de boş bırak.
+- lig: yarışma ya da turnuvanın adı, aşağıdaki "Lig adları" kurallarıyla. Metinden anlaşılmıyorsa boş bırak, takımlara bakarak tahmin etme.
+- ev, dep: karşılaşmanın iki tarafı, aşağıdaki "Takım ve sporcu adları" kurallarıyla. Karşılaşma değilse ya da taraflar yazmıyorsa ikisini de boş bırak.
+- tr: TV'de görünecek Türkçe başlık, kısa ve rehber diliyle.
+  - Karşılaşmalarda başlık "Ev - Deplasman" ile başlar ve ev ile dep alanlarındaki yazımın aynısını kullanır. Spor dalının adı ("Futbol:", "Košarka -", "Fußball") ve lig alanına yazdığın yarışma adı başlıkta tekrarlanmaz, çünkü uygulama onları kendi alanlarından gösterir. Hafta, tur, maç numarası, "Final", "Özet" gibi ek bilgi varsa virgülle sona eklenir: "Auxerre - Toulouse, 14. hafta". Lig alanını boş bıraktıysan başlıktaki yarışma ya da ülke bilgisini silme, virgülle sona ekle.
+  - Diğer programlarda başlığın doğal Türkçesini yaz. Baştaki spor dalı etiketi yalnızca tekrar ise kaldırılır ("Futbol: Premier Lig Özetleri" için "Premier Lig Özetleri"). Program özel adlarını çevirme. Başlık zaten Türkçe ya da yalnız özel adsa olduğu gibi bırak.
+  - Başlıkta ve açıklamada olmayan bir bilgi ekleme.
 - canli: metin yayının canlı olduğunu açıkça söylüyorsa "canli" (LIVE, DIRECT, EN DIRECT, DIRETTA, ΖΩΝΤΑΝΑ, UŽIVO, مباشر gibi işaretler). Tekrar, bant yayın ya da özet olduğunu söylüyorsa "tekrar" (replay, repeat, highlights, snimak, repriza, μαγνητοσκοπημένο, özet, (R) gibi). İkisi de yazmıyorsa "belirsiz". Uygulama bu alana güvenerek "canlı" rozeti gösterir; bu yüzden yalnız metinde yazana bak, maç olduğu için canlı sayma.
+
+Lig adları (lig alanı):
+- Sezon, yıl, hafta ve tur yazılmaz ("La Liga 2026-27" değil "La Liga"). Sponsor adı yazılmaz ("Turkish Airlines EuroLeague" değil "EuroLeague").
+- Şu yarışmalar her zaman tam olarak böyle yazılır.
+  Futbol: Premier Lig, Championship, FA Cup, İngiltere Lig Kupası, La Liga, Kral Kupası, Serie A, İtalya Kupası, Bundesliga, 2. Bundesliga, Almanya Kupası, Ligue 1, Ligue 2, Fransa Kupası, Eredivisie, Süper Lig, Türkiye Kupası, MLS, Şampiyonlar Ligi, Avrupa Ligi, Konferans Ligi, UEFA Süper Kupa, Uluslar Ligi, Dünya Kupası, Dünya Kupası Elemeleri, Avrupa Şampiyonası, Avrupa Şampiyonası Elemeleri, Afrika Uluslar Kupası, Copa Libertadores, Copa Sudamericana, CAF Şampiyonlar Ligi, CAF Konfederasyon Kupası, AFC Şampiyonlar Ligi Elit, AFC Şampiyonlar Ligi 2, Kulüpler Dünya Kupası, Kadınlar Şampiyonlar Ligi.
+  Basketbol: NBA, EuroLeague, EuroCup, FIBA Şampiyonlar Ligi, ABA Ligi, ABA 2. Ligi, VTB Ligi, NCAA.
+  Diğer dallar: NFL, NHL, MLB, Formula 1, Formula 2, Formula 3, MotoGP, Moto2, Moto3, WRC, DTM, NASCAR, IndyCar, UFC, EHF Şampiyonlar Ligi, EHF Avrupa Ligi, CEV Şampiyonlar Ligi, Elmas Ligi, Wimbledon, Roland Garros, ABD Açık, Avustralya Açık, ATP Finalleri, WTA Finalleri.
+- Listede olmayan ülke yarışmalarında ülkenin Türkçe adıyla şu kalıplar kullanılır: futbolda en üst lig "Yunanistan Ligi", ikinci lig "Yunanistan 2. Ligi", kupa "Yunanistan Kupası", süper kupa "Yunanistan Süper Kupası"; diğer dallarda "İspanya Basketbol Ligi", "İtalya Voleybol Ligi", "Almanya Hentbol Ligi", "Sırbistan Basketbol Kupası". Yerel adlar (Liga Portugal, HNL, Super liga Srbije, Liga ACB, Stoiximan Super League, Ekstraklasa) bu kalıba çevrilir. UEFA, FIFA gibi ön ekler yalnız yukarıdaki listede yazıyorsa kullanılır.
+- Tenis turnuvalarında dizi ve şehir yazılır: "ATP Şanghay", "WTA Pekin", "ATP Paris". Liste dışı diğer turnuva ve organizasyonlarda Türkiye'de bilinen adı, yoksa kendi özel adını yaz.
+
+Takım ve sporcu adları (ev, dep ve başlık):
+- Türk spor basınının kullandığı yazımı kullan ve aynı takımı her zaman aynı biçimde yaz: Bayern Münih, Kızılyıldız, Olympiakos, Panathinaikos, PAOK, AEK, Partizan, Dinamo Zagreb, Hajduk Split, Atletico Madrid, Barcelona, Real Madrid, Inter, Milan, Juventus, Marsilya, PSG, Lyon, Köln, Leipzig, Mönchengladbach, Leverkusen, Dortmund, Benfica, Porto, Sporting, Ajax, Feyenoord, Manchester United, Manchester City, Tottenham.
+- Latin harfli olmayan adları Türkiye'de bilinen Latin yazımıyla yaz ("Ολυμπιακός - ΠΑΟΚ" için "Olympiakos - PAOK", "Црвена звезда" için "Kızılyıldız").
+- Şehir adı, sponsor adı ve "FC", "BC", "KK", "FK" gibi ekler, takım Türkiye'de onlarsız biliniyorsa yazılmaz ("FC Bayern München" için "Bayern Münih", "KK Crvena zvezda Meridianbet" için "Kızılyıldız").
+- Sporcu adları metinde geçtiği kadar yazılır; metinde yalnız soyadı varsa adını ekleme.
 
 Türkçe karakterleri doğru kullan (ç, ğ, ı, İ, ö, ş, ü). Verilen her satır için tam bir sonuç döndür."""
 
@@ -292,6 +324,51 @@ def rehberi_topla(simdi, rapor):
     return katalog, rehber
 
 
+# ---------------------------------------------------------------- lig adlari tek yazima indirilir
+
+SEZON = re.compile(r"[\s,]*[(\[]?\b20\d\d(?:\s*[-/–]\s*(?:20)?\d\d)?\b[)\]]?\s*$")
+# Yonerge tek yazimi ister; model yine de baska bir yazim dondururse burada duzeltilir (kucuk harfli yazim -> tek yazim).
+LIG_ADLARI = {
+    "euroliga": "EuroLeague", "euroleague": "EuroLeague", "eurolig": "EuroLeague",
+    "turkish airlines euroleague": "EuroLeague", "thy euroleague": "EuroLeague", "euroleague basketball": "EuroLeague",
+    "eurocup": "EuroCup", "bkt eurocup": "EuroCup", "eurokup": "EuroCup",
+    "uefa şampiyonlar ligi": "Şampiyonlar Ligi", "uefa avrupa ligi": "Avrupa Ligi",
+    "uefa konferans ligi": "Konferans Ligi", "uefa uluslar ligi": "Uluslar Ligi",
+    "premier league": "Premier Lig", "ingiltere premier lig": "Premier Lig", "ingiltere premier ligi": "Premier Lig",
+    "laliga": "La Liga", "ispanya la liga": "La Liga", "italya serie a": "Serie A",
+    "almanya bundesliga": "Bundesliga", "fransa ligue 1": "Ligue 1", "hollanda eredivisie": "Eredivisie",
+    "ingiltere championship": "Championship", "efl championship": "Championship",
+    "türkiye süper ligi": "Süper Lig", "trendyol süper lig": "Süper Lig",
+    "copa del rey": "Kral Kupası", "coppa italia": "İtalya Kupası",
+    "dfb-pokal": "Almanya Kupası", "dfb pokal": "Almanya Kupası",
+    "liga acb": "İspanya Basketbol Ligi", "acb ligi": "İspanya Basketbol Ligi", "acb": "İspanya Basketbol Ligi",
+    "aba 2. lig": "ABA 2. Ligi", "2. aba ligi": "ABA 2. Ligi", "aba ligi 2": "ABA 2. Ligi", "aba lig": "ABA Ligi",
+    "fifa dünya kupası": "Dünya Kupası", "fifa kulüpler dünya kupası": "Kulüpler Dünya Kupası",
+    "f1": "Formula 1", "f2": "Formula 2", "f3": "Formula 3", "dünya ralli şampiyonası": "WRC",
+    "us open": "ABD Açık", "amerika açık": "ABD Açık", "australian open": "Avustralya Açık",
+    "fransa açık": "Roland Garros", "atp finals": "ATP Finalleri", "wta finals": "WTA Finalleri",
+}
+# Yalniz futbol satirlarinda: ulke kalibiyla yazilmis buyuk ligler bilinen adlarina doner.
+LIG_FUTBOL = {
+    "ingiltere ligi": "Premier Lig", "ispanya ligi": "La Liga", "italya ligi": "Serie A", "almanya ligi": "Bundesliga",
+    "fransa ligi": "Ligue 1", "hollanda ligi": "Eredivisie", "türkiye ligi": "Süper Lig",
+    "ingiltere 2. ligi": "Championship", "almanya 2. ligi": "2. Bundesliga", "fransa 2. ligi": "Ligue 2",
+    "ispanya kupası": "Kral Kupası", "ingiltere kupası": "FA Cup",
+}
+
+
+def kucuk(metin):
+    return metin.replace("İ", "i").replace("I", "ı").lower()
+
+
+def lig_duzelt(lig, spor=""):
+    lig = SEZON.sub("", lig).strip(" ,-")
+    anahtar = kucuk(lig)
+    if spor == "futbol" and anahtar in LIG_FUTBOL:
+        return LIG_FUTBOL[anahtar]
+    return LIG_ADLARI.get(anahtar, lig)
+
+
 # ---------------------------------------------------------------- onbellek ve durum
 
 def ozet(baslik, aciklama):
@@ -318,22 +395,73 @@ def ay_harcamasi(durum, simdi):
     ay = dt.datetime.fromtimestamp(simdi / 1000, dt.timezone.utc).strftime("%Y-%m")
     if durum.get("ay") != ay:
         durum["ay"], durum["mikro"], durum["istek"] = ay, 0, 0
+        durum["girdi"], durum["cikti"] = 0, 0
+    for alan in ("mikro", "istek", "girdi", "cikti"):
+        durum.setdefault(alan, 0)
+    durum.setdefault("toplu", [])
+    durum.setdefault("basarisiz", {})
     return durum
 
 
-def ucret(kullanim, toplu):
-    carpan = 0.5 if toplu else 1.0
-    girdi = getattr(kullanim, "input_tokens", 0) or 0
-    girdi += (getattr(kullanim, "cache_creation_input_tokens", 0) or 0) * 1.25
-    girdi += (getattr(kullanim, "cache_read_input_tokens", 0) or 0) * 0.1
-    cikti = getattr(kullanim, "output_tokens", 0) or 0
-    return int((girdi * FIYAT[0] + cikti * FIYAT[1]) * carpan + 0.999)   # milyonda bir dolar
+def belirtecler(kullanim):
+    """-> (onbelleksiz girdi, onbellege yazilan, onbellekten okunan, cikti)"""
+    return tuple(getattr(kullanim, ad, 0) or 0 for ad in (
+        "input_tokens", "cache_creation_input_tokens", "cache_read_input_tokens", "output_tokens"))
+
+
+def ucret(kullanim, toplu, model=MODEL):
+    """Bir cevabin bedeli, milyonda bir dolar olarak (yukari yuvarlanir)."""
+    girdi_f, cikti_f, okuma = FIYATLAR.get(model, FIYATLAR[MODEL])
+    duz, yazilan, okunan, cikti = belirtecler(kullanim)
+    girdi = duz + yazilan * 1.25 + okunan * okuma
+    return int((girdi * girdi_f + cikti * cikti_f) * (0.5 if toplu else 1.0) + 0.999)
 
 
 def en_kotu(parca, toplu):
     """Bir istegin en pahali hali: istek gonderilmeden once ay sinirina sigip sigmadigina bununla bakilir."""
-    girdi = len(YONERGE) / 2.5 + sum(len(s) for s in parca) / 2.0 + 400
-    return int((girdi * FIYAT[0] + EN_COK_CIKTI * FIYAT[1]) * (0.5 if toplu else 1.0) + 0.999)
+    girdi_f, cikti_f, _ = FIYATLAR[MODEL]
+    girdi = (len(YONERGE) / 2.0) * 1.25 + sum(len(s) for s in parca) / 1.5 + 600
+    return int((girdi * girdi_f + EN_COK_CIKTI * cikti_f) * (0.5 if toplu else 1.0) + 0.999)
+
+
+def bekleyen_bedel(durum):
+    """Gonderilmis, sonucu henuz toplanmamis toplu isler icin ayrilan tutar (milyonda bir dolar)."""
+    return sum(is_.get("ayrilan", 0) for is_ in durum.get("toplu", []))
+
+
+class Sayac:
+    """Bir calismanin bir yolundaki (hemen / toplu) istek, metin, belirtec ve tutar toplami."""
+
+    def __init__(self):
+        self.istek = self.metin = self.girdi = self.cikti = self.mikro = 0
+        self.nedenler = {}
+
+    def ekle(self, durum, kullanim, toplu, model):
+        duz, yazilan, okunan, cikti = belirtecler(kullanim)
+        bedel = ucret(kullanim, toplu, model)
+        self.istek += 1
+        self.girdi += duz + yazilan + okunan
+        self.cikti += cikti
+        self.mikro += bedel
+        durum["mikro"] += bedel
+        durum["istek"] += 1
+        durum["girdi"] += duz + yazilan + okunan
+        durum["cikti"] += cikti
+
+    def neden(self, ad):
+        self.nedenler[ad] = self.nedenler.get(ad, 0) + 1
+
+    def satir(self, baslik):
+        s = "  %s: %d istek, %d metin, girdi %d, cikti %d belirtec, %.3f dolar" % (
+            baslik, self.istek, self.metin, self.girdi, self.cikti, self.mikro / 1e6)
+        if self.metin:
+            s += " (metin basina %.5f)" % (self.mikro / 1e6 / self.metin)
+        return s
+
+    def yaz(self, baslik, rapor):
+        rapor.append(self.satir(baslik))
+        for ad, sayi in sorted(self.nedenler.items()):
+            rapor.append("    cevap alinamadi: %s (%d istek)" % (ad, sayi))
 
 
 # ---------------------------------------------------------------- Claude
@@ -349,16 +477,20 @@ def istek_govdesi(parca):
     return dict(
         model=MODEL,
         max_tokens=EN_COK_CIKTI,
-        system=YONERGE,
+        # Yonerge her istekte aynidir: onbellege alinir, sonraki istekler onu yirmide bir fiyata okur.
+        system=[{"type": "text", "text": YONERGE, "cache_control": {"type": "ephemeral"}}],
         messages=[{"role": "user", "content": "Satirlar (numara | kanal | baslik | aciklama):\n" + "\n".join(satirlar)}],
+        # Sonnet 5.6 her zaman dusunur ve varsayilan cabasi "medium"dur; bu is icin "low" yeter ve acikca yazilir.
         output_config={"effort": "low", "format": {"type": "json_schema", "schema": SEMA}},
     )
 
 
 def cevabi_oku(mesaj, parca):
-    """-> {no: sonuc}; bicim bozuksa ya da cevap yarim kaldiysa bos sozluk (o satirlar sonraki calismada yeniden sorulur)."""
-    if getattr(mesaj, "stop_reason", None) != "end_turn":
-        return {}
+    """-> ({no: sonuc}, neden). Cevap yarim kaldiysa, reddedildiyse ya da semaya uymadiysa
+    (stop_reason: max_tokens, refusal, schema_enforcement_failed) sozluk bostur ve neden o degerdir."""
+    neden = getattr(mesaj, "stop_reason", None)
+    if neden != "end_turn":
+        return {}, str(neden)
     metin = ""
     for blok in mesaj.content:
         if getattr(blok, "type", "") == "text":
@@ -366,28 +498,46 @@ def cevabi_oku(mesaj, parca):
     try:
         veri = json.loads(metin)
     except ValueError:
-        return {}
+        return {}, "json"
     istenen = {p[0] for p in parca}
     sonuc = {}
-    for s in veri.get("satirlar", []):
+    for s in veri.get("satirlar", []) if isinstance(veri, dict) else []:
         no = s.get("no")
         tr = BOSLUK.sub(" ", str(s.get("tr", ""))).strip()[:300]
         if no in istenen and tr:
             sonuc[no] = {
                 "tr": tr,
                 "spor": s.get("spor") if s.get("spor") in SPORLAR else "diger",
-                "lig": BOSLUK.sub(" ", str(s.get("lig", ""))).strip()[:80],
+                "lig": lig_duzelt(BOSLUK.sub(" ", str(s.get("lig", ""))).strip()[:80], s.get("spor")),
                 "ev": BOSLUK.sub(" ", str(s.get("ev", ""))).strip()[:80],
                 "dep": BOSLUK.sub(" ", str(s.get("dep", ""))).strip()[:80],
                 "canli": s.get("canli") if s.get("canli") in ("canli", "tekrar") else "belirsiz",
             }
-    return sonuc
+    return sonuc, None
+
+
+def isle(ozetler, okunan, surum, durum, onbellek, gun):
+    """Bir istegin sonucunu onbellege alir; cevabi gelmeyen metnin deneme sayisini artirir. -> alinan metin sayisi"""
+    alinan = 0
+    for no, o in enumerate(ozetler):
+        deger = okunan.get(no)
+        if deger is None:
+            durum["basarisiz"][o] = [durum["basarisiz"].get(o, [0, gun])[0] + 1, gun]
+            continue
+        durum["basarisiz"].pop(o, None)
+        if onbellek.get(o, {}).get("m", 1) > surum:
+            continue                      # eski modelin gec gelen sonucu yenisinin ustune yazilmaz
+        deger["g"], deger["m"] = gun, surum
+        onbellek[o] = deger
+        alinan += 1
+    return alinan
 
 
 def toplu_topla(istemci, durum, onbellek, gun, rapor):
     """Onceki calismalarda gonderilen toplu islerin biten sonuclarini onbellege alir."""
     kalan = []
     for is_ in durum.get("toplu", []):
+        model, surum = is_.get("model", ESKI_MODEL), is_.get("surum", 1)
         try:
             b = istemci.messages.batches.retrieve(is_["id"])
             if b.processing_status != "ended":
@@ -396,20 +546,24 @@ def toplu_topla(istemci, durum, onbellek, gun, rapor):
                     kalan.append(is_)
                 rapor.append("  toplu is %s: suruyor (%.1f saat)" % (is_["id"][-8:], yas))
                 continue
-            alinan = 0
+            sayac = Sayac()
             for sonuc in istemci.messages.batches.results(is_["id"]):
-                parca = is_["parcalar"].get(sonuc.custom_id)
-                if parca is None or sonuc.result.type != "succeeded":
+                ozetler = is_["parcalar"].get(sonuc.custom_id)
+                if ozetler is None:
+                    continue
+                tur = sonuc.result.type
+                if tur != "succeeded":
+                    sayac.neden(tur)
+                    if tur == "errored":      # istek gecersiz sayildi: ayni metinler sonsuza dek yeniden gonderilmesin
+                        isle(ozetler, {}, surum, durum, onbellek, gun)
                     continue
                 mesaj = sonuc.result.message
-                durum["mikro"] += ucret(mesaj.usage, True)
-                durum["istek"] += 1
-                okunan = cevabi_oku(mesaj, [(i, "", "", "") for i in range(len(parca))])
-                for no, deger in okunan.items():
-                    deger["g"] = gun
-                    onbellek[parca[no]] = deger
-                    alinan += 1
-            rapor.append("  toplu is %s: bitti, %d metin alindi" % (is_["id"][-8:], alinan))
+                sayac.ekle(durum, mesaj.usage, True, model)
+                okunan, neden = cevabi_oku(mesaj, [(i, "", "", "") for i in range(len(ozetler))])
+                if neden:
+                    sayac.neden(neden)
+                sayac.metin += isle(ozetler, okunan, surum, durum, onbellek, gun)
+            sayac.yaz("toplu is %s bitti (%s)" % (is_["id"][-8:], model), rapor)
         except Exception as hata:
             kalan.append(is_)
             rapor.append("  toplu is %s: okunamadi (%s)" % (is_["id"][-8:], type(hata).__name__))
@@ -420,33 +574,37 @@ def bekleyen_ozetler(durum):
     return {o for is_ in durum.get("toplu", []) for parca in is_["parcalar"].values() for o in parca}
 
 
-def hemen_sor(istemci, parcalar, durum, onbellek, gun, rapor):
-    """parcalar: [[(ozet, kanal, baslik, aciklama)]]; ayni anda en cok dort istek."""
+def hemen_sor(istemci, parcalar, durum, onbellek, gun, rapor, baslik="hemen soruldu"):
+    """parcalar: [[(ozet, kanal, baslik, aciklama)]]. Ilk istek tek basina gider (yonerge onbellege yazilir),
+    kalanlar ayni anda en cok dort istek olarak. -> API'nin cevap verdigi istek sayisi"""
     def sor(parca):
         numarali = [(i, p[1], p[2], p[3]) for i, p in enumerate(parca)]
         try:
             mesaj = istemci.messages.create(**istek_govdesi(numarali))
-            return parca, mesaj, cevabi_oku(mesaj, numarali), None
+            okunan, neden = cevabi_oku(mesaj, numarali)
+            return parca, mesaj, okunan, neden, None
         except Exception as hata:
-            return parca, None, {}, type(hata).__name__ + " " + str(getattr(hata, "status_code", ""))
-    alinan, hatalar = 0, {}
-    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as havuz:
-        for parca, mesaj, okunan, hata in havuz.map(sor, parcalar):
-            if mesaj is not None:
-                durum["mikro"] += ucret(mesaj.usage, False)
-                durum["istek"] += 1
-            if hata:
-                hatalar[hata] = hatalar.get(hata, 0) + 1
-            for no, deger in okunan.items():
-                deger["g"] = gun
-                onbellek[parca[no][0]] = deger
-                alinan += 1
-    rapor.append("  hemen soruldu: %d istek, %d metin alindi" % (len(parcalar), alinan))
+            return parca, None, {}, None, type(hata).__name__ + " " + str(getattr(hata, "status_code", ""))
+    sayac, hatalar = Sayac(), {}
+    sonuclar = [sor(parcalar[0])] if parcalar else []
+    if len(parcalar) > 1:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=4) as havuz:
+            sonuclar += list(havuz.map(sor, parcalar[1:]))
+    for parca, mesaj, okunan, neden, hata in sonuclar:
+        if hata:                              # baglanti ya da sunucu hatasi: ucret yok, metinler sonra yeniden sorulur
+            hatalar[hata] = hatalar.get(hata, 0) + 1
+            continue
+        sayac.ekle(durum, mesaj.usage, False, MODEL)
+        if neden:
+            sayac.neden(neden)
+        sayac.metin += isle([p[0] for p in parca], okunan, SURUM, durum, onbellek, gun)
+    sayac.yaz(baslik, rapor)
     for hata, sayi in sorted(hatalar.items()):
-        rapor.append("  hata: %s (%d istek)" % (hata.strip(), sayi))
+        rapor.append("    hata: %s (%d istek)" % (hata.strip(), sayi))
+    return sayac.istek
 
 
-def toplu_gonder(istemci, parcalar, durum, rapor):
+def toplu_gonder(istemci, parcalar, ayrilan, durum, rapor):
     from anthropic.types.message_create_params import MessageCreateParamsNonStreaming
     from anthropic.types.messages.batch_create_params import Request
     istekler, kayit = [], {}
@@ -457,22 +615,33 @@ def toplu_gonder(istemci, parcalar, durum, rapor):
         kayit[kimlik] = [p[0] for p in parca]
     try:
         b = istemci.messages.batches.create(requests=istekler)
-        durum.setdefault("toplu", []).append({"id": b.id, "an": simdi_ms(), "parcalar": kayit})
-        rapor.append("  toplu is gonderildi: %d istek, %d metin (sonucu sonraki calismada alinir)" % (
-            len(istekler), sum(len(v) for v in kayit.values())))
+        durum["toplu"].append({"id": b.id, "an": simdi_ms(), "parcalar": kayit,
+                               "model": MODEL, "surum": SURUM, "ayrilan": ayrilan})
+        rapor.append("  toplu is gonderildi: %d istek, %d metin, en cok %.2f dolar (sonucu sonraki calismada alinir)" % (
+            len(istekler), sum(len(v) for v in kayit.values()), ayrilan / 1e6))
     except Exception as hata:
         rapor.append("  toplu is gonderilemedi: %s %s" % (type(hata).__name__, getattr(hata, "status_code", "")))
 
 
 # ---------------------------------------------------------------- ana akis
 
+def parcala(liste, basarisiz):
+    """Metinleri isteklere boler: ilk kez sorulanlar PARCA'lik, cevabi daha once alinamayanlar daha kucuk isteklerle."""
+    parcalar = []
+    for deneme in sorted(PARCA_DENEME):
+        grup = [p for p in liste if min(basarisiz.get(p[0], [0])[0], max(PARCA_DENEME)) == deneme]
+        boy = PARCA_DENEME[deneme]
+        parcalar += [grup[i:i + boy] for i in range(0, len(grup), boy)]
+    return parcalar
+
+
 def temiz(metin):
     return BOSLUK.sub(" ", metin).strip()
 
 
 def yaz(katalog, rehber, onbellek, simdi):
-    adlar = {k: ad for k, _, ad in katalog}
-    satir_sayisi, islenmis = 0, 0
+    """-> (satir sayisi, islenmis satir, guncel surumle islenmis satir)"""
+    satir_sayisi, islenmis, guncel = 0, 0, 0
     tampon = io.StringIO()
     tampon.write("# Viewmosa dunya spor rehberi\t%s\n" % dt.datetime.fromtimestamp(simdi / 1000, dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"))
     tampon.write("# kimlik\tbaslangic (ms)\tbitis (ms)\tbaslik (TR)\tspor\tlig\tev\tdeplasman\tcanli\tozgun baslik\n")
@@ -482,7 +651,8 @@ def yaz(katalog, rehber, onbellek, simdi):
             satir_sayisi += 1
             if o:
                 islenmis += 1
-                alanlar = (o["tr"], "" if o["spor"] == "yok" else o["spor"], o["lig"], o["ev"], o["dep"],
+                guncel += 1 if o.get("m") == SURUM else 0
+                alanlar = (o["tr"], "" if o["spor"] == "yok" else o["spor"], lig_duzelt(o["lig"], o["spor"]), o["ev"], o["dep"],
                            {"canli": "1", "tekrar": "0"}.get(o["canli"], ""), baslik)
             else:
                 alanlar = (baslik, "", "", "", "", "", "")
@@ -491,7 +661,7 @@ def yaz(katalog, rehber, onbellek, simdi):
     with open(CIKTI, "wb") as f:
         with gzip.GzipFile(fileobj=f, mode="wb", mtime=0) as g:
             g.write(veri)
-    return satir_sayisi, islenmis, len(adlar)
+    return satir_sayisi, islenmis, guncel
 
 
 def main():
@@ -499,59 +669,90 @@ def main():
         print("ANTHROPIC_API_KEY yok: yapay zeka adimi atlandi, hicbir dosya degismedi.")
         return 0
     import anthropic
-    istemci = anthropic.Anthropic(max_retries=3, timeout=180.0)
+    istemci = anthropic.Anthropic(max_retries=3, timeout=300.0)
     simdi = simdi_ms()
     gun = simdi // GUN
-    rapor = ["Son calisma (UTC): " + dt.datetime.fromtimestamp(simdi / 1000, dt.timezone.utc).strftime("%Y-%m-%d %H:%M"), "", "Kaynaklar:"]
+    rapor = ["Son calisma (UTC): " + dt.datetime.fromtimestamp(simdi / 1000, dt.timezone.utc).strftime("%Y-%m-%d %H:%M"),
+             "Model: %s (surum %d)" % (MODEL, SURUM), "", "Kaynaklar:"]
     katalog, rehber = rehberi_topla(simdi, rapor)
     onbellek = onbellek_oku()
     durum = ay_harcamasi(durum_oku(), simdi)
     rapor += ["", "Yapay zeka:"]
     toplu_topla(istemci, durum, onbellek, gun, rapor)
 
-    # Islenmemis, birbirinden farkli metinler: once yakinda baslayanlar
+    # Islenecek, birbirinden farkli metinler. "yeni": hic islenmemis; "eski": onceki surumle (eski model) islenmis.
     bekleyen = bekleyen_ozetler(durum)
-    yeni = {}
+    basarisiz = durum["basarisiz"]
+    yeni, eski, birakilan = {}, {}, 0
     for kimlik, _, ad in katalog:
         for a, b, baslik, aciklama in rehber.get(kimlik, []):
             o = ozet(baslik, aciklama)
-            if o in onbellek:
-                onbellek[o]["g"] = gun
-            elif o not in bekleyen and (o not in yeni or a < yeni[o][0]):
-                yeni[o] = (a, ad, baslik, aciklama)
+            kayit = onbellek.get(o)
+            if kayit is not None:
+                kayit["g"] = gun
+                if kayit.get("m") == SURUM:
+                    continue
+            if o in bekleyen:
+                continue
+            if basarisiz.get(o, [0])[0] >= EN_COK_DENEME:
+                birakilan += 1
+                continue
+            hedef = yeni if kayit is None else eski
+            if o not in hedef or a < hedef[o][0]:
+                hedef[o] = (a, ad, baslik, aciklama)
+    # Once yakinda baslayanlar. Hic islenmemis metin yakinda basliyorsa hemen sorulur; digerleri ve eski surumle
+    # islenmis olanlar (ciktida eski sonuclari zaten gorunur) yari fiyatli toplu islemle gider.
     sirali = sorted(yeni.items(), key=lambda kv: kv[1][0])[:EN_COK]
     acil = [(o, v[1], v[2], v[3]) for o, v in sirali if v[0] < simdi + ACIL_SAAT * SAAT]
     sonra = [(o, v[1], v[2], v[3]) for o, v in sirali if v[0] >= simdi + ACIL_SAAT * SAAT]
-    rapor.append("  rehberde %d kanal, %d farkli yeni metin (%d acil, %d toplu), onbellekte %d metin" % (
-        len(rehber), len(yeni), len(acil), len(sonra), len(onbellek)))
+    yenilenecek = sorted(eski.items(), key=lambda kv: kv[1][0])[:max(0, EN_COK - len(sirali))]
+    sonra += [(o, v[1], v[2], v[3]) for o, v in yenilenecek]
+    rapor.append("  rehberde %d kanal, %d farkli yeni metin (%d acil, %d toplu), eski surumden yenilenecek %d metin, onbellekte %d metin" % (
+        len(rehber), len(yeni), len(acil), len(sonra) - len(yenilenecek), len(eski), len(onbellek)))
+    if birakilan:
+        rapor.append("  cevabi %d kez alinamadigi icin yeniden sorulmayan satir: %d" % (EN_COK_DENEME, birakilan))
 
     def sigdir(liste, toplu):
-        """Ay sinirina sigan kadar parca; sigmayan sonraki aya ya da sinir yukseltilince kalir."""
-        parcalar, ayrilan = [], 0
-        for i in range(0, len(liste), PARCA):
-            parca = liste[i:i + PARCA]
+        """Ay sinirina sigan kadar parca; sigmayan sonraki aya ya da sinir yukseltilince kalir. -> (parcalar, ayrilan)"""
+        parcalar, ayrilan, giden = [], 0, 0
+        for parca in parcala(liste, basarisiz):
             bedel = en_kotu([p[2] + p[3] for p in parca], toplu)
-            if durum["mikro"] + ayrilan + bedel > AYLIK_SINIR * 1e6:
-                rapor.append("  aylik sinir (%.0f dolar) nedeniyle %d metin gonderilmedi" % (AYLIK_SINIR, len(liste) - i))
+            if durum["mikro"] + bekleyen_bedel(durum) + ayrilan + bedel > AYLIK_SINIR * 1e6:
+                rapor.append("  aylik sinir (%.0f dolar) nedeniyle %d metin gonderilmedi" % (AYLIK_SINIR, len(liste) - giden))
                 break
             ayrilan += bedel
+            giden += len(parca)
             parcalar.append(parca)
-        return parcalar
+        return parcalar, ayrilan
 
-    parcalar = sigdir(acil, False)
+    cevaplanan = None
+    parcalar, _ = sigdir(acil, False)
     if parcalar:
-        hemen_sor(istemci, parcalar, durum, onbellek, gun, rapor)
-    parcalar = sigdir(sonra, True)
-    if parcalar:
-        toplu_gonder(istemci, parcalar, durum, rapor)
+        cevaplanan = hemen_sor(istemci, parcalar, durum, onbellek, gun, rapor)
+    if cevaplanan is None and len(sonra) >= ON_DENEME * PARCA:
+        # Buyuk bir toplu is gonderilmeden once tek istek hemen sorulur: API bu istegi kabul etmiyorsa
+        # yuzlerce istek bosuna kuyruga girmez.
+        parcalar, _ = sigdir(sonra[:PARCA], False)
+        if parcalar:
+            cevaplanan = hemen_sor(istemci, parcalar, durum, onbellek, gun, rapor, "on deneme (hemen)")
+            sonra = sonra[PARCA:]
+    if cevaplanan == 0:
+        rapor.append("  toplu is gonderilmedi: hemen sorulan isteklerin hicbiri cevap almadi")
+    else:
+        parcalar, ayrilan = sigdir(sonra, True)
+        if parcalar:
+            toplu_gonder(istemci, parcalar, ayrilan, durum, rapor)
 
-    # Uzun suredir gorulmeyen metinler onbellekten cikar
+    # Uzun suredir gorulmeyen metinler onbellekten, eski basarisizlik kayitlari durumdan cikar
     for o in [o for o, v in onbellek.items() if gun - v.get("g", gun) > ONBELLEK_GUN]:
         del onbellek[o]
-    satir_sayisi, islenmis, _ = yaz(katalog, rehber, onbellek, simdi)
-    rapor += ["", "Cikti: spor-dunya.tsv.gz  %d kanal, %d satir, %d satir islenmis (%%%d)" % (
-        len(rehber), satir_sayisi, islenmis, 100 * islenmis // max(1, satir_sayisi)),
-        "Bu ay: %.2f dolar, %d istek (sinir %.0f dolar)" % (durum["mikro"] / 1e6, durum["istek"], AYLIK_SINIR)]
+    for o in [o for o, v in basarisiz.items() if gun - v[1] > ONBELLEK_GUN]:
+        del basarisiz[o]
+    satir_sayisi, islenmis, guncel = yaz(katalog, rehber, onbellek, simdi)
+    rapor += ["", "Cikti: spor-dunya.tsv.gz  %d kanal, %d satir, %d satir islenmis (%%%d), bunlarin %d tanesi guncel surumle" % (
+        len(rehber), satir_sayisi, islenmis, 100 * islenmis // max(1, satir_sayisi), guncel),
+        "Bu ay: %.2f dolar, %d istek, girdi %d, cikti %d belirtec (sinir %.0f dolar; bekleyen toplu isler icin ayrilan %.2f dolar)" % (
+            durum["mikro"] / 1e6, durum["istek"], durum["girdi"], durum["cikti"], AYLIK_SINIR, bekleyen_bedel(durum) / 1e6)]
     with open(ONBELLEK, "wb") as f:
         with gzip.GzipFile(fileobj=f, mode="wb", mtime=0) as g:
             g.write(json.dumps(onbellek, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8"))

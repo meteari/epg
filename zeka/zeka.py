@@ -24,6 +24,11 @@ Ucret denetimi:
 
 Model degisikligi (30 Aralik 2026): satirlar Haiku 5.5 yerine Sonnet 5.6 ile islenir. Onbellekteki eski
 sonuclar, yenisi gelene kadar ciktida kullanilir ve yari fiyatli toplu islemle bir kez yeniden islenir.
+
+Yonerge surumu (SURUM): her sonuc, uretildigi surumle ("m") saklanir. Yonerge degisince SURUM artar ve
+guncel() yalniz o degisikligin etkiledigi satirlari yeniden isletir; boylece bir duzeltme butun
+onbellegi yeniden ucretlendirmez. Lig ve takim adlarindaki yazim farklari ayrica kodda (lig_duzelt, sade)
+tek bicime indirilir; bu adim ucretsizdir ve eski sonuclara da uygulanir.
 """
 import concurrent.futures
 import datetime as dt

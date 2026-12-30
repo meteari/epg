@@ -1,0 +1,47 @@
+Son calisma (UTC): 2026-12-30 08:37
+
+Kaynaklar:
+  [okundu]    epgshare01.online/epg_ripper_AU1.xml.gz                3 kanal   157 satir
+  [okundu]    free-epg.de/au.xml.gz                                  3 kanal   157 satir
+  [okundu]    epgshare01.online/epg_ripper_CA2.xml.gz                1 kanal    48 satir
+  [okundu]    free-epg.de/ca.xml.gz                                  1 kanal    48 satir
+  [okundu]    free-epg.de/de.xml.gz                                 17 kanal   442 satir
+  [okundu]    epgshare01.online/epg_ripper_DE1.xml.gz               17 kanal   441 satir
+  [okundu]    epgshare01.online/epg_ripper_FR1.xml.gz                5 kanal   107 satir
+  [okundu]    xmltvfr.fr/xmltv_fr.xml.gz                             5 kanal   106 satir
+  [okundu]    epgshare01.online/epg_ripper_IT1.xml.gz               13 kanal   594 satir
+  [okundu]    free-epg.de/it.xml.gz                                 17 kanal   562 satir
+  [okundu]    www.open-epg.com/italy.xml.gz                          2 kanal    29 satir
+  [okundu]    al7omed.github.io/guide.xml                           16 kanal   651 satir
+  [okundu]    www.open-epg.com/qatar.xml.gz                         16 kanal   340 satir
+  [okundu]    epgshare01.online/epg_ripper_US2.xml.gz                2 kanal   114 satir
+  [okundu]    free-epg.de/us.xml.gz                                  2 kanal   106 satir
+  [okundu]    epgshare01.online/epg_ripper_RS1.xml.gz               20 kanal  1072 satir
+  [okundu]    free-epg.de/rs.xml.gz                                 29 kanal   716 satir
+  [okundu]    www.open-epg.com/serbia.xml.gz                         9 kanal   124 satir
+  [okundu]    www.open-epg.com/bosnia.xml.gz                        15 kanal   442 satir
+  [okundu]    www.open-epg.com/montenegro.xml.gz                    13 kanal   415 satir
+  [okundu]    free-epg.de/me.xml.gz                                 13 kanal   415 satir
+  [okundu]    www.open-epg.com/macedonia.xml.gz                     13 kanal   390 satir
+  [okundu]    free-epg.de/mk.xml.gz                                 10 kanal   328 satir
+  [okundu]    www.open-epg.com/slovenia.xml.gz                      13 kanal   368 satir
+  [okundu]    epgshare01.online/epg_ripper_HR1.xml.gz               14 kanal   352 satir
+  [okundu]    free-epg.de/hr.xml.gz                                 26 kanal   638 satir
+  [okundu]    www.open-epg.com/croatia.xml.gz                       13 kanal   294 satir
+  [okundu]    epgshare01.online/epg_ripper_SPORTKLUB1.xml.gz        12 kanal   250 satir
+  [okundu]    epgshare01.online/epg_ripper_GR1.xml.gz               19 kanal   361 satir
+  [okundu]    ext.greektv.app/epg.xml.gz                             9 kanal   288 satir
+  [okundu]    www.open-epg.com/greece.xml.gz                         6 kanal   124 satir
+  [okundu]    free-epg.de/gr.xml.gz                                 29 kanal   480 satir
+  [okundu]    github.com/xmltv_GREECE_el.xml.gz                      1 kanal     1 satir
+  [okundu]    epgshare01.online/epg_ripper_CY1.xml.gz               17 kanal   319 satir
+  [okundu]    free-epg.de/cy.xml.gz                                  0 kanal     0 satir
+  [okundu]    www.open-epg.com/cyprus.xml.gz                         2 kanal    16 satir
+
+Yapay zeka:
+  rehberde 213 kanal, 3510 farkli yeni metin (1124 acil, 2386 toplu), onbellekte 0 metin
+  hemen soruldu: 29 istek, 1124 metin alindi
+  toplu is gonderildi: 60 istek, 2386 metin (sonucu sonraki calismada alinir)
+
+Cikti: spor-dunya.tsv.gz  213 kanal, 5908 satir, 2555 satir islenmis (%43)
+Bu ay: 0.13 dolar, 29 istek (sinir 10 dolar)

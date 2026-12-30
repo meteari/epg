@@ -1,0 +1,37 @@
+Anahtar denetimi (GET /v1/models): HTTP 200
+
+Cumleyle arama (Film, yedek model listesi acik): HTTP 200
+  soru: İzleyicinin yazdığı: 90'lardan türk komedi filmleri
+  model: claude-fable-5-2, durma nedeni: end_turn, girdi 1570, cikti 428 belirtec
+  bloklar: text
+  kind: movie | say: 90'ların Türk komedi filmleri aranıyor
+  titles (15): Amerikalı /  (1993); Her Şey Çok Güzel Olacak /  (1998); Ağır Roman /  (1997); Kahpe Bizans /  (1999); Propaganda /  (1999); Abuzer Kadayıf /  (0); Varyemez /  (1991); Koltuk Belası /  (1990); Tatar Ramazan /  (1990); Mum Kokulu Kadınlar /  (1996); Şaban Askerde /  (1993); Zıkkımın Kökü /  (1992)
+  channels: 
+  teams: 
+
+Cumleyle arama (Kanal, yedek model listesi acik): HTTP 200
+  soru: İzleyicinin yazdığı: galatasaray maçı hangi kanalda
+  model: claude-fable-5-2, durma nedeni: end_turn, girdi 1572, cikti 129 belirtec
+  bloklar: text
+  kind: match | say: Galatasaray maçı yayın rehberinde aranıyor
+  titles (0): 
+  channels: beIN Sports 1, beIN Sports 2, beIN Sports Max 1, ATV, A Spor, TRT 1, TRT Spor, Tabii Spor
+  teams: Galatasaray, Galatasaray SK
+
+Cumleyle arama (Tümü, yedek model listesi acik): HTTP 200
+  soru: İzleyicinin yazdığı: uzayda geçen zaman yolculuklu film christopher nolan
+  model: claude-fable-5-2, durma nedeni: end_turn, girdi 1580, cikti 769 belirtec
+  bloklar: text
+  kind: movie | say: Christopher Nolan'ın uzay ve zaman temalı filmleri aranıyor
+  titles (25): Yıldızlararası / Interstellar (2014); Tenet /  (2020); Başlangıç / Inception (2010); Yerçekimi / Gravity (2013); Marslı / The Martian (2015); Geliş / Arrival (2016); Yıldızlara Doğru / Ad Astra (2019); Mesaj / Contact (1997); 2001: Bir Uzay Destanı / 2001: A Space Odyssey (1968); Gün Işığı / Sunshine (2007); Uzay Yolcuları / Passengers (2016); Yarının Sınırında / Edge of Tomorrow (2014)
+  channels: 
+  teams: 
+
+Cumleyle arama (Film, yedek model listesi kapali): HTTP 200
+  soru: İzleyicinin yazdığı: 90'lardan türk komedi filmleri
+  model: claude-fable-5-2, durma nedeni: end_turn, girdi 1570, cikti 555 belirtec
+  bloklar: text
+  kind: movie | say: 90'ların Türk komedi filmleri aranıyor
+  titles (20): Eşkıya /  (1996); Her Şey Çok Güzel Olacak /  (1998); Ağır Roman /  (1997); Amerikalı /  (1993); Propaganda /  (1999); Kahpe Bizans /  (1999); İstanbul Kanatlarımın Altında /  (1996); Hamam /  (1997); Tabutta Rövaşata /  (1996); Gemide /  (1998); Laleli'de Bir Azize /  (1998); Güneşe Yolculuk /  (1999)
+  channels: 
+  teams: 

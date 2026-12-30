@@ -35,6 +35,7 @@ import os
 import re
 import sys
 import tempfile
+import unicodedata
 import urllib.request
 import xml.etree.ElementTree as ET
 
@@ -47,7 +48,9 @@ DURUM_TXT = os.path.join(KLASOR, "durum.txt")
 CIKTI = os.path.join(KOK, "spor-dunya.tsv.gz")
 
 MODEL = "claude-sonnet-5-6"
-SURUM = 2             # model ya da yonerge degisince artar: onbellekteki eski surum sonuclar yeniden islenir
+# Model ya da yonerge degisince artar: onbellekteki eski surum sonuclar yeniden islenir (bkz. guncel()).
+# 1: Haiku 5.5.  2: Sonnet 5.6, ilk yonerge.  3: Sonnet 5.6; iki tarafi olmayan yayinlarda baslik yarisma adini tasir.
+SURUM = 3
 # Dolar / milyon belirtec (Anthropic fiyat sayfasi, 30 Aralik 2026): girdi, cikti, onbellekten okuma carpani.
 # Toplu islem yari fiyat. Eski model yalniz daha once gonderilmis toplu isin ucretini dogru saymak icin durur.
 FIYATLAR = {"claude-sonnet-5-6": (2.0, 10.0, 0.05), "claude-haiku-5-5": (0.10, 0.50, 0.10)}
@@ -95,6 +98,7 @@ Her satır için:
 - ev, dep: karşılaşmanın iki tarafı, aşağıdaki "Takım ve sporcu adları" kurallarıyla. Karşılaşma değilse ya da taraflar yazmıyorsa ikisini de boş bırak.
 - tr: TV'de görünecek Türkçe başlık, kısa ve rehber diliyle.
   - Karşılaşmalarda başlık "Ev - Deplasman" ile başlar ve ev ile dep alanlarındaki yazımın aynısını kullanır. Spor dalının adı ("Futbol:", "Košarka -", "Fußball") ve lig alanına yazdığın yarışma adı başlıkta tekrarlanmaz, çünkü uygulama onları kendi alanlarından gösterir. Hafta, tur, maç numarası, "Final", "Özet" gibi ek bilgi varsa virgülle sona eklenir: "Auxerre - Toulouse, 14. hafta". Lig alanını boş bıraktıysan başlıktaki yarışma ya da ülke bilgisini silme, virgülle sona ekle.
+  - İki tarafı olmayan yarış, etap, tur ya da turnuva günü yayınlarında başlık yarışmanın adıyla başlar ve lig alanındaki yazımı kullanır: "ATP Hamburg: Final", "Formula 1: Monako GP, Sıralama Turları", "Mauritius Open: 4. Gün". Başlık tek başına okunduğunda ne olduğu anlaşılmalıdır; "Final" ya da "4. Gün" gibi bir başlık yalnız bırakılmaz.
   - Diğer programlarda başlığın doğal Türkçesini yaz. Baştaki spor dalı etiketi yalnızca tekrar ise kaldırılır ("Futbol: Premier Lig Özetleri" için "Premier Lig Özetleri"). Program özel adlarını çevirme. Başlık zaten Türkçe ya da yalnız özel adsa olduğu gibi bırak.
   - Başlıkta ve açıklamada olmayan bir bilgi ekleme.
 - canli: metin yayının canlı olduğunu açıkça söylüyorsa "canli" (LIVE, DIRECT, EN DIRECT, DIRETTA, ΖΩΝΤΑΝΑ, UŽIVO, مباشر gibi işaretler). Tekrar, bant yayın ya da özet olduğunu söylüyorsa "tekrar" (replay, repeat, highlights, snimak, repriza, μαγνητοσκοπημένο, özet, (R) gibi). İkisi de yazmıyorsa "belirsiz". Uygulama bu alana güvenerek "canlı" rozeti gösterir; bu yüzden yalnız metinde yazana bak, maç olduğu için canlı sayma.
@@ -112,6 +116,7 @@ Takım ve sporcu adları (ev, dep ve başlık):
 - Türk spor basınının kullandığı yazımı kullan ve aynı takımı her zaman aynı biçimde yaz: Bayern Münih, Kızılyıldız, Olympiakos, Panathinaikos, PAOK, AEK, Partizan, Dinamo Zagreb, Hajduk Split, Atletico Madrid, Barcelona, Real Madrid, Inter, Milan, Juventus, Marsilya, PSG, Lyon, Köln, Leipzig, Mönchengladbach, Leverkusen, Dortmund, Benfica, Porto, Sporting, Ajax, Feyenoord, Manchester United, Manchester City, Tottenham.
 - Latin harfli olmayan adları Türkiye'de bilinen Latin yazımıyla yaz ("Ολυμπιακός - ΠΑΟΚ" için "Olympiakos - PAOK", "Црвена звезда" için "Kızılyıldız").
 - Şehir adı, sponsor adı ve "FC", "BC", "KK", "FK" gibi ekler, takım Türkiye'de onlarsız biliniyorsa yazılmaz ("FC Bayern München" için "Bayern Münih", "KK Crvena zvezda Meridianbet" için "Kızılyıldız").
+- Türk alfabesinde olmayan aksanlı harfler aksansız yazılır: č ve ć yerine c, š yerine s, ž yerine z, đ yerine dj, é yerine e, ñ yerine n, ø yerine o, ł yerine l ("Budućnost" için "Buducnost", "Atlético" için "Atletico", "Đoković" için "Djokovic"). Türkçe harfler (ç, ğ, ı, İ, ö, ş, ü) kalır.
 - Sporcu adları metinde geçtiği kadar yazılır; metinde yalnız soyadı varsa adını ekleme.
 
 Türkçe karakterleri doğru kullan (ç, ğ, ı, İ, ö, ş, ü). Verilen her satır için tam bir sonuç döndür."""
@@ -357,6 +362,33 @@ LIG_FUTBOL = {
 }
 
 
+# Turkcede olmayan aksanli Latin harfleri sadelesir; boylece ayni takim her satirda ayni yazilir.
+KALAN = set("çÇğĞıİöÖşŞüÜ")
+OZEL = {"đ": "dj", "Đ": "Dj", "ø": "o", "Ø": "O", "ł": "l", "Ł": "L", "ß": "ss", "æ": "ae", "Æ": "Ae", "œ": "oe", "Œ": "Oe"}
+
+
+def sade(metin):
+    if metin.isascii():
+        return metin
+    parcalar = []
+    for c in metin:
+        if c.isascii() or c in KALAN:
+            parcalar.append(c)
+        elif c in OZEL:
+            parcalar.append(OZEL[c])
+        else:
+            taban = unicodedata.normalize("NFKD", c)
+            parcalar.append(taban[0] if len(taban) > 1 and taban[0].isascii() and taban[0].isalpha() else c)
+    return "".join(parcalar)
+
+
+def guncel(kayit):
+    """Onbellekteki sonuc yeniden islenmeden kullanilir mi? Surum 2 yalniz iki tarafi olmayan ve ligi yazilmis
+    yayinlarda basligi fazla kisaltiyordu ("ATP Hamburg: Final" yerine "Final"); kalan satirlari surum 3 ile aynidir."""
+    m = kayit.get("m", 1)
+    return m >= SURUM or (m == 2 and not (kayit.get("lig") and not kayit.get("ev")))
+
+
 def kucuk(metin):
     return metin.replace("İ", "i").replace("I", "ı").lower()
 
@@ -503,14 +535,14 @@ def cevabi_oku(mesaj, parca):
     sonuc = {}
     for s in veri.get("satirlar", []) if isinstance(veri, dict) else []:
         no = s.get("no")
-        tr = BOSLUK.sub(" ", str(s.get("tr", ""))).strip()[:300]
+        tr = sade(BOSLUK.sub(" ", str(s.get("tr", ""))).strip()[:300])
         if no in istenen and tr:
             sonuc[no] = {
                 "tr": tr,
                 "spor": s.get("spor") if s.get("spor") in SPORLAR else "diger",
                 "lig": lig_duzelt(BOSLUK.sub(" ", str(s.get("lig", ""))).strip()[:80], s.get("spor")),
-                "ev": BOSLUK.sub(" ", str(s.get("ev", ""))).strip()[:80],
-                "dep": BOSLUK.sub(" ", str(s.get("dep", ""))).strip()[:80],
+                "ev": sade(BOSLUK.sub(" ", str(s.get("ev", ""))).strip()[:80]),
+                "dep": sade(BOSLUK.sub(" ", str(s.get("dep", ""))).strip()[:80]),
                 "canli": s.get("canli") if s.get("canli") in ("canli", "tekrar") else "belirsiz",
             }
     return sonuc, None
@@ -641,7 +673,7 @@ def temiz(metin):
 
 def yaz(katalog, rehber, onbellek, simdi):
     """-> (satir sayisi, islenmis satir, guncel surumle islenmis satir)"""
-    satir_sayisi, islenmis, guncel = 0, 0, 0
+    satir_sayisi, islenmis, yeni_surum = 0, 0, 0
     tampon = io.StringIO()
     tampon.write("# Viewmosa dunya spor rehberi\t%s\n" % dt.datetime.fromtimestamp(simdi / 1000, dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"))
     tampon.write("# kimlik\tbaslangic (ms)\tbitis (ms)\tbaslik (TR)\tspor\tlig\tev\tdeplasman\tcanli\tozgun baslik\n")
@@ -651,8 +683,9 @@ def yaz(katalog, rehber, onbellek, simdi):
             satir_sayisi += 1
             if o:
                 islenmis += 1
-                guncel += 1 if o.get("m") == SURUM else 0
-                alanlar = (o["tr"], "" if o["spor"] == "yok" else o["spor"], lig_duzelt(o["lig"], o["spor"]), o["ev"], o["dep"],
+                yeni_surum += 1 if guncel(o) else 0
+                alanlar = (sade(o["tr"]), "" if o["spor"] == "yok" else o["spor"], lig_duzelt(o["lig"], o["spor"]),
+                           sade(o["ev"]), sade(o["dep"]),
                            {"canli": "1", "tekrar": "0"}.get(o["canli"], ""), baslik)
             else:
                 alanlar = (baslik, "", "", "", "", "", "")
@@ -661,7 +694,7 @@ def yaz(katalog, rehber, onbellek, simdi):
     with open(CIKTI, "wb") as f:
         with gzip.GzipFile(fileobj=f, mode="wb", mtime=0) as g:
             g.write(veri)
-    return satir_sayisi, islenmis, guncel
+    return satir_sayisi, islenmis, yeni_surum
 
 
 def main():
@@ -690,7 +723,7 @@ def main():
             kayit = onbellek.get(o)
             if kayit is not None:
                 kayit["g"] = gun
-                if kayit.get("m") == SURUM:
+                if guncel(kayit):
                     continue
             if o in bekleyen:
                 continue
@@ -748,9 +781,9 @@ def main():
         del onbellek[o]
     for o in [o for o, v in basarisiz.items() if gun - v[1] > ONBELLEK_GUN]:
         del basarisiz[o]
-    satir_sayisi, islenmis, guncel = yaz(katalog, rehber, onbellek, simdi)
+    satir_sayisi, islenmis, yeni_surum = yaz(katalog, rehber, onbellek, simdi)
     rapor += ["", "Cikti: spor-dunya.tsv.gz  %d kanal, %d satir, %d satir islenmis (%%%d), bunlarin %d tanesi guncel surumle" % (
-        len(rehber), satir_sayisi, islenmis, 100 * islenmis // max(1, satir_sayisi), guncel),
+        len(rehber), satir_sayisi, islenmis, 100 * islenmis // max(1, satir_sayisi), yeni_surum),
         "Bu ay: %.2f dolar, %d istek, girdi %d, cikti %d belirtec (sinir %.0f dolar; bekleyen toplu isler icin ayrilan %.2f dolar)" % (
             durum["mikro"] / 1e6, durum["istek"], durum["girdi"], durum["cikti"], AYLIK_SINIR, bekleyen_bedel(durum) / 1e6)]
     with open(ONBELLEK, "wb") as f:

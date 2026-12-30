@@ -1,0 +1,81 @@
+name: Spor rehberi (yapay zeka)
+
+# Yabanci spor kanallarinin Turkce spor rehberini (spor-dunya.tsv.gz) uretir.
+# epg.xml'e, birlestir.py'ye ve "EPG guncelle" is akisina dokunmaz; yalniz zeka/ klasorunu ve
+# spor-dunya.tsv.gz dosyasini yazar. Ayrintilar zeka/zeka.py'nin basinda.
+#
+# Harcama: ayni metin bir kez sorulur (zeka/onbellek.json.gz), ay ici harcama zeka/durum.json'da
+# sayilir ve aylik sinir (50 dolar) asilacaksa istek gonderilmez. Anahtar yalniz depo gizlisindedir
+# (ANTHROPIC_API_KEY); hicbir dosyaya ya da gunluge yazilmaz.
+on:
+  schedule:
+    - cron: "40 */2 * * *"         # iki saatte bir (GitHub saati UTC'dir; zamanli calismalar gecikebilir)
+  workflow_dispatch:               # Actions sekmesinden elle calistirmak icin
+
+permissions:
+  contents: write
+
+# "EPG guncelle" ile ayni grup: iki is ayni anda depoya yazmaz, biri digerinin bitmesini bekler
+concurrency:
+  group: epg-guncelle
+  cancel-in-progress: false
+
+jobs:
+  zeka:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Claude SDK
+        run: pip install --quiet anthropic
+
+      - name: Anahtar var mi (degeri yazilmaz)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          if [ -n "$ANTHROPIC_API_KEY" ]; then echo "anahtar: var" > zeka/calisma.txt; else echo "anahtar: yok" > zeka/calisma.txt; fi
+          date -u +"calisma (UTC): %Y-%m-%d %H:%M" >> zeka/calisma.txt
+
+      - name: Dunya spor rehberi (yapay zeka adimi)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python3 zeka/zeka.py 2> zeka/hata.txt || echo "zeka.py hata ile bitti" >> zeka/calisma.txt
+
+      # Depo herkese acik: yazilacak metin dosyalarinda anahtarin izi varsa o dosya bosaltilir.
+      - name: Yazilacak dosyalarda anahtar izi olmasin
+        if: always()
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import os, pathlib
+          anahtar = os.environ.get("ANTHROPIC_API_KEY", "")
+          if len(anahtar) >= 8:
+              for dosya in list(pathlib.Path("zeka").glob("*.txt")) + list(pathlib.Path("zeka").glob("*.json")):
+                  if anahtar in dosya.read_text(encoding="utf-8", errors="replace"):
+                      if dosya.suffix == ".txt":
+                          dosya.write_text("Bu dosyada anahtarin izi bulundugu icin icerigi yazilmadi.\n", encoding="utf-8")
+                      else:
+                          raise SystemExit("anahtar izi: " + dosya.name)
+          PY
+
+      - name: Sonucu depoya yaz
+        if: success()
+        run: |
+          git config user.name "epg-bot"
+          git config user.email "epg-bot@users.noreply.github.com"
+          git add -A zeka
+          git add spor-dunya.tsv.gz 2>/dev/null || true
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Spor rehberi guncellendi"
+          for deneme in 1 2 3 4; do
+            if git push; then exit 0; fi
+            git pull --rebase origin main || git rebase --abort
+            sleep 5
+          done
+          exit 1

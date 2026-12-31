@@ -132827,45 +132827,6 @@
   <title>Yaban Aile</title>
   <desc>Sulu Ailesinin Doğada Yaşam Ve Av Serüvenleri. Turgay, Yonca Ve Çocukları Ada'nın Doğada Yaşadıkları Serüvenleri.</desc>
  </programme>
- <programme start="20261230111500 +0000" stop="20261230124500 +0000" channel="SporSmart.tr">
-  <title>Smart Sahne Tekrar</title>
-  <sub-title>Eğlence Programı</sub-title>
-  <desc>Eğlence Programı</desc>
- </programme>
- <programme start="20261230124500 +0000" stop="20261230140000 +0000" channel="SporSmart.tr">
-  <title>Dünyanın Futbolu 2026</title>
-  <sub-title>Highlight</sub-title>
-  <desc>Highlight</desc>
- </programme>
- <programme start="20261230140000 +0000" stop="20261230141500 +0000" channel="SporSmart.tr">
-  <title>Haber 17</title>
-  <desc>Haber 17</desc>
- </programme>
- <programme start="20261230141500 +0000" stop="20261230161500 +0000" channel="SporSmart.tr">
-  <title>Joventut - Obradoiro Tekrar</title>
-  <sub-title>İspanya Basketbol Ligi</sub-title>
-  <desc>İspanya Basketbol Ligi</desc>
- </programme>
- <programme start="20261230161500 +0000" stop="20261230164500 +0000" channel="SporSmart.tr">
-  <title>Monster Jam ''Yarış''</title>
-  <sub-title>2026</sub-title>
-  <desc>2026</desc>
- </programme>
- <programme start="20261230164500 +0000" stop="20261230170000 +0000" channel="SporSmart.tr">
-  <title>İspanya Basketbol Ligi Özetler</title>
-  <sub-title>Highlight</sub-title>
-  <desc>Highlight</desc>
- </programme>
- <programme start="20261230170000 +0000" stop="20261230174500 +0000" channel="SporSmart.tr">
-  <title>FoodBall Yeni Bölüm</title>
-  <sub-title>Nazlıcan Elestekin' in Hazırlayıp Sunduğu Program Her Çarşamba Sizlerle...</sub-title>
-  <desc>Nazlıcan Elestekin' in Hazırlayıp Sunduğu Program Her Çarşamba Sizlerle...</desc>
- </programme>
- <programme start="20261230174500 +0000" stop="20261230194500 +0000" channel="SporSmart.tr">
-  <title>River Plate - R.Central Tekrar</title>
-  <sub-title>Arjantin Clasura</sub-title>
-  <desc>Arjantin Clasura</desc>
- </programme>
  <programme start="20261230194500 +0000" stop="20261230210000 +0000" channel="SporSmart.tr">
   <title>Yabancı At Yarışları 2026</title>
   <sub-title>Yabancı At Yarışları 2026 Belgeseli</sub-title>
@@ -132980,37 +132941,6 @@
   <sub-title>Arjantin Clasura</sub-title>
   <desc>Arjantin Clasura</desc>
  </programme>
- <programme start="20261230120000 +0000" stop="20261230121500 +0000" channel="SporSmart2.tr">
-  <title>Haber 15</title>
- </programme>
- <programme start="20261230121500 +0000" stop="20261230133000 +0000" channel="SporSmart2.tr">
-  <title>Alp'in Sahası Tekrar</title>
-  <sub-title>Stüdyo Programı</sub-title>
-  <desc>Stüdyo Programı</desc>
- </programme>
- <programme start="20261230133000 +0000" stop="20261230140000 +0000" channel="SporSmart2.tr">
-  <title>Monster Jam ''Yarış''</title>
-  <sub-title>Yarış</sub-title>
-  <desc>Yarış</desc>
- </programme>
- <programme start="20261230140000 +0000" stop="20261230160000 +0000" channel="SporSmart2.tr">
-  <title>River Plate - R.Central Tekrar</title>
-  <sub-title>Arjantin Clasura</sub-title>
-  <desc>Arjantin Clasura</desc>
- </programme>
- <programme start="20261230160000 +0000" stop="20261230161500 +0000" channel="SporSmart2.tr">
-  <title>Haber 19</title>
- </programme>
- <programme start="20261230161500 +0000" stop="20261230181500 +0000" channel="SporSmart2.tr">
-  <title>Chapecoense-Palmeiras Tkr</title>
-  <sub-title>Brezilya Ligi</sub-title>
-  <desc>Brezilya Ligi</desc>
- </programme>
- <programme start="20261230181500 +0000" stop="20261230201500 +0000" channel="SporSmart2.tr">
-  <title>Al Quadsiah - Al Shamal Tkr</title>
-  <sub-title>Asya Şampiyonlar Ligi Elit</sub-title>
-  <desc>Asya Şampiyonlar Ligi Elit</desc>
- </programme>
  <programme start="20261230201500 +0000" stop="20261230213000 +0000" channel="SporSmart2.tr">
   <title>Dünyanın Futbolu 2026</title>
   <sub-title>Highlight</sub-title>
@@ -133110,30 +133040,6 @@
   <sub-title>Brezilya Ligi</sub-title>
   <desc>Brezilya Ligi</desc>
  </programme>
- <programme start="20261230110000 +0000" stop="20261230130000 +0000" channel="SSport.tr">
-  <title>Basketbol: NBA</title>
-  <desc>Basketbol: NBA</desc>
- </programme>
- <programme start="20261230130000 +0000" stop="20261230140000 +0000" channel="SSport.tr">
-  <title>Hollanda Ligi Özetler</title>
-  <desc>Hollanda Ligi Özetler</desc>
- </programme>
- <programme start="20261230140000 +0000" stop="20261230143000 +0000" channel="SSport.tr">
-  <title>Maça Doğru</title>
-  <desc>Maça Doğru</desc>
- </programme>
- <programme start="20261230143000 +0000" stop="20261230163000 +0000" channel="SSport.tr">
-  <title>Basketbol: Euroleague</title>
-  <desc>Basketbol: Euroleague</desc>
- </programme>
- <programme start="20261230163000 +0000" stop="20261230170000 +0000" channel="SSport.tr">
-  <title>Özetler</title>
-  <desc>Özetler</desc>
- </programme>
- <programme start="20261230170000 +0000" stop="20261230190000 +0000" channel="SSport.tr">
-  <title>Basketbol: Euroleague</title>
-  <desc>Basketbol: Euroleague</desc>
- </programme>
  <programme start="20261230190000 +0000" stop="20261230210000 +0000" channel="SSport.tr">
   <title>Basketbol: NBA</title>
   <desc>Basketbol: NBA</desc>
@@ -133221,34 +133127,6 @@
  <programme start="20270101063000 +0000" stop="20270101083000 +0000" channel="SSport.tr">
   <title>Futbol: İspanya La Liga</title>
   <desc>Futbol: İspanya La Liga</desc>
- </programme>
- <programme start="20261230103000 +0000" stop="20261230123000 +0000" channel="SSport2.tr">
-  <title>Futbol: Serie A</title>
-  <desc>Futbol: Serie A</desc>
- </programme>
- <programme start="20261230123000 +0000" stop="20261230143000 +0000" channel="SSport2.tr">
-  <title>Basketbol: Euroleague</title>
-  <desc>Basketbol: Euroleague</desc>
- </programme>
- <programme start="20261230143000 +0000" stop="20261230150000 +0000" channel="SSport2.tr">
-  <title>World of Free Sports</title>
-  <desc>World of Free Sports</desc>
- </programme>
- <programme start="20261230150000 +0000" stop="20261230160000 +0000" channel="SSport2.tr">
-  <title>Sports unlimited</title>
-  <desc>Sports unlimited</desc>
- </programme>
- <programme start="20261230160000 +0000" stop="20261230180000 +0000" channel="SSport2.tr">
-  <title>Basketbol: Euroleague</title>
-  <desc>Basketbol: Euroleague</desc>
- </programme>
- <programme start="20261230180000 +0000" stop="20261230183000 +0000" channel="SSport2.tr">
-  <title>Toprak Razgatlıoğlu: Leap Of Faith</title>
-  <desc>Toprak Razgatlıoğlu: Leap Of Faith</desc>
- </programme>
- <programme start="20261230183000 +0000" stop="20261230203000 +0000" channel="SSport2.tr">
-  <title>Basketbol: Euroleague</title>
-  <desc>Basketbol: Euroleague</desc>
  </programme>
  <programme start="20261230203000 +0000" stop="20261230210000 +0000" channel="SSport2.tr">
   <title>NBA Action</title>
@@ -133346,33 +133224,6 @@
   <title>Basketbol: NBA</title>
   <desc>Basketbol: NBA</desc>
  </programme>
- <programme start="20261230120500 +0000" stop="20261230134500 +0000" channel="TabiiSpor.tr">
-  <title>Kızılyıldız - Trabzonspor</title>
-  <desc>Sırbistan'ın başkenti Belgrad'daki Rajko Mitić Stadyumunda oynanıyor.</desc>
- </programme>
- <programme start="20261230134500 +0000" stop="20261230141000 +0000" channel="TabiiSpor.tr">
-  <title>Contenders</title>
- </programme>
- <programme start="20261230141000 +0000" stop="20261230144500 +0000" channel="TabiiSpor.tr">
-  <title>Uefa Konferans Ligi Özetler</title>
-  <desc>Uefa Konferans Ligi maçlarından özet görüntüler ekrana geliyor.</desc>
- </programme>
- <programme start="20261230144500 +0000" stop="20261230153500 +0000" channel="TabiiSpor.tr">
-  <title>UEFA Avrupa Ligi Magazin</title>
-  <desc>2026-27 Sezonu 2. Bölüm</desc>
- </programme>
- <programme start="20261230153500 +0000" stop="20261230171500 +0000" channel="TabiiSpor.tr">
-  <title>Viking - Feyenoord</title>
-  <desc>Uefa Şampiyonlar Ligi Futbol Karşılaşması</desc>
- </programme>
- <programme start="20261230171500 +0000" stop="20261230185500 +0000" channel="TabiiSpor.tr">
-  <title>Aston Villa - Psg</title>
-  <desc>Uefa Şampiyonlar Ligi Futbol Karşılaşması</desc>
- </programme>
- <programme start="20261230185500 +0000" stop="20261230191500 +0000" channel="TabiiSpor.tr">
-  <title>Sormazsam Olmaz</title>
-  <desc>Sormazsam Olmaz</desc>
- </programme>
  <programme start="20261230191500 +0000" stop="20261230210000 +0000" channel="TabiiSpor.tr">
   <title>Inter - Lazio</title>
   <desc>İtalya Süper Kupa Final Futbol Karşılaşması</desc>
@@ -133428,46 +133279,6 @@
  </programme>
  <programme start="20261231210000 +0000" stop="20261231230000 +0000" channel="TabiiSpor.tr">
   <title>TRT Spor Yıldız Ortak Yayın</title>
- </programme>
- <programme start="20261230111500 +0000" stop="20261230123800 +0000" channel="beINMOVIESTURK.tr">
-  <title>Kara Murat Devler Savaşıyor</title>
-  <desc>Fatih Sultan Mehmet Mora kentinin başsız kaldığını öğrenir. Mora’da karışıklık başgöstermiştir. Rum Kani Paşa bu karışıklığın nedeni olarak sadrazamı suçlar.</desc>
- </programme>
- <programme start="20261230123800 +0000" stop="20261230125500 +0000" channel="beINMOVIESTURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261230125500 +0000" stop="20261230144500 +0000" channel="beINMOVIESTURK.tr">
-  <title>Bayi Toplantısı</title>
-  <desc>Bayi toplantısı için Anadolu'dan İstanbul‘a gelen Namık, Adem ve Sadık hayatlarının sıkıntılı dönemlerini yaşarken yolları bir bayi toplantısında kesişir.</desc>
- </programme>
- <programme start="20261230144500 +0000" stop="20261230150000 +0000" channel="beINMOVIESTURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261230150000 +0000" stop="20261230162300 +0000" channel="beINMOVIESTURK.tr">
-  <title>Beni Sevenler Listesi</title>
-  <desc>Polis baskınlarından sonra işleri bozulan Yılmaz, piyasadaki yerini kaybetmekten korkar ve artık sevilmeyeceğine dair bir paranoyaya kapılır. Bu korku tüm hayatını ele geçirir.</desc>
- </programme>
- <programme start="20261230162300 +0000" stop="20261230164500 +0000" channel="beINMOVIESTURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261230164500 +0000" stop="20261230183300 +0000" channel="beINMOVIESTURK.tr">
-  <title>Ses: Sonu Olmayan Gece</title>
-  <desc>Yeni bir eve taşınan Özgür, burada kime ait olduğunu bilmediği bir telefon bulur. Özgür'ün hayatı, gizli numaradan gelen bir aramaya cevap vermesiyle alt üst olur.</desc>
- </programme>
- <programme start="20261230183300 +0000" stop="20261230190000 +0000" channel="beINMOVIESTURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261230190000 +0000" stop="20261230203900 +0000" channel="beINMOVIESTURK.tr">
-  <title>Cici Babam</title>
-  <desc>Yıllar önce babası ölen üç kardeşe yeni bir cici baba gelince işler karışır. Cici baba kendini kabul ettirmeye çalışırken annelerinin evlenmesini istemeyen kardeşler harekete geçer</desc>
- </programme>
- <programme start="20261230203900 +0000" stop="20261230205000 +0000" channel="beINMOVIESTURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
  </programme>
  <programme start="20261230205000 +0000" stop="20261230222500 +0000" channel="beINMOVIESTURK.tr">
   <title>O Kadın (1982)</title>
@@ -133625,46 +133436,6 @@
   <title>Kral Şakir: Oyun Zamanı</title>
   <desc>Laboratuvarda yapılan bir deney yüzünden Fil Necati’nin telefonundaki oyun ile gerçek dünya arasında bir kapı açılır. Şakir ve ailesi dünyayı kurtarmak için harekete geçer.</desc>
  </programme>
- <programme start="20261230111500 +0000" stop="20261230123800 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Kara Murat Devler Savaşıyor</title>
-  <desc>Fatih Sultan Mehmet Mora kentinin başsız kaldığını öğrenir. Mora’da karışıklık başgöstermiştir. Rum Kani Paşa bu karışıklığın nedeni olarak sadrazamı suçlar.</desc>
- </programme>
- <programme start="20261230123800 +0000" stop="20261230125500 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261230125500 +0000" stop="20261230144500 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Bayi Toplantısı</title>
-  <desc>Bayi toplantısı için Anadolu'dan İstanbul‘a gelen Namık, Adem ve Sadık hayatlarının sıkıntılı dönemlerini yaşarken yolları bir bayi toplantısında kesişir.</desc>
- </programme>
- <programme start="20261230144500 +0000" stop="20261230150000 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261230150000 +0000" stop="20261230162300 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Beni Sevenler Listesi</title>
-  <desc>Polis baskınlarından sonra işleri bozulan Yılmaz, piyasadaki yerini kaybetmekten korkar ve artık sevilmeyeceğine dair bir paranoyaya kapılır. Bu korku tüm hayatını ele geçirir.</desc>
- </programme>
- <programme start="20261230162300 +0000" stop="20261230164500 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261230164500 +0000" stop="20261230183300 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Ses: Sonu Olmayan Gece</title>
-  <desc>Yeni bir eve taşınan Özgür, burada kime ait olduğunu bilmediği bir telefon bulur. Özgür'ün hayatı, gizli numaradan gelen bir aramaya cevap vermesiyle alt üst olur.</desc>
- </programme>
- <programme start="20261230183300 +0000" stop="20261230190000 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261230190000 +0000" stop="20261230203900 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Cici Babam</title>
-  <desc>Yıllar önce babası ölen üç kardeşe yeni bir cici baba gelince işler karışır. Cici baba kendini kabul ettirmeye çalışırken annelerinin evlenmesini istemeyen kardeşler harekete geçer</desc>
- </programme>
- <programme start="20261230203900 +0000" stop="20261230205000 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
  <programme start="20261230205000 +0000" stop="20261230222500 +0000" channel="beIN.MOVIES.TURK.tr">
   <title>O Kadın (1982)</title>
   <desc>Gönül ,bir modaevinde mankenlik yapan genç bir kızdır. Bir gün, nişanlısı Haluk'un tanıştırdığı bir reklam ajansının zengin sahibi Gönül'e tecavüz eder.</desc>
@@ -133821,26 +133592,6 @@
   <title>Kral Şakir: Oyun Zamanı</title>
   <desc>Laboratuvarda yapılan bir deney yüzünden Fil Necati’nin telefonundaki oyun ile gerçek dünya arasında bir kapı açılır. Şakir ve ailesi dünyayı kurtarmak için harekete geçer.</desc>
  </programme>
- <programme start="20261230112000 +0000" stop="20261230132000 +0000" channel="MovieSmartTurk.tr">
-  <title>Aşk Nerede?</title>
-  <desc>Program açıklaması bulunmuyor.</desc>
- </programme>
- <programme start="20261230132000 +0000" stop="20261230150000 +0000" channel="MovieSmartTurk.tr">
-  <title>Atla Gel Şaban</title>
-  <desc>Atla Gel Şaban, Niyazi'nin minibüste oynadığı at yarışları ile başlayan talihsiz ve komik macerasını anlatıyor. Kazım'ın planları ve Niyazi'nin zekası bir araya geliyor.</desc>
- </programme>
- <programme start="20261230150000 +0000" stop="20261230170000 +0000" channel="MovieSmartTurk.tr">
-  <title>Yol Arkadaşım</title>
-  <desc>İki farklı karakterin zorunlu yolculukta yaşadığı komik maceraları anlatır.</desc>
- </programme>
- <programme start="20261230170000 +0000" stop="20261230180000 +0000" channel="MovieSmartTurk.tr">
-  <title>Karakomik Filmler: Deli</title>
-  <desc>Güldürürken düşündüren Karakomik Filmler: Deli, absürt olaylar ve sıra dışı karakterlerle izleyiciye keyifli bir deneyim sunuyor.</desc>
- </programme>
- <programme start="20261230180000 +0000" stop="20261230192000 +0000" channel="MovieSmartTurk.tr">
-  <title>Karakomik Filmler: Emanet</title>
-  <desc>Cem Yılmaz'ın Karakomik Filmler: Emanetinde, absürt ve komik olaylar eşliğinde aile bağları, sorumluluk ve beklenmedik sürprizler anlatılıyor.</desc>
- </programme>
  <programme start="20261230192000 +0000" stop="20261230211000 +0000" channel="MovieSmartTurk.tr">
   <title>Su ve Ateş</title>
   <desc>Yağmur çok az tanıdğı ve gizemli bir yönü olduğuna inandığı Kemal'e aşık olmuştur. Hayatına giren diğer adamlardan farklı olan Kemal'in ise Yağmur'dan sakladığı çok büyük sırlar vardır. Londra'da rüya gibi günler geçiren çiftin, bugünleri kısa sürede geride kalacaktır. Asıl adı Haşmet olan Kemal, büyük bir mafya ağının içindedir ve Yağmur'u da içine sürükleyecek karanlık olaylar kapıdadır...</desc>
@@ -133916,41 +133667,6 @@
  <programme start="20270101021000 +0000" stop="20270101035500 +0000" channel="MovieSmartTurk.tr">
   <title>Güle Güle</title>
   <desc>Aşk, dostluk ve yaşam sevinci üzerine, heyecanlı, hüzünlü, komik, çok duygulanacağınız bu film; 17 Ağustos ve 12 Kasımda yaşanan depremlerde hayatını kaybeden insanlarımıza adanmıştır.</desc>
- </programme>
- <programme start="20261230121000 +0000" stop="20261230133800 +0000" channel="MovieSmartClassic.tr">
-  <title>Kaderimin Oyunu</title>
-  <desc>Filmde, birbirine kavuşmaya çalışan iki gencin hikâyesi anlatılır.</desc>
- </programme>
- <programme start="20261230133800 +0000" stop="20261230134500 +0000" channel="MovieSmartClassic.tr">
-  <title>Az Sonra</title>
- </programme>
- <programme start="20261230134500 +0000" stop="20261230150300 +0000" channel="MovieSmartClassic.tr">
-  <title>Ağlayan Melek</title>
-  <desc>Filmde, gözleri görmeyen bir kızın hikayesi anlatılır. Sabahat, küçükken geçirdiği bir hastalıktan sonra kör olur. Babasının evlat edindiği Şevket’le beraber büyürler. Herkes Şevket ve Sabahat’i kardeş olarak bilir. Bu yüzden Şevket, Sabahat’a duyduğu aşkı saklamak zorunda kalır.</desc>
- </programme>
- <programme start="20261230150300 +0000" stop="20261230151000 +0000" channel="MovieSmartClassic.tr">
-  <title>Az Sonra</title>
- </programme>
- <programme start="20261230151000 +0000" stop="20261230163900 +0000" channel="MovieSmartClassic.tr">
-  <title>Katma Değer Şaban</title>
-  <desc>Kadir, bir nakliyat şirketinde çalışır. Bir gün iş yerinde kendisine bir tuzak kurulur. Kadir, üzerine atılan iftirayı açıklığa kavuşturması için Almanya’daki oğlu Şaban’dan yardım ister. Ancak Kadir, uzun yıllar görmediği oğluyla ilk karşılaşmasında hayal kırıklığı yaşar. Bununla birlikte Şaban, suçluları bulmak için her şeyi önceden tasarlamıştır.</desc>
- </programme>
- <programme start="20261230163900 +0000" stop="20261230164500 +0000" channel="MovieSmartClassic.tr">
-  <title>Az Sonra</title>
- </programme>
- <programme start="20261230164500 +0000" stop="20261230182100 +0000" channel="MovieSmartClassic.tr">
-  <title>Süreyya</title>
-  <desc>Dışa vurulamayan bir sevgi çıkmazını anlatan bir aşk filmi.</desc>
- </programme>
- <programme start="20261230182100 +0000" stop="20261230183000 +0000" channel="MovieSmartClassic.tr">
-  <title>Az Sonra</title>
- </programme>
- <programme start="20261230183000 +0000" stop="20261230201300 +0000" channel="MovieSmartClassic.tr">
-  <title>Hıçkırık</title>
-  <desc>Filmde, ailesiyle ilgili gerçekleri öğrenen Kenan’ın yaşadıkları konu edilir. Kenan’ın mutlu çocukluk günleri, annesinin ölümüyle sona erer. Babasının yeniden evlenmesi, küçük çocuktan saklanan geçmişin açığa çıkmasına sebep olur. Gerçek babası o bebekken öldüğü için annesi yeniden evlenmiştir. Üvey annesinin eve gelmesiyle birlikte babası, Kenan’ı istememektedir.</desc>
- </programme>
- <programme start="20261230201300 +0000" stop="20261230202000 +0000" channel="MovieSmartClassic.tr">
-  <title>Az Sonra</title>
  </programme>
  <programme start="20261230202000 +0000" stop="20261230213000 +0000" channel="MovieSmartClassic.tr">
   <title>Kızın Var mı Derdin Var</title>
@@ -134047,22 +133763,6 @@
   <title>Aslan Bacanak</title>
   <desc>Minibüs şoförü olan Selim yeni bir mahalleye taşınır. Bir süre sonra mahallede yaşayan Zeynep’e âşık olur ve ona evlenme teklif eder. O da ağabeyini ikna etmesi şartıyla kabul eder. Selim, Zeynep’le evlenebilmek için kabadayı ağabeyi Halim’i ikna etmeye çalışacaktır. (Meltem İşler Sevindi)</desc>
  </programme>
- <programme start="20261230102000 +0000" stop="20261230125000 +0000" channel="DiziSmartMax.tr">
-  <title>Zalim İstanbul</title>
-  <desc>Gizli sırlar ve entrikalar, İstanbul'un zengin ve güçlü ailelerini sararken, ihanet ve tutku dolu hikâyeler izleyiciyle buluşuyor.</desc>
- </programme>
- <programme start="20261230125000 +0000" stop="20261230143000 +0000" channel="DiziSmartMax.tr">
-  <title>Kayıp</title>
-  <desc>Program açıklaması bulunmuyor.</desc>
- </programme>
- <programme start="20261230143000 +0000" stop="20261230162500 +0000" channel="DiziSmartMax.tr">
-  <title>Kuzey Güney</title>
-  <desc>İki kardeşin zıt karakterleri, aşk ve rekabetle sınanırken aile bağları büyük bir mücadeleye dönüşür.</desc>
- </programme>
- <programme start="20261230162500 +0000" stop="20261230193000 +0000" channel="DiziSmartMax.tr">
-  <title>Hakan Gence ile Sıkı Muhabbet</title>
-  <desc>Hakan Gence, gündemin sıcak konularını ve popüler meseleleri konuklarıyla samimi bir sohbet ortamında tartışıyor.</desc>
- </programme>
  <programme start="20261230193000 +0000" stop="20261230215500 +0000" channel="DiziSmartMax.tr">
   <title>Seversin</title>
   <desc>Tolga ve Asya'nın yolları tesadüflerle kesişir; iki farklı dünya çarpışır ve gençler aşk, hayaller ve zorluklarla sınanır.</desc>
@@ -134118,30 +133818,6 @@
  <programme start="20270101004500 +0000" stop="20270101014500 +0000" channel="DiziSmartMax.tr">
   <title>Zalim İstanbul</title>
   <desc>Gizli sırlar ve entrikalar, İstanbul'un zengin ve güçlü ailelerini sararken, ihanet ve tutku dolu hikâyeler izleyiciyle buluşuyor.</desc>
- </programme>
- <programme start="20261230111500 +0000" stop="20261230131300 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>A Poet, A (20</title>
-  <desc>Bir Şair</desc>
- </programme>
- <programme start="20261230131300 +0000" stop="20261230133000 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230133000 +0000" stop="20261230152400 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>Sound of Metal (2019)</title>
-  <desc>Metalin Sesi</desc>
- </programme>
- <programme start="20261230152400 +0000" stop="20261230155000 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230155000 +0000" stop="20261230173000 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>A Private Life, A (20</title>
-  <desc>Özel Hayat</desc>
- </programme>
- <programme start="20261230173000 +0000" stop="20261230180000 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
  </programme>
  <programme start="20261230213500 +0000" stop="20261230214000 +0000" channel="beINMOVIESPREMIERE.tr">
   <title>Az sonra...</title>
@@ -134283,30 +133959,6 @@
   <title>Order, The (2024)</title>
   <desc>Düzen</desc>
  </programme>
- <programme start="20261230111500 +0000" stop="20261230131300 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>A Poet, A (20</title>
-  <desc>Bir Şair</desc>
- </programme>
- <programme start="20261230131300 +0000" stop="20261230133000 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230133000 +0000" stop="20261230152400 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>Sound of Metal (2019)</title>
-  <desc>Metalin Sesi</desc>
- </programme>
- <programme start="20261230152400 +0000" stop="20261230155000 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230155000 +0000" stop="20261230173000 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>A Private Life, A (20</title>
-  <desc>Özel Hayat</desc>
- </programme>
- <programme start="20261230173000 +0000" stop="20261230180000 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
  <programme start="20261230213500 +0000" stop="20261230214000 +0000" channel="beIN.MOVIES.PREMIERE.tr">
   <title>Az sonra...</title>
   <desc>Az sonra...</desc>
@@ -134447,34 +134099,6 @@
   <title>Order, The (2024)</title>
   <desc>Düzen</desc>
  </programme>
- <programme start="20261230104200 +0000" stop="20261230123400 +0000" channel="beINMOVIESSTARS.tr">
-  <title>GHOSTBUSTERS (2016)</title>
-  <desc>Ghostbusters: Hayalet Avcıları</desc>
- </programme>
- <programme start="20261230123400 +0000" stop="20261230125400 +0000" channel="beINMOVIESSTARS.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230125400 +0000" stop="20261230142700 +0000" channel="beINMOVIESSTARS.tr">
-  <title>FASTER (2010)</title>
-  <desc>Hızlı</desc>
- </programme>
- <programme start="20261230142700 +0000" stop="20261230144300 +0000" channel="beINMOVIESSTARS.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230144300 +0000" stop="20261230163800 +0000" channel="beINMOVIESSTARS.tr">
-  <title>ES GILT DAS GESPROCHENE WORT (I WAS, I AM, I WILL BE)</title>
-  <desc>Söz Senettir</desc>
- </programme>
- <programme start="20261230163800 +0000" stop="20261230170000 +0000" channel="beINMOVIESSTARS.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230170000 +0000" stop="20261230184300 +0000" channel="beINMOVIESSTARS.tr">
-  <title>THE OTHER GUYS, THE (</title>
-  <desc>Yedek Polisler</desc>
- </programme>
  <programme start="20261230210000 +0000" stop="20261230222200 +0000" channel="beINMOVIESSTARS.tr">
   <title>Evil Dead, The (1981)</title>
   <desc>Şeytanın Ölüsü</desc>
@@ -134610,34 +134234,6 @@
  <programme start="20270101095000 +0000" stop="20270101111100 +0000" channel="beINMOVIESSTARS.tr">
   <title>Naked Gun: From the Files of Police Squad!, The (1988)</title>
   <desc>Çıplak Silah</desc>
- </programme>
- <programme start="20261230104200 +0000" stop="20261230123400 +0000" channel="beIN.MOVIES.STARS.tr">
-  <title>GHOSTBUSTERS (2016)</title>
-  <desc>Ghostbusters: Hayalet Avcıları</desc>
- </programme>
- <programme start="20261230123400 +0000" stop="20261230125400 +0000" channel="beIN.MOVIES.STARS.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230125400 +0000" stop="20261230142700 +0000" channel="beIN.MOVIES.STARS.tr">
-  <title>FASTER (2010)</title>
-  <desc>Hızlı</desc>
- </programme>
- <programme start="20261230142700 +0000" stop="20261230144300 +0000" channel="beIN.MOVIES.STARS.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230144300 +0000" stop="20261230163800 +0000" channel="beIN.MOVIES.STARS.tr">
-  <title>ES GILT DAS GESPROCHENE WORT (I WAS, I AM, I WILL BE)</title>
-  <desc>Söz Senettir</desc>
- </programme>
- <programme start="20261230163800 +0000" stop="20261230170000 +0000" channel="beIN.MOVIES.STARS.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230170000 +0000" stop="20261230184300 +0000" channel="beIN.MOVIES.STARS.tr">
-  <title>THE OTHER GUYS, THE (</title>
-  <desc>Yedek Polisler</desc>
  </programme>
  <programme start="20261230210000 +0000" stop="20261230222200 +0000" channel="beIN.MOVIES.STARS.tr">
   <title>Evil Dead, The (1981)</title>
@@ -134775,26 +134371,6 @@
   <title>Naked Gun: From the Files of Police Squad!, The (1988)</title>
   <desc>Çıplak Silah</desc>
  </programme>
- <programme start="20261230104500 +0000" stop="20261230123000 +0000" channel="beINSPORTS5.tr">
-  <title>BSL (26-27) 13.Hafta Beşiktaş Fuzul - Körfez Basket / Bant</title>
-  <desc>Beşiktaş - Körfez Basket</desc>
- </programme>
- <programme start="20261230123000 +0000" stop="20261230141500 +0000" channel="beINSPORTS5.tr">
-  <title>BSL (26-27) 13.Hafta Çayırova Belediyesi - Anadolu Efes / Bant</title>
-  <desc>Çayırova Bld. - Anadolu Efes</desc>
- </programme>
- <programme start="20261230141500 +0000" stop="20261230160000 +0000" channel="beINSPORTS5.tr">
-  <title>BSL (26-27) 13.Hafta Karşıyaka - Tofaş / Bant</title>
-  <desc>Karşıyaka - Tofaş</desc>
- </programme>
- <programme start="20261230160000 +0000" stop="20261230174500 +0000" channel="beINSPORTS5.tr">
-  <title>BSL (26-27) 13.Hafta Bordo Bandırma - Esenler Erokspor / Bant</title>
-  <desc>Bordo Bandırma - E.Erokspor</desc>
- </programme>
- <programme start="20261230174500 +0000" stop="20261230184000 +0000" channel="beINSPORTS5.tr">
-  <title>BSL (26-27) Maç Özetleri 13.Hafta</title>
-  <desc>BSL Maç Özetleri</desc>
- </programme>
  <programme start="20261230210000 +0000" stop="20261230221500 +0000" channel="beINSPORTS5.tr">
   <title>BSL (26-27) 13.Hafta Bursaspor Basketbol - Aliağa Petkim / Bant</title>
   <desc>Bursaspor - Aliağa</desc>
@@ -134914,26 +134490,6 @@
  <programme start="20270101060200 +0000" stop="20270101072600 +0000" channel="beINSPORTS5.tr">
   <title>BSL (26-27) 13.Hafta Bahçeşehir - Trabzonspor / Bant</title>
   <desc>Bahçeşehir - Trabzonspor</desc>
- </programme>
- <programme start="20261230104500 +0000" stop="20261230123000 +0000" channel="beIN.SPORTS.5.tr">
-  <title>BSL (26-27) 13.Hafta Beşiktaş Fuzul - Körfez Basket / Bant</title>
-  <desc>Beşiktaş - Körfez Basket</desc>
- </programme>
- <programme start="20261230123000 +0000" stop="20261230141500 +0000" channel="beIN.SPORTS.5.tr">
-  <title>BSL (26-27) 13.Hafta Çayırova Belediyesi - Anadolu Efes / Bant</title>
-  <desc>Çayırova Bld. - Anadolu Efes</desc>
- </programme>
- <programme start="20261230141500 +0000" stop="20261230160000 +0000" channel="beIN.SPORTS.5.tr">
-  <title>BSL (26-27) 13.Hafta Karşıyaka - Tofaş / Bant</title>
-  <desc>Karşıyaka - Tofaş</desc>
- </programme>
- <programme start="20261230160000 +0000" stop="20261230174500 +0000" channel="beIN.SPORTS.5.tr">
-  <title>BSL (26-27) 13.Hafta Bordo Bandırma - Esenler Erokspor / Bant</title>
-  <desc>Bordo Bandırma - E.Erokspor</desc>
- </programme>
- <programme start="20261230174500 +0000" stop="20261230184000 +0000" channel="beIN.SPORTS.5.tr">
-  <title>BSL (26-27) Maç Özetleri 13.Hafta</title>
-  <desc>BSL Maç Özetleri</desc>
  </programme>
  <programme start="20261230210000 +0000" stop="20261230221500 +0000" channel="beIN.SPORTS.5.tr">
   <title>BSL (26-27) 13.Hafta Bursaspor Basketbol - Aliağa Petkim / Bant</title>
@@ -135055,39 +134611,7 @@
   <title>BSL (26-27) 13.Hafta Bahçeşehir - Trabzonspor / Bant</title>
   <desc>Bahçeşehir - Trabzonspor</desc>
  </programme>
- <programme start="20261230110000 +0000" stop="20261230130000 +0000" channel="beINSPORTSMAX1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261230130000 +0000" stop="20261230150000 +0000" channel="beINSPORTSMAX1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261230150000 +0000" stop="20261230170000 +0000" channel="beINSPORTSMAX1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261230170000 +0000" stop="20261230190000 +0000" channel="beINSPORTSMAX1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
  <programme start="20261230190000 +0000" stop="20261230210000 +0000" channel="beINSPORTSMAX1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261230110000 +0000" stop="20261230130000 +0000" channel="beIN.SPORTS.MAX.1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261230130000 +0000" stop="20261230150000 +0000" channel="beIN.SPORTS.MAX.1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261230150000 +0000" stop="20261230170000 +0000" channel="beIN.SPORTS.MAX.1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261230170000 +0000" stop="20261230190000 +0000" channel="beIN.SPORTS.MAX.1.tr">
   <title>beIN Sports Max 1</title>
   <desc>Maç heyecanı beIN SPORTS'ta!</desc>
  </programme>
@@ -135095,99 +134619,13 @@
   <title>beIN Sports Max 1</title>
   <desc>Maç heyecanı beIN SPORTS'ta!</desc>
  </programme>
- <programme start="20261230110000 +0000" stop="20261230130000 +0000" channel="beINSPORTSMAX2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261230130000 +0000" stop="20261230150000 +0000" channel="beINSPORTSMAX2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261230150000 +0000" stop="20261230170000 +0000" channel="beINSPORTSMAX2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261230170000 +0000" stop="20261230190000 +0000" channel="beINSPORTSMAX2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
  <programme start="20261230190000 +0000" stop="20261230210000 +0000" channel="beINSPORTSMAX2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261230110000 +0000" stop="20261230130000 +0000" channel="beIN.SPORTS.MAX.2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261230130000 +0000" stop="20261230150000 +0000" channel="beIN.SPORTS.MAX.2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261230150000 +0000" stop="20261230170000 +0000" channel="beIN.SPORTS.MAX.2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261230170000 +0000" stop="20261230190000 +0000" channel="beIN.SPORTS.MAX.2.tr">
   <title>beIN Sports Max 2</title>
   <desc>Maç heyecanı beIN SPORTS'ta!</desc>
  </programme>
  <programme start="20261230190000 +0000" stop="20261230210000 +0000" channel="beIN.SPORTS.MAX.2.tr">
   <title>beIN Sports Max 2</title>
   <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261230120000 +0000" stop="20261230125000 +0000" channel="beINSERIES1.tr">
-  <title>Agency S1 EP 10, The</title>
-  <desc>Agency S1, The</desc>
-  <episode-num system="xmltv_ns">0.9.0</episode-num>
- </programme>
- <programme start="20261230125000 +0000" stop="20261230130000 +0000" channel="beINSERIES1.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230130000 +0000" stop="20261230134200 +0000" channel="beINSERIES1.tr">
-  <title>FBI S9 Ep 3</title>
-  <desc>FBI S9</desc>
-  <episode-num system="xmltv_ns">8.2.0</episode-num>
- </programme>
- <programme start="20261230134200 +0000" stop="20261230140000 +0000" channel="beINSERIES1.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230140000 +0000" stop="20261230144100 +0000" channel="beINSERIES1.tr">
-  <title>CIA S2 Ep 3</title>
-  <desc>CIA S2</desc>
-  <episode-num system="xmltv_ns">1.2.0</episode-num>
- </programme>
- <programme start="20261230144100 +0000" stop="20261230150000 +0000" channel="beINSERIES1.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230150000 +0000" stop="20261230154200 +0000" channel="beINSERIES1.tr">
-  <title>Capture, The S1 Ep 2</title>
-  <desc>Capture S1, The</desc>
-  <episode-num system="xmltv_ns">0.1.0</episode-num>
- </programme>
- <programme start="20261230154200 +0000" stop="20261230160100 +0000" channel="beINSERIES1.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230160100 +0000" stop="20261230164200 +0000" channel="beINSERIES1.tr">
-  <title>Chicago PD S13 Ep 8</title>
-  <desc>Chicago PD S13</desc>
-  <episode-num system="xmltv_ns">12.7.0</episode-num>
- </programme>
- <programme start="20261230164200 +0000" stop="20261230170000 +0000" channel="beINSERIES1.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230170000 +0000" stop="20261230174800 +0000" channel="beINSERIES1.tr">
-  <title>Agency, The S2 Ep 1</title>
-  <desc>Agency, The S2</desc>
-  <episode-num system="xmltv_ns">1.0.0</episode-num>
- </programme>
- <programme start="20261230174800 +0000" stop="20261230180000 +0000" channel="beINSERIES1.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
  </programme>
  <programme start="20261230210100 +0000" stop="20261230214200 +0000" channel="beINSERIES1.tr">
   <title>FBI S8 Ep 8</title>
@@ -135500,60 +134938,6 @@
   <desc>Capture S1, The</desc>
   <episode-num system="xmltv_ns">0.3.0</episode-num>
  </programme>
- <programme start="20261230120000 +0000" stop="20261230125000 +0000" channel="beIN.SERIES.1.tr">
-  <title>Agency S1 EP 10, The</title>
-  <desc>Agency S1, The</desc>
-  <episode-num system="xmltv_ns">0.9.0</episode-num>
- </programme>
- <programme start="20261230125000 +0000" stop="20261230130000 +0000" channel="beIN.SERIES.1.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230130000 +0000" stop="20261230134200 +0000" channel="beIN.SERIES.1.tr">
-  <title>FBI S9 Ep 3</title>
-  <desc>FBI S9</desc>
-  <episode-num system="xmltv_ns">8.2.0</episode-num>
- </programme>
- <programme start="20261230134200 +0000" stop="20261230140000 +0000" channel="beIN.SERIES.1.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230140000 +0000" stop="20261230144100 +0000" channel="beIN.SERIES.1.tr">
-  <title>CIA S2 Ep 3</title>
-  <desc>CIA S2</desc>
-  <episode-num system="xmltv_ns">1.2.0</episode-num>
- </programme>
- <programme start="20261230144100 +0000" stop="20261230150000 +0000" channel="beIN.SERIES.1.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230150000 +0000" stop="20261230154200 +0000" channel="beIN.SERIES.1.tr">
-  <title>Capture, The S1 Ep 2</title>
-  <desc>Capture S1, The</desc>
-  <episode-num system="xmltv_ns">0.1.0</episode-num>
- </programme>
- <programme start="20261230154200 +0000" stop="20261230160100 +0000" channel="beIN.SERIES.1.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230160100 +0000" stop="20261230164200 +0000" channel="beIN.SERIES.1.tr">
-  <title>Chicago PD S13 Ep 8</title>
-  <desc>Chicago PD S13</desc>
-  <episode-num system="xmltv_ns">12.7.0</episode-num>
- </programme>
- <programme start="20261230164200 +0000" stop="20261230170000 +0000" channel="beIN.SERIES.1.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230170000 +0000" stop="20261230174800 +0000" channel="beIN.SERIES.1.tr">
-  <title>Agency, The S2 Ep 1</title>
-  <desc>Agency, The S2</desc>
-  <episode-num system="xmltv_ns">1.0.0</episode-num>
- </programme>
- <programme start="20261230174800 +0000" stop="20261230180000 +0000" channel="beIN.SERIES.1.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
  <programme start="20261230210100 +0000" stop="20261230214200 +0000" channel="beIN.SERIES.1.tr">
   <title>FBI S8 Ep 8</title>
   <desc>FBI Season 8</desc>
@@ -135864,67 +135248,6 @@
   <title>Capture, The S1 Ep 4</title>
   <desc>Capture S1, The</desc>
   <episode-num system="xmltv_ns">0.3.0</episode-num>
- </programme>
- <programme start="20261230120100 +0000" stop="20261230124200 +0000" channel="beINSERIES2.tr">
-  <title>Grosse Pointe Garden Society S1 Ep 1</title>
-  <desc>Grosse Pointe Garden Society S</desc>
-  <episode-num system="xmltv_ns">0.0.0</episode-num>
- </programme>
- <programme start="20261230124200 +0000" stop="20261230130000 +0000" channel="beINSERIES2.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230130000 +0000" stop="20261230134200 +0000" channel="beINSERIES2.tr">
-  <title>Elsbeth S4 Ep 4</title>
-  <desc>Elsbeth S4</desc>
-  <episode-num system="xmltv_ns">3.3.0</episode-num>
- </programme>
- <programme start="20261230134200 +0000" stop="20261230140000 +0000" channel="beINSERIES2.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230140000 +0000" stop="20261230144900 +0000" channel="beINSERIES2.tr">
-  <title>Amadeus S1 Ep 4</title>
-  <desc>Amadeus S1</desc>
-  <episode-num system="xmltv_ns">0.3.0</episode-num>
- </programme>
- <programme start="20261230144900 +0000" stop="20261230150000 +0000" channel="beINSERIES2.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230150000 +0000" stop="20261230154300 +0000" channel="beINSERIES2.tr">
-  <title>Watson S1 EP 7</title>
-  <desc>Watson S1</desc>
-  <episode-num system="xmltv_ns">0.6.0</episode-num>
- </programme>
- <programme start="20261230154300 +0000" stop="20261230160000 +0000" channel="beINSERIES2.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230160000 +0000" stop="20261230162400 +0000" channel="beINSERIES2.tr">
-  <title>Her Şey Mümkün S1 Ep. 13</title>
-  <desc>Her Şey Mümkün S1</desc>
- </programme>
- <programme start="20261230162400 +0000" stop="20261230163000 +0000" channel="beINSERIES2.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230163000 +0000" stop="20261230170200 +0000" channel="beINSERIES2.tr">
-  <title>Baş Başa S1 Ep. 13</title>
-  <desc>Baş Başa S1</desc>
- </programme>
- <programme start="20261230170200 +0000" stop="20261230170500 +0000" channel="beINSERIES2.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230170500 +0000" stop="20261230174700 +0000" channel="beINSERIES2.tr">
-  <title>Grosse Pointe Garden Society S1 Ep 2</title>
-  <desc>Grosse Pointe Garden Society S</desc>
-  <episode-num system="xmltv_ns">0.1.0</episode-num>
- </programme>
- <programme start="20261230174700 +0000" stop="20261230180000 +0000" channel="beINSERIES2.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
  </programme>
  <programme start="20261230210000 +0000" stop="20261230214100 +0000" channel="beINSERIES2.tr">
   <title>Law And Order ('21) S5 Ep 16</title>
@@ -136292,67 +135615,6 @@
   <desc>Watson S1</desc>
   <episode-num system="xmltv_ns">0.8.0</episode-num>
  </programme>
- <programme start="20261230120100 +0000" stop="20261230124200 +0000" channel="beIN.SERIES.2.tr">
-  <title>Grosse Pointe Garden Society S1 Ep 1</title>
-  <desc>Grosse Pointe Garden Society S</desc>
-  <episode-num system="xmltv_ns">0.0.0</episode-num>
- </programme>
- <programme start="20261230124200 +0000" stop="20261230130000 +0000" channel="beIN.SERIES.2.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230130000 +0000" stop="20261230134200 +0000" channel="beIN.SERIES.2.tr">
-  <title>Elsbeth S4 Ep 4</title>
-  <desc>Elsbeth S4</desc>
-  <episode-num system="xmltv_ns">3.3.0</episode-num>
- </programme>
- <programme start="20261230134200 +0000" stop="20261230140000 +0000" channel="beIN.SERIES.2.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230140000 +0000" stop="20261230144900 +0000" channel="beIN.SERIES.2.tr">
-  <title>Amadeus S1 Ep 4</title>
-  <desc>Amadeus S1</desc>
-  <episode-num system="xmltv_ns">0.3.0</episode-num>
- </programme>
- <programme start="20261230144900 +0000" stop="20261230150000 +0000" channel="beIN.SERIES.2.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230150000 +0000" stop="20261230154300 +0000" channel="beIN.SERIES.2.tr">
-  <title>Watson S1 EP 7</title>
-  <desc>Watson S1</desc>
-  <episode-num system="xmltv_ns">0.6.0</episode-num>
- </programme>
- <programme start="20261230154300 +0000" stop="20261230160000 +0000" channel="beIN.SERIES.2.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230160000 +0000" stop="20261230162400 +0000" channel="beIN.SERIES.2.tr">
-  <title>Her Şey Mümkün S1 Ep. 13</title>
-  <desc>Her Şey Mümkün S1</desc>
- </programme>
- <programme start="20261230162400 +0000" stop="20261230163000 +0000" channel="beIN.SERIES.2.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230163000 +0000" stop="20261230170200 +0000" channel="beIN.SERIES.2.tr">
-  <title>Baş Başa S1 Ep. 13</title>
-  <desc>Baş Başa S1</desc>
- </programme>
- <programme start="20261230170200 +0000" stop="20261230170500 +0000" channel="beIN.SERIES.2.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230170500 +0000" stop="20261230174700 +0000" channel="beIN.SERIES.2.tr">
-  <title>Grosse Pointe Garden Society S1 Ep 2</title>
-  <desc>Grosse Pointe Garden Society S</desc>
-  <episode-num system="xmltv_ns">0.1.0</episode-num>
- </programme>
- <programme start="20261230174700 +0000" stop="20261230180000 +0000" channel="beIN.SERIES.2.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
  <programme start="20261230210000 +0000" stop="20261230214100 +0000" channel="beIN.SERIES.2.tr">
   <title>Law And Order ('21) S5 Ep 16</title>
   <desc>Law And Order ('21) S5</desc>
@@ -136719,26 +135981,6 @@
   <desc>Watson S1</desc>
   <episode-num system="xmltv_ns">0.8.0</episode-num>
  </programme>
- <programme start="20261230143000 +0300" stop="20261230154500 +0300" channel="kazsport">
-  <title>Дзюдо. ЧМ-2026 года. Финал</title>
- </programme>
- <programme start="20261230154500 +0300" stop="20261230161500 +0300" channel="kazsport">
-  <title>Информационно-аналитическая программа Sport review</title>
-  <desc>Важные новости профессионального и любительского спорта, результаты международных соревнований и памятные события анализируются с экспертной точки зрения. Подробно рассматривается ход захватывающих соревнований, подготовка команд, достижения и показатели спортсменов. Представлены актуальные мнения о соревнованиях, оценки специалистов и вопросы, привлекающие внимание болельщиков, а также делается всесторонний обзор последних изменений в мире спорта. Казахстан</desc>
- </programme>
- <programme start="20261230161500 +0300" stop="20261230191500 +0300" channel="kazsport">
-  <title>Чемпионат Азии. Финал (Мужчины). Бокс</title>
- </programme>
- <programme start="20261230191500 +0300" stop="20261230200500 +0300" channel="kazsport">
-  <title>⋗ Шахматы. Чемпионат мира. Блиц</title>
- </programme>
- <programme start="20261230200500 +0300" stop="20261230220500 +0300" channel="kazsport">
-  <title>Футбол. ЛК. Финал. Кристал Пэлас (Англия) – Райо Вальекано (Испания)</title>
- </programme>
- <programme start="20261230220500 +0300" stop="20261230230000 +0300" channel="kazsport">
-  <title>Футбол. Обзор Лиги чемпионов УЕФА</title>
-  <desc>Еуропаның үздік клубтары арасындағы тартыстың негізгі оқиғалары кеңінен талданады. Көрермендер алаңдағы шешуші сәттерді, нәтижеге әсер еткен голдар мен қауіпті шабуылдарды тамашалай алады. Командалардың ойын мәнері, тактикалық шешімдері, көшбасшылардың өнері және турнир кестесіндегі өзгерістер сараланады. Сондай-ақ келесі кезеңге жолдама алу мүмкіндігі мен жарыстың одан әрі өрбуіне ықпал ететін маңызды факторларға назар аударылады</desc>
- </programme>
  <programme start="20261230230000 +0300" stop="20261231050000 +0300" channel="kazsport">
   <title>Гимн</title>
   <desc>Звучит Государственный Гимн</desc>
@@ -136805,21 +136047,6 @@
  <programme start="20270101002000 +0300" stop="20270101050000 +0300" channel="kazsport">
   <title>Гимн</title>
   <desc>Звучит Государственный Гимн</desc>
- </programme>
- <programme start="20261230134500 +0300" stop="20261230153000 +0300" channel="Beinsports.tr">
-  <title lang="tr">Amedspor - Eyüpspor</title>
- </programme>
- <programme start="20261230153000 +0300" stop="20261230171500 +0300" channel="Beinsports.tr">
-  <title lang="tr">Kasımpaşa - Beşiktaş</title>
- </programme>
- <programme start="20261230171500 +0300" stop="20261230190000 +0300" channel="Beinsports.tr">
-  <title lang="tr">Fenerbahçe - Göztepe</title>
- </programme>
- <programme start="20261230190000 +0300" stop="20261230210000 +0300" channel="Beinsports.tr">
-  <title lang="tr">Muhabir Masası</title>
- </programme>
- <programme start="20261230210000 +0300" stop="20261230224500 +0300" channel="Beinsports.tr">
-  <title lang="tr">T. Konyaspor - Galatasaray</title>
  </programme>
  <programme start="20261230224500 +0300" stop="20261231093000 +0300" channel="Beinsports.tr">
   <title lang="tr">Trabzonspor - Gaziantep FK</title>
@@ -136935,21 +136162,6 @@
  <programme start="20270102210000 +0300" stop="20270102224500 +0300" channel="Beinsports.tr">
   <title lang="tr">Trabzonspor - Beşiktaş</title>
  </programme>
- <programme start="20261230134500 +0300" stop="20261230153000 +0300" channel="beIN.SPORTS.1.tr">
-  <title lang="tr">Amedspor - Eyüpspor</title>
- </programme>
- <programme start="20261230153000 +0300" stop="20261230171500 +0300" channel="beIN.SPORTS.1.tr">
-  <title lang="tr">Kasımpaşa - Beşiktaş</title>
- </programme>
- <programme start="20261230171500 +0300" stop="20261230190000 +0300" channel="beIN.SPORTS.1.tr">
-  <title lang="tr">Fenerbahçe - Göztepe</title>
- </programme>
- <programme start="20261230190000 +0300" stop="20261230210000 +0300" channel="beIN.SPORTS.1.tr">
-  <title lang="tr">Muhabir Masası</title>
- </programme>
- <programme start="20261230210000 +0300" stop="20261230224500 +0300" channel="beIN.SPORTS.1.tr">
-  <title lang="tr">T. Konyaspor - Galatasaray</title>
- </programme>
  <programme start="20261230224500 +0300" stop="20261231093000 +0300" channel="beIN.SPORTS.1.tr">
   <title lang="tr">Trabzonspor - Gaziantep FK</title>
  </programme>
@@ -137064,24 +136276,6 @@
  <programme start="20270102210000 +0300" stop="20270102224500 +0300" channel="beIN.SPORTS.1.tr">
   <title lang="tr">Trabzonspor - Beşiktaş</title>
  </programme>
- <programme start="20261230141500 +0300" stop="20261230160000 +0300" channel="Beinsports.2.tr">
-  <title lang="tr">Bodrum FK - Ümraniyespor</title>
- </programme>
- <programme start="20261230160000 +0300" stop="20261230174500 +0300" channel="Beinsports.2.tr">
-  <title lang="tr">Kayserispor - Muğlaspor</title>
- </programme>
- <programme start="20261230174500 +0300" stop="20261230193000 +0300" channel="Beinsports.2.tr">
-  <title lang="tr">E. Erokspor - A. Keçiörengücü</title>
- </programme>
- <programme start="20261230193000 +0300" stop="20261230211500 +0300" channel="Beinsports.2.tr">
-  <title lang="tr">Vanspor FK - Sarıyer</title>
- </programme>
- <programme start="20261230211500 +0300" stop="20261230222000 +0300" channel="Beinsports.2.tr">
-  <title lang="tr">Süper Lig Maç Özetleri</title>
- </programme>
- <programme start="20261230222000 +0300" stop="20261230223000 +0300" channel="Beinsports.2.tr">
-  <title lang="tr">Maç Önü</title>
- </programme>
  <programme start="20261230223000 +0300" stop="20261231083000 +0300" channel="Beinsports.2.tr">
   <title lang="tr">Fulham - Arsenal</title>
  </programme>
@@ -137145,24 +136339,6 @@
  <programme start="20270101225400 +0300" stop="20270101230000 +0300" channel="Beinsports.2.tr">
   <title lang="tr">Maç Önü</title>
  </programme>
- <programme start="20261230141500 +0300" stop="20261230160000 +0300" channel="beIN.SPORTS.2.tr">
-  <title lang="tr">Bodrum FK - Ümraniyespor</title>
- </programme>
- <programme start="20261230160000 +0300" stop="20261230174500 +0300" channel="beIN.SPORTS.2.tr">
-  <title lang="tr">Kayserispor - Muğlaspor</title>
- </programme>
- <programme start="20261230174500 +0300" stop="20261230193000 +0300" channel="beIN.SPORTS.2.tr">
-  <title lang="tr">E. Erokspor - A. Keçiörengücü</title>
- </programme>
- <programme start="20261230193000 +0300" stop="20261230211500 +0300" channel="beIN.SPORTS.2.tr">
-  <title lang="tr">Vanspor FK - Sarıyer</title>
- </programme>
- <programme start="20261230211500 +0300" stop="20261230222000 +0300" channel="beIN.SPORTS.2.tr">
-  <title lang="tr">Süper Lig Maç Özetleri</title>
- </programme>
- <programme start="20261230222000 +0300" stop="20261230223000 +0300" channel="beIN.SPORTS.2.tr">
-  <title lang="tr">Maç Önü</title>
- </programme>
  <programme start="20261230223000 +0300" stop="20261231083000 +0300" channel="beIN.SPORTS.2.tr">
   <title lang="tr">Fulham - Arsenal</title>
  </programme>
@@ -137224,30 +136400,6 @@
   <title lang="tr">Süper Lig Maç Özetleri</title>
  </programme>
  <programme start="20270101225400 +0300" stop="20270101230000 +0300" channel="beIN.SPORTS.2.tr">
-  <title lang="tr">Maç Önü</title>
- </programme>
- <programme start="20261230133000 +0300" stop="20261230151500 +0300" channel="Beinsports.3.tr">
-  <title lang="tr">Ipswich - Brentford</title>
- </programme>
- <programme start="20261230151500 +0300" stop="20261230170000 +0300" channel="Beinsports.3.tr">
-  <title lang="tr">Coventry - Chelsea</title>
- </programme>
- <programme start="20261230170000 +0300" stop="20261230184500 +0300" channel="Beinsports.3.tr">
-  <title lang="tr">Hull City - Leeds</title>
- </programme>
- <programme start="20261230184500 +0300" stop="20261230203000 +0300" channel="Beinsports.3.tr">
-  <title lang="tr">Tottenham - Brighton</title>
- </programme>
- <programme start="20261230203000 +0300" stop="20261230221500 +0300" channel="Beinsports.3.tr">
-  <title lang="tr">Everton - Man City</title>
- </programme>
- <programme start="20261230221500 +0300" stop="20261230223000 +0300" channel="Beinsports.3.tr">
-  <title lang="tr">Premier League Golleri</title>
- </programme>
- <programme start="20261230223000 +0300" stop="20261230230500 +0300" channel="Beinsports.3.tr">
-  <title lang="tr">Premier League Stories</title>
- </programme>
- <programme start="20261230230500 +0300" stop="20261230231500 +0300" channel="Beinsports.3.tr">
   <title lang="tr">Maç Önü</title>
  </programme>
  <programme start="20261230231500 +0300" stop="20261231081500 +0300" channel="Beinsports.3.tr">
@@ -137364,30 +136516,6 @@
  <programme start="20270102225400 +0300" stop="20270102230000 +0300" channel="Beinsports.3.tr">
   <title lang="tr">Maç Önü</title>
  </programme>
- <programme start="20261230133000 +0300" stop="20261230151500 +0300" channel="beIN.SPORTS.3.tr">
-  <title lang="tr">Ipswich - Brentford</title>
- </programme>
- <programme start="20261230151500 +0300" stop="20261230170000 +0300" channel="beIN.SPORTS.3.tr">
-  <title lang="tr">Coventry - Chelsea</title>
- </programme>
- <programme start="20261230170000 +0300" stop="20261230184500 +0300" channel="beIN.SPORTS.3.tr">
-  <title lang="tr">Hull City - Leeds</title>
- </programme>
- <programme start="20261230184500 +0300" stop="20261230203000 +0300" channel="beIN.SPORTS.3.tr">
-  <title lang="tr">Tottenham - Brighton</title>
- </programme>
- <programme start="20261230203000 +0300" stop="20261230221500 +0300" channel="beIN.SPORTS.3.tr">
-  <title lang="tr">Everton - Man City</title>
- </programme>
- <programme start="20261230221500 +0300" stop="20261230223000 +0300" channel="beIN.SPORTS.3.tr">
-  <title lang="tr">Premier League Golleri</title>
- </programme>
- <programme start="20261230223000 +0300" stop="20261230230500 +0300" channel="beIN.SPORTS.3.tr">
-  <title lang="tr">Premier League Stories</title>
- </programme>
- <programme start="20261230230500 +0300" stop="20261230231500 +0300" channel="beIN.SPORTS.3.tr">
-  <title lang="tr">Maç Önü</title>
- </programme>
  <programme start="20261230231500 +0300" stop="20261231081500 +0300" channel="beIN.SPORTS.3.tr">
   <title lang="tr">Aston Villa - Liverpool</title>
  </programme>
@@ -137502,24 +136630,6 @@
  <programme start="20270102225400 +0300" stop="20270102230000 +0300" channel="beIN.SPORTS.3.tr">
   <title lang="tr">Maç Önü</title>
  </programme>
- <programme start="20261230143100 +0300" stop="20261230161500 +0300" channel="Beinsports.4.tr">
-  <title lang="tr">Auxerre - Marseille</title>
- </programme>
- <programme start="20261230161500 +0300" stop="20261230181500 +0300" channel="Beinsports.4.tr">
-  <title lang="tr">Toulouse - Rennes</title>
- </programme>
- <programme start="20261230181500 +0300" stop="20261230201500 +0300" channel="Beinsports.4.tr">
-  <title lang="tr">Lyon - Monaco</title>
- </programme>
- <programme start="20261230201500 +0300" stop="20261230220000 +0300" channel="Beinsports.4.tr">
-  <title lang="tr">Brest - Paris FC</title>
- </programme>
- <programme start="20261230220000 +0300" stop="20261230222000 +0300" channel="Beinsports.4.tr">
-  <title lang="tr">Ligue 1 Haftanın Golleri</title>
- </programme>
- <programme start="20261230222000 +0300" stop="20261230223000 +0300" channel="Beinsports.4.tr">
-  <title lang="tr">Maç Önü</title>
- </programme>
  <programme start="20261230223000 +0300" stop="20261231054500 +0300" channel="Beinsports.4.tr">
   <title lang="tr">Man Utd - Sunderland</title>
  </programme>
@@ -137629,24 +136739,6 @@
   <title lang="tr">Liverpool - Coventry</title>
  </programme>
  <programme start="20270102225400 +0300" stop="20270102230000 +0300" channel="Beinsports.4.tr">
-  <title lang="tr">Maç Önü</title>
- </programme>
- <programme start="20261230143100 +0300" stop="20261230161500 +0300" channel="beIN.SPORTS.4.tr">
-  <title lang="tr">Auxerre - Marseille</title>
- </programme>
- <programme start="20261230161500 +0300" stop="20261230181500 +0300" channel="beIN.SPORTS.4.tr">
-  <title lang="tr">Toulouse - Rennes</title>
- </programme>
- <programme start="20261230181500 +0300" stop="20261230201500 +0300" channel="beIN.SPORTS.4.tr">
-  <title lang="tr">Lyon - Monaco</title>
- </programme>
- <programme start="20261230201500 +0300" stop="20261230220000 +0300" channel="beIN.SPORTS.4.tr">
-  <title lang="tr">Brest - Paris FC</title>
- </programme>
- <programme start="20261230220000 +0300" stop="20261230222000 +0300" channel="beIN.SPORTS.4.tr">
-  <title lang="tr">Ligue 1 Haftanın Golleri</title>
- </programme>
- <programme start="20261230222000 +0300" stop="20261230223000 +0300" channel="beIN.SPORTS.4.tr">
   <title lang="tr">Maç Önü</title>
  </programme>
  <programme start="20261230223000 +0300" stop="20261231054500 +0300" channel="beIN.SPORTS.4.tr">
@@ -137759,54 +136851,6 @@
  </programme>
  <programme start="20270102225400 +0300" stop="20270102230000 +0300" channel="beIN.SPORTS.4.tr">
   <title lang="tr">Maç Önü</title>
- </programme>
- <programme start="20261230150000 +0300" stop="20261230160000 +0300" channel="Bein.Sports.Haber.tr">
-  <title lang="tr">BSL Maç Özetleri</title>
- </programme>
- <programme start="20261230160000 +0300" stop="20261230161900 +0300" channel="Bein.Sports.Haber.tr">
-  <title lang="tr">Premier League Maç Özetleri</title>
- </programme>
- <programme start="20261230161900 +0300" stop="20261230171000 +0300" channel="Bein.Sports.Haber.tr">
-  <title lang="tr">Coupe De France Golleri</title>
- </programme>
- <programme start="20261230171000 +0300" stop="20261230173000 +0300" channel="Bein.Sports.Haber.tr">
-  <title lang="tr">Canlı Bağlantı</title>
- </programme>
- <programme start="20261230173000 +0300" stop="20261230173800 +0300" channel="Bein.Sports.Haber.tr">
-  <title lang="tr">Konyaspor - Galatasaray</title>
- </programme>
- <programme start="20261230173800 +0300" stop="20261230174600 +0300" channel="Bein.Sports.Haber.tr">
-  <title lang="tr">Fenerbahçe - Göztepe</title>
- </programme>
- <programme start="20261230174600 +0300" stop="20261230180000 +0300" channel="Bein.Sports.Haber.tr">
-  <title lang="tr">Trabzonspor - Gaziantep FK</title>
- </programme>
- <programme start="20261230180000 +0300" stop="20261230183000 +0300" channel="Bein.Sports.Haber.tr">
-  <title lang="tr">Haber</title>
- </programme>
- <programme start="20261230183000 +0300" stop="20261230184500 +0300" channel="Bein.Sports.Haber.tr">
-  <title lang="tr">Ligue 1 Haftanın Golleri</title>
- </programme>
- <programme start="20261230184500 +0300" stop="20261230190000 +0300" channel="Bein.Sports.Haber.tr">
-  <title lang="tr">Ligue 2 Haftanın Golleri</title>
- </programme>
- <programme start="20261230190000 +0300" stop="20261230200000 +0300" channel="Bein.Sports.Haber.tr">
-  <title lang="tr">Muhabir Masası</title>
- </programme>
- <programme start="20261230200000 +0300" stop="20261230213000 +0300" channel="Bein.Sports.Haber.tr">
-  <title lang="tr">beIN Akşam</title>
- </programme>
- <programme start="20261230213000 +0300" stop="20261230220000 +0300" channel="Bein.Sports.Haber.tr">
-  <title lang="tr">Basketbol Süper Ligi Raporu</title>
- </programme>
- <programme start="20261230220000 +0300" stop="20261230221500 +0300" channel="Bein.Sports.Haber.tr">
-  <title lang="tr">Keşfet</title>
- </programme>
- <programme start="20261230221500 +0300" stop="20261230223000 +0300" channel="Bein.Sports.Haber.tr">
-  <title lang="tr">Portekiz Ligi Haftanın Golleri</title>
- </programme>
- <programme start="20261230223000 +0300" stop="20261230230000 +0300" channel="Bein.Sports.Haber.tr">
-  <title lang="tr">The Sports Rundown</title>
  </programme>
  <programme start="20261230230000 +0300" stop="20261231070000 +0300" channel="Bein.Sports.Haber.tr">
   <title lang="tr">Spor Gecesi</title>
@@ -138006,54 +137050,6 @@
  <programme start="20270102230000 +0300" stop="20270102233000 +0300" channel="Bein.Sports.Haber.tr">
   <title lang="tr">Haber</title>
  </programme>
- <programme start="20261230150000 +0300" stop="20261230160000 +0300" channel="beIN.SPORTS.HABER.tr">
-  <title lang="tr">BSL Maç Özetleri</title>
- </programme>
- <programme start="20261230160000 +0300" stop="20261230161900 +0300" channel="beIN.SPORTS.HABER.tr">
-  <title lang="tr">Premier League Maç Özetleri</title>
- </programme>
- <programme start="20261230161900 +0300" stop="20261230171000 +0300" channel="beIN.SPORTS.HABER.tr">
-  <title lang="tr">Coupe De France Golleri</title>
- </programme>
- <programme start="20261230171000 +0300" stop="20261230173000 +0300" channel="beIN.SPORTS.HABER.tr">
-  <title lang="tr">Canlı Bağlantı</title>
- </programme>
- <programme start="20261230173000 +0300" stop="20261230173800 +0300" channel="beIN.SPORTS.HABER.tr">
-  <title lang="tr">Konyaspor - Galatasaray</title>
- </programme>
- <programme start="20261230173800 +0300" stop="20261230174600 +0300" channel="beIN.SPORTS.HABER.tr">
-  <title lang="tr">Fenerbahçe - Göztepe</title>
- </programme>
- <programme start="20261230174600 +0300" stop="20261230180000 +0300" channel="beIN.SPORTS.HABER.tr">
-  <title lang="tr">Trabzonspor - Gaziantep FK</title>
- </programme>
- <programme start="20261230180000 +0300" stop="20261230183000 +0300" channel="beIN.SPORTS.HABER.tr">
-  <title lang="tr">Haber</title>
- </programme>
- <programme start="20261230183000 +0300" stop="20261230184500 +0300" channel="beIN.SPORTS.HABER.tr">
-  <title lang="tr">Ligue 1 Haftanın Golleri</title>
- </programme>
- <programme start="20261230184500 +0300" stop="20261230190000 +0300" channel="beIN.SPORTS.HABER.tr">
-  <title lang="tr">Ligue 2 Haftanın Golleri</title>
- </programme>
- <programme start="20261230190000 +0300" stop="20261230200000 +0300" channel="beIN.SPORTS.HABER.tr">
-  <title lang="tr">Muhabir Masası</title>
- </programme>
- <programme start="20261230200000 +0300" stop="20261230213000 +0300" channel="beIN.SPORTS.HABER.tr">
-  <title lang="tr">beIN Akşam</title>
- </programme>
- <programme start="20261230213000 +0300" stop="20261230220000 +0300" channel="beIN.SPORTS.HABER.tr">
-  <title lang="tr">Basketbol Süper Ligi Raporu</title>
- </programme>
- <programme start="20261230220000 +0300" stop="20261230221500 +0300" channel="beIN.SPORTS.HABER.tr">
-  <title lang="tr">Keşfet</title>
- </programme>
- <programme start="20261230221500 +0300" stop="20261230223000 +0300" channel="beIN.SPORTS.HABER.tr">
-  <title lang="tr">Portekiz Ligi Haftanın Golleri</title>
- </programme>
- <programme start="20261230223000 +0300" stop="20261230230000 +0300" channel="beIN.SPORTS.HABER.tr">
-  <title lang="tr">The Sports Rundown</title>
- </programme>
  <programme start="20261230230000 +0300" stop="20261231070000 +0300" channel="beIN.SPORTS.HABER.tr">
   <title lang="tr">Spor Gecesi</title>
  </programme>
@@ -138251,54 +137247,6 @@
  </programme>
  <programme start="20270102230000 +0300" stop="20270102233000 +0300" channel="beIN.SPORTS.HABER.tr">
   <title lang="tr">Haber</title>
- </programme>
- <programme start="20261230150000 +0300" stop="20261230160000 +0300" channel="beIN.SPORTS.HABER.HD.tr">
-  <title lang="tr">BSL Maç Özetleri</title>
- </programme>
- <programme start="20261230160000 +0300" stop="20261230161900 +0300" channel="beIN.SPORTS.HABER.HD.tr">
-  <title lang="tr">Premier League Maç Özetleri</title>
- </programme>
- <programme start="20261230161900 +0300" stop="20261230171000 +0300" channel="beIN.SPORTS.HABER.HD.tr">
-  <title lang="tr">Coupe De France Golleri</title>
- </programme>
- <programme start="20261230171000 +0300" stop="20261230173000 +0300" channel="beIN.SPORTS.HABER.HD.tr">
-  <title lang="tr">Canlı Bağlantı</title>
- </programme>
- <programme start="20261230173000 +0300" stop="20261230173800 +0300" channel="beIN.SPORTS.HABER.HD.tr">
-  <title lang="tr">Konyaspor - Galatasaray</title>
- </programme>
- <programme start="20261230173800 +0300" stop="20261230174600 +0300" channel="beIN.SPORTS.HABER.HD.tr">
-  <title lang="tr">Fenerbahçe - Göztepe</title>
- </programme>
- <programme start="20261230174600 +0300" stop="20261230180000 +0300" channel="beIN.SPORTS.HABER.HD.tr">
-  <title lang="tr">Trabzonspor - Gaziantep FK</title>
- </programme>
- <programme start="20261230180000 +0300" stop="20261230183000 +0300" channel="beIN.SPORTS.HABER.HD.tr">
-  <title lang="tr">Haber</title>
- </programme>
- <programme start="20261230183000 +0300" stop="20261230184500 +0300" channel="beIN.SPORTS.HABER.HD.tr">
-  <title lang="tr">Ligue 1 Haftanın Golleri</title>
- </programme>
- <programme start="20261230184500 +0300" stop="20261230190000 +0300" channel="beIN.SPORTS.HABER.HD.tr">
-  <title lang="tr">Ligue 2 Haftanın Golleri</title>
- </programme>
- <programme start="20261230190000 +0300" stop="20261230200000 +0300" channel="beIN.SPORTS.HABER.HD.tr">
-  <title lang="tr">Muhabir Masası</title>
- </programme>
- <programme start="20261230200000 +0300" stop="20261230213000 +0300" channel="beIN.SPORTS.HABER.HD.tr">
-  <title lang="tr">beIN Akşam</title>
- </programme>
- <programme start="20261230213000 +0300" stop="20261230220000 +0300" channel="beIN.SPORTS.HABER.HD.tr">
-  <title lang="tr">Basketbol Süper Ligi Raporu</title>
- </programme>
- <programme start="20261230220000 +0300" stop="20261230221500 +0300" channel="beIN.SPORTS.HABER.HD.tr">
-  <title lang="tr">Keşfet</title>
- </programme>
- <programme start="20261230221500 +0300" stop="20261230223000 +0300" channel="beIN.SPORTS.HABER.HD.tr">
-  <title lang="tr">Portekiz Ligi Haftanın Golleri</title>
- </programme>
- <programme start="20261230223000 +0300" stop="20261230230000 +0300" channel="beIN.SPORTS.HABER.HD.tr">
-  <title lang="tr">The Sports Rundown</title>
  </programme>
  <programme start="20261230230000 +0300" stop="20261231070000 +0300" channel="beIN.SPORTS.HABER.HD.tr">
   <title lang="tr">Spor Gecesi</title>
@@ -138498,36 +137446,6 @@
  <programme start="20270102230000 +0300" stop="20270102233000 +0300" channel="beIN.SPORTS.HABER.HD.tr">
   <title lang="tr">Haber</title>
  </programme>
- <programme start="20261230150000 +0300" stop="20261230153000 +0300" channel="EUROSPORT.1.HD.tr">
-  <title lang="tr">Alp Disiplini</title>
- </programme>
- <programme start="20261230153000 +0300" stop="20261230163000 +0300" channel="EUROSPORT.1.HD.tr">
-  <title lang="tr">FIS Kayakla Atlama Dört Tepe Turnuvası Oberstdorf</title>
- </programme>
- <programme start="20261230163000 +0300" stop="20261230174500 +0300" channel="EUROSPORT.1.HD.tr">
-  <title lang="tr">Alp Disiplini</title>
- </programme>
- <programme start="20261230174500 +0300" stop="20261230181500 +0300" channel="EUROSPORT.1.HD.tr">
-  <title lang="tr">Alp Disiplini</title>
- </programme>
- <programme start="20261230181500 +0300" stop="20261230184500 +0300" channel="EUROSPORT.1.HD.tr">
-  <title lang="tr">Alp Disiplini</title>
- </programme>
- <programme start="20261230184500 +0300" stop="20261230194500 +0300" channel="EUROSPORT.1.HD.tr">
-  <title lang="tr">Alp Disiplini</title>
- </programme>
- <programme start="20261230194500 +0300" stop="20261230202500 +0300" channel="EUROSPORT.1.HD.tr">
-  <title lang="tr">Cyclocross: Dünya Kupası Kadınlar Besançon</title>
- </programme>
- <programme start="20261230202500 +0300" stop="20261230213000 +0300" channel="EUROSPORT.1.HD.tr">
-  <title lang="tr">Bisikletli Kros Superprestige: Diegem</title>
- </programme>
- <programme start="20261230213000 +0300" stop="20261230215500 +0300" channel="EUROSPORT.1.HD.tr">
-  <title lang="tr">Cyclocross: Dünya Kupası Erkekler Besançon</title>
- </programme>
- <programme start="20261230215500 +0300" stop="20261230231500 +0300" channel="EUROSPORT.1.HD.tr">
-  <title lang="tr">Bisikletli Kros Superprestige: Diegem</title>
- </programme>
  <programme start="20261230231500 +0300" stop="20261231001500 +0300" channel="EUROSPORT.1.HD.tr">
   <title lang="tr">En İyinin Anatomisi</title>
  </programme>
@@ -138650,36 +137568,6 @@
  </programme>
  <programme start="20270101220000 +0300" stop="20270102000000 +0300" channel="EUROSPORT.1.HD.tr">
   <title lang="tr">Snooker: İskoçya Açık</title>
- </programme>
- <programme start="20261230150000 +0300" stop="20261230153000 +0300" channel="EUROSPORT.1.tr">
-  <title lang="tr">Alp Disiplini</title>
- </programme>
- <programme start="20261230153000 +0300" stop="20261230163000 +0300" channel="EUROSPORT.1.tr">
-  <title lang="tr">FIS Kayakla Atlama Dört Tepe Turnuvası Oberstdorf</title>
- </programme>
- <programme start="20261230163000 +0300" stop="20261230174500 +0300" channel="EUROSPORT.1.tr">
-  <title lang="tr">Alp Disiplini</title>
- </programme>
- <programme start="20261230174500 +0300" stop="20261230181500 +0300" channel="EUROSPORT.1.tr">
-  <title lang="tr">Alp Disiplini</title>
- </programme>
- <programme start="20261230181500 +0300" stop="20261230184500 +0300" channel="EUROSPORT.1.tr">
-  <title lang="tr">Alp Disiplini</title>
- </programme>
- <programme start="20261230184500 +0300" stop="20261230194500 +0300" channel="EUROSPORT.1.tr">
-  <title lang="tr">Alp Disiplini</title>
- </programme>
- <programme start="20261230194500 +0300" stop="20261230202500 +0300" channel="EUROSPORT.1.tr">
-  <title lang="tr">Cyclocross: Dünya Kupası Kadınlar Besançon</title>
- </programme>
- <programme start="20261230202500 +0300" stop="20261230213000 +0300" channel="EUROSPORT.1.tr">
-  <title lang="tr">Bisikletli Kros Superprestige: Diegem</title>
- </programme>
- <programme start="20261230213000 +0300" stop="20261230215500 +0300" channel="EUROSPORT.1.tr">
-  <title lang="tr">Cyclocross: Dünya Kupası Erkekler Besançon</title>
- </programme>
- <programme start="20261230215500 +0300" stop="20261230231500 +0300" channel="EUROSPORT.1.tr">
-  <title lang="tr">Bisikletli Kros Superprestige: Diegem</title>
  </programme>
  <programme start="20261230231500 +0300" stop="20261231001500 +0300" channel="EUROSPORT.1.tr">
   <title lang="tr">En İyinin Anatomisi</title>
@@ -138804,30 +137692,6 @@
  <programme start="20270101220000 +0300" stop="20270102000000 +0300" channel="EUROSPORT.1.tr">
   <title lang="tr">Snooker: İskoçya Açık</title>
  </programme>
- <programme start="20261230144500 +0300" stop="20261230154500 +0300" channel="EUROSPORT.2.TR.HD.tr">
-  <title lang="tr">Atıcılık Sporları</title>
- </programme>
- <programme start="20261230154500 +0300" stop="20261230171500 +0300" channel="EUROSPORT.2.TR.HD.tr">
-  <title lang="tr">Yol Bisikletinde 2026 Sezonu</title>
- </programme>
- <programme start="20261230171500 +0300" stop="20261230181500 +0300" channel="EUROSPORT.2.TR.HD.tr">
-  <title lang="tr">Bisiklet: En İyinin Anatomisi</title>
- </programme>
- <programme start="20261230181500 +0300" stop="20261230200000 +0300" channel="EUROSPORT.2.TR.HD.tr">
-  <title lang="tr">Snooker: Birleşik Krallık Şampiyonası</title>
- </programme>
- <programme start="20261230200000 +0300" stop="20261230210000 +0300" channel="EUROSPORT.2.TR.HD.tr">
-  <title lang="tr">Tenisi Değiştiren Maç</title>
- </programme>
- <programme start="20261230210000 +0300" stop="20261230213000 +0300" channel="EUROSPORT.2.TR.HD.tr">
-  <title lang="tr">Dünya Powerboat Şampiyonası</title>
- </programme>
- <programme start="20261230213000 +0300" stop="20261230223000 +0300" channel="EUROSPORT.2.TR.HD.tr">
-  <title lang="tr">Alp Disiplini: Dünya Kupası</title>
- </programme>
- <programme start="20261230223000 +0300" stop="20261230231500 +0300" channel="EUROSPORT.2.TR.HD.tr">
-  <title lang="tr">Alp Disiplini: Dünya Kupası</title>
- </programme>
  <programme start="20261230231500 +0300" stop="20261231004500 +0300" channel="EUROSPORT.2.TR.HD.tr">
   <title lang="tr">FIS Kayakla Atlama Dört Tepe Turnuvası Oberstdorf</title>
  </programme>
@@ -138917,30 +137781,6 @@
  </programme>
  <programme start="20270101231500 +0300" stop="20270102000000 +0300" channel="EUROSPORT.2.TR.HD.tr">
   <title lang="tr">Tırmanış Dünya Serisi</title>
- </programme>
- <programme start="20261230144500 +0300" stop="20261230154500 +0300" channel="EUROSPORT.2.tr">
-  <title lang="tr">Atıcılık Sporları</title>
- </programme>
- <programme start="20261230154500 +0300" stop="20261230171500 +0300" channel="EUROSPORT.2.tr">
-  <title lang="tr">Yol Bisikletinde 2026 Sezonu</title>
- </programme>
- <programme start="20261230171500 +0300" stop="20261230181500 +0300" channel="EUROSPORT.2.tr">
-  <title lang="tr">Bisiklet: En İyinin Anatomisi</title>
- </programme>
- <programme start="20261230181500 +0300" stop="20261230200000 +0300" channel="EUROSPORT.2.tr">
-  <title lang="tr">Snooker: Birleşik Krallık Şampiyonası</title>
- </programme>
- <programme start="20261230200000 +0300" stop="20261230210000 +0300" channel="EUROSPORT.2.tr">
-  <title lang="tr">Tenisi Değiştiren Maç</title>
- </programme>
- <programme start="20261230210000 +0300" stop="20261230213000 +0300" channel="EUROSPORT.2.tr">
-  <title lang="tr">Dünya Powerboat Şampiyonası</title>
- </programme>
- <programme start="20261230213000 +0300" stop="20261230223000 +0300" channel="EUROSPORT.2.tr">
-  <title lang="tr">Alp Disiplini: Dünya Kupası</title>
- </programme>
- <programme start="20261230223000 +0300" stop="20261230231500 +0300" channel="EUROSPORT.2.tr">
-  <title lang="tr">Alp Disiplini: Dünya Kupası</title>
  </programme>
  <programme start="20261230231500 +0300" stop="20261231004500 +0300" channel="EUROSPORT.2.tr">
   <title lang="tr">FIS Kayakla Atlama Dört Tepe Turnuvası Oberstdorf</title>

@@ -132827,16 +132827,6 @@
   <title>Yaban Aile</title>
   <desc>Sulu Ailesinin Doğada Yaşam Ve Av Serüvenleri. Turgay, Yonca Ve Çocukları Ada'nın Doğada Yaşadıkları Serüvenleri.</desc>
  </programme>
- <programme start="20261229210000 +0000" stop="20261229230000 +0000" channel="SporSmart.tr">
-  <title>Bahia - A. Mineiro Tekrar</title>
-  <sub-title>Brezilya Ligi</sub-title>
-  <desc>Brezilya Ligi</desc>
- </programme>
- <programme start="20261229230000 +0000" stop="20261230010000 +0000" channel="SporSmart.tr">
-  <title>Tenerife - Manresa Tekrar</title>
-  <sub-title>İspanya Basketbol Ligi</sub-title>
-  <desc>İspanya Basketbol Ligi</desc>
- </programme>
  <programme start="20261230010000 +0000" stop="20261230030000 +0000" channel="SporSmart.tr">
   <title>Santos - Botafogo Tekrar</title>
   <sub-title>Brezilya Ligi</sub-title>
@@ -133020,21 +133010,6 @@
   <sub-title>Arjantin Clasura</sub-title>
   <desc>Arjantin Clasura</desc>
  </programme>
- <programme start="20261229221500 +0000" stop="20261229233000 +0000" channel="SporSmart2.tr">
-  <title>Smart Sahne Tekrar</title>
-  <sub-title>Eğlence Programı</sub-title>
-  <desc>Eğlence Programı</desc>
- </programme>
- <programme start="20261229233000 +0000" stop="20261230003000 +0000" channel="SporSmart2.tr">
-  <title>Dünyanın Futbolu 2026</title>
-  <sub-title>Highlight</sub-title>
-  <desc>Highlight</desc>
- </programme>
- <programme start="20261230003000 +0000" stop="20261230010000 +0000" channel="SporSmart2.tr">
-  <title>Monster Jam ''Yarış''</title>
-  <sub-title>Yarış</sub-title>
-  <desc>Yarış</desc>
- </programme>
  <programme start="20261230010000 +0000" stop="20261230030000 +0000" channel="SporSmart2.tr">
   <title>Pakhtakor - Tractor Tekrar</title>
   <sub-title>Asya Şampiyonlar Ligi Elit</sub-title>
@@ -133195,26 +133170,6 @@
   <sub-title>Brezilya Ligi</sub-title>
   <desc>Brezilya Ligi</desc>
  </programme>
- <programme start="20261229190000 +0000" stop="20261229193000 +0000" channel="SSport.tr">
-  <title>Serbest Atış</title>
-  <desc>Serbest Atış</desc>
- </programme>
- <programme start="20261229193000 +0000" stop="20261229213000 +0000" channel="SSport.tr">
-  <title>Basketbol: NBA</title>
-  <desc>Basketbol: NBA</desc>
- </programme>
- <programme start="20261229213000 +0000" stop="20261229233000 +0000" channel="SSport.tr">
-  <title>Globe Soccer Awards</title>
-  <desc>Globe Soccer Awards</desc>
- </programme>
- <programme start="20261229233000 +0000" stop="20261230003000 +0000" channel="SSport.tr">
-  <title>Reaction Sports</title>
-  <desc>Reaction Sports</desc>
- </programme>
- <programme start="20261230003000 +0000" stop="20261230010000 +0000" channel="SSport.tr">
-  <title>Basketbol: NBA</title>
-  <desc>Basketbol: NBA</desc>
- </programme>
  <programme start="20261230010000 +0000" stop="20261230030000 +0000" channel="SSport.tr">
   <title>Basketbol: NBA</title>
   <desc>Basketbol: NBA</desc>
@@ -133354,22 +133309,6 @@
  <programme start="20270101063000 +0000" stop="20270101083000 +0000" channel="SSport.tr">
   <title>Futbol: İspanya La Liga</title>
   <desc>Futbol: İspanya La Liga</desc>
- </programme>
- <programme start="20261229190000 +0000" stop="20261229210000 +0000" channel="SSport2.tr">
-  <title>Basketbol: Euroleague</title>
-  <desc>Basketbol: Euroleague</desc>
- </programme>
- <programme start="20261229210000 +0000" stop="20261229220000 +0000" channel="SSport2.tr">
-  <title>Strongman Champions League</title>
-  <desc>Strongman Champions League</desc>
- </programme>
- <programme start="20261229220000 +0000" stop="20261229230000 +0000" channel="SSport2.tr">
-  <title>Moto 2 And Moto 3</title>
-  <desc>Moto 2 And Moto 3</desc>
- </programme>
- <programme start="20261229230000 +0000" stop="20261230010000 +0000" channel="SSport2.tr">
-  <title>Futbol: Serie A</title>
-  <desc>Futbol: Serie A</desc>
  </programme>
  <programme start="20261230010000 +0000" stop="20261230030000 +0000" channel="SSport2.tr">
   <title>Basketbol: Euroleague</title>
@@ -133632,150 +133571,6 @@
  <programme start="20261231210000 +0000" stop="20261231230000 +0000" channel="TabiiSpor.tr">
   <title>TRT Spor Yıldız Ortak Yayın</title>
  </programme>
- <programme start="20261228110000 +0000" stop="20261228124000 +0000" channel="beINMOVIESTURK.tr">
-  <title>Kara Murat Kara Şövalyeye Karş</title>
-  <desc>Bizans Prensi Carlos, Kara Murat’ın gözleri önünde babasını öldürür ve ikiz kardeşi Mehmet’i kaçırır. Kara Murat içinde büyük bir intikam hırsı ile büyür.</desc>
- </programme>
- <programme start="20261228124000 +0000" stop="20261228145000 +0000" channel="beINMOVIESTURK.tr">
-  <title>Sen Kimsin</title>
-  <desc>Tekin ve emekli trafik polisi arkadaşı İsmail abi, kaybolan bir kızı bulmak için hayatları pahasına her türlü tehlikeyi göze alırlar.</desc>
- </programme>
- <programme start="20261228145000 +0000" stop="20261228165200 +0000" channel="beINMOVIESTURK.tr">
-  <title>Ceylin</title>
-  <desc>Çadır kentte yaşayan 14 yaşındaki Ceylin, ne kadar çok okula gitmek istese de babasının zoruyla mevsimlik işçi olarak çalıştırılır. Bilge adında bir belgeselci durumu farkeder.</desc>
- </programme>
- <programme start="20261228165200 +0000" stop="20261228165500 +0000" channel="beINMOVIESTURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261228165500 +0000" stop="20261228184500 +0000" channel="beINMOVIESTURK.tr">
-  <title>İnsanlar İkiye Ayrılır</title>
-  <desc>Görevleri, borçlu insanları psikolojik baskı ile köşeye sıkıştırarak, yapabilecekleri en yüksek tahsilatı yapmak olan Duygu ve Bahadır, bir borçlunun dosyasını takip etmeye başlar.</desc>
- </programme>
- <programme start="20261228184500 +0000" stop="20261228190000 +0000" channel="beINMOVIESTURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261228190000 +0000" stop="20261228204900 +0000" channel="beINMOVIESTURK.tr">
-  <title>İstanbul Kırmızısı</title>
-  <desc>Uzun yıllar yurt dışında yaşayan yazar ve editör Orhan Şahin, ünlü yönetmen Deniz Soysal'ın ilk kitabı üzerinde çalışmak için İstanbul'a gelir.</desc>
- </programme>
- <programme start="20261228205000 +0000" stop="20261228210000 +0000" channel="beINMOVIESTURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261228210000 +0000" stop="20261228222300 +0000" channel="beINMOVIESTURK.tr">
-  <title>Vahşi Gelin</title>
-  <desc>Bir ağa oğlu olan Temel, genç ve güzel Necmiye ile evlenmek istemektedir. Necmiye bu isteği kabul etmese de ailelerinin zorlaması üzerine nişan töreni sırasında otelden kaçar.</desc>
- </programme>
- <programme start="20261228222400 +0000" stop="20261228223000 +0000" channel="beINMOVIESTURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261228223000 +0000" stop="20261228231900 +0000" channel="beINMOVIESTURK.tr">
-  <title>YEKTA KOPAN'LA SET ARASI S2</title>
-  <desc>Yazar, seslendirme sanatçısı ve sunucu Yekta Kopan sinema, tiyatro ve dizi sektörünün en deneyimli, saygın ve merak edilen isimlerini ağırlıyor.</desc>
- </programme>
- <programme start="20261228231900 +0000" stop="20261228232500 +0000" channel="beINMOVIESTURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261228232500 +0000" stop="20261229010800 +0000" channel="beINMOVIESTURK.tr">
-  <title>Gölge Oyunu</title>
-  <desc>Mahmut ve Abidin bir pavyonda çalışmaktadırlar. Mahmut dürüst bir gençtir. Abidin ise tersine yalancı ve çapkındır. Bir gün pavyonda çalışması için Kumru isimli bir kız getirilir.</desc>
- </programme>
- <programme start="20261229010800 +0000" stop="20261229011000 +0000" channel="beINMOVIESTURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261229011000 +0000" stop="20261229023100 +0000" channel="beINMOVIESTURK.tr">
-  <title>Süpermenler</title>
-  <desc>Alman profesör, buluşu zaman makinesini Türkiye'de dener. Bizans hazinelerinin yerini bulurlar. Herkesin gözü bu makinededir, Süpermen dedektif Murat ve dünya güçleri...</desc>
- </programme>
- <programme start="20261229023100 +0000" stop="20261229030000 +0000" channel="beINMOVIESTURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261229030000 +0000" stop="20261229043000 +0000" channel="beINMOVIESTURK.tr">
-  <title>Kara Murat Kara Şövalyeye Karş</title>
-  <desc>Bizans Prensi Carlos, Kara Murat’ın gözleri önünde babasını öldürür ve ikiz kardeşi Mehmet’i kaçırır. Kara Murat içinde büyük bir intikam hırsı ile büyür.</desc>
- </programme>
- <programme start="20261229043000 +0000" stop="20261229055000 +0000" channel="beINMOVIESTURK.tr">
-  <title>YEKTA KOPAN'LA SET ARASI S2</title>
-  <desc>Yazar, seslendirme sanatçısı ve sunucu Yekta Kopan sinema, tiyatro ve dizi sektörünün en deneyimli, saygın ve merak edilen isimlerini ağırlıyor.</desc>
- </programme>
- <programme start="20261229055000 +0000" stop="20261229074500 +0000" channel="beINMOVIESTURK.tr">
-  <title>Acı Hatıralar</title>
-  <desc>Osman adlı bir gazinocunun yanında koroda vokal yapan Emel bir gün tek başına şarkı söylediğinde çok beğenilir. Müşteriler arasında Kemal adında genç bir adam da vardır.</desc>
- </programme>
- <programme start="20261229074500 +0000" stop="20261229092500 +0000" channel="beINMOVIESTURK.tr">
-  <title>Dehşet Gecesi</title>
-  <desc>Nişanlısı Sedat ile bir partiye giden Cemile, kanında alkol ve uyuşturucuyla, tecavüze uğramış halde hastaneye kaldırılır. Genç kızı sorgulayan polis, ona inanmaz.</desc>
- </programme>
- <programme start="20261229092500 +0000" stop="20261229111000 +0000" channel="beINMOVIESTURK.tr">
-  <title>Sıralardaki Heyecan</title>
-  <desc>Bülent ve Gülşen aynı sınıfta okuyan iki öğrencidir. Güzel bir kız olan Gülşen sınıfın en zengin kızıdır. Yoksul bir öğrenci olan Bülent ise sınıfın en çalışkanıdır.</desc>
- </programme>
- <programme start="20261229111000 +0000" stop="20261229123200 +0000" channel="beINMOVIESTURK.tr">
-  <title>Kara Murat Denizler Hakimi</title>
-  <desc>Kaptan-ı Derya Yunus Paşa, savaş ganimetleriyle İstanbul'a dönmektedir. Kara Korsan ve adamları bu ganimetlere el koyar.</desc>
- </programme>
- <programme start="20261229123200 +0000" stop="20261229125000 +0000" channel="beINMOVIESTURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261229125000 +0000" stop="20261229142700 +0000" channel="beINMOVIESTURK.tr">
-  <title>İnsanlar İkiye Ayrılır</title>
-  <desc>Görevleri, borçlu insanları psikolojik baskı ile köşeye sıkıştırarak, yapabilecekleri en yüksek tahsilatı yapmak olan Duygu ve Bahadır, bir borçlunun dosyasını takip etmeye başlar.</desc>
- </programme>
- <programme start="20261229142700 +0000" stop="20261229145000 +0000" channel="beINMOVIESTURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261229145000 +0000" stop="20261229163900 +0000" channel="beINMOVIESTURK.tr">
-  <title>İstanbul Kırmızısı</title>
-  <desc>Uzun yıllar yurt dışında yaşayan yazar ve editör Orhan Şahin, ünlü yönetmen Deniz Soysal'ın ilk kitabı üzerinde çalışmak için İstanbul'a gelir.</desc>
- </programme>
- <programme start="20261229163900 +0000" stop="20261229165400 +0000" channel="beINMOVIESTURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261229165400 +0000" stop="20261229184400 +0000" channel="beINMOVIESTURK.tr">
-  <title>Bayi Toplantısı</title>
-  <desc>Bayi toplantısı için Anadolu'dan İstanbul‘a gelen Namık, Adem ve Sadık hayatlarının sıkıntılı dönemlerini yaşarken yolları bir bayi toplantısında kesişir.</desc>
- </programme>
- <programme start="20261229184400 +0000" stop="20261229190000 +0000" channel="beINMOVIESTURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261229190000 +0000" stop="20261229202300 +0000" channel="beINMOVIESTURK.tr">
-  <title>Beni Sevenler Listesi</title>
-  <desc>Polis baskınlarından sonra işleri bozulan Yılmaz, piyasadaki yerini kaybetmekten korkar ve artık sevilmeyeceğine dair bir paranoyaya kapılır. Bu korku tüm hayatını ele geçirir.</desc>
- </programme>
- <programme start="20261229202300 +0000" stop="20261229203500 +0000" channel="beINMOVIESTURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261229203500 +0000" stop="20261229220800 +0000" channel="beINMOVIESTURK.tr">
-  <title>Acı Hatıralar</title>
-  <desc>Osman adlı bir gazinocunun yanında koroda vokal yapan Emel bir gün tek başına şarkı söylediğinde çok beğenilir. Müşteriler arasında Kemal adında genç bir adam da vardır.</desc>
- </programme>
- <programme start="20261229220800 +0000" stop="20261229221500 +0000" channel="beINMOVIESTURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261229221500 +0000" stop="20261229231500 +0000" channel="beINMOVIESTURK.tr">
-  <title>YEKTA KOPAN'LA SET ARASI S2</title>
-  <desc>Yazar, seslendirme sanatçısı ve sunucu Yekta Kopan sinema, tiyatro ve dizi sektörünün en deneyimli, saygın ve merak edilen isimlerini ağırlıyor.</desc>
- </programme>
- <programme start="20261229231500 +0000" stop="20261230004500 +0000" channel="beINMOVIESTURK.tr">
-  <title>Dehşet Gecesi</title>
-  <desc>Nişanlısı Sedat ile bir partiye giden Cemile, kanında alkol ve uyuşturucuyla, tecavüze uğramış halde hastaneye kaldırılır. Genç kızı sorgulayan polis, ona inanmaz.</desc>
- </programme>
- <programme start="20261230004500 +0000" stop="20261230021100 +0000" channel="beINMOVIESTURK.tr">
-  <title>Sıralardaki Heyecan</title>
-  <desc>Bülent ve Gülşen aynı sınıfta okuyan iki öğrencidir. Güzel bir kız olan Gülşen sınıfın en zengin kızıdır. Yoksul bir öğrenci olan Bülent ise sınıfın en çalışkanıdır.</desc>
- </programme>
  <programme start="20261230021100 +0000" stop="20261230030000 +0000" channel="beINMOVIESTURK.tr">
   <title>Az sonra...</title>
   <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
@@ -134015,150 +133810,6 @@
  <programme start="20270101061000 +0000" stop="20270101073400 +0000" channel="beINMOVIESTURK.tr">
   <title>Kral Şakir: Oyun Zamanı</title>
   <desc>Laboratuvarda yapılan bir deney yüzünden Fil Necati’nin telefonundaki oyun ile gerçek dünya arasında bir kapı açılır. Şakir ve ailesi dünyayı kurtarmak için harekete geçer.</desc>
- </programme>
- <programme start="20261228110000 +0000" stop="20261228124000 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Kara Murat Kara Şövalyeye Karş</title>
-  <desc>Bizans Prensi Carlos, Kara Murat’ın gözleri önünde babasını öldürür ve ikiz kardeşi Mehmet’i kaçırır. Kara Murat içinde büyük bir intikam hırsı ile büyür.</desc>
- </programme>
- <programme start="20261228124000 +0000" stop="20261228145000 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Sen Kimsin</title>
-  <desc>Tekin ve emekli trafik polisi arkadaşı İsmail abi, kaybolan bir kızı bulmak için hayatları pahasına her türlü tehlikeyi göze alırlar.</desc>
- </programme>
- <programme start="20261228145000 +0000" stop="20261228165200 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Ceylin</title>
-  <desc>Çadır kentte yaşayan 14 yaşındaki Ceylin, ne kadar çok okula gitmek istese de babasının zoruyla mevsimlik işçi olarak çalıştırılır. Bilge adında bir belgeselci durumu farkeder.</desc>
- </programme>
- <programme start="20261228165200 +0000" stop="20261228165500 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261228165500 +0000" stop="20261228184500 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>İnsanlar İkiye Ayrılır</title>
-  <desc>Görevleri, borçlu insanları psikolojik baskı ile köşeye sıkıştırarak, yapabilecekleri en yüksek tahsilatı yapmak olan Duygu ve Bahadır, bir borçlunun dosyasını takip etmeye başlar.</desc>
- </programme>
- <programme start="20261228184500 +0000" stop="20261228190000 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261228190000 +0000" stop="20261228204900 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>İstanbul Kırmızısı</title>
-  <desc>Uzun yıllar yurt dışında yaşayan yazar ve editör Orhan Şahin, ünlü yönetmen Deniz Soysal'ın ilk kitabı üzerinde çalışmak için İstanbul'a gelir.</desc>
- </programme>
- <programme start="20261228205000 +0000" stop="20261228210000 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261228210000 +0000" stop="20261228222300 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Vahşi Gelin</title>
-  <desc>Bir ağa oğlu olan Temel, genç ve güzel Necmiye ile evlenmek istemektedir. Necmiye bu isteği kabul etmese de ailelerinin zorlaması üzerine nişan töreni sırasında otelden kaçar.</desc>
- </programme>
- <programme start="20261228222400 +0000" stop="20261228223000 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261228223000 +0000" stop="20261228231900 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>YEKTA KOPAN'LA SET ARASI S2</title>
-  <desc>Yazar, seslendirme sanatçısı ve sunucu Yekta Kopan sinema, tiyatro ve dizi sektörünün en deneyimli, saygın ve merak edilen isimlerini ağırlıyor.</desc>
- </programme>
- <programme start="20261228231900 +0000" stop="20261228232500 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261228232500 +0000" stop="20261229010800 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Gölge Oyunu</title>
-  <desc>Mahmut ve Abidin bir pavyonda çalışmaktadırlar. Mahmut dürüst bir gençtir. Abidin ise tersine yalancı ve çapkındır. Bir gün pavyonda çalışması için Kumru isimli bir kız getirilir.</desc>
- </programme>
- <programme start="20261229010800 +0000" stop="20261229011000 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261229011000 +0000" stop="20261229023100 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Süpermenler</title>
-  <desc>Alman profesör, buluşu zaman makinesini Türkiye'de dener. Bizans hazinelerinin yerini bulurlar. Herkesin gözü bu makinededir, Süpermen dedektif Murat ve dünya güçleri...</desc>
- </programme>
- <programme start="20261229023100 +0000" stop="20261229030000 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261229030000 +0000" stop="20261229043000 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Kara Murat Kara Şövalyeye Karş</title>
-  <desc>Bizans Prensi Carlos, Kara Murat’ın gözleri önünde babasını öldürür ve ikiz kardeşi Mehmet’i kaçırır. Kara Murat içinde büyük bir intikam hırsı ile büyür.</desc>
- </programme>
- <programme start="20261229043000 +0000" stop="20261229055000 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>YEKTA KOPAN'LA SET ARASI S2</title>
-  <desc>Yazar, seslendirme sanatçısı ve sunucu Yekta Kopan sinema, tiyatro ve dizi sektörünün en deneyimli, saygın ve merak edilen isimlerini ağırlıyor.</desc>
- </programme>
- <programme start="20261229055000 +0000" stop="20261229074500 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Acı Hatıralar</title>
-  <desc>Osman adlı bir gazinocunun yanında koroda vokal yapan Emel bir gün tek başına şarkı söylediğinde çok beğenilir. Müşteriler arasında Kemal adında genç bir adam da vardır.</desc>
- </programme>
- <programme start="20261229074500 +0000" stop="20261229092500 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Dehşet Gecesi</title>
-  <desc>Nişanlısı Sedat ile bir partiye giden Cemile, kanında alkol ve uyuşturucuyla, tecavüze uğramış halde hastaneye kaldırılır. Genç kızı sorgulayan polis, ona inanmaz.</desc>
- </programme>
- <programme start="20261229092500 +0000" stop="20261229111000 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Sıralardaki Heyecan</title>
-  <desc>Bülent ve Gülşen aynı sınıfta okuyan iki öğrencidir. Güzel bir kız olan Gülşen sınıfın en zengin kızıdır. Yoksul bir öğrenci olan Bülent ise sınıfın en çalışkanıdır.</desc>
- </programme>
- <programme start="20261229111000 +0000" stop="20261229123200 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Kara Murat Denizler Hakimi</title>
-  <desc>Kaptan-ı Derya Yunus Paşa, savaş ganimetleriyle İstanbul'a dönmektedir. Kara Korsan ve adamları bu ganimetlere el koyar.</desc>
- </programme>
- <programme start="20261229123200 +0000" stop="20261229125000 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261229125000 +0000" stop="20261229142700 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>İnsanlar İkiye Ayrılır</title>
-  <desc>Görevleri, borçlu insanları psikolojik baskı ile köşeye sıkıştırarak, yapabilecekleri en yüksek tahsilatı yapmak olan Duygu ve Bahadır, bir borçlunun dosyasını takip etmeye başlar.</desc>
- </programme>
- <programme start="20261229142700 +0000" stop="20261229145000 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261229145000 +0000" stop="20261229163900 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>İstanbul Kırmızısı</title>
-  <desc>Uzun yıllar yurt dışında yaşayan yazar ve editör Orhan Şahin, ünlü yönetmen Deniz Soysal'ın ilk kitabı üzerinde çalışmak için İstanbul'a gelir.</desc>
- </programme>
- <programme start="20261229163900 +0000" stop="20261229165400 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261229165400 +0000" stop="20261229184400 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Bayi Toplantısı</title>
-  <desc>Bayi toplantısı için Anadolu'dan İstanbul‘a gelen Namık, Adem ve Sadık hayatlarının sıkıntılı dönemlerini yaşarken yolları bir bayi toplantısında kesişir.</desc>
- </programme>
- <programme start="20261229184400 +0000" stop="20261229190000 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261229190000 +0000" stop="20261229202300 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Beni Sevenler Listesi</title>
-  <desc>Polis baskınlarından sonra işleri bozulan Yılmaz, piyasadaki yerini kaybetmekten korkar ve artık sevilmeyeceğine dair bir paranoyaya kapılır. Bu korku tüm hayatını ele geçirir.</desc>
- </programme>
- <programme start="20261229202300 +0000" stop="20261229203500 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261229203500 +0000" stop="20261229220800 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Acı Hatıralar</title>
-  <desc>Osman adlı bir gazinocunun yanında koroda vokal yapan Emel bir gün tek başına şarkı söylediğinde çok beğenilir. Müşteriler arasında Kemal adında genç bir adam da vardır.</desc>
- </programme>
- <programme start="20261229220800 +0000" stop="20261229221500 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261229221500 +0000" stop="20261229231500 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>YEKTA KOPAN'LA SET ARASI S2</title>
-  <desc>Yazar, seslendirme sanatçısı ve sunucu Yekta Kopan sinema, tiyatro ve dizi sektörünün en deneyimli, saygın ve merak edilen isimlerini ağırlıyor.</desc>
- </programme>
- <programme start="20261229231500 +0000" stop="20261230004500 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Dehşet Gecesi</title>
-  <desc>Nişanlısı Sedat ile bir partiye giden Cemile, kanında alkol ve uyuşturucuyla, tecavüze uğramış halde hastaneye kaldırılır. Genç kızı sorgulayan polis, ona inanmaz.</desc>
- </programme>
- <programme start="20261230004500 +0000" stop="20261230021100 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Sıralardaki Heyecan</title>
-  <desc>Bülent ve Gülşen aynı sınıfta okuyan iki öğrencidir. Güzel bir kız olan Gülşen sınıfın en zengin kızıdır. Yoksul bir öğrenci olan Bülent ise sınıfın en çalışkanıdır.</desc>
  </programme>
  <programme start="20261230021100 +0000" stop="20261230030000 +0000" channel="beIN.MOVIES.TURK.tr">
   <title>Az sonra...</title>
@@ -134400,102 +134051,6 @@
   <title>Kral Şakir: Oyun Zamanı</title>
   <desc>Laboratuvarda yapılan bir deney yüzünden Fil Necati’nin telefonundaki oyun ile gerçek dünya arasında bir kapı açılır. Şakir ve ailesi dünyayı kurtarmak için harekete geçer.</desc>
  </programme>
- <programme start="20261228093000 +0000" stop="20261228113000 +0000" channel="MovieSmartTurk.tr">
-  <title>Abimm</title>
-  <desc>Abimm, İstanbul'dan Marmaris'e uzanan, Türkiye'nin en güzel yollarında yeşeren bir kardeşlik hikayesidir...</desc>
- </programme>
- <programme start="20261228113000 +0000" stop="20261228132000 +0000" channel="MovieSmartTurk.tr">
-  <title>Evim Sensin</title>
-  <desc>Program açıklaması bulunmuyor.</desc>
- </programme>
- <programme start="20261228132000 +0000" stop="20261228150000 +0000" channel="MovieSmartTurk.tr">
-  <title>Sosyete Şaban</title>
-  <desc>Şaban, beşik kertmesi olan eşinin gururunu incitir. İstanbul'a kaçan eşine ders vermek için kibarlık ve görgü dersleri alır ve sosyetenin gözdesi olur.</desc>
- </programme>
- <programme start="20261228150000 +0000" stop="20261228170000 +0000" channel="MovieSmartTurk.tr">
-  <title>Ulak</title>
-  <desc>Düzeni yekten bozulmuş bir köye, bir seyyahın, Zekeriya'nın gelişiyle ve beraberinde getirdiği sırlarla başlar film. Zekeriya ile gelen sırlar köye, geri dönülmez bir değişim yaşatacaktır...</desc>
- </programme>
- <programme start="20261228170000 +0000" stop="20261228184000 +0000" channel="MovieSmartTurk.tr">
-  <title>Kolay Para</title>
-  <desc>Program açıklaması bulunmuyor.</desc>
- </programme>
- <programme start="20261228184000 +0000" stop="20261228200000 +0000" channel="MovieSmartTurk.tr">
-  <title>Kezban</title>
-  <desc>Kezban, köyden İstanbul'a gelince dışlanmayla yüzleşir ve kendine yeni bir hayat kurmaya çalışır.</desc>
- </programme>
- <programme start="20261228200000 +0000" stop="20261228213000 +0000" channel="MovieSmartTurk.tr">
-  <title>Aşk Çağırırsan Gelir</title>
-  <desc>Beş farklı çiftin bir gün içinde kesişen hikâyeleri, kaderin başlattığı olaylar zinciriyle aşka dönüşür.</desc>
- </programme>
- <programme start="20261228213000 +0000" stop="20261228232000 +0000" channel="MovieSmartTurk.tr">
-  <title>Evim Sensin</title>
-  <desc>Program açıklaması bulunmuyor.</desc>
- </programme>
- <programme start="20261228232000 +0000" stop="20261229004000 +0000" channel="MovieSmartTurk.tr">
-  <title>Güldürme Beni</title>
-  <desc>Program açıklaması bulunmuyor.</desc>
- </programme>
- <programme start="20261229004000 +0000" stop="20261229022000 +0000" channel="MovieSmartTurk.tr">
-  <title>Arkadaşım</title>
-  <desc>Kan davası yüzünden şehre gelen Ali, farkında olmadan düşman ailesinin bir üyesiyle arkadaşlık kurar.</desc>
- </programme>
- <programme start="20261229022000 +0000" stop="20261229040000 +0000" channel="MovieSmartTurk.tr">
-  <title>Sosyete Şaban</title>
-  <desc>Şaban, beşik kertmesi olan eşinin gururunu incitir. İstanbul'a kaçan eşine ders vermek için kibarlık ve görgü dersleri alır ve sosyetenin gözdesi olur.</desc>
- </programme>
- <programme start="20261229040000 +0000" stop="20261229055000 +0000" channel="MovieSmartTurk.tr">
-  <title>Ulak</title>
-  <desc>Düzeni yekten bozulmuş bir köye, bir seyyahın, Zekeriya'nın gelişiyle ve beraberinde getirdiği sırlarla başlar film. Zekeriya ile gelen sırlar köye, geri dönülmez bir değişim yaşatacaktır...</desc>
- </programme>
- <programme start="20261229055000 +0000" stop="20261229062000 +0000" channel="MovieSmartTurk.tr">
-  <title>Hakan Gence ile Sıkı Muhabbet</title>
-  <desc>Hakan Gence, gündemin sıcak konularını ve popüler meseleleri konuklarıyla samimi bir sohbet ortamında tartışıyor.</desc>
- </programme>
- <programme start="20261229062000 +0000" stop="20261229081000 +0000" channel="MovieSmartTurk.tr">
-  <title>Kolay Para</title>
-  <desc>Program açıklaması bulunmuyor.</desc>
- </programme>
- <programme start="20261229081000 +0000" stop="20261229094000 +0000" channel="MovieSmartTurk.tr">
-  <title>Aşk Çağırırsan Gelir</title>
-  <desc>Beş farklı çiftin bir gün içinde kesişen hikâyeleri, kaderin başlattığı olaylar zinciriyle aşka dönüşür.</desc>
- </programme>
- <programme start="20261229094000 +0000" stop="20261229110000 +0000" channel="MovieSmartTurk.tr">
-  <title>Kezban</title>
-  <desc>Kezban, köyden İstanbul'a gelince dışlanmayla yüzleşir ve kendine yeni bir hayat kurmaya çalışır.</desc>
- </programme>
- <programme start="20261229110000 +0000" stop="20261229130000 +0000" channel="MovieSmartTurk.tr">
-  <title>Bumerang</title>
-  <desc>P. Yılmazel, F. Akgül ve S. Şahin'in rol aldığı Bumerang, geçmişin geri dönüşüyle yüzleşen karakterlerin karmaşık ilişkilerini ve beklenmedik olayları konu alıyor.</desc>
- </programme>
- <programme start="20261229130000 +0000" stop="20261229144000 +0000" channel="MovieSmartTurk.tr">
-  <title>Bir Kırık Bebek</title>
-  <desc>Hayatın zorluklarıyla erken yaşta yüzleşen genç bir kadının, geçmişinin izleriyle verdiği duygusal mücadele ekrana geliyor.</desc>
- </programme>
- <programme start="20261229144000 +0000" stop="20261229170000 +0000" channel="MovieSmartTurk.tr">
-  <title>Arif V 216</title>
-  <desc>Komedi ve bilim kurgu öğeleriyle, eski dost robot 216'nın dünyayı ziyaret edip insan olma hayaliyle başlayan zaman yolculuğu macerası izleyiciyle buluşuyor.</desc>
- </programme>
- <programme start="20261229170000 +0000" stop="20261229185000 +0000" channel="MovieSmartTurk.tr">
-  <title>Bir Varmış Bir Yokmuş</title>
-  <desc>Üniversitede öğretmenlik yapan Nehir, öğrencileriyle kurduğu bağ sayesinde hayatını sorgulamaya başlar. Geçmişiyle yüzleşirken kendini yeniden keşfedeceği bir sürece girer.</desc>
- </programme>
- <programme start="20261229185000 +0000" stop="20261229205000 +0000" channel="MovieSmartTurk.tr">
-  <title>Erkek Tarafı</title>
-  <desc>Program açıklaması bulunmuyor.</desc>
- </programme>
- <programme start="20261229205000 +0000" stop="20261229230000 +0000" channel="MovieSmartTurk.tr">
-  <title>Salkım Hanımın Taneleri</title>
-  <desc>Gayrimüslimlere 1940'lı yıllarda ağır bir vergi mükellefiyeti getirildi. Gayrimüslimler bu yüksek orandaki vergiyi ödeyemeyince tüm mal varlıklarını yitirdiler. Hala borcu kalanlar ise borçlarını ödeme karşılığında Aşkale'ye sürgüne gönderildiler. Filmde olay akışı gayrimüslimlere Varlık Vergisi'nin konmasının az evvelinde başlıyor. Durmuş (Zafer Algöz) ve karısı Nimet (Derya Alabora) Niğde'den İstanbul'a "tutunmaya" göç ediyorlar. Durmuş'un hemşehrisi Bekir (Güven Kıraç), İstanbul'un varlıklı beyefendilerinden olan Halit Bey'in (Kamuran Usluer) yanında çalışmaktadır. Durmuş, Bekir'i bulur, ondan yardım ister ve böylece Bekir'in de yardımıyla bir iş sahibi olur. Ancak bu durum hırslı ve paragöz Durmuş için yeterli değildir. Halit Bey'in karısı Nora (Hülya Avşar), kocasına bir çocuk vere memenin ezikliğiyle akıl sağlığını yitirmiştir. Halit Bey'in konağının en üst katında yaşamaktadır. Halit Bey ise cilveli ve gözü yükseklerde olan Nefise (Zuhal Olcay) ile bir ilişkiye başlamıştır. Durmuş'un konağa gelişi, Varlık Vergisi'nin gündeme gelişi ve sürgünlerin başlaması filmin tüm kahramanlarını olumsuz yönde etkileyecektir.</desc>
- </programme>
- <programme start="20261229230000 +0000" stop="20261230003000 +0000" channel="MovieSmartTurk.tr">
-  <title>Keloğlan Aramızda</title>
-  <desc>Keloğlan Aramızda, büyük şehirde yeni maceralara atılan Keloğlan'ın hem aşk hem de komik olaylarla dolu eğlenceli hikayesini anlatıyor.</desc>
- </programme>
- <programme start="20261230003000 +0000" stop="20261230023000 +0000" channel="MovieSmartTurk.tr">
-  <title>Bumerang</title>
-  <desc>P. Yılmazel, F. Akgül ve S. Şahin'in rol aldığı Bumerang, geçmişin geri dönüşüyle yüzleşen karakterlerin karmaşık ilişkilerini ve beklenmedik olayları konu alıyor.</desc>
- </programme>
  <programme start="20261230023000 +0000" stop="20261230040000 +0000" channel="MovieSmartTurk.tr">
   <title>Bir Kırık Bebek</title>
   <desc>Hayatın zorluklarıyla erken yaşta yüzleşen genç bir kadının, geçmişinin izleriyle verdiği duygusal mücadele ekrana geliyor.</desc>
@@ -134611,18 +134166,6 @@
  <programme start="20270101021000 +0000" stop="20270101035500 +0000" channel="MovieSmartTurk.tr">
   <title>Güle Güle</title>
   <desc>Aşk, dostluk ve yaşam sevinci üzerine, heyecanlı, hüzünlü, komik, çok duygulanacağınız bu film; 17 Ağustos ve 12 Kasımda yaşanan depremlerde hayatını kaybeden insanlarımıza adanmıştır.</desc>
- </programme>
- <programme start="20261229213500 +0000" stop="20261229231500 +0000" channel="MovieSmartClassic.tr">
-  <title>Çalınmış Hayat</title>
-  <desc>Birbirlerini seven ve evlenmek isteyen Mehmet ile Nermin, ailelerinin maddi imkansızlıkları ve zengin bir damat arayışı yüzünden zorla ayrılır. Zengin bir adamla evlenmek zorunda kalan Nermin'in ardından Mehmet, hem yarım kalan aşkının acısını sarmak hem de intikamını almak için güçlenip geri döner.</desc>
- </programme>
- <programme start="20261229231500 +0000" stop="20261230005000 +0000" channel="MovieSmartClassic.tr">
-  <title>Sezercik Aslan Parçası</title>
-  <desc>Sedat, fabrikasında çalışan Sevim ile evlenir. Sevim’e aşık olan Sedat’ın kuzeni Nedim bu ilişkiyi bozmaya çalışır. Ablası Meral’le bir plan yaparak Sevim’e iftira atarlar. Bunun üzerine Sedat, Sevim'i terk eder. Nedim’den intikam almak isteyen Sevim, onu yaralar ve hapse girer. Sedat'tan hamile kaldığı çocuğunu hapiste doğurur. Çocuğu olduğunu öğrenen Sedat onu zorla almak ister. Fakat Sevim yalan söyleyerek oğlu Sezer’i hapishanede büyütür.</desc>
- </programme>
- <programme start="20261230005000 +0000" stop="20261230022500 +0000" channel="MovieSmartClassic.tr">
-  <title>Cici Gelin</title>
-  <desc>Orhan ile Filiz yeni evli bir çifttir.Orhan, kız lisesinde öğretmenlik yapmaktadır.Orhan'ın okulda olduğu bir gün dersinden geçen bir öğrencisi teşekkür bahanesiyle öğretmenler odasına gelip Orhan'ı öper, o anda da Orhan'a öğle yemeğini getiren Filiz bu anı görür ve yemeği atıp gider.Orhan, bu durumu arkadaşı Tayfur'a anlatır.İkili ajan olduklarını ve bu sebepten öğrencisinin Orhanı öptüğünü Filiz'e itiraf eder.Olaylarda buradan sonra başlar.</desc>
  </programme>
  <programme start="20261230022500 +0000" stop="20261230024000 +0000" channel="MovieSmartClassic.tr">
   <title>Hakan Gence ile Sıkı Muhabbet</title>
@@ -134797,78 +134340,6 @@
   <title>Aslan Bacanak</title>
   <desc>Minibüs şoförü olan Selim yeni bir mahalleye taşınır. Bir süre sonra mahallede yaşayan Zeynep’e âşık olur ve ona evlenme teklif eder. O da ağabeyini ikna etmesi şartıyla kabul eder. Selim, Zeynep’le evlenebilmek için kabadayı ağabeyi Halim’i ikna etmeye çalışacaktır. (Meltem İşler Sevindi)</desc>
  </programme>
- <programme start="20261228092000 +0000" stop="20261228115500 +0000" channel="DiziSmartMax.tr">
-  <title>Zalim İstanbul</title>
-  <desc>Gizli sırlar ve entrikalar, İstanbul'un zengin ve güçlü ailelerini sararken, ihanet ve tutku dolu hikâyeler izleyiciyle buluşuyor.</desc>
- </programme>
- <programme start="20261228115500 +0000" stop="20261228143000 +0000" channel="DiziSmartMax.tr">
-  <title>Siyah Beyaz Aşk</title>
-  <desc>Zıt karakterlere sahip iki kişinin kesişen hayatları üzerinden gelişen dramatik bir aşk hikâyesi anlatılır.</desc>
- </programme>
- <programme start="20261228143000 +0000" stop="20261228162000 +0000" channel="DiziSmartMax.tr">
-  <title>Kuzey Güney</title>
-  <desc>İki kardeşin zıt karakterleri, aşk ve rekabetle sınanırken aile bağları büyük bir mücadeleye dönüşür.</desc>
- </programme>
- <programme start="20261228162000 +0000" stop="20261228193000 +0000" channel="DiziSmartMax.tr">
-  <title>Hakan Gence ile Sıkı Muhabbet</title>
-  <desc>Hakan Gence, gündemin sıcak konularını ve popüler meseleleri konuklarıyla samimi bir sohbet ortamında tartışıyor.</desc>
- </programme>
- <programme start="20261228193000 +0000" stop="20261228215000 +0000" channel="DiziSmartMax.tr">
-  <title>Çalıkuşu</title>
-  <desc>Feride ve Kâmran'ın zamansız aşkı; sabır, umut ve ayrılıklarla örülü duygusal yolculuk, klasik bir romantik hikâyeyi ekrana taşır.</desc>
- </programme>
- <programme start="20261228215000 +0000" stop="20261229002000 +0000" channel="DiziSmartMax.tr">
-  <title>Zalim İstanbul</title>
-  <desc>Gizli sırlar ve entrikalar, İstanbul'un zengin ve güçlü ailelerini sararken, ihanet ve tutku dolu hikâyeler izleyiciyle buluşuyor.</desc>
- </programme>
- <programme start="20261229002000 +0000" stop="20261229021000 +0000" channel="DiziSmartMax.tr">
-  <title>Kuzey Güney</title>
-  <desc>İki kardeşin zıt karakterleri, aşk ve rekabetle sınanırken aile bağları büyük bir mücadeleye dönüşür.</desc>
- </programme>
- <programme start="20261229021000 +0000" stop="20261229044500 +0000" channel="DiziSmartMax.tr">
-  <title>Elveda Derken</title>
-  <desc>Program açıklaması bulunmuyor.</desc>
- </programme>
- <programme start="20261229044500 +0000" stop="20261229054500 +0000" channel="DiziSmartMax.tr">
-  <title>Alın Yazım</title>
-  <desc>Zorluklarla büyüyen genç bir kadın, kaderini değiştirmek için mücadele ederken aşk, ihanet ve aile sırlarıyla yüzleşir.</desc>
- </programme>
- <programme start="20261229054500 +0000" stop="20261229071500 +0000" channel="DiziSmartMax.tr">
-  <title>Elveda Derken</title>
-  <desc>Program açıklaması bulunmuyor.</desc>
- </programme>
- <programme start="20261229071500 +0000" stop="20261229082500 +0000" channel="DiziSmartMax.tr">
-  <title>Mutfağım</title>
-  <desc>Lezzetli tarifler ve pratik mutfak sırlarıyla dolu Mutfağım, izleyiciyi mutfağa davet ediyor.</desc>
- </programme>
- <programme start="20261229082500 +0000" stop="20261229101000 +0000" channel="DiziSmartMax.tr">
-  <title>Kavak Yelleri</title>
-  <desc>Gençliğin heyecanı, dostluğun gücü ve ilk aşkların karmaşası Kavak Yelleri'nde Ege kasabasında kesişen hayatlarla ekrana taşınıyor.</desc>
- </programme>
- <programme start="20261229101000 +0000" stop="20261229124000 +0000" channel="DiziSmartMax.tr">
-  <title>Zalim İstanbul</title>
-  <desc>Gizli sırlar ve entrikalar, İstanbul'un zengin ve güçlü ailelerini sararken, ihanet ve tutku dolu hikâyeler izleyiciyle buluşuyor.</desc>
- </programme>
- <programme start="20261229124000 +0000" stop="20261229143000 +0000" channel="DiziSmartMax.tr">
-  <title>Kızlarım İçin</title>
-  <desc>Bir baba, kızları için geçmişin yükü ve hayatın zorluklarıyla mücadele ederek yeniden ayağa kalkar.</desc>
- </programme>
- <programme start="20261229143000 +0000" stop="20261229165000 +0000" channel="DiziSmartMax.tr">
-  <title>Kuzey Güney</title>
-  <desc>İki kardeşin zıt karakterleri, aşk ve rekabetle sınanırken aile bağları büyük bir mücadeleye dönüşür.</desc>
- </programme>
- <programme start="20261229165000 +0000" stop="20261229201500 +0000" channel="DiziSmartMax.tr">
-  <title>Hakan Gence ile Sıkı Muhabbet</title>
-  <desc>Hakan Gence, gündemin sıcak konularını ve popüler meseleleri konuklarıyla samimi bir sohbet ortamında tartışıyor.</desc>
- </programme>
- <programme start="20261229201500 +0000" stop="20261229225000 +0000" channel="DiziSmartMax.tr">
-  <title>Gülizar</title>
-  <desc>Güçlü bir kadın karakterin hayat mücadelesini ve duygusal yolculuğunu anlatan dramatik bir dizi.</desc>
- </programme>
- <programme start="20261229225000 +0000" stop="20261230012000 +0000" channel="DiziSmartMax.tr">
-  <title>Zalim İstanbul</title>
-  <desc>Gizli sırlar ve entrikalar, İstanbul'un zengin ve güçlü ailelerini sararken, ihanet ve tutku dolu hikâyeler izleyiciyle buluşuyor.</desc>
- </programme>
  <programme start="20261230012000 +0000" stop="20261230044000 +0000" channel="DiziSmartMax.tr">
   <title>Kuzey Güney</title>
   <desc>İki kardeşin zıt karakterleri, aşk ve rekabetle sınanırken aile bağları büyük bir mücadeleye dönüşür.</desc>
@@ -134960,102 +134431,6 @@
  <programme start="20270101004500 +0000" stop="20270101014500 +0000" channel="DiziSmartMax.tr">
   <title>Zalim İstanbul</title>
   <desc>Gizli sırlar ve entrikalar, İstanbul'un zengin ve güçlü ailelerini sararken, ihanet ve tutku dolu hikâyeler izleyiciyle buluşuyor.</desc>
- </programme>
- <programme start="20261228095800 +0000" stop="20261228112300 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>Most Precious Of Cargoes, The (2024)</title>
-  <desc>En Değerli Hediye</desc>
- </programme>
- <programme start="20261228112300 +0000" stop="20261228131100 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>A Private Life, A (20</title>
-  <desc>Özel Hayat</desc>
- </programme>
- <programme start="20261228131100 +0000" stop="20261228151300 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>H Is for Hawk (2025)</title>
-  <desc>Atmacanın A'sı</desc>
- </programme>
- <programme start="20261228151300 +0000" stop="20261228173200 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>Penguin Lessons, The (2024)</title>
-  <desc>Penguen Dersleri</desc>
- </programme>
- <programme start="20261228173200 +0000" stop="20261228180200 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261228212700 +0000" stop="20261228213500 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261228213500 +0000" stop="20261228225500 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>Last Breath, The (2024)</title>
-  <desc>Son Nefes</desc>
- </programme>
- <programme start="20261228225500 +0000" stop="20261229002000 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>One Mile: Chapter Two (2026)</title>
-  <desc>Bir Mil: İkinci Bölüm</desc>
- </programme>
- <programme start="20261229002000 +0000" stop="20261229014500 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>Most Precious Of Cargoes, The (2024)</title>
-  <desc>En Değerli Hediye</desc>
- </programme>
- <programme start="20261229014500 +0000" stop="20261229035000 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>H Is for Hawk (2025)</title>
-  <desc>Atmacanın A'sı</desc>
- </programme>
- <programme start="20261229035000 +0000" stop="20261229055500 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>Penguin Lessons, The (2024)</title>
-  <desc>Penguen Dersleri</desc>
- </programme>
- <programme start="20261229055500 +0000" stop="20261229072500 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>Late Fame (2025)</title>
-  <desc>Geç Gelen Şöhret</desc>
- </programme>
- <programme start="20261229072500 +0000" stop="20261229073600 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261229073600 +0000" stop="20261229080100 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>Late Fame (2025)</title>
-  <desc>Geç Gelen Şöhret</desc>
- </programme>
- <programme start="20261229080100 +0000" stop="20261229094000 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>A Year Of School, A (20</title>
-  <desc>Bir Okul Yılı</desc>
- </programme>
- <programme start="20261229094000 +0000" stop="20261229120900 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>Legends of the Condor Heroes: The Gallants (2025)</title>
-  <desc>Akbaba Kahramanlar Efsanesi</desc>
- </programme>
- <programme start="20261229120900 +0000" stop="20261229154000 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>Eagles Of The Republic (2025)</title>
-  <desc>Cumhuriyetin Kartalları</desc>
- </programme>
- <programme start="20261229154000 +0000" stop="20261229155900 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261229155900 +0000" stop="20261229173700 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>Accidental Getaway Driver, The (2023)</title>
-  <desc>Kazara Kaçış Sürücüsü</desc>
- </programme>
- <programme start="20261229173700 +0000" stop="20261229180000 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261229213100 +0000" stop="20261229213500 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261229213500 +0000" stop="20261229230500 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>Amelia's Children (2023)</title>
-  <desc>Şeytan Tohumları</desc>
- </programme>
- <programme start="20261229230500 +0000" stop="20261230004500 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>Late Fame (2025)</title>
-  <desc>Geç Gelen Şöhret</desc>
- </programme>
- <programme start="20261230004500 +0000" stop="20261230023200 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>A Year Of School, A (20</title>
-  <desc>Bir Okul Yılı</desc>
  </programme>
  <programme start="20261230025600 +0000" stop="20261230030000 +0000" channel="beINMOVIESPREMIERE.tr">
   <title>Az sonra...</title>
@@ -135257,102 +134632,6 @@
   <title>Order, The (2024)</title>
   <desc>Düzen</desc>
  </programme>
- <programme start="20261228095800 +0000" stop="20261228112300 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>Most Precious Of Cargoes, The (2024)</title>
-  <desc>En Değerli Hediye</desc>
- </programme>
- <programme start="20261228112300 +0000" stop="20261228131100 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>A Private Life, A (20</title>
-  <desc>Özel Hayat</desc>
- </programme>
- <programme start="20261228131100 +0000" stop="20261228151300 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>H Is for Hawk (2025)</title>
-  <desc>Atmacanın A'sı</desc>
- </programme>
- <programme start="20261228151300 +0000" stop="20261228173200 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>Penguin Lessons, The (2024)</title>
-  <desc>Penguen Dersleri</desc>
- </programme>
- <programme start="20261228173200 +0000" stop="20261228180200 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261228212700 +0000" stop="20261228213500 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261228213500 +0000" stop="20261228225500 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>Last Breath, The (2024)</title>
-  <desc>Son Nefes</desc>
- </programme>
- <programme start="20261228225500 +0000" stop="20261229002000 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>One Mile: Chapter Two (2026)</title>
-  <desc>Bir Mil: İkinci Bölüm</desc>
- </programme>
- <programme start="20261229002000 +0000" stop="20261229014500 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>Most Precious Of Cargoes, The (2024)</title>
-  <desc>En Değerli Hediye</desc>
- </programme>
- <programme start="20261229014500 +0000" stop="20261229035000 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>H Is for Hawk (2025)</title>
-  <desc>Atmacanın A'sı</desc>
- </programme>
- <programme start="20261229035000 +0000" stop="20261229055500 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>Penguin Lessons, The (2024)</title>
-  <desc>Penguen Dersleri</desc>
- </programme>
- <programme start="20261229055500 +0000" stop="20261229072500 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>Late Fame (2025)</title>
-  <desc>Geç Gelen Şöhret</desc>
- </programme>
- <programme start="20261229072500 +0000" stop="20261229073600 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261229073600 +0000" stop="20261229080100 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>Late Fame (2025)</title>
-  <desc>Geç Gelen Şöhret</desc>
- </programme>
- <programme start="20261229080100 +0000" stop="20261229094000 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>A Year Of School, A (20</title>
-  <desc>Bir Okul Yılı</desc>
- </programme>
- <programme start="20261229094000 +0000" stop="20261229120900 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>Legends of the Condor Heroes: The Gallants (2025)</title>
-  <desc>Akbaba Kahramanlar Efsanesi</desc>
- </programme>
- <programme start="20261229120900 +0000" stop="20261229154000 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>Eagles Of The Republic (2025)</title>
-  <desc>Cumhuriyetin Kartalları</desc>
- </programme>
- <programme start="20261229154000 +0000" stop="20261229155900 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261229155900 +0000" stop="20261229173700 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>Accidental Getaway Driver, The (2023)</title>
-  <desc>Kazara Kaçış Sürücüsü</desc>
- </programme>
- <programme start="20261229173700 +0000" stop="20261229180000 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261229213100 +0000" stop="20261229213500 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261229213500 +0000" stop="20261229230500 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>Amelia's Children (2023)</title>
-  <desc>Şeytan Tohumları</desc>
- </programme>
- <programme start="20261229230500 +0000" stop="20261230004500 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>Late Fame (2025)</title>
-  <desc>Geç Gelen Şöhret</desc>
- </programme>
- <programme start="20261230004500 +0000" stop="20261230023200 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>A Year Of School, A (20</title>
-  <desc>Bir Okul Yılı</desc>
- </programme>
  <programme start="20261230025600 +0000" stop="20261230030000 +0000" channel="beIN.MOVIES.PREMIERE.tr">
   <title>Az sonra...</title>
   <desc>Az sonra...</desc>
@@ -135552,22 +134831,6 @@
  <programme start="20270101062500 +0000" stop="20270101081600 +0000" channel="beIN.MOVIES.PREMIERE.tr">
   <title>Order, The (2024)</title>
   <desc>Düzen</desc>
- </programme>
- <programme start="20261229224400 +0000" stop="20261229225300 +0000" channel="beINMOVIESSTARS.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261229225300 +0000" stop="20261230005800 +0000" channel="beINMOVIESSTARS.tr">
-  <title>SERPICO (1973)</title>
-  <desc>Serpiko</desc>
- </programme>
- <programme start="20261230005800 +0000" stop="20261230010500 +0000" channel="beINMOVIESSTARS.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230010500 +0000" stop="20261230023000 +0000" channel="beINMOVIESSTARS.tr">
-  <title>THE LITTLE PRINCE (1974)</title>
-  <desc>Küçük Prens</desc>
  </programme>
  <programme start="20261230023000 +0000" stop="20261230025700 +0000" channel="beINMOVIESSTARS.tr">
   <title>Az sonra...</title>
@@ -135769,22 +135032,6 @@
   <title>Naked Gun: From the Files of Police Squad!, The (1988)</title>
   <desc>Çıplak Silah</desc>
  </programme>
- <programme start="20261229224400 +0000" stop="20261229225300 +0000" channel="beIN.MOVIES.STARS.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261229225300 +0000" stop="20261230005800 +0000" channel="beIN.MOVIES.STARS.tr">
-  <title>SERPICO (1973)</title>
-  <desc>Serpiko</desc>
- </programme>
- <programme start="20261230005800 +0000" stop="20261230010500 +0000" channel="beIN.MOVIES.STARS.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230010500 +0000" stop="20261230023000 +0000" channel="beIN.MOVIES.STARS.tr">
-  <title>THE LITTLE PRINCE (1974)</title>
-  <desc>Küçük Prens</desc>
- </programme>
  <programme start="20261230023000 +0000" stop="20261230025700 +0000" channel="beIN.MOVIES.STARS.tr">
   <title>Az sonra...</title>
   <desc>Az sonra...</desc>
@@ -135985,118 +135232,6 @@
   <title>Naked Gun: From the Files of Police Squad!, The (1988)</title>
   <desc>Çıplak Silah</desc>
  </programme>
- <programme start="20261228104500 +0000" stop="20261228134500 +0000" channel="beINSPORTS5.tr">
-  <title>BSL (26-27) 13.Hafta Denizli Basket - Fenerbahçe Tarfin / Bant</title>
-  <desc>Denizli Basket - Fenerbahçe</desc>
- </programme>
- <programme start="20261228134500 +0000" stop="20261228143000 +0000" channel="beINSPORTS5.tr">
-  <title>WTA Magazin (2026) 06.Bölüm</title>
-  <desc>WTA Magazin</desc>
- </programme>
- <programme start="20261228143000 +0000" stop="20261228144300 +0000" channel="beINSPORTS5.tr">
-  <title>WTA 2026 Hong Kong Final Geniş Özet Claire Liu - Alexandra Eala</title>
-  <desc>WTA Hong Kong Final Geniş Özet</desc>
- </programme>
- <programme start="20261228144500 +0000" stop="20261228152500 +0000" channel="beINSPORTS5.tr">
-  <title>BSL (26-27) Maç Özetleri 13.Hafta / Pazar</title>
-  <desc>BSL Maç Özetleri</desc>
- </programme>
- <programme start="20261228154000 +0000" stop="20261228160000 +0000" channel="beINSPORTS5.tr">
-  <title>Basketbol Süper Ligi Maç Başlıyor 20 DK / Canlı</title>
-  <desc>Maç Başlıyor</desc>
- </programme>
- <programme start="20261228160000 +0000" stop="20261228180000 +0000" channel="beINSPORTS5.tr">
-  <title>BSL (26-27) 13.Hafta Bursaspor Basketbol - Aliağa Petkim / Canlı</title>
-  <desc>Bursaspor - Aliağa</desc>
- </programme>
- <programme start="20261228210000 +0000" stop="20261228224500 +0000" channel="beINSPORTS5.tr">
-  <title>BSL (26-27) 13.Hafta Bursaspor Basketbol - Aliağa Petkim / Bant</title>
-  <desc>Bursaspor - Aliağa</desc>
- </programme>
- <programme start="20261228224500 +0000" stop="20261229001700 +0000" channel="beINSPORTS5.tr">
-  <title>BSL (26-27) 13.Hafta Denizli Basket - Fenerbahçe Tarfin / Bant</title>
-  <desc>Denizli Basket - Fenerbahçe</desc>
- </programme>
- <programme start="20261229001700 +0000" stop="20261229021500 +0000" channel="beINSPORTS5.tr">
-  <title>BSL (26-27) 13.Hafta Galatasaray - Türk Telekom / Bant</title>
-  <desc>Galatasaray - Türk Telekom</desc>
- </programme>
- <programme start="20261229021500 +0000" stop="20261229030000 +0000" channel="beINSPORTS5.tr">
-  <title>BSL (26-27) 13.Hafta Beşiktaş Fuzul - Körfez Basket / Bant</title>
-  <desc>Beşiktaş - Körfez Basket</desc>
- </programme>
- <programme start="20261229030000 +0000" stop="20261229041500 +0000" channel="beINSPORTS5.tr">
-  <title>BSL (26-27) 13.Hafta Galatasaray - Türk Telekom / Bant</title>
-  <desc>Galatasaray - Türk Telekom</desc>
- </programme>
- <programme start="20261229041500 +0000" stop="20261229044500 +0000" channel="beINSPORTS5.tr">
-  <title>BSL (26-27) 13.Hafta Çayırova Belediyesi - Anadolu Efes / Bant</title>
-  <desc>Çayırova Bld. - Anadolu Efes</desc>
- </programme>
- <programme start="20261229044500 +0000" stop="20261229060000 +0000" channel="beINSPORTS5.tr">
-  <title>BSL (26-27) 13.Hafta Beşiktaş Fuzul - Körfez Basket / Bant</title>
-  <desc>Beşiktaş - Körfez Basket</desc>
- </programme>
- <programme start="20261229060000 +0000" stop="20261229063000 +0000" channel="beINSPORTS5.tr">
-  <title>BSL (26-27) 13.Hafta Karşıyaka - Tofaş / Bant</title>
-  <desc>Karşıyaka - Tofaş</desc>
- </programme>
- <programme start="20261229063000 +0000" stop="20261229074500 +0000" channel="beINSPORTS5.tr">
-  <title>BSL (26-27) 13.Hafta Çayırova Belediyesi - Anadolu Efes / Bant</title>
-  <desc>Çayırova Bld. - Anadolu Efes</desc>
- </programme>
- <programme start="20261229074500 +0000" stop="20261229091500 +0000" channel="beINSPORTS5.tr">
-  <title>BSL (26-27) 13.Hafta Bordo Bandırma - Esenler Erokspor / Bant</title>
-  <desc>Bordo Bandırma - E.Erokspor</desc>
- </programme>
- <programme start="20261229091500 +0000" stop="20261229093100 +0000" channel="beINSPORTS5.tr">
-  <title>BSL (26-27) 13.Hafta Karşıyaka - Tofaş / Bant</title>
-  <desc>Karşıyaka - Tofaş</desc>
- </programme>
- <programme start="20261229093100 +0000" stop="20261229110000 +0000" channel="beINSPORTS5.tr">
-  <title>BSL (26-27) 13.Hafta Bursaspor Basketbol - Aliağa Petkim / Bant</title>
-  <desc>Bursaspor - Aliağa</desc>
- </programme>
- <programme start="20261229110000 +0000" stop="20261229124500 +0000" channel="beINSPORTS5.tr">
-  <title>BSL (26-27) 13.Hafta Bordo Bandırma - Esenler Erokspor / Bant</title>
-  <desc>Bordo Bandırma - E.Erokspor</desc>
- </programme>
- <programme start="20261229124500 +0000" stop="20261229141400 +0000" channel="beINSPORTS5.tr">
-  <title>BSL (26-27) 13.Hafta Denizli Basket - Fenerbahçe Tarfin / Bant</title>
-  <desc>Denizli Basket - Fenerbahçe</desc>
- </programme>
- <programme start="20261229141500 +0000" stop="20261229161500 +0000" channel="beINSPORTS5.tr">
-  <title>BSL (26-27) 13.Hafta Galatasaray - Türk Telekom / Bant</title>
-  <desc>Galatasaray - Türk Telekom</desc>
- </programme>
- <programme start="20261229161500 +0000" stop="20261229162800 +0000" channel="beINSPORTS5.tr">
-  <title>WTA 2026 Hong Kong Final Geniş Özet Claire Liu - Alexandra Eala</title>
-  <desc>WTA Hong Kong Final Geniş Özet</desc>
- </programme>
- <programme start="20261229163000 +0000" stop="20261229165600 +0000" channel="beINSPORTS5.tr">
-  <title>Racing On The Edge (2026) 07.Bölüm</title>
-  <desc>Racing On The Edge</desc>
- </programme>
- <programme start="20261229165900 +0000" stop="20261229172600 +0000" channel="beINSPORTS5.tr">
-  <title>Basketbol Süper Ligi Raporu (26-27) 13.Bölüm</title>
-  <desc>Basketbol Süper Ligi Raporu</desc>
- </programme>
- <programme start="20261229172600 +0000" stop="20261229204100 +0000" channel="beINSPORTS5.tr">
-  <title>Stan Wawrinka Farewell / Bant</title>
-  <desc>Stan Wawrinka</desc>
- </programme>
- <programme start="20261229210000 +0000" stop="20261229224000 +0000" channel="beINSPORTS5.tr">
-  <title>BSL (26-27) 13.Hafta Galatasaray - Türk Telekom / Bant</title>
-  <desc>Galatasaray - Türk Telekom</desc>
- </programme>
- <programme start="20261229224500 +0000" stop="20261230002500 +0000" channel="beINSPORTS5.tr">
-  <title>BSL (26-27) 13.Hafta Beşiktaş Fuzul - Körfez Basket / Bant</title>
-  <desc>Beşiktaş - Körfez Basket</desc>
- </programme>
- <programme start="20261230003000 +0000" stop="20261230021000 +0000" channel="beINSPORTS5.tr">
-  <title>BSL (26-27) 13.Hafta Çayırova Belediyesi - Anadolu Efes / Bant</title>
-  <desc>Çayırova Bld. - Anadolu Efes</desc>
- </programme>
  <programme start="20261230021500 +0000" stop="20261230035500 +0000" channel="beINSPORTS5.tr">
   <title>BSL (26-27) 13.Hafta Karşıyaka - Tofaş / Bant</title>
   <desc>Karşıyaka - Tofaş</desc>
@@ -136256,118 +135391,6 @@
  <programme start="20270101060200 +0000" stop="20270101072600 +0000" channel="beINSPORTS5.tr">
   <title>BSL (26-27) 13.Hafta Bahçeşehir - Trabzonspor / Bant</title>
   <desc>Bahçeşehir - Trabzonspor</desc>
- </programme>
- <programme start="20261228104500 +0000" stop="20261228134500 +0000" channel="beIN.SPORTS.5.tr">
-  <title>BSL (26-27) 13.Hafta Denizli Basket - Fenerbahçe Tarfin / Bant</title>
-  <desc>Denizli Basket - Fenerbahçe</desc>
- </programme>
- <programme start="20261228134500 +0000" stop="20261228143000 +0000" channel="beIN.SPORTS.5.tr">
-  <title>WTA Magazin (2026) 06.Bölüm</title>
-  <desc>WTA Magazin</desc>
- </programme>
- <programme start="20261228143000 +0000" stop="20261228144300 +0000" channel="beIN.SPORTS.5.tr">
-  <title>WTA 2026 Hong Kong Final Geniş Özet Claire Liu - Alexandra Eala</title>
-  <desc>WTA Hong Kong Final Geniş Özet</desc>
- </programme>
- <programme start="20261228144500 +0000" stop="20261228152500 +0000" channel="beIN.SPORTS.5.tr">
-  <title>BSL (26-27) Maç Özetleri 13.Hafta / Pazar</title>
-  <desc>BSL Maç Özetleri</desc>
- </programme>
- <programme start="20261228154000 +0000" stop="20261228160000 +0000" channel="beIN.SPORTS.5.tr">
-  <title>Basketbol Süper Ligi Maç Başlıyor 20 DK / Canlı</title>
-  <desc>Maç Başlıyor</desc>
- </programme>
- <programme start="20261228160000 +0000" stop="20261228180000 +0000" channel="beIN.SPORTS.5.tr">
-  <title>BSL (26-27) 13.Hafta Bursaspor Basketbol - Aliağa Petkim / Canlı</title>
-  <desc>Bursaspor - Aliağa</desc>
- </programme>
- <programme start="20261228210000 +0000" stop="20261228224500 +0000" channel="beIN.SPORTS.5.tr">
-  <title>BSL (26-27) 13.Hafta Bursaspor Basketbol - Aliağa Petkim / Bant</title>
-  <desc>Bursaspor - Aliağa</desc>
- </programme>
- <programme start="20261228224500 +0000" stop="20261229001700 +0000" channel="beIN.SPORTS.5.tr">
-  <title>BSL (26-27) 13.Hafta Denizli Basket - Fenerbahçe Tarfin / Bant</title>
-  <desc>Denizli Basket - Fenerbahçe</desc>
- </programme>
- <programme start="20261229001700 +0000" stop="20261229021500 +0000" channel="beIN.SPORTS.5.tr">
-  <title>BSL (26-27) 13.Hafta Galatasaray - Türk Telekom / Bant</title>
-  <desc>Galatasaray - Türk Telekom</desc>
- </programme>
- <programme start="20261229021500 +0000" stop="20261229030000 +0000" channel="beIN.SPORTS.5.tr">
-  <title>BSL (26-27) 13.Hafta Beşiktaş Fuzul - Körfez Basket / Bant</title>
-  <desc>Beşiktaş - Körfez Basket</desc>
- </programme>
- <programme start="20261229030000 +0000" stop="20261229041500 +0000" channel="beIN.SPORTS.5.tr">
-  <title>BSL (26-27) 13.Hafta Galatasaray - Türk Telekom / Bant</title>
-  <desc>Galatasaray - Türk Telekom</desc>
- </programme>
- <programme start="20261229041500 +0000" stop="20261229044500 +0000" channel="beIN.SPORTS.5.tr">
-  <title>BSL (26-27) 13.Hafta Çayırova Belediyesi - Anadolu Efes / Bant</title>
-  <desc>Çayırova Bld. - Anadolu Efes</desc>
- </programme>
- <programme start="20261229044500 +0000" stop="20261229060000 +0000" channel="beIN.SPORTS.5.tr">
-  <title>BSL (26-27) 13.Hafta Beşiktaş Fuzul - Körfez Basket / Bant</title>
-  <desc>Beşiktaş - Körfez Basket</desc>
- </programme>
- <programme start="20261229060000 +0000" stop="20261229063000 +0000" channel="beIN.SPORTS.5.tr">
-  <title>BSL (26-27) 13.Hafta Karşıyaka - Tofaş / Bant</title>
-  <desc>Karşıyaka - Tofaş</desc>
- </programme>
- <programme start="20261229063000 +0000" stop="20261229074500 +0000" channel="beIN.SPORTS.5.tr">
-  <title>BSL (26-27) 13.Hafta Çayırova Belediyesi - Anadolu Efes / Bant</title>
-  <desc>Çayırova Bld. - Anadolu Efes</desc>
- </programme>
- <programme start="20261229074500 +0000" stop="20261229091500 +0000" channel="beIN.SPORTS.5.tr">
-  <title>BSL (26-27) 13.Hafta Bordo Bandırma - Esenler Erokspor / Bant</title>
-  <desc>Bordo Bandırma - E.Erokspor</desc>
- </programme>
- <programme start="20261229091500 +0000" stop="20261229093100 +0000" channel="beIN.SPORTS.5.tr">
-  <title>BSL (26-27) 13.Hafta Karşıyaka - Tofaş / Bant</title>
-  <desc>Karşıyaka - Tofaş</desc>
- </programme>
- <programme start="20261229093100 +0000" stop="20261229110000 +0000" channel="beIN.SPORTS.5.tr">
-  <title>BSL (26-27) 13.Hafta Bursaspor Basketbol - Aliağa Petkim / Bant</title>
-  <desc>Bursaspor - Aliağa</desc>
- </programme>
- <programme start="20261229110000 +0000" stop="20261229124500 +0000" channel="beIN.SPORTS.5.tr">
-  <title>BSL (26-27) 13.Hafta Bordo Bandırma - Esenler Erokspor / Bant</title>
-  <desc>Bordo Bandırma - E.Erokspor</desc>
- </programme>
- <programme start="20261229124500 +0000" stop="20261229141400 +0000" channel="beIN.SPORTS.5.tr">
-  <title>BSL (26-27) 13.Hafta Denizli Basket - Fenerbahçe Tarfin / Bant</title>
-  <desc>Denizli Basket - Fenerbahçe</desc>
- </programme>
- <programme start="20261229141500 +0000" stop="20261229161500 +0000" channel="beIN.SPORTS.5.tr">
-  <title>BSL (26-27) 13.Hafta Galatasaray - Türk Telekom / Bant</title>
-  <desc>Galatasaray - Türk Telekom</desc>
- </programme>
- <programme start="20261229161500 +0000" stop="20261229162800 +0000" channel="beIN.SPORTS.5.tr">
-  <title>WTA 2026 Hong Kong Final Geniş Özet Claire Liu - Alexandra Eala</title>
-  <desc>WTA Hong Kong Final Geniş Özet</desc>
- </programme>
- <programme start="20261229163000 +0000" stop="20261229165600 +0000" channel="beIN.SPORTS.5.tr">
-  <title>Racing On The Edge (2026) 07.Bölüm</title>
-  <desc>Racing On The Edge</desc>
- </programme>
- <programme start="20261229165900 +0000" stop="20261229172600 +0000" channel="beIN.SPORTS.5.tr">
-  <title>Basketbol Süper Ligi Raporu (26-27) 13.Bölüm</title>
-  <desc>Basketbol Süper Ligi Raporu</desc>
- </programme>
- <programme start="20261229172600 +0000" stop="20261229204100 +0000" channel="beIN.SPORTS.5.tr">
-  <title>Stan Wawrinka Farewell / Bant</title>
-  <desc>Stan Wawrinka</desc>
- </programme>
- <programme start="20261229210000 +0000" stop="20261229224000 +0000" channel="beIN.SPORTS.5.tr">
-  <title>BSL (26-27) 13.Hafta Galatasaray - Türk Telekom / Bant</title>
-  <desc>Galatasaray - Türk Telekom</desc>
- </programme>
- <programme start="20261229224500 +0000" stop="20261230002500 +0000" channel="beIN.SPORTS.5.tr">
-  <title>BSL (26-27) 13.Hafta Beşiktaş Fuzul - Körfez Basket / Bant</title>
-  <desc>Beşiktaş - Körfez Basket</desc>
- </programme>
- <programme start="20261230003000 +0000" stop="20261230021000 +0000" channel="beIN.SPORTS.5.tr">
-  <title>BSL (26-27) 13.Hafta Çayırova Belediyesi - Anadolu Efes / Bant</title>
-  <desc>Çayırova Bld. - Anadolu Efes</desc>
  </programme>
  <programme start="20261230021500 +0000" stop="20261230035500 +0000" channel="beIN.SPORTS.5.tr">
   <title>BSL (26-27) 13.Hafta Karşıyaka - Tofaş / Bant</title>
@@ -136529,82 +135552,6 @@
   <title>BSL (26-27) 13.Hafta Bahçeşehir - Trabzonspor / Bant</title>
   <desc>Bahçeşehir - Trabzonspor</desc>
  </programme>
- <programme start="20261228110000 +0000" stop="20261228130000 +0000" channel="beINSPORTSMAX1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261228130000 +0000" stop="20261228150000 +0000" channel="beINSPORTSMAX1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261228150000 +0000" stop="20261228183000 +0000" channel="beINSPORTSMAX1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261228183000 +0000" stop="20261228190000 +0000" channel="beINSPORTSMAX1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261228190000 +0000" stop="20261228210000 +0000" channel="beINSPORTSMAX1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261228210000 +0000" stop="20261228230000 +0000" channel="beINSPORTSMAX1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261228230000 +0000" stop="20261229010000 +0000" channel="beINSPORTSMAX1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229010000 +0000" stop="20261229030000 +0000" channel="beINSPORTSMAX1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229030000 +0000" stop="20261229050000 +0000" channel="beINSPORTSMAX1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229050000 +0000" stop="20261229070000 +0000" channel="beINSPORTSMAX1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229070000 +0000" stop="20261229090000 +0000" channel="beINSPORTSMAX1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229090000 +0000" stop="20261229110000 +0000" channel="beINSPORTSMAX1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229110000 +0000" stop="20261229130000 +0000" channel="beINSPORTSMAX1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229130000 +0000" stop="20261229150000 +0000" channel="beINSPORTSMAX1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229150000 +0000" stop="20261229170000 +0000" channel="beINSPORTSMAX1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229170000 +0000" stop="20261229190000 +0000" channel="beINSPORTSMAX1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229190000 +0000" stop="20261229210000 +0000" channel="beINSPORTSMAX1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229210000 +0000" stop="20261229230000 +0000" channel="beINSPORTSMAX1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229230000 +0000" stop="20261230010000 +0000" channel="beINSPORTSMAX1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
  <programme start="20261230010000 +0000" stop="20261230030000 +0000" channel="beINSPORTSMAX1.tr">
   <title>beIN Sports Max 1</title>
   <desc>Maç heyecanı beIN SPORTS'ta!</desc>
@@ -136642,82 +135589,6 @@
   <desc>Maç heyecanı beIN SPORTS'ta!</desc>
  </programme>
  <programme start="20261230190000 +0000" stop="20261230210000 +0000" channel="beINSPORTSMAX1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261228110000 +0000" stop="20261228130000 +0000" channel="beIN.SPORTS.MAX.1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261228130000 +0000" stop="20261228150000 +0000" channel="beIN.SPORTS.MAX.1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261228150000 +0000" stop="20261228183000 +0000" channel="beIN.SPORTS.MAX.1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261228183000 +0000" stop="20261228190000 +0000" channel="beIN.SPORTS.MAX.1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261228190000 +0000" stop="20261228210000 +0000" channel="beIN.SPORTS.MAX.1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261228210000 +0000" stop="20261228230000 +0000" channel="beIN.SPORTS.MAX.1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261228230000 +0000" stop="20261229010000 +0000" channel="beIN.SPORTS.MAX.1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229010000 +0000" stop="20261229030000 +0000" channel="beIN.SPORTS.MAX.1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229030000 +0000" stop="20261229050000 +0000" channel="beIN.SPORTS.MAX.1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229050000 +0000" stop="20261229070000 +0000" channel="beIN.SPORTS.MAX.1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229070000 +0000" stop="20261229090000 +0000" channel="beIN.SPORTS.MAX.1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229090000 +0000" stop="20261229110000 +0000" channel="beIN.SPORTS.MAX.1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229110000 +0000" stop="20261229130000 +0000" channel="beIN.SPORTS.MAX.1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229130000 +0000" stop="20261229150000 +0000" channel="beIN.SPORTS.MAX.1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229150000 +0000" stop="20261229170000 +0000" channel="beIN.SPORTS.MAX.1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229170000 +0000" stop="20261229190000 +0000" channel="beIN.SPORTS.MAX.1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229190000 +0000" stop="20261229210000 +0000" channel="beIN.SPORTS.MAX.1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229210000 +0000" stop="20261229230000 +0000" channel="beIN.SPORTS.MAX.1.tr">
-  <title>beIN Sports Max 1</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229230000 +0000" stop="20261230010000 +0000" channel="beIN.SPORTS.MAX.1.tr">
   <title>beIN Sports Max 1</title>
   <desc>Maç heyecanı beIN SPORTS'ta!</desc>
  </programme>
@@ -136761,86 +135632,6 @@
   <title>beIN Sports Max 1</title>
   <desc>Maç heyecanı beIN SPORTS'ta!</desc>
  </programme>
- <programme start="20261228110000 +0000" stop="20261228130000 +0000" channel="beINSPORTSMAX2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261228130000 +0000" stop="20261228150000 +0000" channel="beINSPORTSMAX2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261228150000 +0000" stop="20261228170000 +0000" channel="beINSPORTSMAX2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261228170000 +0000" stop="20261228190000 +0000" channel="beINSPORTSMAX2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261228190000 +0000" stop="20261228200000 +0000" channel="beINSPORTSMAX2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261228200000 +0000" stop="20261228210000 +0000" channel="beINSPORTSMAX2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261228210000 +0000" stop="20261228230000 +0000" channel="beINSPORTSMAX2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261228230000 +0000" stop="20261229010000 +0000" channel="beINSPORTSMAX2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229010000 +0000" stop="20261229030000 +0000" channel="beINSPORTSMAX2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229030000 +0000" stop="20261229050000 +0000" channel="beINSPORTSMAX2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229050000 +0000" stop="20261229070000 +0000" channel="beINSPORTSMAX2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229070000 +0000" stop="20261229090000 +0000" channel="beINSPORTSMAX2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229090000 +0000" stop="20261229110000 +0000" channel="beINSPORTSMAX2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229110000 +0000" stop="20261229130000 +0000" channel="beINSPORTSMAX2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229130000 +0000" stop="20261229150000 +0000" channel="beINSPORTSMAX2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229150000 +0000" stop="20261229170000 +0000" channel="beINSPORTSMAX2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229170000 +0000" stop="20261229190000 +0000" channel="beINSPORTSMAX2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229190000 +0000" stop="20261229210000 +0000" channel="beINSPORTSMAX2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229210000 +0000" stop="20261229230000 +0000" channel="beINSPORTSMAX2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229230000 +0000" stop="20261230010000 +0000" channel="beINSPORTSMAX2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
  <programme start="20261230010000 +0000" stop="20261230030000 +0000" channel="beINSPORTSMAX2.tr">
   <title>beIN Sports Max 2</title>
   <desc>Maç heyecanı beIN SPORTS'ta!</desc>
@@ -136878,86 +135669,6 @@
   <desc>Maç heyecanı beIN SPORTS'ta!</desc>
  </programme>
  <programme start="20261230190000 +0000" stop="20261230210000 +0000" channel="beINSPORTSMAX2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261228110000 +0000" stop="20261228130000 +0000" channel="beIN.SPORTS.MAX.2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261228130000 +0000" stop="20261228150000 +0000" channel="beIN.SPORTS.MAX.2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261228150000 +0000" stop="20261228170000 +0000" channel="beIN.SPORTS.MAX.2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261228170000 +0000" stop="20261228190000 +0000" channel="beIN.SPORTS.MAX.2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261228190000 +0000" stop="20261228200000 +0000" channel="beIN.SPORTS.MAX.2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261228200000 +0000" stop="20261228210000 +0000" channel="beIN.SPORTS.MAX.2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261228210000 +0000" stop="20261228230000 +0000" channel="beIN.SPORTS.MAX.2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261228230000 +0000" stop="20261229010000 +0000" channel="beIN.SPORTS.MAX.2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229010000 +0000" stop="20261229030000 +0000" channel="beIN.SPORTS.MAX.2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229030000 +0000" stop="20261229050000 +0000" channel="beIN.SPORTS.MAX.2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229050000 +0000" stop="20261229070000 +0000" channel="beIN.SPORTS.MAX.2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229070000 +0000" stop="20261229090000 +0000" channel="beIN.SPORTS.MAX.2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229090000 +0000" stop="20261229110000 +0000" channel="beIN.SPORTS.MAX.2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229110000 +0000" stop="20261229130000 +0000" channel="beIN.SPORTS.MAX.2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229130000 +0000" stop="20261229150000 +0000" channel="beIN.SPORTS.MAX.2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229150000 +0000" stop="20261229170000 +0000" channel="beIN.SPORTS.MAX.2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229170000 +0000" stop="20261229190000 +0000" channel="beIN.SPORTS.MAX.2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229190000 +0000" stop="20261229210000 +0000" channel="beIN.SPORTS.MAX.2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229210000 +0000" stop="20261229230000 +0000" channel="beIN.SPORTS.MAX.2.tr">
-  <title>beIN Sports Max 2</title>
-  <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229230000 +0000" stop="20261230010000 +0000" channel="beIN.SPORTS.MAX.2.tr">
   <title>beIN Sports Max 2</title>
   <desc>Maç heyecanı beIN SPORTS'ta!</desc>
  </programme>
@@ -137000,51 +135711,6 @@
  <programme start="20261230190000 +0000" stop="20261230210000 +0000" channel="beIN.SPORTS.MAX.2.tr">
   <title>beIN Sports Max 2</title>
   <desc>Maç heyecanı beIN SPORTS'ta!</desc>
- </programme>
- <programme start="20261229210100 +0000" stop="20261229214400 +0000" channel="beINSERIES1.tr">
-  <title>FBI S8 Ep 7</title>
-  <desc>FBI Season 8</desc>
-  <episode-num system="xmltv_ns">7.6.0</episode-num>
- </programme>
- <programme start="20261229214400 +0000" stop="20261229220100 +0000" channel="beINSERIES1.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261229220100 +0000" stop="20261229224300 +0000" channel="beINSERIES1.tr">
-  <title>Sheriff Country S2 Ep 4</title>
-  <desc>Sheriff Country S2</desc>
-  <episode-num system="xmltv_ns">1.3.0</episode-num>
- </programme>
- <programme start="20261229224300 +0000" stop="20261229230100 +0000" channel="beINSERIES1.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261229230100 +0000" stop="20261229234300 +0000" channel="beINSERIES1.tr">
-  <title>Boston Blue S2 Ep 4</title>
-  <desc>Boston Blue S2</desc>
-  <episode-num system="xmltv_ns">1.3.0</episode-num>
- </programme>
- <programme start="20261229234300 +0000" stop="20261230000100 +0000" channel="beINSERIES1.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230000100 +0000" stop="20261230004200 +0000" channel="beINSERIES1.tr">
-  <title>Capture, The S1 Ep 2</title>
-  <desc>Capture S1, The</desc>
-  <episode-num system="xmltv_ns">0.1.0</episode-num>
- </programme>
- <programme start="20261230004200 +0000" stop="20261230010000 +0000" channel="beINSERIES1.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230010000 +0000" stop="20261230014200 +0000" channel="beINSERIES1.tr">
-  <title>Chicago PD S13 Ep 6</title>
-  <desc>Chicago PD S13</desc>
-  <episode-num system="xmltv_ns">12.5.0</episode-num>
- </programme>
- <programme start="20261230014200 +0000" stop="20261230020100 +0000" channel="beINSERIES1.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
  </programme>
  <programme start="20261230020100 +0000" stop="20261230024900 +0000" channel="beINSERIES1.tr">
   <title>Agency S1 EP 9, The</title>
@@ -137501,51 +136167,6 @@
   <desc>Capture S1, The</desc>
   <episode-num system="xmltv_ns">0.3.0</episode-num>
  </programme>
- <programme start="20261229210100 +0000" stop="20261229214400 +0000" channel="beIN.SERIES.1.tr">
-  <title>FBI S8 Ep 7</title>
-  <desc>FBI Season 8</desc>
-  <episode-num system="xmltv_ns">7.6.0</episode-num>
- </programme>
- <programme start="20261229214400 +0000" stop="20261229220100 +0000" channel="beIN.SERIES.1.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261229220100 +0000" stop="20261229224300 +0000" channel="beIN.SERIES.1.tr">
-  <title>Sheriff Country S2 Ep 4</title>
-  <desc>Sheriff Country S2</desc>
-  <episode-num system="xmltv_ns">1.3.0</episode-num>
- </programme>
- <programme start="20261229224300 +0000" stop="20261229230100 +0000" channel="beIN.SERIES.1.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261229230100 +0000" stop="20261229234300 +0000" channel="beIN.SERIES.1.tr">
-  <title>Boston Blue S2 Ep 4</title>
-  <desc>Boston Blue S2</desc>
-  <episode-num system="xmltv_ns">1.3.0</episode-num>
- </programme>
- <programme start="20261229234300 +0000" stop="20261230000100 +0000" channel="beIN.SERIES.1.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230000100 +0000" stop="20261230004200 +0000" channel="beIN.SERIES.1.tr">
-  <title>Capture, The S1 Ep 2</title>
-  <desc>Capture S1, The</desc>
-  <episode-num system="xmltv_ns">0.1.0</episode-num>
- </programme>
- <programme start="20261230004200 +0000" stop="20261230010000 +0000" channel="beIN.SERIES.1.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230010000 +0000" stop="20261230014200 +0000" channel="beIN.SERIES.1.tr">
-  <title>Chicago PD S13 Ep 6</title>
-  <desc>Chicago PD S13</desc>
-  <episode-num system="xmltv_ns">12.5.0</episode-num>
- </programme>
- <programme start="20261230014200 +0000" stop="20261230020100 +0000" channel="beIN.SERIES.1.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
  <programme start="20261230020100 +0000" stop="20261230024900 +0000" channel="beIN.SERIES.1.tr">
   <title>Agency S1 EP 9, The</title>
   <desc>Agency S1, The</desc>
@@ -138000,58 +136621,6 @@
   <title>Capture, The S1 Ep 4</title>
   <desc>Capture S1, The</desc>
   <episode-num system="xmltv_ns">0.3.0</episode-num>
- </programme>
- <programme start="20261229210000 +0000" stop="20261229214100 +0000" channel="beINSERIES2.tr">
-  <title>Law And Order ('21) S5 Ep 15</title>
-  <desc>Law And Order ('21) S5</desc>
-  <episode-num system="xmltv_ns">4.14.0</episode-num>
- </programme>
- <programme start="20261229214100 +0000" stop="20261229220000 +0000" channel="beINSERIES2.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261229220000 +0000" stop="20261229224100 +0000" channel="beINSERIES2.tr">
-  <title>Law And Order ('21) S6 Ep 5</title>
-  <desc>Law And Order ('21) S6</desc>
-  <episode-num system="xmltv_ns">5.4.0</episode-num>
- </programme>
- <programme start="20261229224100 +0000" stop="20261229230000 +0000" channel="beINSERIES2.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261229230000 +0000" stop="20261229234000 +0000" channel="beINSERIES2.tr">
-  <title>LAW And ORDER: SVU S28 EP 5</title>
-  <desc>LAW And ORDER: SVU - SEASON 28</desc>
-  <episode-num system="xmltv_ns">27.4.0</episode-num>
- </programme>
- <programme start="20261229234000 +0000" stop="20261230000000 +0000" channel="beINSERIES2.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230000000 +0000" stop="20261230004300 +0000" channel="beINSERIES2.tr">
-  <title>Watson S1 EP 7</title>
-  <desc>Watson S1</desc>
-  <episode-num system="xmltv_ns">0.6.0</episode-num>
- </programme>
- <programme start="20261230004300 +0000" stop="20261230010000 +0000" channel="beINSERIES2.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230010000 +0000" stop="20261230012800 +0000" channel="beINSERIES2.tr">
-  <title>Her Şey Mümkün S1 Ep. 11</title>
-  <desc>Her Şey Mümkün S1</desc>
- </programme>
- <programme start="20261230012800 +0000" stop="20261230013200 +0000" channel="beINSERIES2.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230013200 +0000" stop="20261230015900 +0000" channel="beINSERIES2.tr">
-  <title>Baş Başa S1 Ep. 11</title>
-  <desc>Baş Başa S1</desc>
- </programme>
- <programme start="20261230015900 +0000" stop="20261230020300 +0000" channel="beINSERIES2.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
  </programme>
  <programme start="20261230020300 +0000" stop="20261230024600 +0000" channel="beINSERIES2.tr">
   <title>Bull S6 Ep 22</title>
@@ -138584,58 +137153,6 @@
   <desc>Watson S1</desc>
   <episode-num system="xmltv_ns">0.8.0</episode-num>
  </programme>
- <programme start="20261229210000 +0000" stop="20261229214100 +0000" channel="beIN.SERIES.2.tr">
-  <title>Law And Order ('21) S5 Ep 15</title>
-  <desc>Law And Order ('21) S5</desc>
-  <episode-num system="xmltv_ns">4.14.0</episode-num>
- </programme>
- <programme start="20261229214100 +0000" stop="20261229220000 +0000" channel="beIN.SERIES.2.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261229220000 +0000" stop="20261229224100 +0000" channel="beIN.SERIES.2.tr">
-  <title>Law And Order ('21) S6 Ep 5</title>
-  <desc>Law And Order ('21) S6</desc>
-  <episode-num system="xmltv_ns">5.4.0</episode-num>
- </programme>
- <programme start="20261229224100 +0000" stop="20261229230000 +0000" channel="beIN.SERIES.2.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261229230000 +0000" stop="20261229234000 +0000" channel="beIN.SERIES.2.tr">
-  <title>LAW And ORDER: SVU S28 EP 5</title>
-  <desc>LAW And ORDER: SVU - SEASON 28</desc>
-  <episode-num system="xmltv_ns">27.4.0</episode-num>
- </programme>
- <programme start="20261229234000 +0000" stop="20261230000000 +0000" channel="beIN.SERIES.2.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230000000 +0000" stop="20261230004300 +0000" channel="beIN.SERIES.2.tr">
-  <title>Watson S1 EP 7</title>
-  <desc>Watson S1</desc>
-  <episode-num system="xmltv_ns">0.6.0</episode-num>
- </programme>
- <programme start="20261230004300 +0000" stop="20261230010000 +0000" channel="beIN.SERIES.2.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230010000 +0000" stop="20261230012800 +0000" channel="beIN.SERIES.2.tr">
-  <title>Her Şey Mümkün S1 Ep. 11</title>
-  <desc>Her Şey Mümkün S1</desc>
- </programme>
- <programme start="20261230012800 +0000" stop="20261230013200 +0000" channel="beIN.SERIES.2.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261230013200 +0000" stop="20261230015900 +0000" channel="beIN.SERIES.2.tr">
-  <title>Baş Başa S1 Ep. 11</title>
-  <desc>Baş Başa S1</desc>
- </programme>
- <programme start="20261230015900 +0000" stop="20261230020300 +0000" channel="beIN.SERIES.2.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
  <programme start="20261230020300 +0000" stop="20261230024600 +0000" channel="beIN.SERIES.2.tr">
   <title>Bull S6 Ep 22</title>
   <desc>Bull S6</desc>
@@ -139166,10 +137683,6 @@
   <title>Watson S1 EP 9</title>
   <desc>Watson S1</desc>
   <episode-num system="xmltv_ns">0.8.0</episode-num>
- </programme>
- <programme start="20261230050000 +0300" stop="20261230050500 +0300" channel="kazsport">
-  <title>Гимн</title>
-  <desc>Звучит Государственный Гимн</desc>
  </programme>
  <programme start="20261230050500 +0300" stop="20261230064500 +0300" channel="kazsport">
   <title>Футзал. Отборочный турнир Чемпионата мира 2028. Казахстан – Беларусь</title>
@@ -141153,21 +139666,6 @@
  <programme start="20270102230000 +0300" stop="20270102233000 +0300" channel="beIN.SPORTS.HABER.HD.tr">
   <title lang="tr">Haber</title>
  </programme>
- <programme start="20261230000400 +0300" stop="20261230011000 +0300" channel="EUROSPORT.1.HD.tr">
-  <title lang="tr">2026 Dünya Rally Raid Şampiyonası</title>
- </programme>
- <programme start="20261230011000 +0300" stop="20261230020400 +0300" channel="EUROSPORT.1.HD.tr">
-  <title lang="tr">Alp Disiplini</title>
- </programme>
- <programme start="20261230020400 +0300" stop="20261230033700 +0300" channel="EUROSPORT.1.HD.tr">
-  <title lang="tr">FIS Kayakla Atlama Dört Tepe Turnuvası Oberstdorf</title>
- </programme>
- <programme start="20261230033700 +0300" stop="20261230043000 +0300" channel="EUROSPORT.1.HD.tr">
-  <title lang="tr">Alp Disiplini</title>
- </programme>
- <programme start="20261230043000 +0300" stop="20261230050000 +0300" channel="EUROSPORT.1.HD.tr">
-  <title lang="tr">Alp Disiplini</title>
- </programme>
  <programme start="20261230050000 +0300" stop="20261230070000 +0300" channel="EUROSPORT.1.HD.tr">
   <title lang="tr">Snooker: Şangay Masters</title>
  </programme>
@@ -141356,21 +139854,6 @@
  </programme>
  <programme start="20270101220000 +0300" stop="20270102000000 +0300" channel="EUROSPORT.1.HD.tr">
   <title lang="tr">Snooker: İskoçya Açık</title>
- </programme>
- <programme start="20261230000400 +0300" stop="20261230011000 +0300" channel="EUROSPORT.1.tr">
-  <title lang="tr">2026 Dünya Rally Raid Şampiyonası</title>
- </programme>
- <programme start="20261230011000 +0300" stop="20261230020400 +0300" channel="EUROSPORT.1.tr">
-  <title lang="tr">Alp Disiplini</title>
- </programme>
- <programme start="20261230020400 +0300" stop="20261230033700 +0300" channel="EUROSPORT.1.tr">
-  <title lang="tr">FIS Kayakla Atlama Dört Tepe Turnuvası Oberstdorf</title>
- </programme>
- <programme start="20261230033700 +0300" stop="20261230043000 +0300" channel="EUROSPORT.1.tr">
-  <title lang="tr">Alp Disiplini</title>
- </programme>
- <programme start="20261230043000 +0300" stop="20261230050000 +0300" channel="EUROSPORT.1.tr">
-  <title lang="tr">Alp Disiplini</title>
  </programme>
  <programme start="20261230050000 +0300" stop="20261230070000 +0300" channel="EUROSPORT.1.tr">
   <title lang="tr">Snooker: Şangay Masters</title>
@@ -141561,18 +140044,6 @@
  <programme start="20270101220000 +0300" stop="20270102000000 +0300" channel="EUROSPORT.1.tr">
   <title lang="tr">Snooker: İskoçya Açık</title>
  </programme>
- <programme start="20261230000000 +0300" stop="20261230020000 +0300" channel="EUROSPORT.2.TR.HD.tr">
-  <title lang="tr">FIS Kayakla Atlama Dört Tepe Turnuvası Oberstdorf</title>
- </programme>
- <programme start="20261230020000 +0300" stop="20261230030000 +0300" channel="EUROSPORT.2.TR.HD.tr">
-  <title lang="tr">Alp Disiplini: Dünya Kupası</title>
- </programme>
- <programme start="20261230030000 +0300" stop="20261230050000 +0300" channel="EUROSPORT.2.TR.HD.tr">
-  <title lang="tr">Snooker: Kuzey İrlanda Açık</title>
- </programme>
- <programme start="20261230050000 +0300" stop="20261230053000 +0300" channel="EUROSPORT.2.TR.HD.tr">
-  <title lang="tr">Alp Disiplini: Dünya Kupası</title>
- </programme>
  <programme start="20261230053000 +0300" stop="20261230060000 +0300" channel="EUROSPORT.2.TR.HD.tr">
   <title lang="tr">Alp Disiplini: Dünya Kupası</title>
  </programme>
@@ -141710,18 +140181,6 @@
  </programme>
  <programme start="20270101231500 +0300" stop="20270102000000 +0300" channel="EUROSPORT.2.TR.HD.tr">
   <title lang="tr">Tırmanış Dünya Serisi</title>
- </programme>
- <programme start="20261230000000 +0300" stop="20261230020000 +0300" channel="EUROSPORT.2.tr">
-  <title lang="tr">FIS Kayakla Atlama Dört Tepe Turnuvası Oberstdorf</title>
- </programme>
- <programme start="20261230020000 +0300" stop="20261230030000 +0300" channel="EUROSPORT.2.tr">
-  <title lang="tr">Alp Disiplini: Dünya Kupası</title>
- </programme>
- <programme start="20261230030000 +0300" stop="20261230050000 +0300" channel="EUROSPORT.2.tr">
-  <title lang="tr">Snooker: Kuzey İrlanda Açık</title>
- </programme>
- <programme start="20261230050000 +0300" stop="20261230053000 +0300" channel="EUROSPORT.2.tr">
-  <title lang="tr">Alp Disiplini: Dünya Kupası</title>
  </programme>
  <programme start="20261230053000 +0300" stop="20261230060000 +0300" channel="EUROSPORT.2.tr">
   <title lang="tr">Alp Disiplini: Dünya Kupası</title>
@@ -147141,553 +145600,485 @@
   <desc lang="tr">Euroleague. Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20261230050000 +0300" stop="20261230060000 +0300" channel="idman">
-  <title>д/ф Ледяные водопады</title>
-  <desc>Суровые зимние морозы превращают потоки воды в замерзшие чудеса. Эта экранная работа представляет завораживающие виды водопадов, покрытых льдом, показывая необычные формы, созданные природой, и впечатляющую красоту замерзшей воды. Великолепные изображения сталкивают зрителей с самыми загадочными и удивительными пейзажами природы. Азербайджан</desc>
- </programme>
- <programme start="20261230060000 +0300" stop="20261230073000 +0300" channel="idman">
-  <title>Плавание. Кубок мира</title>
- </programme>
- <programme start="20261230073000 +0300" stop="20261230090000 +0300" channel="idman">
-  <title>⋗ Спортивное утро</title>
-  <desc>Прямой утренний эфир позволяет следить за последними событиями в мире спорта. Результаты соревнований, предстоящие встречи, важные новости, актуальные темы и примечательные спортивные факты подаются зрителям ясно и сжато. Оперативная информация, главные новости дня и полезные комментарии предоставляют интересный взгляд для тех, кто хочет начать день с энергией. Азербайджан</desc>
- </programme>
- <programme start="20261230090000 +0300" stop="20261230103000 +0300" channel="idman">
-  <title>Волейбол. ЧЕВ Эджзачибаши – Туран</title>
- </programme>
- <programme start="20261230103000 +0300" stop="20261230110000 +0300" channel="idman">
-  <title>Опасное развлечение</title>
-  <desc>Испытания, наполненные адреналином и опасностью, выявляют смелость, ловкость и выносливость участников. Неожиданные препятствия, быстрые решения и рискованные задания делают каждый момент напряжённым и интересным. Борьба на грани развлечения и опасности дарит зрителям незабываемый восторг. Азербайджан</desc>
- </programme>
- <programme start="20261230110000 +0300" stop="20261230113000 +0300" channel="idman">
-  <title>Спортивные новости</title>
-  <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
- </programme>
- <programme start="20261230113000 +0300" stop="20261230133000 +0300" channel="idman">
-  <title>Футбол. Премьер-Лига Азербайджана Шафа – Нефтчи</title>
- </programme>
- <programme start="20261230133000 +0300" stop="20261230140000 +0300" channel="idman">
-  <title>Рисуй руку</title>
- </programme>
- <programme start="20261230140000 +0300" stop="20261230150000 +0300" channel="idman">
-  <title>Обзор чемпионата Англии</title>
-  <desc>Представлены результаты матчей, проведённых в чемпионате Англии, позиции команд в турнирной таблице и основные моменты борьбы. Предоставляется подробная информация о напряжённых играх, забитых голах, решающих эпизодах, выделяющихся выступлениях и ходе соревнования за чемпионство</desc>
- </programme>
- <programme start="20261230150000 +0300" stop="20261230153000 +0300" channel="idman">
-  <title>Спортивные новости</title>
-  <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
- </programme>
- <programme start="20261230153000 +0300" stop="20261230160000 +0300" channel="idman">
-  <title>Досье победителя</title>
-  <desc>İdman aləmində zirvəyə yüksələn qaliblərin uğur hekayələri, keçdikləri çətin yol və həlledici mübarizə anları təqdim olunur. Qələbənin arxasında dayanan uzunmüddətli hazırlıq, güclü xarakter, nizam-intizam və məğlubiyyətlərdən nəticə çıxarma bacarığına diqqət yetirilir. Yadda qalan qarşılaşmalar, mühüm nailiyyətlər və idmanda böyük məqsədlərə çatmağın yolları barədə maraqlı fikirlər səslənir. Mübarizə ruhu və əzmkarlıqla dolu hekayələr izləyiciləri ruhlandırır. Азербайджан</desc>
- </programme>
- <programme start="20261230160000 +0300" stop="20261230180000 +0300" channel="idman">
-  <title>⋗ Баскетбол. FIBA Ландау Лайонс – Баккен Бирс</title>
- </programme>
- <programme start="20261230180000 +0300" stop="20261230181500 +0300" channel="idman">
-  <title>Спортивные новости</title>
-  <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
- </programme>
- <programme start="20261230181500 +0300" stop="20261230193000 +0300" channel="idman">
-  <title>⋗ Мини-футбол. Чемпионат Азербайджана</title>
- </programme>
- <programme start="20261230193000 +0300" stop="20261230213000 +0300" channel="idman">
-  <title>⋗ Баскетбол. ФИБА Нефтчи – Фрибург</title>
- </programme>
- <programme start="20261230213000 +0300" stop="20261230220000 +0300" channel="idman">
-  <title>Monster. Автомобильное шоу</title>
- </programme>
- <programme start="20261230220000 +0300" stop="20261230230000 +0300" channel="idman">
-  <title>т/с Космический прыжок</title>
-  <desc>Реж.: Крис Грисмер, Тор Фройденталь, Сайлэс Ховард. США</desc>
- </programme>
- <programme start="20261230230000 +0300" stop="20261231003000 +0300" channel="idman">
-  <title>Ночь боёв UFC</title>
-  <desc>В восьмиугольной клетке профессиональные спортсмены демонстрируют разные боевые стили лицом к лицу. Соперники стараются в каждом раунде получить преимущество, используя свои силу, скорость и тактическую подготовку для победы. Точные удары, эффективные приёмы борьбы и неожиданные исходы поединков позволяют любителям спорта стать свидетелями напряжённой борьбы. Возможность нокаута и соревнование, продолжающееся до последних секунд, добавляют особое волнение боевой ночи</desc>
- </programme>
- <programme start="20261231003000 +0300" stop="20261231010000 +0300" channel="idman">
-  <title>Спортивные женщины</title>
-  <desc>Путь женщин-спортсменок к профессиональной карьере, ежедневные тренировки и процесс подготовки к соревнованиям находятся в центре внимания. Воля, физическая сила и уверенность, проявленные перед трудными испытаниями, делают их истории успеха еще более впечатляющими. Цели, стремление к победе и достижения талантливых женщин, соревнующихся в различных видах спорта, вдохновляют любителей спорта</desc>
- </programme>
- <programme start="20261231010000 +0300" stop="20261231030000 +0300" channel="idman">
-  <title>Футбол. Чемпионат Англии</title>
- </programme>
- <programme start="20261231030000 +0300" stop="20261231050000 +0300" channel="idman">
-  <title>Баскетбол</title>
-  <desc>Основными темами в баскетболе Евролиги и ФИБА являются результаты проведенных игр, выступления команд и изменения в турнирной таблице. Предоставляется подробная информация о важных моментах в матчах, отличившихся игроках и событиях, которые могут повлиять на следующий этап.</desc>
- </programme>
  <programme start="20261231050000 +0300" stop="20261231060000 +0300" channel="idman">
-  <title>Классические игры ЛЧ</title>
+  <title lang="az">ÇL klassik oyunlar</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231060000 +0300" stop="20261231073000 +0300" channel="idman">
-  <title>Конкур по верховой езде</title>
+  <title lang="az">Atçılıq. Konkur</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231073000 +0300" stop="20261231090000 +0300" channel="idman">
-  <title>⋗ Спортивное утро</title>
-  <desc>Прямой утренний эфир позволяет следить за последними событиями в мире спорта. Результаты соревнований, предстоящие встречи, важные новости, актуальные темы и примечательные спортивные факты подаются зрителям ясно и сжато. Оперативная информация, главные новости дня и полезные комментарии предоставляют интересный взгляд для тех, кто хочет начать день с энергией. Азербайджан</desc>
+  <title lang="az">İdman Səhər (Canlı)</title>
+  <desc lang="tr">Canlı yayın.</desc>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231090000 +0300" stop="20261231110000 +0300" channel="idman">
-  <title>Баскетбол. ФИБА Ландау Лайонс – Баккен Бирс</title>
+  <title lang="az">Basketbol. FİBA Landau Lions - Bakken Bears</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231110000 +0300" stop="20261231113000 +0300" channel="idman">
-  <title>Спортивные новости</title>
-  <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
+  <title lang="az">İdman xəbər</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231113000 +0300" stop="20261231133000 +0300" channel="idman">
-  <title>Футбол. Чемпионат Англии</title>
+  <title lang="az">Futbol. İngiltərə çempionatı</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231133000 +0300" stop="20261231140000 +0300" channel="idman">
-  <title>Мечты в гараже</title>
-  <desc>Гаражи иногда бывают не просто местом хранения автомобилей, а превращаются в очаг творчества и труда, где сбываются большие мечты. В центр внимания попадают истории людей, проявляющих интерес к технике, увлеченных спортом и идущих за своими идеями. Ручной труд, мастерство, страсть к скорости и упорство в достижении цели демонстрируются на различных примерах. Мечта, скрытая за каждым гаражом, выглядит ярче благодаря труду людей, которые её воплощают в жизнь</desc>
+  <title lang="az">Qarajdakı arzular</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231140000 +0300" stop="20261231150000 +0300" channel="idman">
-  <title>д/ф Грохочущий дым Виктория водопада</title>
-  <desc>Виктория-Фолс – одно из самых впечатляющих природных чудес Африки. Река Замбези здесь с шумом падает вниз по широким скалистым ущельям, а мощный поток воды поднимает в воздух разноцветную дымку. Это природное явление видно даже за километры от водопада. Великолепное единство воды, скал и окружающего ландшафта создает незабываемый пейзаж</desc>
+  <title lang="az">Gurultulu tüstü Viktoriya şəlaləsi</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231150000 +0300" stop="20261231153000 +0300" channel="idman">
-  <title>Спортивные новости</title>
-  <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
+  <title lang="az">İdman xəbər</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231153000 +0300" stop="20261231173000 +0300" channel="idman">
-  <title>Футбол. Чемпионат Германии</title>
+  <title lang="az">Futbol. Almaniya çempionatı</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231173000 +0300" stop="20261231180000 +0300" channel="idman">
-  <title>Спортивные новости</title>
-  <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
+  <title lang="az">İdman xəbər</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231180000 +0300" stop="20261231200000 +0300" channel="idman">
-  <title>⋗ Баскетбол.ФИБА Гянджа – Рилски</title>
+  <title lang="az">Basketbol. FİBA Gəncə - Rilski (Canlı)</title>
+  <desc lang="tr">Canlı yayın.</desc>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231200000 +0300" stop="20261231204500 +0300" channel="idman">
-  <title>д/ф Скрытые правила</title>
-  <desc>Скалы, расположенные в горных районах Азербайджана, сохраняют важные следы прошлого. Наскальные изображения, древние поселения и загадочные знаки дают ценную информацию о образе жизни людей, живших на этих землях. Во время исследований основное внимание уделяется происхождению, возрасту и научной значимости этих следов. История, скрытая в скалах, изучается заново с современной точки зрения. Азербайджан</desc>
+  <title lang="az">Gizli qayalar</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231204500 +0300" stop="20261231224500 +0300" channel="idman">
-  <title>⋗ Баскетбол.Евролига Фенербахче – Анадолу Эфес</title>
+  <title lang="az">Basketbol. Avroliqa Fənərbağça - Anadolu Efes (Canlı)</title>
+  <desc lang="tr">Canlı yayın.</desc>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231224500 +0300" stop="20270101010000 +0300" channel="idman">
-  <title>⋗ Баскетбол. Евролига Париж – Реал М</title>
+  <title lang="az">Basketbol. Avroliqa Paris - Real M (Canlı)</title>
+  <desc lang="tr">Canlı yayın.</desc>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20270101010000 +0300" stop="20270101030000 +0300" channel="idman">
-  <title>Футбол. Чемпионат Испании</title>
+  <title lang="az">Futbol. İspaniya çempionatı</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20270101030000 +0300" stop="20270101040000 +0300" channel="idman">
-  <title>KOTV Классик</title>
-  <desc>Ночь боев ММА на ринге запомнится высоким темпом, точной тактикой и мощными ударами. Профессиональные спортсмены продемонстрируют все свои навыки, чтобы получить преимущество, в каждом поединке будут напряженные моменты, неожиданные повороты и великолепная борьба. Этот спортивный вечер, объединяющий различные стили боевых искусств, вызовет особый интерес у зрителей, любящих адреналин и дух соперничества</desc>
+  <title lang="az">KOTV Klassik</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20270101040000 +0300" stop="20270101050000 +0300" channel="idman">
   <title>Выживать</title>
  </programme>
- <programme start="20261230050000 +0300" stop="20261230060000 +0300" channel="Idman.az">
-  <title>д/ф Ледяные водопады</title>
-  <desc>Суровые зимние морозы превращают потоки воды в замерзшие чудеса. Эта экранная работа представляет завораживающие виды водопадов, покрытых льдом, показывая необычные формы, созданные природой, и впечатляющую красоту замерзшей воды. Великолепные изображения сталкивают зрителей с самыми загадочными и удивительными пейзажами природы. Азербайджан</desc>
+ <programme start="20270101230000 +0300" stop="20270102010000 +0300" channel="idman">
+  <title lang="tr">Leeds United – Everton (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
  </programme>
- <programme start="20261230060000 +0300" stop="20261230073000 +0300" channel="Idman.az">
-  <title>Плавание. Кубок мира</title>
+ <programme start="20270102153000 +0300" stop="20270102173000 +0300" channel="idman">
+  <title lang="tr">Brighton &amp; Hove Albion – Manchester United (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
  </programme>
- <programme start="20261230073000 +0300" stop="20261230090000 +0300" channel="Idman.az">
-  <title>⋗ Спортивное утро</title>
-  <desc>Прямой утренний эфир позволяет следить за последними событиями в мире спорта. Результаты соревнований, предстоящие встречи, важные новости, актуальные темы и примечательные спортивные факты подаются зрителям ясно и сжато. Оперативная информация, главные новости дня и полезные комментарии предоставляют интересный взгляд для тех, кто хочет начать день с энергией. Азербайджан</desc>
+ <programme start="20270102180000 +0300" stop="20270102200000 +0300" channel="idman">
+  <title lang="tr">Liverpool – Coventry City (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
  </programme>
- <programme start="20261230090000 +0300" stop="20261230103000 +0300" channel="Idman.az">
-  <title>Волейбол. ЧЕВ Эджзачибаши – Туран</title>
+ <programme start="20270102203000 +0300" stop="20270102223000 +0300" channel="idman">
+  <title lang="tr">AFC Bournemouth – Aston Villa (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
  </programme>
- <programme start="20261230103000 +0300" stop="20261230110000 +0300" channel="Idman.az">
-  <title>Опасное развлечение</title>
-  <desc>Испытания, наполненные адреналином и опасностью, выявляют смелость, ловкость и выносливость участников. Неожиданные препятствия, быстрые решения и рискованные задания делают каждый момент напряжённым и интересным. Борьба на грани развлечения и опасности дарит зрителям незабываемый восторг. Азербайджан</desc>
+ <programme start="20270102230000 +0300" stop="20270103010000 +0300" channel="idman">
+  <title lang="tr">Espanyol – Barcelona (Canlı)</title>
+  <desc lang="tr">İspanya LaLiga (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
  </programme>
- <programme start="20261230110000 +0300" stop="20261230113000 +0300" channel="Idman.az">
-  <title>Спортивные новости</title>
-  <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
+ <programme start="20270103160000 +0300" stop="20270103180000 +0300" channel="idman">
+  <title lang="tr">Villarreal – Sevilla (Canlı)</title>
+  <desc lang="tr">İspanya LaLiga (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
  </programme>
- <programme start="20261230113000 +0300" stop="20261230133000 +0300" channel="Idman.az">
-  <title>Футбол. Премьер-Лига Азербайджана Шафа – Нефтчи</title>
+ <programme start="20270103181500 +0300" stop="20270103201500 +0300" channel="idman">
+  <title lang="tr">Real Madrid – Getafe (Canlı)</title>
+  <desc lang="tr">İspanya LaLiga (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
  </programme>
- <programme start="20261230133000 +0300" stop="20261230140000 +0300" channel="Idman.az">
-  <title>Рисуй руку</title>
+ <programme start="20270103203000 +0300" stop="20270103223000 +0300" channel="idman">
+  <title lang="tr">Racing Santander – Athletic Club (Canlı)</title>
+  <desc lang="tr">İspanya LaLiga (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
  </programme>
- <programme start="20261230140000 +0300" stop="20261230150000 +0300" channel="Idman.az">
-  <title>Обзор чемпионата Англии</title>
-  <desc>Представлены результаты матчей, проведённых в чемпионате Англии, позиции команд в турнирной таблице и основные моменты борьбы. Предоставляется подробная информация о напряжённых играх, забитых голах, решающих эпизодах, выделяющихся выступлениях и ходе соревнования за чемпионство</desc>
- </programme>
- <programme start="20261230150000 +0300" stop="20261230153000 +0300" channel="Idman.az">
-  <title>Спортивные новости</title>
-  <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
- </programme>
- <programme start="20261230153000 +0300" stop="20261230160000 +0300" channel="Idman.az">
-  <title>Досье победителя</title>
-  <desc>İdman aləmində zirvəyə yüksələn qaliblərin uğur hekayələri, keçdikləri çətin yol və həlledici mübarizə anları təqdim olunur. Qələbənin arxasında dayanan uzunmüddətli hazırlıq, güclü xarakter, nizam-intizam və məğlubiyyətlərdən nəticə çıxarma bacarığına diqqət yetirilir. Yadda qalan qarşılaşmalar, mühüm nailiyyətlər və idmanda böyük məqsədlərə çatmağın yolları barədə maraqlı fikirlər səslənir. Mübarizə ruhu və əzmkarlıqla dolu hekayələr izləyiciləri ruhlandırır. Азербайджан</desc>
- </programme>
- <programme start="20261230160000 +0300" stop="20261230180000 +0300" channel="Idman.az">
-  <title>⋗ Баскетбол. FIBA Ландау Лайонс – Баккен Бирс</title>
- </programme>
- <programme start="20261230180000 +0300" stop="20261230181500 +0300" channel="Idman.az">
-  <title>Спортивные новости</title>
-  <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
- </programme>
- <programme start="20261230181500 +0300" stop="20261230193000 +0300" channel="Idman.az">
-  <title>⋗ Мини-футбол. Чемпионат Азербайджана</title>
- </programme>
- <programme start="20261230193000 +0300" stop="20261230213000 +0300" channel="Idman.az">
-  <title>⋗ Баскетбол. ФИБА Нефтчи – Фрибург</title>
- </programme>
- <programme start="20261230213000 +0300" stop="20261230220000 +0300" channel="Idman.az">
-  <title>Monster. Автомобильное шоу</title>
- </programme>
- <programme start="20261230220000 +0300" stop="20261230230000 +0300" channel="Idman.az">
-  <title>т/с Космический прыжок</title>
-  <desc>Реж.: Крис Грисмер, Тор Фройденталь, Сайлэс Ховард. США</desc>
- </programme>
- <programme start="20261230230000 +0300" stop="20261231003000 +0300" channel="Idman.az">
-  <title>Ночь боёв UFC</title>
-  <desc>В восьмиугольной клетке профессиональные спортсмены демонстрируют разные боевые стили лицом к лицу. Соперники стараются в каждом раунде получить преимущество, используя свои силу, скорость и тактическую подготовку для победы. Точные удары, эффективные приёмы борьбы и неожиданные исходы поединков позволяют любителям спорта стать свидетелями напряжённой борьбы. Возможность нокаута и соревнование, продолжающееся до последних секунд, добавляют особое волнение боевой ночи</desc>
- </programme>
- <programme start="20261231003000 +0300" stop="20261231010000 +0300" channel="Idman.az">
-  <title>Спортивные женщины</title>
-  <desc>Путь женщин-спортсменок к профессиональной карьере, ежедневные тренировки и процесс подготовки к соревнованиям находятся в центре внимания. Воля, физическая сила и уверенность, проявленные перед трудными испытаниями, делают их истории успеха еще более впечатляющими. Цели, стремление к победе и достижения талантливых женщин, соревнующихся в различных видах спорта, вдохновляют любителей спорта</desc>
- </programme>
- <programme start="20261231010000 +0300" stop="20261231030000 +0300" channel="Idman.az">
-  <title>Футбол. Чемпионат Англии</title>
- </programme>
- <programme start="20261231030000 +0300" stop="20261231050000 +0300" channel="Idman.az">
-  <title>Баскетбол</title>
-  <desc>Основными темами в баскетболе Евролиги и ФИБА являются результаты проведенных игр, выступления команд и изменения в турнирной таблице. Предоставляется подробная информация о важных моментах в матчах, отличившихся игроках и событиях, которые могут повлиять на следующий этап.</desc>
+ <programme start="20270103230000 +0300" stop="20270104010000 +0300" channel="idman">
+  <title lang="tr">Celta de Vigo – Deportivo La Coruña (Canlı)</title>
+  <desc lang="tr">İspanya LaLiga (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231050000 +0300" stop="20261231060000 +0300" channel="Idman.az">
-  <title>Классические игры ЛЧ</title>
+  <title lang="az">ÇL klassik oyunlar</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231060000 +0300" stop="20261231073000 +0300" channel="Idman.az">
-  <title>Конкур по верховой езде</title>
+  <title lang="az">Atçılıq. Konkur</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231073000 +0300" stop="20261231090000 +0300" channel="Idman.az">
-  <title>⋗ Спортивное утро</title>
-  <desc>Прямой утренний эфир позволяет следить за последними событиями в мире спорта. Результаты соревнований, предстоящие встречи, важные новости, актуальные темы и примечательные спортивные факты подаются зрителям ясно и сжато. Оперативная информация, главные новости дня и полезные комментарии предоставляют интересный взгляд для тех, кто хочет начать день с энергией. Азербайджан</desc>
+  <title lang="az">İdman Səhər (Canlı)</title>
+  <desc lang="tr">Canlı yayın.</desc>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231090000 +0300" stop="20261231110000 +0300" channel="Idman.az">
-  <title>Баскетбол. ФИБА Ландау Лайонс – Баккен Бирс</title>
+  <title lang="az">Basketbol. FİBA Landau Lions - Bakken Bears</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231110000 +0300" stop="20261231113000 +0300" channel="Idman.az">
-  <title>Спортивные новости</title>
-  <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
+  <title lang="az">İdman xəbər</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231113000 +0300" stop="20261231133000 +0300" channel="Idman.az">
-  <title>Футбол. Чемпионат Англии</title>
+  <title lang="az">Futbol. İngiltərə çempionatı</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231133000 +0300" stop="20261231140000 +0300" channel="Idman.az">
-  <title>Мечты в гараже</title>
-  <desc>Гаражи иногда бывают не просто местом хранения автомобилей, а превращаются в очаг творчества и труда, где сбываются большие мечты. В центр внимания попадают истории людей, проявляющих интерес к технике, увлеченных спортом и идущих за своими идеями. Ручной труд, мастерство, страсть к скорости и упорство в достижении цели демонстрируются на различных примерах. Мечта, скрытая за каждым гаражом, выглядит ярче благодаря труду людей, которые её воплощают в жизнь</desc>
+  <title lang="az">Qarajdakı arzular</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231140000 +0300" stop="20261231150000 +0300" channel="Idman.az">
-  <title>д/ф Грохочущий дым Виктория водопада</title>
-  <desc>Виктория-Фолс – одно из самых впечатляющих природных чудес Африки. Река Замбези здесь с шумом падает вниз по широким скалистым ущельям, а мощный поток воды поднимает в воздух разноцветную дымку. Это природное явление видно даже за километры от водопада. Великолепное единство воды, скал и окружающего ландшафта создает незабываемый пейзаж</desc>
+  <title lang="az">Gurultulu tüstü Viktoriya şəlaləsi</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231150000 +0300" stop="20261231153000 +0300" channel="Idman.az">
-  <title>Спортивные новости</title>
-  <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
+  <title lang="az">İdman xəbər</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231153000 +0300" stop="20261231173000 +0300" channel="Idman.az">
-  <title>Футбол. Чемпионат Германии</title>
+  <title lang="az">Futbol. Almaniya çempionatı</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231173000 +0300" stop="20261231180000 +0300" channel="Idman.az">
-  <title>Спортивные новости</title>
-  <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
+  <title lang="az">İdman xəbər</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231180000 +0300" stop="20261231200000 +0300" channel="Idman.az">
-  <title>⋗ Баскетбол.ФИБА Гянджа – Рилски</title>
+  <title lang="az">Basketbol. FİBA Gəncə - Rilski (Canlı)</title>
+  <desc lang="tr">Canlı yayın.</desc>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231200000 +0300" stop="20261231204500 +0300" channel="Idman.az">
-  <title>д/ф Скрытые правила</title>
-  <desc>Скалы, расположенные в горных районах Азербайджана, сохраняют важные следы прошлого. Наскальные изображения, древние поселения и загадочные знаки дают ценную информацию о образе жизни людей, живших на этих землях. Во время исследований основное внимание уделяется происхождению, возрасту и научной значимости этих следов. История, скрытая в скалах, изучается заново с современной точки зрения. Азербайджан</desc>
+  <title lang="az">Gizli qayalar</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231204500 +0300" stop="20261231224500 +0300" channel="Idman.az">
-  <title>⋗ Баскетбол.Евролига Фенербахче – Анадолу Эфес</title>
+  <title lang="az">Basketbol. Avroliqa Fənərbağça - Anadolu Efes (Canlı)</title>
+  <desc lang="tr">Canlı yayın.</desc>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231224500 +0300" stop="20270101010000 +0300" channel="Idman.az">
-  <title>⋗ Баскетбол. Евролига Париж – Реал М</title>
+  <title lang="az">Basketbol. Avroliqa Paris - Real M (Canlı)</title>
+  <desc lang="tr">Canlı yayın.</desc>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20270101010000 +0300" stop="20270101030000 +0300" channel="Idman.az">
-  <title>Футбол. Чемпионат Испании</title>
+  <title lang="az">Futbol. İspaniya çempionatı</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20270101030000 +0300" stop="20270101040000 +0300" channel="Idman.az">
-  <title>KOTV Классик</title>
-  <desc>Ночь боев ММА на ринге запомнится высоким темпом, точной тактикой и мощными ударами. Профессиональные спортсмены продемонстрируют все свои навыки, чтобы получить преимущество, в каждом поединке будут напряженные моменты, неожиданные повороты и великолепная борьба. Этот спортивный вечер, объединяющий различные стили боевых искусств, вызовет особый интерес у зрителей, любящих адреналин и дух соперничества</desc>
+  <title lang="az">KOTV Klassik</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20270101040000 +0300" stop="20270101050000 +0300" channel="Idman.az">
   <title>Выживать</title>
  </programme>
- <programme start="20261230050000 +0300" stop="20261230060000 +0300" channel="IdmanTV.az">
-  <title>д/ф Ледяные водопады</title>
-  <desc>Суровые зимние морозы превращают потоки воды в замерзшие чудеса. Эта экранная работа представляет завораживающие виды водопадов, покрытых льдом, показывая необычные формы, созданные природой, и впечатляющую красоту замерзшей воды. Великолепные изображения сталкивают зрителей с самыми загадочными и удивительными пейзажами природы. Азербайджан</desc>
+ <programme start="20270101230000 +0300" stop="20270102010000 +0300" channel="Idman.az">
+  <title lang="tr">Leeds United – Everton (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
  </programme>
- <programme start="20261230060000 +0300" stop="20261230073000 +0300" channel="IdmanTV.az">
-  <title>Плавание. Кубок мира</title>
+ <programme start="20270102153000 +0300" stop="20270102173000 +0300" channel="Idman.az">
+  <title lang="tr">Brighton &amp; Hove Albion – Manchester United (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
  </programme>
- <programme start="20261230073000 +0300" stop="20261230090000 +0300" channel="IdmanTV.az">
-  <title>⋗ Спортивное утро</title>
-  <desc>Прямой утренний эфир позволяет следить за последними событиями в мире спорта. Результаты соревнований, предстоящие встречи, важные новости, актуальные темы и примечательные спортивные факты подаются зрителям ясно и сжато. Оперативная информация, главные новости дня и полезные комментарии предоставляют интересный взгляд для тех, кто хочет начать день с энергией. Азербайджан</desc>
+ <programme start="20270102180000 +0300" stop="20270102200000 +0300" channel="Idman.az">
+  <title lang="tr">Liverpool – Coventry City (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
  </programme>
- <programme start="20261230090000 +0300" stop="20261230103000 +0300" channel="IdmanTV.az">
-  <title>Волейбол. ЧЕВ Эджзачибаши – Туран</title>
+ <programme start="20270102203000 +0300" stop="20270102223000 +0300" channel="Idman.az">
+  <title lang="tr">AFC Bournemouth – Aston Villa (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
  </programme>
- <programme start="20261230103000 +0300" stop="20261230110000 +0300" channel="IdmanTV.az">
-  <title>Опасное развлечение</title>
-  <desc>Испытания, наполненные адреналином и опасностью, выявляют смелость, ловкость и выносливость участников. Неожиданные препятствия, быстрые решения и рискованные задания делают каждый момент напряжённым и интересным. Борьба на грани развлечения и опасности дарит зрителям незабываемый восторг. Азербайджан</desc>
+ <programme start="20270102230000 +0300" stop="20270103010000 +0300" channel="Idman.az">
+  <title lang="tr">Espanyol – Barcelona (Canlı)</title>
+  <desc lang="tr">İspanya LaLiga (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
  </programme>
- <programme start="20261230110000 +0300" stop="20261230113000 +0300" channel="IdmanTV.az">
-  <title>Спортивные новости</title>
-  <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
+ <programme start="20270103160000 +0300" stop="20270103180000 +0300" channel="Idman.az">
+  <title lang="tr">Villarreal – Sevilla (Canlı)</title>
+  <desc lang="tr">İspanya LaLiga (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
  </programme>
- <programme start="20261230113000 +0300" stop="20261230133000 +0300" channel="IdmanTV.az">
-  <title>Футбол. Премьер-Лига Азербайджана Шафа – Нефтчи</title>
+ <programme start="20270103181500 +0300" stop="20270103201500 +0300" channel="Idman.az">
+  <title lang="tr">Real Madrid – Getafe (Canlı)</title>
+  <desc lang="tr">İspanya LaLiga (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
  </programme>
- <programme start="20261230133000 +0300" stop="20261230140000 +0300" channel="IdmanTV.az">
-  <title>Рисуй руку</title>
+ <programme start="20270103203000 +0300" stop="20270103223000 +0300" channel="Idman.az">
+  <title lang="tr">Racing Santander – Athletic Club (Canlı)</title>
+  <desc lang="tr">İspanya LaLiga (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
  </programme>
- <programme start="20261230140000 +0300" stop="20261230150000 +0300" channel="IdmanTV.az">
-  <title>Обзор чемпионата Англии</title>
-  <desc>Представлены результаты матчей, проведённых в чемпионате Англии, позиции команд в турнирной таблице и основные моменты борьбы. Предоставляется подробная информация о напряжённых играх, забитых голах, решающих эпизодах, выделяющихся выступлениях и ходе соревнования за чемпионство</desc>
- </programme>
- <programme start="20261230150000 +0300" stop="20261230153000 +0300" channel="IdmanTV.az">
-  <title>Спортивные новости</title>
-  <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
- </programme>
- <programme start="20261230153000 +0300" stop="20261230160000 +0300" channel="IdmanTV.az">
-  <title>Досье победителя</title>
-  <desc>İdman aləmində zirvəyə yüksələn qaliblərin uğur hekayələri, keçdikləri çətin yol və həlledici mübarizə anları təqdim olunur. Qələbənin arxasında dayanan uzunmüddətli hazırlıq, güclü xarakter, nizam-intizam və məğlubiyyətlərdən nəticə çıxarma bacarığına diqqət yetirilir. Yadda qalan qarşılaşmalar, mühüm nailiyyətlər və idmanda böyük məqsədlərə çatmağın yolları barədə maraqlı fikirlər səslənir. Mübarizə ruhu və əzmkarlıqla dolu hekayələr izləyiciləri ruhlandırır. Азербайджан</desc>
- </programme>
- <programme start="20261230160000 +0300" stop="20261230180000 +0300" channel="IdmanTV.az">
-  <title>⋗ Баскетбол. FIBA Ландау Лайонс – Баккен Бирс</title>
- </programme>
- <programme start="20261230180000 +0300" stop="20261230181500 +0300" channel="IdmanTV.az">
-  <title>Спортивные новости</title>
-  <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
- </programme>
- <programme start="20261230181500 +0300" stop="20261230193000 +0300" channel="IdmanTV.az">
-  <title>⋗ Мини-футбол. Чемпионат Азербайджана</title>
- </programme>
- <programme start="20261230193000 +0300" stop="20261230213000 +0300" channel="IdmanTV.az">
-  <title>⋗ Баскетбол. ФИБА Нефтчи – Фрибург</title>
- </programme>
- <programme start="20261230213000 +0300" stop="20261230220000 +0300" channel="IdmanTV.az">
-  <title>Monster. Автомобильное шоу</title>
- </programme>
- <programme start="20261230220000 +0300" stop="20261230230000 +0300" channel="IdmanTV.az">
-  <title>т/с Космический прыжок</title>
-  <desc>Реж.: Крис Грисмер, Тор Фройденталь, Сайлэс Ховард. США</desc>
- </programme>
- <programme start="20261230230000 +0300" stop="20261231003000 +0300" channel="IdmanTV.az">
-  <title>Ночь боёв UFC</title>
-  <desc>В восьмиугольной клетке профессиональные спортсмены демонстрируют разные боевые стили лицом к лицу. Соперники стараются в каждом раунде получить преимущество, используя свои силу, скорость и тактическую подготовку для победы. Точные удары, эффективные приёмы борьбы и неожиданные исходы поединков позволяют любителям спорта стать свидетелями напряжённой борьбы. Возможность нокаута и соревнование, продолжающееся до последних секунд, добавляют особое волнение боевой ночи</desc>
- </programme>
- <programme start="20261231003000 +0300" stop="20261231010000 +0300" channel="IdmanTV.az">
-  <title>Спортивные женщины</title>
-  <desc>Путь женщин-спортсменок к профессиональной карьере, ежедневные тренировки и процесс подготовки к соревнованиям находятся в центре внимания. Воля, физическая сила и уверенность, проявленные перед трудными испытаниями, делают их истории успеха еще более впечатляющими. Цели, стремление к победе и достижения талантливых женщин, соревнующихся в различных видах спорта, вдохновляют любителей спорта</desc>
- </programme>
- <programme start="20261231010000 +0300" stop="20261231030000 +0300" channel="IdmanTV.az">
-  <title>Футбол. Чемпионат Англии</title>
- </programme>
- <programme start="20261231030000 +0300" stop="20261231050000 +0300" channel="IdmanTV.az">
-  <title>Баскетбол</title>
-  <desc>Основными темами в баскетболе Евролиги и ФИБА являются результаты проведенных игр, выступления команд и изменения в турнирной таблице. Предоставляется подробная информация о важных моментах в матчах, отличившихся игроках и событиях, которые могут повлиять на следующий этап.</desc>
+ <programme start="20270103230000 +0300" stop="20270104010000 +0300" channel="Idman.az">
+  <title lang="tr">Celta de Vigo – Deportivo La Coruña (Canlı)</title>
+  <desc lang="tr">İspanya LaLiga (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231050000 +0300" stop="20261231060000 +0300" channel="IdmanTV.az">
-  <title>Классические игры ЛЧ</title>
+  <title lang="az">ÇL klassik oyunlar</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231060000 +0300" stop="20261231073000 +0300" channel="IdmanTV.az">
-  <title>Конкур по верховой езде</title>
+  <title lang="az">Atçılıq. Konkur</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231073000 +0300" stop="20261231090000 +0300" channel="IdmanTV.az">
-  <title>⋗ Спортивное утро</title>
-  <desc>Прямой утренний эфир позволяет следить за последними событиями в мире спорта. Результаты соревнований, предстоящие встречи, важные новости, актуальные темы и примечательные спортивные факты подаются зрителям ясно и сжато. Оперативная информация, главные новости дня и полезные комментарии предоставляют интересный взгляд для тех, кто хочет начать день с энергией. Азербайджан</desc>
+  <title lang="az">İdman Səhər (Canlı)</title>
+  <desc lang="tr">Canlı yayın.</desc>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231090000 +0300" stop="20261231110000 +0300" channel="IdmanTV.az">
-  <title>Баскетбол. ФИБА Ландау Лайонс – Баккен Бирс</title>
+  <title lang="az">Basketbol. FİBA Landau Lions - Bakken Bears</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231110000 +0300" stop="20261231113000 +0300" channel="IdmanTV.az">
-  <title>Спортивные новости</title>
-  <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
+  <title lang="az">İdman xəbər</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231113000 +0300" stop="20261231133000 +0300" channel="IdmanTV.az">
-  <title>Футбол. Чемпионат Англии</title>
+  <title lang="az">Futbol. İngiltərə çempionatı</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231133000 +0300" stop="20261231140000 +0300" channel="IdmanTV.az">
-  <title>Мечты в гараже</title>
-  <desc>Гаражи иногда бывают не просто местом хранения автомобилей, а превращаются в очаг творчества и труда, где сбываются большие мечты. В центр внимания попадают истории людей, проявляющих интерес к технике, увлеченных спортом и идущих за своими идеями. Ручной труд, мастерство, страсть к скорости и упорство в достижении цели демонстрируются на различных примерах. Мечта, скрытая за каждым гаражом, выглядит ярче благодаря труду людей, которые её воплощают в жизнь</desc>
+  <title lang="az">Qarajdakı arzular</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231140000 +0300" stop="20261231150000 +0300" channel="IdmanTV.az">
-  <title>д/ф Грохочущий дым Виктория водопада</title>
-  <desc>Виктория-Фолс – одно из самых впечатляющих природных чудес Африки. Река Замбези здесь с шумом падает вниз по широким скалистым ущельям, а мощный поток воды поднимает в воздух разноцветную дымку. Это природное явление видно даже за километры от водопада. Великолепное единство воды, скал и окружающего ландшафта создает незабываемый пейзаж</desc>
+  <title lang="az">Gurultulu tüstü Viktoriya şəlaləsi</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231150000 +0300" stop="20261231153000 +0300" channel="IdmanTV.az">
-  <title>Спортивные новости</title>
-  <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
+  <title lang="az">İdman xəbər</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231153000 +0300" stop="20261231173000 +0300" channel="IdmanTV.az">
-  <title>Футбол. Чемпионат Германии</title>
+  <title lang="az">Futbol. Almaniya çempionatı</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231173000 +0300" stop="20261231180000 +0300" channel="IdmanTV.az">
-  <title>Спортивные новости</title>
-  <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
+  <title lang="az">İdman xəbər</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231180000 +0300" stop="20261231200000 +0300" channel="IdmanTV.az">
-  <title>⋗ Баскетбол.ФИБА Гянджа – Рилски</title>
+  <title lang="az">Basketbol. FİBA Gəncə - Rilski (Canlı)</title>
+  <desc lang="tr">Canlı yayın.</desc>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231200000 +0300" stop="20261231204500 +0300" channel="IdmanTV.az">
-  <title>д/ф Скрытые правила</title>
-  <desc>Скалы, расположенные в горных районах Азербайджана, сохраняют важные следы прошлого. Наскальные изображения, древние поселения и загадочные знаки дают ценную информацию о образе жизни людей, живших на этих землях. Во время исследований основное внимание уделяется происхождению, возрасту и научной значимости этих следов. История, скрытая в скалах, изучается заново с современной точки зрения. Азербайджан</desc>
+  <title lang="az">Gizli qayalar</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231204500 +0300" stop="20261231224500 +0300" channel="IdmanTV.az">
-  <title>⋗ Баскетбол.Евролига Фенербахче – Анадолу Эфес</title>
+  <title lang="az">Basketbol. Avroliqa Fənərbağça - Anadolu Efes (Canlı)</title>
+  <desc lang="tr">Canlı yayın.</desc>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231224500 +0300" stop="20270101010000 +0300" channel="IdmanTV.az">
-  <title>⋗ Баскетбол. Евролига Париж – Реал М</title>
+  <title lang="az">Basketbol. Avroliqa Paris - Real M (Canlı)</title>
+  <desc lang="tr">Canlı yayın.</desc>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20270101010000 +0300" stop="20270101030000 +0300" channel="IdmanTV.az">
-  <title>Футбол. Чемпионат Испании</title>
+  <title lang="az">Futbol. İspaniya çempionatı</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20270101030000 +0300" stop="20270101040000 +0300" channel="IdmanTV.az">
-  <title>KOTV Классик</title>
-  <desc>Ночь боев ММА на ринге запомнится высоким темпом, точной тактикой и мощными ударами. Профессиональные спортсмены продемонстрируют все свои навыки, чтобы получить преимущество, в каждом поединке будут напряженные моменты, неожиданные повороты и великолепная борьба. Этот спортивный вечер, объединяющий различные стили боевых искусств, вызовет особый интерес у зрителей, любящих адреналин и дух соперничества</desc>
+  <title lang="az">KOTV Klassik</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20270101040000 +0300" stop="20270101050000 +0300" channel="IdmanTV.az">
   <title>Выживать</title>
  </programme>
- <programme start="20261230050000 +0300" stop="20261230060000 +0300" channel="idman-tv">
-  <title>д/ф Ледяные водопады</title>
-  <desc>Суровые зимние морозы превращают потоки воды в замерзшие чудеса. Эта экранная работа представляет завораживающие виды водопадов, покрытых льдом, показывая необычные формы, созданные природой, и впечатляющую красоту замерзшей воды. Великолепные изображения сталкивают зрителей с самыми загадочными и удивительными пейзажами природы. Азербайджан</desc>
+ <programme start="20270101230000 +0300" stop="20270102010000 +0300" channel="IdmanTV.az">
+  <title lang="tr">Leeds United – Everton (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
  </programme>
- <programme start="20261230060000 +0300" stop="20261230073000 +0300" channel="idman-tv">
-  <title>Плавание. Кубок мира</title>
+ <programme start="20270102153000 +0300" stop="20270102173000 +0300" channel="IdmanTV.az">
+  <title lang="tr">Brighton &amp; Hove Albion – Manchester United (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
  </programme>
- <programme start="20261230073000 +0300" stop="20261230090000 +0300" channel="idman-tv">
-  <title>⋗ Спортивное утро</title>
-  <desc>Прямой утренний эфир позволяет следить за последними событиями в мире спорта. Результаты соревнований, предстоящие встречи, важные новости, актуальные темы и примечательные спортивные факты подаются зрителям ясно и сжато. Оперативная информация, главные новости дня и полезные комментарии предоставляют интересный взгляд для тех, кто хочет начать день с энергией. Азербайджан</desc>
+ <programme start="20270102180000 +0300" stop="20270102200000 +0300" channel="IdmanTV.az">
+  <title lang="tr">Liverpool – Coventry City (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
  </programme>
- <programme start="20261230090000 +0300" stop="20261230103000 +0300" channel="idman-tv">
-  <title>Волейбол. ЧЕВ Эджзачибаши – Туран</title>
+ <programme start="20270102203000 +0300" stop="20270102223000 +0300" channel="IdmanTV.az">
+  <title lang="tr">AFC Bournemouth – Aston Villa (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
  </programme>
- <programme start="20261230103000 +0300" stop="20261230110000 +0300" channel="idman-tv">
-  <title>Опасное развлечение</title>
-  <desc>Испытания, наполненные адреналином и опасностью, выявляют смелость, ловкость и выносливость участников. Неожиданные препятствия, быстрые решения и рискованные задания делают каждый момент напряжённым и интересным. Борьба на грани развлечения и опасности дарит зрителям незабываемый восторг. Азербайджан</desc>
+ <programme start="20270102230000 +0300" stop="20270103010000 +0300" channel="IdmanTV.az">
+  <title lang="tr">Espanyol – Barcelona (Canlı)</title>
+  <desc lang="tr">İspanya LaLiga (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
  </programme>
- <programme start="20261230110000 +0300" stop="20261230113000 +0300" channel="idman-tv">
-  <title>Спортивные новости</title>
-  <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
+ <programme start="20270103160000 +0300" stop="20270103180000 +0300" channel="IdmanTV.az">
+  <title lang="tr">Villarreal – Sevilla (Canlı)</title>
+  <desc lang="tr">İspanya LaLiga (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
  </programme>
- <programme start="20261230113000 +0300" stop="20261230133000 +0300" channel="idman-tv">
-  <title>Футбол. Премьер-Лига Азербайджана Шафа – Нефтчи</title>
+ <programme start="20270103181500 +0300" stop="20270103201500 +0300" channel="IdmanTV.az">
+  <title lang="tr">Real Madrid – Getafe (Canlı)</title>
+  <desc lang="tr">İspanya LaLiga (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
  </programme>
- <programme start="20261230133000 +0300" stop="20261230140000 +0300" channel="idman-tv">
-  <title>Рисуй руку</title>
+ <programme start="20270103203000 +0300" stop="20270103223000 +0300" channel="IdmanTV.az">
+  <title lang="tr">Racing Santander – Athletic Club (Canlı)</title>
+  <desc lang="tr">İspanya LaLiga (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
  </programme>
- <programme start="20261230140000 +0300" stop="20261230150000 +0300" channel="idman-tv">
-  <title>Обзор чемпионата Англии</title>
-  <desc>Представлены результаты матчей, проведённых в чемпионате Англии, позиции команд в турнирной таблице и основные моменты борьбы. Предоставляется подробная информация о напряжённых играх, забитых голах, решающих эпизодах, выделяющихся выступлениях и ходе соревнования за чемпионство</desc>
- </programme>
- <programme start="20261230150000 +0300" stop="20261230153000 +0300" channel="idman-tv">
-  <title>Спортивные новости</title>
-  <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
- </programme>
- <programme start="20261230153000 +0300" stop="20261230160000 +0300" channel="idman-tv">
-  <title>Досье победителя</title>
-  <desc>İdman aləmində zirvəyə yüksələn qaliblərin uğur hekayələri, keçdikləri çətin yol və həlledici mübarizə anları təqdim olunur. Qələbənin arxasında dayanan uzunmüddətli hazırlıq, güclü xarakter, nizam-intizam və məğlubiyyətlərdən nəticə çıxarma bacarığına diqqət yetirilir. Yadda qalan qarşılaşmalar, mühüm nailiyyətlər və idmanda böyük məqsədlərə çatmağın yolları barədə maraqlı fikirlər səslənir. Mübarizə ruhu və əzmkarlıqla dolu hekayələr izləyiciləri ruhlandırır. Азербайджан</desc>
- </programme>
- <programme start="20261230160000 +0300" stop="20261230180000 +0300" channel="idman-tv">
-  <title>⋗ Баскетбол. FIBA Ландау Лайонс – Баккен Бирс</title>
- </programme>
- <programme start="20261230180000 +0300" stop="20261230181500 +0300" channel="idman-tv">
-  <title>Спортивные новости</title>
-  <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
- </programme>
- <programme start="20261230181500 +0300" stop="20261230193000 +0300" channel="idman-tv">
-  <title>⋗ Мини-футбол. Чемпионат Азербайджана</title>
- </programme>
- <programme start="20261230193000 +0300" stop="20261230213000 +0300" channel="idman-tv">
-  <title>⋗ Баскетбол. ФИБА Нефтчи – Фрибург</title>
- </programme>
- <programme start="20261230213000 +0300" stop="20261230220000 +0300" channel="idman-tv">
-  <title>Monster. Автомобильное шоу</title>
- </programme>
- <programme start="20261230220000 +0300" stop="20261230230000 +0300" channel="idman-tv">
-  <title>т/с Космический прыжок</title>
-  <desc>Реж.: Крис Грисмер, Тор Фройденталь, Сайлэс Ховард. США</desc>
- </programme>
- <programme start="20261230230000 +0300" stop="20261231003000 +0300" channel="idman-tv">
-  <title>Ночь боёв UFC</title>
-  <desc>В восьмиугольной клетке профессиональные спортсмены демонстрируют разные боевые стили лицом к лицу. Соперники стараются в каждом раунде получить преимущество, используя свои силу, скорость и тактическую подготовку для победы. Точные удары, эффективные приёмы борьбы и неожиданные исходы поединков позволяют любителям спорта стать свидетелями напряжённой борьбы. Возможность нокаута и соревнование, продолжающееся до последних секунд, добавляют особое волнение боевой ночи</desc>
- </programme>
- <programme start="20261231003000 +0300" stop="20261231010000 +0300" channel="idman-tv">
-  <title>Спортивные женщины</title>
-  <desc>Путь женщин-спортсменок к профессиональной карьере, ежедневные тренировки и процесс подготовки к соревнованиям находятся в центре внимания. Воля, физическая сила и уверенность, проявленные перед трудными испытаниями, делают их истории успеха еще более впечатляющими. Цели, стремление к победе и достижения талантливых женщин, соревнующихся в различных видах спорта, вдохновляют любителей спорта</desc>
- </programme>
- <programme start="20261231010000 +0300" stop="20261231030000 +0300" channel="idman-tv">
-  <title>Футбол. Чемпионат Англии</title>
- </programme>
- <programme start="20261231030000 +0300" stop="20261231050000 +0300" channel="idman-tv">
-  <title>Баскетбол</title>
-  <desc>Основными темами в баскетболе Евролиги и ФИБА являются результаты проведенных игр, выступления команд и изменения в турнирной таблице. Предоставляется подробная информация о важных моментах в матчах, отличившихся игроках и событиях, которые могут повлиять на следующий этап.</desc>
+ <programme start="20270103230000 +0300" stop="20270104010000 +0300" channel="IdmanTV.az">
+  <title lang="tr">Celta de Vigo – Deportivo La Coruña (Canlı)</title>
+  <desc lang="tr">İspanya LaLiga (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231050000 +0300" stop="20261231060000 +0300" channel="idman-tv">
-  <title>Классические игры ЛЧ</title>
+  <title lang="az">ÇL klassik oyunlar</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231060000 +0300" stop="20261231073000 +0300" channel="idman-tv">
-  <title>Конкур по верховой езде</title>
+  <title lang="az">Atçılıq. Konkur</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231073000 +0300" stop="20261231090000 +0300" channel="idman-tv">
-  <title>⋗ Спортивное утро</title>
-  <desc>Прямой утренний эфир позволяет следить за последними событиями в мире спорта. Результаты соревнований, предстоящие встречи, важные новости, актуальные темы и примечательные спортивные факты подаются зрителям ясно и сжато. Оперативная информация, главные новости дня и полезные комментарии предоставляют интересный взгляд для тех, кто хочет начать день с энергией. Азербайджан</desc>
+  <title lang="az">İdman Səhər (Canlı)</title>
+  <desc lang="tr">Canlı yayın.</desc>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231090000 +0300" stop="20261231110000 +0300" channel="idman-tv">
-  <title>Баскетбол. ФИБА Ландау Лайонс – Баккен Бирс</title>
+  <title lang="az">Basketbol. FİBA Landau Lions - Bakken Bears</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231110000 +0300" stop="20261231113000 +0300" channel="idman-tv">
-  <title>Спортивные новости</title>
-  <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
+  <title lang="az">İdman xəbər</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231113000 +0300" stop="20261231133000 +0300" channel="idman-tv">
-  <title>Футбол. Чемпионат Англии</title>
+  <title lang="az">Futbol. İngiltərə çempionatı</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231133000 +0300" stop="20261231140000 +0300" channel="idman-tv">
-  <title>Мечты в гараже</title>
-  <desc>Гаражи иногда бывают не просто местом хранения автомобилей, а превращаются в очаг творчества и труда, где сбываются большие мечты. В центр внимания попадают истории людей, проявляющих интерес к технике, увлеченных спортом и идущих за своими идеями. Ручной труд, мастерство, страсть к скорости и упорство в достижении цели демонстрируются на различных примерах. Мечта, скрытая за каждым гаражом, выглядит ярче благодаря труду людей, которые её воплощают в жизнь</desc>
+  <title lang="az">Qarajdakı arzular</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231140000 +0300" stop="20261231150000 +0300" channel="idman-tv">
-  <title>д/ф Грохочущий дым Виктория водопада</title>
-  <desc>Виктория-Фолс – одно из самых впечатляющих природных чудес Африки. Река Замбези здесь с шумом падает вниз по широким скалистым ущельям, а мощный поток воды поднимает в воздух разноцветную дымку. Это природное явление видно даже за километры от водопада. Великолепное единство воды, скал и окружающего ландшафта создает незабываемый пейзаж</desc>
+  <title lang="az">Gurultulu tüstü Viktoriya şəlaləsi</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231150000 +0300" stop="20261231153000 +0300" channel="idman-tv">
-  <title>Спортивные новости</title>
-  <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
+  <title lang="az">İdman xəbər</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231153000 +0300" stop="20261231173000 +0300" channel="idman-tv">
-  <title>Футбол. Чемпионат Германии</title>
+  <title lang="az">Futbol. Almaniya çempionatı</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231173000 +0300" stop="20261231180000 +0300" channel="idman-tv">
-  <title>Спортивные новости</title>
-  <desc>Представляются важные события в спорте страны и мира, результаты футбольных чемпионатов, баскетбольные встречи и новости о гонках Формулы-1. Представляется оперативная информация о выступлениях команд, расписании соревнований, положении в турнирах и основных моментах матчей.</desc>
+  <title lang="az">İdman xəbər</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231180000 +0300" stop="20261231200000 +0300" channel="idman-tv">
-  <title>⋗ Баскетбол.ФИБА Гянджа – Рилски</title>
+  <title lang="az">Basketbol. FİBA Gəncə - Rilski (Canlı)</title>
+  <desc lang="tr">Canlı yayın.</desc>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231200000 +0300" stop="20261231204500 +0300" channel="idman-tv">
-  <title>д/ф Скрытые правила</title>
-  <desc>Скалы, расположенные в горных районах Азербайджана, сохраняют важные следы прошлого. Наскальные изображения, древние поселения и загадочные знаки дают ценную информацию о образе жизни людей, живших на этих землях. Во время исследований основное внимание уделяется происхождению, возрасту и научной значимости этих следов. История, скрытая в скалах, изучается заново с современной точки зрения. Азербайджан</desc>
+  <title lang="az">Gizli qayalar</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231204500 +0300" stop="20261231224500 +0300" channel="idman-tv">
-  <title>⋗ Баскетбол.Евролига Фенербахче – Анадолу Эфес</title>
+  <title lang="az">Basketbol. Avroliqa Fənərbağça - Anadolu Efes (Canlı)</title>
+  <desc lang="tr">Canlı yayın.</desc>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20261231224500 +0300" stop="20270101010000 +0300" channel="idman-tv">
-  <title>⋗ Баскетбол. Евролига Париж – Реал М</title>
+  <title lang="az">Basketbol. Avroliqa Paris - Real M (Canlı)</title>
+  <desc lang="tr">Canlı yayın.</desc>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20270101010000 +0300" stop="20270101030000 +0300" channel="idman-tv">
-  <title>Футбол. Чемпионат Испании</title>
+  <title lang="az">Futbol. İspaniya çempionatı</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20270101030000 +0300" stop="20270101040000 +0300" channel="idman-tv">
-  <title>KOTV Классик</title>
-  <desc>Ночь боев ММА на ринге запомнится высоким темпом, точной тактикой и мощными ударами. Профессиональные спортсмены продемонстрируют все свои навыки, чтобы получить преимущество, в каждом поединке будут напряженные моменты, неожиданные повороты и великолепная борьба. Этот спортивный вечер, объединяющий различные стили боевых искусств, вызовет особый интерес у зрителей, любящих адреналин и дух соперничества</desc>
+  <title lang="az">KOTV Klassik</title>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20270101040000 +0300" stop="20270101050000 +0300" channel="idman-tv">
   <title>Выживать</title>
+ </programme>
+ <programme start="20270101230000 +0300" stop="20270102010000 +0300" channel="idman-tv">
+  <title lang="tr">Leeds United – Everton (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270102153000 +0300" stop="20270102173000 +0300" channel="idman-tv">
+  <title lang="tr">Brighton &amp; Hove Albion – Manchester United (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270102180000 +0300" stop="20270102200000 +0300" channel="idman-tv">
+  <title lang="tr">Liverpool – Coventry City (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270102203000 +0300" stop="20270102223000 +0300" channel="idman-tv">
+  <title lang="tr">AFC Bournemouth – Aston Villa (Canlı)</title>
+  <desc lang="tr">İngiltere Premier Lig (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270102230000 +0300" stop="20270103010000 +0300" channel="idman-tv">
+  <title lang="tr">Espanyol – Barcelona (Canlı)</title>
+  <desc lang="tr">İspanya LaLiga (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270103160000 +0300" stop="20270103180000 +0300" channel="idman-tv">
+  <title lang="tr">Villarreal – Sevilla (Canlı)</title>
+  <desc lang="tr">İspanya LaLiga (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270103181500 +0300" stop="20270103201500 +0300" channel="idman-tv">
+  <title lang="tr">Real Madrid – Getafe (Canlı)</title>
+  <desc lang="tr">İspanya LaLiga (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270103203000 +0300" stop="20270103223000 +0300" channel="idman-tv">
+  <title lang="tr">Racing Santander – Athletic Club (Canlı)</title>
+  <desc lang="tr">İspanya LaLiga (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270103230000 +0300" stop="20270104010000 +0300" channel="idman-tv">
+  <title lang="tr">Celta de Vigo – Deportivo La Coruña (Canlı)</title>
+  <desc lang="tr">İspanya LaLiga (Canlı Yayın).</desc>
+  <category lang="tr">Sport</category>
  </programme>
  <programme start="20270122150000 +0300" stop="20270122170000 +0300" channel="cbc-sport">
   <title lang="tr">Qabala – Sumqayıt (Canlı)</title>

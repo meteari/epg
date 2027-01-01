@@ -136463,10 +136463,6 @@
   <sub-title>Motosurf Dünya Şampiyonası Tekrar</sub-title>
   <desc>Motosurf Dünya Şampiyonası "Tekrar"</desc>
  </programme>
- <programme start="20261231190000 +0000" stop="20261231210000 +0000" channel="SSport.tr">
-  <title>Futbol: İspanya La Liga</title>
-  <desc>Futbol: İspanya La Liga</desc>
- </programme>
  <programme start="20261231210000 +0000" stop="20261231230000 +0000" channel="SSport.tr">
   <title>Basketbol: Euroleague</title>
   <desc>Basketbol: Euroleague</desc>
@@ -136634,10 +136630,6 @@
  <programme start="20270103070000 +0000" stop="20270103090000 +0000" channel="SSport.tr">
   <title>EuroLeague Özetler</title>
   <desc>EuroLeague Özetler</desc>
- </programme>
- <programme start="20261231183000 +0000" stop="20261231203000 +0000" channel="SSport2.tr">
-  <title>Basketbol: Euroleague</title>
-  <desc>Basketbol: Euroleague</desc>
  </programme>
  <programme start="20261231203000 +0000" stop="20261231223000 +0000" channel="SSport2.tr">
   <title>Voleybol Kadınlar Milletler Ligi</title>
@@ -136924,42 +136916,6 @@
  <programme start="20270103065500 +0000" stop="20270103083500 +0000" channel="TabiiSpor.tr">
   <title>Uefa Şampiyonlar Ligi Futbol Karşılaşmasıborussıa Dortmund - Inter</title>
  </programme>
- <programme start="20261231123700 +0000" stop="20261231125500 +0000" channel="beINMOVIESTURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261231125500 +0000" stop="20261231144300 +0000" channel="beINMOVIESTURK.tr">
-  <title>Ses: Sonu Olmayan Gece</title>
-  <desc>Yeni bir eve taşınan Özgür, burada kime ait olduğunu bilmediği bir telefon bulur. Özgür'ün hayatı, gizli numaradan gelen bir aramaya cevap vermesiyle alt üst olur.</desc>
- </programme>
- <programme start="20261231144300 +0000" stop="20261231150000 +0000" channel="beINMOVIESTURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261231150000 +0000" stop="20261231163900 +0000" channel="beINMOVIESTURK.tr">
-  <title>Cici Babam</title>
-  <desc>Yıllar önce babası ölen üç kardeşe yeni bir cici baba gelince işler karışır. Cici baba kendini kabul ettirmeye çalışırken annelerinin evlenmesini istemeyen kardeşler harekete geçer</desc>
- </programme>
- <programme start="20261231163900 +0000" stop="20261231165500 +0000" channel="beINMOVIESTURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261231165500 +0000" stop="20261231184300 +0000" channel="beINMOVIESTURK.tr">
-  <title>Neşeli Hayat</title>
-  <desc>Başına gelen türlü belalar nedeniyle iş hayatında bir türlü yüzü gülmeyen Rıza, noel baba olarak bir oyuncak mağazasında çalışmaya başlar.</desc>
- </programme>
- <programme start="20261231184300 +0000" stop="20261231190000 +0000" channel="beINMOVIESTURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261231190000 +0000" stop="20261231202400 +0000" channel="beINMOVIESTURK.tr">
-  <title>Horoz Dövüşü</title>
-  <desc>Eski savaş fotoğrafçısı olan Hazar,Musul'daki hapishaneden kaçmasının üstünden iki sene geçmesine rağmen hâlâ kendine gelememiştir. Bir gün tesadüfen eski işkencecisiyle karşılaşır</desc>
- </programme>
- <programme start="20261231202400 +0000" stop="20261231210000 +0000" channel="beINMOVIESTURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
  <programme start="20261231210000 +0000" stop="20261231223000 +0000" channel="beINMOVIESTURK.tr">
   <title>Kıskıvrak</title>
   <desc>Genç bir kadın olan Reyhan, mankenlik yapmaktadır. Fotoğrafçı olan Selçuk ile güzel bir ilişki yaşayan Reyhan, evlenecekleri günün hayalini kurar.</desc>
@@ -137227,42 +137183,6 @@
  <programme start="20270103071000 +0000" stop="20270103082700 +0000" channel="beINMOVIESTURK.tr">
   <title>Zengin Mutfağı</title>
   <desc>Gençlik yıllarındaki pehlivanlığı ile övünen Lütfü Usta, zengin işadamı Kerim Bey’in evinde aşçıdır. Bir sabah kalktığında evde kimsenin olmadığını farkeder.</desc>
- </programme>
- <programme start="20261231123700 +0000" stop="20261231125500 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261231125500 +0000" stop="20261231144300 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Ses: Sonu Olmayan Gece</title>
-  <desc>Yeni bir eve taşınan Özgür, burada kime ait olduğunu bilmediği bir telefon bulur. Özgür'ün hayatı, gizli numaradan gelen bir aramaya cevap vermesiyle alt üst olur.</desc>
- </programme>
- <programme start="20261231144300 +0000" stop="20261231150000 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261231150000 +0000" stop="20261231163900 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Cici Babam</title>
-  <desc>Yıllar önce babası ölen üç kardeşe yeni bir cici baba gelince işler karışır. Cici baba kendini kabul ettirmeye çalışırken annelerinin evlenmesini istemeyen kardeşler harekete geçer</desc>
- </programme>
- <programme start="20261231163900 +0000" stop="20261231165500 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261231165500 +0000" stop="20261231184300 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Neşeli Hayat</title>
-  <desc>Başına gelen türlü belalar nedeniyle iş hayatında bir türlü yüzü gülmeyen Rıza, noel baba olarak bir oyuncak mağazasında çalışmaya başlar.</desc>
- </programme>
- <programme start="20261231184300 +0000" stop="20261231190000 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
- </programme>
- <programme start="20261231190000 +0000" stop="20261231202400 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Horoz Dövüşü</title>
-  <desc>Eski savaş fotoğrafçısı olan Hazar,Musul'daki hapishaneden kaçmasının üstünden iki sene geçmesine rağmen hâlâ kendine gelememiştir. Bir gün tesadüfen eski işkencecisiyle karşılaşır</desc>
- </programme>
- <programme start="20261231202400 +0000" stop="20261231210000 +0000" channel="beIN.MOVIES.TURK.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra "Kara Murat Kara Şövalyeye Karş" adlı film başlayacaktır.</desc>
  </programme>
  <programme start="20261231210000 +0000" stop="20261231223000 +0000" channel="beIN.MOVIES.TURK.tr">
   <title>Kıskıvrak</title>
@@ -137532,22 +137452,6 @@
   <title>Zengin Mutfağı</title>
   <desc>Gençlik yıllarındaki pehlivanlığı ile övünen Lütfü Usta, zengin işadamı Kerim Bey’in evinde aşçıdır. Bir sabah kalktığında evde kimsenin olmadığını farkeder.</desc>
  </programme>
- <programme start="20261231113000 +0000" stop="20261231132000 +0000" channel="MovieSmartTurk.tr">
-  <title>Kezban Paris'te</title>
-  <desc>Erhan, ölmek üzere olan dedesinin mirasını alabilmek için evleneceği kadını tanıtmak zorundadır. Sevgilisi gelmeyince, evin hizmetçisi Kezban'ı gelini gibi göstermeye karar verir.</desc>
- </programme>
- <programme start="20261231132000 +0000" stop="20261231151000 +0000" channel="MovieSmartTurk.tr">
-  <title>Kolpaçino</title>
-  <desc>Özgür'ün evinde yapılan gizli kumar gecesi mafya çatışmasıyla biter. Kayıp parayla suçlanan ekip, canını kurtarmak için absürt bir maceraya atılır.</desc>
- </programme>
- <programme start="20261231151000 +0000" stop="20261231170000 +0000" channel="MovieSmartTurk.tr">
-  <title>Davaro</title>
-  <desc>Kemal Sunal'ın unutulmaz karakterlerinden Memo, köyüne döndüğünde kan davası ve başlık parasıyla karşı karşıya kalır.</desc>
- </programme>
- <programme start="20261231170000 +0000" stop="20261231191000 +0000" channel="MovieSmartTurk.tr">
-  <title>Bursa Bülbülü</title>
-  <desc>Kahraman, Bursa'nın renkli dünyasında sürprizlerle karşılaşır. Komik ve eğlenceli anlar izleyiciyi ekrana kilitliyor.</desc>
- </programme>
  <programme start="20261231191000 +0000" stop="20261231212000 +0000" channel="MovieSmartTurk.tr">
   <title>Organize İşler 2: Sazan Sarmalı</title>
   <desc>Dolandırıcıların ustası Asım Noyan'ın kızı Nazlı dolandırılınca işler karışır. İstanbul'da kurulan oyunlar ve planlar yeni bir sazan sarmalına dönüşür.</desc>
@@ -137760,14 +137664,6 @@
   <title>Durdurun Dünyayı</title>
   <desc>Ferdi ve Necla’nın evlenmek üzeredirler. Bir iş için, Ferdi kısa süreliğine şehir dışına çıkar. Kızı Necla’yı zengin biriyle evlendirmek isteyen annesi, bu evliliği engellemek için elinden geleni yapar. Annesi Necla’ya baskı yaparak kızının, Murat ile evlenmesini ister. Ferdi, İstanbul’a döndüğünde Necla’yı kaybetmiştir. Tek amacı kalmıştır, Murat ile hesaplaşmak.</desc>
  </programme>
- <programme start="20261231121000 +0000" stop="20261231143000 +0000" channel="DiziSmartMax.tr">
-  <title>İki Yalancı</title>
-  <desc>İki farklı karakter, yalanlarla örülü bir ilişki ve aşk arasında gidip gelir; sırlar gün yüzüne çıkar.</desc>
- </programme>
- <programme start="20261231143000 +0000" stop="20261231184000 +0000" channel="DiziSmartMax.tr">
-  <title>Bir Zamanlar Yılbaşı</title>
-  <desc>Program açıklaması bulunmuyor.</desc>
- </programme>
  <programme start="20261231184000 +0000" stop="20261231225000 +0000" channel="DiziSmartMax.tr">
   <title>Bir Zamanlar Yılbaşı</title>
   <desc>Program açıklaması bulunmuyor.</desc>
@@ -137779,30 +137675,6 @@
  <programme start="20270101004500 +0000" stop="20270101014500 +0000" channel="DiziSmartMax.tr">
   <title>Zalim İstanbul</title>
   <desc>Gizli sırlar ve entrikalar, İstanbul'un zengin ve güçlü ailelerini sararken, ihanet ve tutku dolu hikâyeler izleyiciyle buluşuyor.</desc>
- </programme>
- <programme start="20261231121500 +0000" stop="20261231140000 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>Zone of Interest, The (2023)</title>
-  <desc>İlgi Alanı</desc>
- </programme>
- <programme start="20261231140000 +0000" stop="20261231140500 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261231140500 +0000" stop="20261231154800 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>Birthday Party, The (2025)</title>
-  <desc>Doğum Günü Partisi</desc>
- </programme>
- <programme start="20261231154800 +0000" stop="20261231160000 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261231160000 +0000" stop="20261231175000 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>Outrun, The (2024)</title>
-  <desc>Çıkış Yolu</desc>
- </programme>
- <programme start="20261231175000 +0000" stop="20261231180000 +0000" channel="beINMOVIESPREMIERE.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
  </programme>
  <programme start="20261231214200 +0000" stop="20261231214500 +0000" channel="beINMOVIESPREMIERE.tr">
   <title>Az sonra...</title>
@@ -138027,30 +137899,6 @@
  <programme start="20270103064000 +0000" stop="20270103082500 +0000" channel="beINMOVIESPREMIERE.tr">
   <title>Legends of the Condor Heroes: The Gallants (2025)</title>
   <desc>Akbaba Kahramanlar Efsanesi</desc>
- </programme>
- <programme start="20261231121500 +0000" stop="20261231140000 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>Zone of Interest, The (2023)</title>
-  <desc>İlgi Alanı</desc>
- </programme>
- <programme start="20261231140000 +0000" stop="20261231140500 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261231140500 +0000" stop="20261231154800 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>Birthday Party, The (2025)</title>
-  <desc>Doğum Günü Partisi</desc>
- </programme>
- <programme start="20261231154800 +0000" stop="20261231160000 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
- </programme>
- <programme start="20261231160000 +0000" stop="20261231175000 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>Outrun, The (2024)</title>
-  <desc>Çıkış Yolu</desc>
- </programme>
- <programme start="20261231175000 +0000" stop="20261231180000 +0000" channel="beIN.MOVIES.PREMIERE.tr">
-  <title>Az sonra...</title>
-  <desc>Az sonra...</desc>
  </programme>
  <programme start="20261231214200 +0000" stop="20261231214500 +0000" channel="beIN.MOVIES.PREMIERE.tr">
   <title>Az sonra...</title>
@@ -138732,26 +138580,6 @@
   <title>Big Blue, The (1988)</title>
   <desc>Derinlik Sarhoşluğu</desc>
  </programme>
- <programme start="20261231123000 +0000" stop="20261231124700 +0000" channel="beINSPORTS5.tr">
-  <title>BSL (26-27) 13.Hafta Denizli Basket - Fenerbahçe Tarfin / Bant</title>
-  <desc>Denizli Basket - Fenerbahçe</desc>
- </programme>
- <programme start="20261231124700 +0000" stop="20261231141100 +0000" channel="beINSPORTS5.tr">
-  <title>BSL (26-27) 13.Hafta Bahçeşehir - Trabzonspor / Bant</title>
-  <desc>Bahçeşehir - Trabzonspor</desc>
- </programme>
- <programme start="20261231141500 +0000" stop="20261231155500 +0000" channel="beINSPORTS5.tr">
-  <title>BSL (26-27) 13.Hafta Galatasaray - Türk Telekom / Bant</title>
-  <desc>Galatasaray - Türk Telekom</desc>
- </programme>
- <programme start="20261231160000 +0000" stop="20261231162600 +0000" channel="beINSPORTS5.tr">
-  <title>Basketbol Süper Ligi Raporu (26-27) 13.Bölüm</title>
-  <desc>Basketbol Süper Ligi Raporu</desc>
- </programme>
- <programme start="20261231163000 +0000" stop="20261231175900 +0000" channel="beINSPORTS5.tr">
-  <title>BSL (26-27) 13.Hafta Denizli Basket - Fenerbahçe Tarfin / Bant</title>
-  <desc>Denizli Basket - Fenerbahçe</desc>
- </programme>
  <programme start="20261231210000 +0000" stop="20261231224500 +0000" channel="beINSPORTS5.tr">
   <title>BSL (26-27) 13.Hafta Galatasaray - Türk Telekom / Bant</title>
   <desc>Galatasaray - Türk Telekom</desc>
@@ -138903,26 +138731,6 @@
  <programme start="20270102173000 +0000" stop="20270102193000 +0000" channel="beINSPORTS5.tr">
   <title>BSL (26-27) 14.Hafta Tofaş - Bursaspor Basketbol / Canlı</title>
   <desc>Tofaş - Bursaspor</desc>
- </programme>
- <programme start="20261231123000 +0000" stop="20261231124700 +0000" channel="beIN.SPORTS.5.tr">
-  <title>BSL (26-27) 13.Hafta Denizli Basket - Fenerbahçe Tarfin / Bant</title>
-  <desc>Denizli Basket - Fenerbahçe</desc>
- </programme>
- <programme start="20261231124700 +0000" stop="20261231141100 +0000" channel="beIN.SPORTS.5.tr">
-  <title>BSL (26-27) 13.Hafta Bahçeşehir - Trabzonspor / Bant</title>
-  <desc>Bahçeşehir - Trabzonspor</desc>
- </programme>
- <programme start="20261231141500 +0000" stop="20261231155500 +0000" channel="beIN.SPORTS.5.tr">
-  <title>BSL (26-27) 13.Hafta Galatasaray - Türk Telekom / Bant</title>
-  <desc>Galatasaray - Türk Telekom</desc>
- </programme>
- <programme start="20261231160000 +0000" stop="20261231162600 +0000" channel="beIN.SPORTS.5.tr">
-  <title>Basketbol Süper Ligi Raporu (26-27) 13.Bölüm</title>
-  <desc>Basketbol Süper Ligi Raporu</desc>
- </programme>
- <programme start="20261231163000 +0000" stop="20261231175900 +0000" channel="beIN.SPORTS.5.tr">
-  <title>BSL (26-27) 13.Hafta Denizli Basket - Fenerbahçe Tarfin / Bant</title>
-  <desc>Denizli Basket - Fenerbahçe</desc>
  </programme>
  <programme start="20261231210000 +0000" stop="20261231224500 +0000" channel="beIN.SPORTS.5.tr">
   <title>BSL (26-27) 13.Hafta Galatasaray - Türk Telekom / Bant</title>
@@ -144073,51 +143881,6 @@
  <programme start="20270103213000 +0300" stop="20270104003000 +0300" channel="EUROSPORT.2.tr">
   <title lang="tr">Golf PGA Tour</title>
  </programme>
- <programme start="20270101153000 +0300" stop="20270101171500 +0300" channel="S.Sport.Plus.tr">
-  <title lang="tr">Millwall – Wolves</title>
-  <desc lang="tr">İngiltere Championship. Aynı saatte: A.Soutar – R.Joyce (PDC Dünya Dart Şampiyonasi).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101171500 +0300" stop="20270101180000 +0300" channel="S.Sport.Plus.tr">
-  <title lang="tr">G.Anderson – R.Smith</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Millwall – Wolves (İngiltere Championship).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101180000 +0300" stop="20270101193000 +0300" channel="S.Sport.Plus.tr">
-  <title lang="tr">Wrexham – Bolton Wanderers</title>
-  <desc lang="tr">İngiltere Championship. Devam eden: G.Anderson – R.Smith (PDC Dünya Dart Şampiyonasi).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101193000 +0300" stop="20270101200000 +0300" channel="S.Sport.Plus.tr">
-  <title lang="tr">Al Nassr – Al Hilal</title>
-  <desc lang="tr">Suudi Arabistan Pro Lig. Devam eden: Wrexham – Bolton Wanderers (İngiltere Championship).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101200000 +0300" stop="20270101203000 +0300" channel="S.Sport.Plus.tr">
-  <title lang="tr">Notre Dame – Iowa</title>
-  <desc lang="tr">NCAA Amerikan Futbolu. Devam eden: Al Nassr – Al Hilal (Suudi Arabistan Pro Lig).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101203000 +0300" stop="20270101223000 +0300" channel="S.Sport.Plus.tr">
-  <title lang="tr">Burnley – Sheffield Utd</title>
-  <desc lang="tr">İngiltere Championship. Devam eden: Al Nassr – Al Hilal (Suudi Arabistan Pro Lig); Notre Dame – Iowa (NCAA Amerikan Futbolu).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101223000 +0300" stop="20270101233000 +0300" channel="S.Sport.Plus.tr">
-  <title lang="tr">L.Humphries – A.Gilding</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Notre Dame – Iowa (NCAA Amerikan Futbolu).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101234500 +0300" stop="20270101235900 +0300" channel="S.Sport.Plus.tr">
-  <title lang="tr">L.Littler – R.Cross</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101235900 +0300" stop="20270102032900 +0300" channel="S.Sport.Plus.tr">
-  <title lang="tr">Georgia Bulldogs – BYU Cougars</title>
-  <desc lang="tr">NCAA Amerikan Futbolu. Devam eden: L.Littler – R.Cross (PDC Dünya Dart Şampiyonasi).</desc>
-  <category lang="tr">Sport</category>
- </programme>
  <programme start="20270102040000 +0300" stop="20270102043000 +0300" channel="S.Sport.Plus.tr">
   <title lang="tr">Wake Forest – Texas Longhorns</title>
   <desc lang="tr">NCAA.</desc>
@@ -144538,54 +144301,39 @@
   <desc lang="tr">Euroleague. Aynı saatte: Panathinaikos – Valencia Basket (Euroleague). Devam eden: Leipzig – Stuttgart (Almanya Bundesliga); Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270112223000 +0300" stop="20270113003000 +0300" channel="S.Sport.Plus.tr">
+ <programme start="20270112223000 +0300" stop="20270113004500 +0300" channel="S.Sport.Plus.tr">
   <title lang="tr">Augsburg – Monchengladbach</title>
-  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga); Barcelona – Olimpia Milano (Euroleague); Virtus Bologna – Anadolu Efes (Euroleague). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101153000 +0300" stop="20270101171500 +0300" channel="S.Sport.Plus.1.tr">
-  <title lang="tr">Millwall – Wolves</title>
-  <desc lang="tr">İngiltere Championship. Aynı saatte: A.Soutar – R.Joyce (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270113200000 +0300" stop="20270113203000 +0300" channel="S.Sport.Plus.tr">
+  <title lang="tr">Beşiktaş Fuzul – Partizan</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101171500 +0300" stop="20270101180000 +0300" channel="S.Sport.Plus.1.tr">
-  <title lang="tr">G.Anderson – R.Smith</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Millwall – Wolves (İngiltere Championship).</desc>
+ <programme start="20270113203000 +0300" stop="20270113221500 +0300" channel="S.Sport.Plus.tr">
+  <title lang="tr">Elversberg – Eintracht Frankfurt</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Beşiktaş Fuzul – Partizan (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101180000 +0300" stop="20270101193000 +0300" channel="S.Sport.Plus.1.tr">
-  <title lang="tr">Wrexham – Bolton Wanderers</title>
-  <desc lang="tr">İngiltere Championship. Devam eden: G.Anderson – R.Smith (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270113221500 +0300" stop="20270113223000 +0300" channel="S.Sport.Plus.tr">
+  <title lang="tr">Olympiakos – Baskonia</title>
+  <desc lang="tr">Euroleague. Devam eden: Elversberg – Eintracht Frankfurt (Almanya Bundesliga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101193000 +0300" stop="20270101200000 +0300" channel="S.Sport.Plus.1.tr">
-  <title lang="tr">Al Nassr – Al Hilal</title>
-  <desc lang="tr">Suudi Arabistan Pro Lig. Devam eden: Wrexham – Bolton Wanderers (İngiltere Championship).</desc>
+ <programme start="20270113223000 +0300" stop="20270114003000 +0300" channel="S.Sport.Plus.tr">
+  <title lang="tr">Bayern Münih – Bayer Leverkusen</title>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Freiburg – Hamburg (Almanya Bundesliga); Union Berlin – Paderborn (Almanya Bundesliga). Devam eden: Olympiakos – Baskonia (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101200000 +0300" stop="20270101203000 +0300" channel="S.Sport.Plus.1.tr">
-  <title lang="tr">Notre Dame – Iowa</title>
-  <desc lang="tr">NCAA Amerikan Futbolu. Devam eden: Al Nassr – Al Hilal (Suudi Arabistan Pro Lig).</desc>
+ <programme start="20270114210000 +0300" stop="20270114214500 +0300" channel="S.Sport.Plus.tr">
+  <title lang="tr">Zalgiris Kaunas – Kizilyildiz</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101203000 +0300" stop="20270101223000 +0300" channel="S.Sport.Plus.1.tr">
-  <title lang="tr">Burnley – Sheffield Utd</title>
-  <desc lang="tr">İngiltere Championship. Devam eden: Al Nassr – Al Hilal (Suudi Arabistan Pro Lig); Notre Dame – Iowa (NCAA Amerikan Futbolu).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101223000 +0300" stop="20270101233000 +0300" channel="S.Sport.Plus.1.tr">
-  <title lang="tr">L.Humphries – A.Gilding</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Notre Dame – Iowa (NCAA Amerikan Futbolu).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101234500 +0300" stop="20270101235900 +0300" channel="S.Sport.Plus.1.tr">
-  <title lang="tr">L.Littler – R.Cross</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101235900 +0300" stop="20270102032900 +0300" channel="S.Sport.Plus.1.tr">
-  <title lang="tr">Georgia Bulldogs – BYU Cougars</title>
-  <desc lang="tr">NCAA Amerikan Futbolu. Devam eden: L.Littler – R.Cross (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270114214500 +0300" stop="20270115000000 +0300" channel="S.Sport.Plus.tr">
+  <title lang="tr">Hapoel Tel Aviv – Valencia Basket</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20270102040000 +0300" stop="20270102043000 +0300" channel="S.Sport.Plus.1.tr">
@@ -145008,54 +144756,39 @@
   <desc lang="tr">Euroleague. Aynı saatte: Panathinaikos – Valencia Basket (Euroleague). Devam eden: Leipzig – Stuttgart (Almanya Bundesliga); Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270112223000 +0300" stop="20270113003000 +0300" channel="S.Sport.Plus.1.tr">
+ <programme start="20270112223000 +0300" stop="20270113004500 +0300" channel="S.Sport.Plus.1.tr">
   <title lang="tr">Augsburg – Monchengladbach</title>
-  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga); Barcelona – Olimpia Milano (Euroleague); Virtus Bologna – Anadolu Efes (Euroleague). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101153000 +0300" stop="20270101171500 +0300" channel="S.Sport.Plus.2.tr">
-  <title lang="tr">Millwall – Wolves</title>
-  <desc lang="tr">İngiltere Championship. Aynı saatte: A.Soutar – R.Joyce (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270113200000 +0300" stop="20270113203000 +0300" channel="S.Sport.Plus.1.tr">
+  <title lang="tr">Beşiktaş Fuzul – Partizan</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101171500 +0300" stop="20270101180000 +0300" channel="S.Sport.Plus.2.tr">
-  <title lang="tr">G.Anderson – R.Smith</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Millwall – Wolves (İngiltere Championship).</desc>
+ <programme start="20270113203000 +0300" stop="20270113221500 +0300" channel="S.Sport.Plus.1.tr">
+  <title lang="tr">Elversberg – Eintracht Frankfurt</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Beşiktaş Fuzul – Partizan (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101180000 +0300" stop="20270101193000 +0300" channel="S.Sport.Plus.2.tr">
-  <title lang="tr">Wrexham – Bolton Wanderers</title>
-  <desc lang="tr">İngiltere Championship. Devam eden: G.Anderson – R.Smith (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270113221500 +0300" stop="20270113223000 +0300" channel="S.Sport.Plus.1.tr">
+  <title lang="tr">Olympiakos – Baskonia</title>
+  <desc lang="tr">Euroleague. Devam eden: Elversberg – Eintracht Frankfurt (Almanya Bundesliga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101193000 +0300" stop="20270101200000 +0300" channel="S.Sport.Plus.2.tr">
-  <title lang="tr">Al Nassr – Al Hilal</title>
-  <desc lang="tr">Suudi Arabistan Pro Lig. Devam eden: Wrexham – Bolton Wanderers (İngiltere Championship).</desc>
+ <programme start="20270113223000 +0300" stop="20270114003000 +0300" channel="S.Sport.Plus.1.tr">
+  <title lang="tr">Bayern Münih – Bayer Leverkusen</title>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Freiburg – Hamburg (Almanya Bundesliga); Union Berlin – Paderborn (Almanya Bundesliga). Devam eden: Olympiakos – Baskonia (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101200000 +0300" stop="20270101203000 +0300" channel="S.Sport.Plus.2.tr">
-  <title lang="tr">Notre Dame – Iowa</title>
-  <desc lang="tr">NCAA Amerikan Futbolu. Devam eden: Al Nassr – Al Hilal (Suudi Arabistan Pro Lig).</desc>
+ <programme start="20270114210000 +0300" stop="20270114214500 +0300" channel="S.Sport.Plus.1.tr">
+  <title lang="tr">Zalgiris Kaunas – Kizilyildiz</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101203000 +0300" stop="20270101223000 +0300" channel="S.Sport.Plus.2.tr">
-  <title lang="tr">Burnley – Sheffield Utd</title>
-  <desc lang="tr">İngiltere Championship. Devam eden: Al Nassr – Al Hilal (Suudi Arabistan Pro Lig); Notre Dame – Iowa (NCAA Amerikan Futbolu).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101223000 +0300" stop="20270101233000 +0300" channel="S.Sport.Plus.2.tr">
-  <title lang="tr">L.Humphries – A.Gilding</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Notre Dame – Iowa (NCAA Amerikan Futbolu).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101234500 +0300" stop="20270101235900 +0300" channel="S.Sport.Plus.2.tr">
-  <title lang="tr">L.Littler – R.Cross</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101235900 +0300" stop="20270102032900 +0300" channel="S.Sport.Plus.2.tr">
-  <title lang="tr">Georgia Bulldogs – BYU Cougars</title>
-  <desc lang="tr">NCAA Amerikan Futbolu. Devam eden: L.Littler – R.Cross (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270114214500 +0300" stop="20270115000000 +0300" channel="S.Sport.Plus.1.tr">
+  <title lang="tr">Hapoel Tel Aviv – Valencia Basket</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20270102040000 +0300" stop="20270102043000 +0300" channel="S.Sport.Plus.2.tr">
@@ -145478,54 +145211,39 @@
   <desc lang="tr">Euroleague. Aynı saatte: Panathinaikos – Valencia Basket (Euroleague). Devam eden: Leipzig – Stuttgart (Almanya Bundesliga); Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270112223000 +0300" stop="20270113003000 +0300" channel="S.Sport.Plus.2.tr">
+ <programme start="20270112223000 +0300" stop="20270113004500 +0300" channel="S.Sport.Plus.2.tr">
   <title lang="tr">Augsburg – Monchengladbach</title>
-  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga); Barcelona – Olimpia Milano (Euroleague); Virtus Bologna – Anadolu Efes (Euroleague). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101153000 +0300" stop="20270101171500 +0300" channel="S.Sport.Plus.3.tr">
-  <title lang="tr">Millwall – Wolves</title>
-  <desc lang="tr">İngiltere Championship. Aynı saatte: A.Soutar – R.Joyce (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270113200000 +0300" stop="20270113203000 +0300" channel="S.Sport.Plus.2.tr">
+  <title lang="tr">Beşiktaş Fuzul – Partizan</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101171500 +0300" stop="20270101180000 +0300" channel="S.Sport.Plus.3.tr">
-  <title lang="tr">G.Anderson – R.Smith</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Millwall – Wolves (İngiltere Championship).</desc>
+ <programme start="20270113203000 +0300" stop="20270113221500 +0300" channel="S.Sport.Plus.2.tr">
+  <title lang="tr">Elversberg – Eintracht Frankfurt</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Beşiktaş Fuzul – Partizan (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101180000 +0300" stop="20270101193000 +0300" channel="S.Sport.Plus.3.tr">
-  <title lang="tr">Wrexham – Bolton Wanderers</title>
-  <desc lang="tr">İngiltere Championship. Devam eden: G.Anderson – R.Smith (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270113221500 +0300" stop="20270113223000 +0300" channel="S.Sport.Plus.2.tr">
+  <title lang="tr">Olympiakos – Baskonia</title>
+  <desc lang="tr">Euroleague. Devam eden: Elversberg – Eintracht Frankfurt (Almanya Bundesliga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101193000 +0300" stop="20270101200000 +0300" channel="S.Sport.Plus.3.tr">
-  <title lang="tr">Al Nassr – Al Hilal</title>
-  <desc lang="tr">Suudi Arabistan Pro Lig. Devam eden: Wrexham – Bolton Wanderers (İngiltere Championship).</desc>
+ <programme start="20270113223000 +0300" stop="20270114003000 +0300" channel="S.Sport.Plus.2.tr">
+  <title lang="tr">Bayern Münih – Bayer Leverkusen</title>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Freiburg – Hamburg (Almanya Bundesliga); Union Berlin – Paderborn (Almanya Bundesliga). Devam eden: Olympiakos – Baskonia (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101200000 +0300" stop="20270101203000 +0300" channel="S.Sport.Plus.3.tr">
-  <title lang="tr">Notre Dame – Iowa</title>
-  <desc lang="tr">NCAA Amerikan Futbolu. Devam eden: Al Nassr – Al Hilal (Suudi Arabistan Pro Lig).</desc>
+ <programme start="20270114210000 +0300" stop="20270114214500 +0300" channel="S.Sport.Plus.2.tr">
+  <title lang="tr">Zalgiris Kaunas – Kizilyildiz</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101203000 +0300" stop="20270101223000 +0300" channel="S.Sport.Plus.3.tr">
-  <title lang="tr">Burnley – Sheffield Utd</title>
-  <desc lang="tr">İngiltere Championship. Devam eden: Al Nassr – Al Hilal (Suudi Arabistan Pro Lig); Notre Dame – Iowa (NCAA Amerikan Futbolu).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101223000 +0300" stop="20270101233000 +0300" channel="S.Sport.Plus.3.tr">
-  <title lang="tr">L.Humphries – A.Gilding</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Notre Dame – Iowa (NCAA Amerikan Futbolu).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101234500 +0300" stop="20270101235900 +0300" channel="S.Sport.Plus.3.tr">
-  <title lang="tr">L.Littler – R.Cross</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101235900 +0300" stop="20270102032900 +0300" channel="S.Sport.Plus.3.tr">
-  <title lang="tr">Georgia Bulldogs – BYU Cougars</title>
-  <desc lang="tr">NCAA Amerikan Futbolu. Devam eden: L.Littler – R.Cross (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270114214500 +0300" stop="20270115000000 +0300" channel="S.Sport.Plus.2.tr">
+  <title lang="tr">Hapoel Tel Aviv – Valencia Basket</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20270102040000 +0300" stop="20270102043000 +0300" channel="S.Sport.Plus.3.tr">
@@ -145948,54 +145666,39 @@
   <desc lang="tr">Euroleague. Aynı saatte: Panathinaikos – Valencia Basket (Euroleague). Devam eden: Leipzig – Stuttgart (Almanya Bundesliga); Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270112223000 +0300" stop="20270113003000 +0300" channel="S.Sport.Plus.3.tr">
+ <programme start="20270112223000 +0300" stop="20270113004500 +0300" channel="S.Sport.Plus.3.tr">
   <title lang="tr">Augsburg – Monchengladbach</title>
-  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga); Barcelona – Olimpia Milano (Euroleague); Virtus Bologna – Anadolu Efes (Euroleague). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101153000 +0300" stop="20270101171500 +0300" channel="S.Sport.Plus.4.tr">
-  <title lang="tr">Millwall – Wolves</title>
-  <desc lang="tr">İngiltere Championship. Aynı saatte: A.Soutar – R.Joyce (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270113200000 +0300" stop="20270113203000 +0300" channel="S.Sport.Plus.3.tr">
+  <title lang="tr">Beşiktaş Fuzul – Partizan</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101171500 +0300" stop="20270101180000 +0300" channel="S.Sport.Plus.4.tr">
-  <title lang="tr">G.Anderson – R.Smith</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Millwall – Wolves (İngiltere Championship).</desc>
+ <programme start="20270113203000 +0300" stop="20270113221500 +0300" channel="S.Sport.Plus.3.tr">
+  <title lang="tr">Elversberg – Eintracht Frankfurt</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Beşiktaş Fuzul – Partizan (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101180000 +0300" stop="20270101193000 +0300" channel="S.Sport.Plus.4.tr">
-  <title lang="tr">Wrexham – Bolton Wanderers</title>
-  <desc lang="tr">İngiltere Championship. Devam eden: G.Anderson – R.Smith (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270113221500 +0300" stop="20270113223000 +0300" channel="S.Sport.Plus.3.tr">
+  <title lang="tr">Olympiakos – Baskonia</title>
+  <desc lang="tr">Euroleague. Devam eden: Elversberg – Eintracht Frankfurt (Almanya Bundesliga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101193000 +0300" stop="20270101200000 +0300" channel="S.Sport.Plus.4.tr">
-  <title lang="tr">Al Nassr – Al Hilal</title>
-  <desc lang="tr">Suudi Arabistan Pro Lig. Devam eden: Wrexham – Bolton Wanderers (İngiltere Championship).</desc>
+ <programme start="20270113223000 +0300" stop="20270114003000 +0300" channel="S.Sport.Plus.3.tr">
+  <title lang="tr">Bayern Münih – Bayer Leverkusen</title>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Freiburg – Hamburg (Almanya Bundesliga); Union Berlin – Paderborn (Almanya Bundesliga). Devam eden: Olympiakos – Baskonia (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101200000 +0300" stop="20270101203000 +0300" channel="S.Sport.Plus.4.tr">
-  <title lang="tr">Notre Dame – Iowa</title>
-  <desc lang="tr">NCAA Amerikan Futbolu. Devam eden: Al Nassr – Al Hilal (Suudi Arabistan Pro Lig).</desc>
+ <programme start="20270114210000 +0300" stop="20270114214500 +0300" channel="S.Sport.Plus.3.tr">
+  <title lang="tr">Zalgiris Kaunas – Kizilyildiz</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101203000 +0300" stop="20270101223000 +0300" channel="S.Sport.Plus.4.tr">
-  <title lang="tr">Burnley – Sheffield Utd</title>
-  <desc lang="tr">İngiltere Championship. Devam eden: Al Nassr – Al Hilal (Suudi Arabistan Pro Lig); Notre Dame – Iowa (NCAA Amerikan Futbolu).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101223000 +0300" stop="20270101233000 +0300" channel="S.Sport.Plus.4.tr">
-  <title lang="tr">L.Humphries – A.Gilding</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Notre Dame – Iowa (NCAA Amerikan Futbolu).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101234500 +0300" stop="20270101235900 +0300" channel="S.Sport.Plus.4.tr">
-  <title lang="tr">L.Littler – R.Cross</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101235900 +0300" stop="20270102032900 +0300" channel="S.Sport.Plus.4.tr">
-  <title lang="tr">Georgia Bulldogs – BYU Cougars</title>
-  <desc lang="tr">NCAA Amerikan Futbolu. Devam eden: L.Littler – R.Cross (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270114214500 +0300" stop="20270115000000 +0300" channel="S.Sport.Plus.3.tr">
+  <title lang="tr">Hapoel Tel Aviv – Valencia Basket</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20270102040000 +0300" stop="20270102043000 +0300" channel="S.Sport.Plus.4.tr">
@@ -146418,54 +146121,39 @@
   <desc lang="tr">Euroleague. Aynı saatte: Panathinaikos – Valencia Basket (Euroleague). Devam eden: Leipzig – Stuttgart (Almanya Bundesliga); Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270112223000 +0300" stop="20270113003000 +0300" channel="S.Sport.Plus.4.tr">
+ <programme start="20270112223000 +0300" stop="20270113004500 +0300" channel="S.Sport.Plus.4.tr">
   <title lang="tr">Augsburg – Monchengladbach</title>
-  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga); Barcelona – Olimpia Milano (Euroleague); Virtus Bologna – Anadolu Efes (Euroleague). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101153000 +0300" stop="20270101171500 +0300" channel="S.Sport.Plus.5.tr">
-  <title lang="tr">Millwall – Wolves</title>
-  <desc lang="tr">İngiltere Championship. Aynı saatte: A.Soutar – R.Joyce (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270113200000 +0300" stop="20270113203000 +0300" channel="S.Sport.Plus.4.tr">
+  <title lang="tr">Beşiktaş Fuzul – Partizan</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101171500 +0300" stop="20270101180000 +0300" channel="S.Sport.Plus.5.tr">
-  <title lang="tr">G.Anderson – R.Smith</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Millwall – Wolves (İngiltere Championship).</desc>
+ <programme start="20270113203000 +0300" stop="20270113221500 +0300" channel="S.Sport.Plus.4.tr">
+  <title lang="tr">Elversberg – Eintracht Frankfurt</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Beşiktaş Fuzul – Partizan (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101180000 +0300" stop="20270101193000 +0300" channel="S.Sport.Plus.5.tr">
-  <title lang="tr">Wrexham – Bolton Wanderers</title>
-  <desc lang="tr">İngiltere Championship. Devam eden: G.Anderson – R.Smith (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270113221500 +0300" stop="20270113223000 +0300" channel="S.Sport.Plus.4.tr">
+  <title lang="tr">Olympiakos – Baskonia</title>
+  <desc lang="tr">Euroleague. Devam eden: Elversberg – Eintracht Frankfurt (Almanya Bundesliga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101193000 +0300" stop="20270101200000 +0300" channel="S.Sport.Plus.5.tr">
-  <title lang="tr">Al Nassr – Al Hilal</title>
-  <desc lang="tr">Suudi Arabistan Pro Lig. Devam eden: Wrexham – Bolton Wanderers (İngiltere Championship).</desc>
+ <programme start="20270113223000 +0300" stop="20270114003000 +0300" channel="S.Sport.Plus.4.tr">
+  <title lang="tr">Bayern Münih – Bayer Leverkusen</title>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Freiburg – Hamburg (Almanya Bundesliga); Union Berlin – Paderborn (Almanya Bundesliga). Devam eden: Olympiakos – Baskonia (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101200000 +0300" stop="20270101203000 +0300" channel="S.Sport.Plus.5.tr">
-  <title lang="tr">Notre Dame – Iowa</title>
-  <desc lang="tr">NCAA Amerikan Futbolu. Devam eden: Al Nassr – Al Hilal (Suudi Arabistan Pro Lig).</desc>
+ <programme start="20270114210000 +0300" stop="20270114214500 +0300" channel="S.Sport.Plus.4.tr">
+  <title lang="tr">Zalgiris Kaunas – Kizilyildiz</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101203000 +0300" stop="20270101223000 +0300" channel="S.Sport.Plus.5.tr">
-  <title lang="tr">Burnley – Sheffield Utd</title>
-  <desc lang="tr">İngiltere Championship. Devam eden: Al Nassr – Al Hilal (Suudi Arabistan Pro Lig); Notre Dame – Iowa (NCAA Amerikan Futbolu).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101223000 +0300" stop="20270101233000 +0300" channel="S.Sport.Plus.5.tr">
-  <title lang="tr">L.Humphries – A.Gilding</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Notre Dame – Iowa (NCAA Amerikan Futbolu).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101234500 +0300" stop="20270101235900 +0300" channel="S.Sport.Plus.5.tr">
-  <title lang="tr">L.Littler – R.Cross</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101235900 +0300" stop="20270102032900 +0300" channel="S.Sport.Plus.5.tr">
-  <title lang="tr">Georgia Bulldogs – BYU Cougars</title>
-  <desc lang="tr">NCAA Amerikan Futbolu. Devam eden: L.Littler – R.Cross (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270114214500 +0300" stop="20270115000000 +0300" channel="S.Sport.Plus.4.tr">
+  <title lang="tr">Hapoel Tel Aviv – Valencia Basket</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20270102040000 +0300" stop="20270102043000 +0300" channel="S.Sport.Plus.5.tr">
@@ -146888,54 +146576,39 @@
   <desc lang="tr">Euroleague. Aynı saatte: Panathinaikos – Valencia Basket (Euroleague). Devam eden: Leipzig – Stuttgart (Almanya Bundesliga); Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270112223000 +0300" stop="20270113003000 +0300" channel="S.Sport.Plus.5.tr">
+ <programme start="20270112223000 +0300" stop="20270113004500 +0300" channel="S.Sport.Plus.5.tr">
   <title lang="tr">Augsburg – Monchengladbach</title>
-  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga); Barcelona – Olimpia Milano (Euroleague); Virtus Bologna – Anadolu Efes (Euroleague). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101153000 +0300" stop="20270101171500 +0300" channel="S.Sport.Plus.6.tr">
-  <title lang="tr">Millwall – Wolves</title>
-  <desc lang="tr">İngiltere Championship. Aynı saatte: A.Soutar – R.Joyce (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270113200000 +0300" stop="20270113203000 +0300" channel="S.Sport.Plus.5.tr">
+  <title lang="tr">Beşiktaş Fuzul – Partizan</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101171500 +0300" stop="20270101180000 +0300" channel="S.Sport.Plus.6.tr">
-  <title lang="tr">G.Anderson – R.Smith</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Millwall – Wolves (İngiltere Championship).</desc>
+ <programme start="20270113203000 +0300" stop="20270113221500 +0300" channel="S.Sport.Plus.5.tr">
+  <title lang="tr">Elversberg – Eintracht Frankfurt</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Beşiktaş Fuzul – Partizan (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101180000 +0300" stop="20270101193000 +0300" channel="S.Sport.Plus.6.tr">
-  <title lang="tr">Wrexham – Bolton Wanderers</title>
-  <desc lang="tr">İngiltere Championship. Devam eden: G.Anderson – R.Smith (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270113221500 +0300" stop="20270113223000 +0300" channel="S.Sport.Plus.5.tr">
+  <title lang="tr">Olympiakos – Baskonia</title>
+  <desc lang="tr">Euroleague. Devam eden: Elversberg – Eintracht Frankfurt (Almanya Bundesliga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101193000 +0300" stop="20270101200000 +0300" channel="S.Sport.Plus.6.tr">
-  <title lang="tr">Al Nassr – Al Hilal</title>
-  <desc lang="tr">Suudi Arabistan Pro Lig. Devam eden: Wrexham – Bolton Wanderers (İngiltere Championship).</desc>
+ <programme start="20270113223000 +0300" stop="20270114003000 +0300" channel="S.Sport.Plus.5.tr">
+  <title lang="tr">Bayern Münih – Bayer Leverkusen</title>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Freiburg – Hamburg (Almanya Bundesliga); Union Berlin – Paderborn (Almanya Bundesliga). Devam eden: Olympiakos – Baskonia (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101200000 +0300" stop="20270101203000 +0300" channel="S.Sport.Plus.6.tr">
-  <title lang="tr">Notre Dame – Iowa</title>
-  <desc lang="tr">NCAA Amerikan Futbolu. Devam eden: Al Nassr – Al Hilal (Suudi Arabistan Pro Lig).</desc>
+ <programme start="20270114210000 +0300" stop="20270114214500 +0300" channel="S.Sport.Plus.5.tr">
+  <title lang="tr">Zalgiris Kaunas – Kizilyildiz</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101203000 +0300" stop="20270101223000 +0300" channel="S.Sport.Plus.6.tr">
-  <title lang="tr">Burnley – Sheffield Utd</title>
-  <desc lang="tr">İngiltere Championship. Devam eden: Al Nassr – Al Hilal (Suudi Arabistan Pro Lig); Notre Dame – Iowa (NCAA Amerikan Futbolu).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101223000 +0300" stop="20270101233000 +0300" channel="S.Sport.Plus.6.tr">
-  <title lang="tr">L.Humphries – A.Gilding</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Notre Dame – Iowa (NCAA Amerikan Futbolu).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101234500 +0300" stop="20270101235900 +0300" channel="S.Sport.Plus.6.tr">
-  <title lang="tr">L.Littler – R.Cross</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101235900 +0300" stop="20270102032900 +0300" channel="S.Sport.Plus.6.tr">
-  <title lang="tr">Georgia Bulldogs – BYU Cougars</title>
-  <desc lang="tr">NCAA Amerikan Futbolu. Devam eden: L.Littler – R.Cross (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270114214500 +0300" stop="20270115000000 +0300" channel="S.Sport.Plus.5.tr">
+  <title lang="tr">Hapoel Tel Aviv – Valencia Basket</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20270102040000 +0300" stop="20270102043000 +0300" channel="S.Sport.Plus.6.tr">
@@ -147358,54 +147031,39 @@
   <desc lang="tr">Euroleague. Aynı saatte: Panathinaikos – Valencia Basket (Euroleague). Devam eden: Leipzig – Stuttgart (Almanya Bundesliga); Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270112223000 +0300" stop="20270113003000 +0300" channel="S.Sport.Plus.6.tr">
+ <programme start="20270112223000 +0300" stop="20270113004500 +0300" channel="S.Sport.Plus.6.tr">
   <title lang="tr">Augsburg – Monchengladbach</title>
-  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga); Barcelona – Olimpia Milano (Euroleague); Virtus Bologna – Anadolu Efes (Euroleague). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101153000 +0300" stop="20270101171500 +0300" channel="S.Sport.Plus.7.tr">
-  <title lang="tr">Millwall – Wolves</title>
-  <desc lang="tr">İngiltere Championship. Aynı saatte: A.Soutar – R.Joyce (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270113200000 +0300" stop="20270113203000 +0300" channel="S.Sport.Plus.6.tr">
+  <title lang="tr">Beşiktaş Fuzul – Partizan</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101171500 +0300" stop="20270101180000 +0300" channel="S.Sport.Plus.7.tr">
-  <title lang="tr">G.Anderson – R.Smith</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Millwall – Wolves (İngiltere Championship).</desc>
+ <programme start="20270113203000 +0300" stop="20270113221500 +0300" channel="S.Sport.Plus.6.tr">
+  <title lang="tr">Elversberg – Eintracht Frankfurt</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Beşiktaş Fuzul – Partizan (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101180000 +0300" stop="20270101193000 +0300" channel="S.Sport.Plus.7.tr">
-  <title lang="tr">Wrexham – Bolton Wanderers</title>
-  <desc lang="tr">İngiltere Championship. Devam eden: G.Anderson – R.Smith (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270113221500 +0300" stop="20270113223000 +0300" channel="S.Sport.Plus.6.tr">
+  <title lang="tr">Olympiakos – Baskonia</title>
+  <desc lang="tr">Euroleague. Devam eden: Elversberg – Eintracht Frankfurt (Almanya Bundesliga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101193000 +0300" stop="20270101200000 +0300" channel="S.Sport.Plus.7.tr">
-  <title lang="tr">Al Nassr – Al Hilal</title>
-  <desc lang="tr">Suudi Arabistan Pro Lig. Devam eden: Wrexham – Bolton Wanderers (İngiltere Championship).</desc>
+ <programme start="20270113223000 +0300" stop="20270114003000 +0300" channel="S.Sport.Plus.6.tr">
+  <title lang="tr">Bayern Münih – Bayer Leverkusen</title>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Freiburg – Hamburg (Almanya Bundesliga); Union Berlin – Paderborn (Almanya Bundesliga). Devam eden: Olympiakos – Baskonia (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101200000 +0300" stop="20270101203000 +0300" channel="S.Sport.Plus.7.tr">
-  <title lang="tr">Notre Dame – Iowa</title>
-  <desc lang="tr">NCAA Amerikan Futbolu. Devam eden: Al Nassr – Al Hilal (Suudi Arabistan Pro Lig).</desc>
+ <programme start="20270114210000 +0300" stop="20270114214500 +0300" channel="S.Sport.Plus.6.tr">
+  <title lang="tr">Zalgiris Kaunas – Kizilyildiz</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101203000 +0300" stop="20270101223000 +0300" channel="S.Sport.Plus.7.tr">
-  <title lang="tr">Burnley – Sheffield Utd</title>
-  <desc lang="tr">İngiltere Championship. Devam eden: Al Nassr – Al Hilal (Suudi Arabistan Pro Lig); Notre Dame – Iowa (NCAA Amerikan Futbolu).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101223000 +0300" stop="20270101233000 +0300" channel="S.Sport.Plus.7.tr">
-  <title lang="tr">L.Humphries – A.Gilding</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Notre Dame – Iowa (NCAA Amerikan Futbolu).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101234500 +0300" stop="20270101235900 +0300" channel="S.Sport.Plus.7.tr">
-  <title lang="tr">L.Littler – R.Cross</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101235900 +0300" stop="20270102032900 +0300" channel="S.Sport.Plus.7.tr">
-  <title lang="tr">Georgia Bulldogs – BYU Cougars</title>
-  <desc lang="tr">NCAA Amerikan Futbolu. Devam eden: L.Littler – R.Cross (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270114214500 +0300" stop="20270115000000 +0300" channel="S.Sport.Plus.6.tr">
+  <title lang="tr">Hapoel Tel Aviv – Valencia Basket</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20270102040000 +0300" stop="20270102043000 +0300" channel="S.Sport.Plus.7.tr">
@@ -147828,54 +147486,39 @@
   <desc lang="tr">Euroleague. Aynı saatte: Panathinaikos – Valencia Basket (Euroleague). Devam eden: Leipzig – Stuttgart (Almanya Bundesliga); Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270112223000 +0300" stop="20270113003000 +0300" channel="S.Sport.Plus.7.tr">
+ <programme start="20270112223000 +0300" stop="20270113004500 +0300" channel="S.Sport.Plus.7.tr">
   <title lang="tr">Augsburg – Monchengladbach</title>
-  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga); Barcelona – Olimpia Milano (Euroleague); Virtus Bologna – Anadolu Efes (Euroleague). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101153000 +0300" stop="20270101171500 +0300" channel="S.Sport.Plus.8.tr">
-  <title lang="tr">Millwall – Wolves</title>
-  <desc lang="tr">İngiltere Championship. Aynı saatte: A.Soutar – R.Joyce (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270113200000 +0300" stop="20270113203000 +0300" channel="S.Sport.Plus.7.tr">
+  <title lang="tr">Beşiktaş Fuzul – Partizan</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101171500 +0300" stop="20270101180000 +0300" channel="S.Sport.Plus.8.tr">
-  <title lang="tr">G.Anderson – R.Smith</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Millwall – Wolves (İngiltere Championship).</desc>
+ <programme start="20270113203000 +0300" stop="20270113221500 +0300" channel="S.Sport.Plus.7.tr">
+  <title lang="tr">Elversberg – Eintracht Frankfurt</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Beşiktaş Fuzul – Partizan (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101180000 +0300" stop="20270101193000 +0300" channel="S.Sport.Plus.8.tr">
-  <title lang="tr">Wrexham – Bolton Wanderers</title>
-  <desc lang="tr">İngiltere Championship. Devam eden: G.Anderson – R.Smith (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270113221500 +0300" stop="20270113223000 +0300" channel="S.Sport.Plus.7.tr">
+  <title lang="tr">Olympiakos – Baskonia</title>
+  <desc lang="tr">Euroleague. Devam eden: Elversberg – Eintracht Frankfurt (Almanya Bundesliga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101193000 +0300" stop="20270101200000 +0300" channel="S.Sport.Plus.8.tr">
-  <title lang="tr">Al Nassr – Al Hilal</title>
-  <desc lang="tr">Suudi Arabistan Pro Lig. Devam eden: Wrexham – Bolton Wanderers (İngiltere Championship).</desc>
+ <programme start="20270113223000 +0300" stop="20270114003000 +0300" channel="S.Sport.Plus.7.tr">
+  <title lang="tr">Bayern Münih – Bayer Leverkusen</title>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Freiburg – Hamburg (Almanya Bundesliga); Union Berlin – Paderborn (Almanya Bundesliga). Devam eden: Olympiakos – Baskonia (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101200000 +0300" stop="20270101203000 +0300" channel="S.Sport.Plus.8.tr">
-  <title lang="tr">Notre Dame – Iowa</title>
-  <desc lang="tr">NCAA Amerikan Futbolu. Devam eden: Al Nassr – Al Hilal (Suudi Arabistan Pro Lig).</desc>
+ <programme start="20270114210000 +0300" stop="20270114214500 +0300" channel="S.Sport.Plus.7.tr">
+  <title lang="tr">Zalgiris Kaunas – Kizilyildiz</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101203000 +0300" stop="20270101223000 +0300" channel="S.Sport.Plus.8.tr">
-  <title lang="tr">Burnley – Sheffield Utd</title>
-  <desc lang="tr">İngiltere Championship. Devam eden: Al Nassr – Al Hilal (Suudi Arabistan Pro Lig); Notre Dame – Iowa (NCAA Amerikan Futbolu).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101223000 +0300" stop="20270101233000 +0300" channel="S.Sport.Plus.8.tr">
-  <title lang="tr">L.Humphries – A.Gilding</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Notre Dame – Iowa (NCAA Amerikan Futbolu).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101234500 +0300" stop="20270101235900 +0300" channel="S.Sport.Plus.8.tr">
-  <title lang="tr">L.Littler – R.Cross</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101235900 +0300" stop="20270102032900 +0300" channel="S.Sport.Plus.8.tr">
-  <title lang="tr">Georgia Bulldogs – BYU Cougars</title>
-  <desc lang="tr">NCAA Amerikan Futbolu. Devam eden: L.Littler – R.Cross (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270114214500 +0300" stop="20270115000000 +0300" channel="S.Sport.Plus.7.tr">
+  <title lang="tr">Hapoel Tel Aviv – Valencia Basket</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20270102040000 +0300" stop="20270102043000 +0300" channel="S.Sport.Plus.8.tr">
@@ -148298,54 +147941,39 @@
   <desc lang="tr">Euroleague. Aynı saatte: Panathinaikos – Valencia Basket (Euroleague). Devam eden: Leipzig – Stuttgart (Almanya Bundesliga); Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270112223000 +0300" stop="20270113003000 +0300" channel="S.Sport.Plus.8.tr">
+ <programme start="20270112223000 +0300" stop="20270113004500 +0300" channel="S.Sport.Plus.8.tr">
   <title lang="tr">Augsburg – Monchengladbach</title>
-  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga); Barcelona – Olimpia Milano (Euroleague); Virtus Bologna – Anadolu Efes (Euroleague). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101153000 +0300" stop="20270101171500 +0300" channel="S.Sport.Plus.9.tr">
-  <title lang="tr">Millwall – Wolves</title>
-  <desc lang="tr">İngiltere Championship. Aynı saatte: A.Soutar – R.Joyce (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270113200000 +0300" stop="20270113203000 +0300" channel="S.Sport.Plus.8.tr">
+  <title lang="tr">Beşiktaş Fuzul – Partizan</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101171500 +0300" stop="20270101180000 +0300" channel="S.Sport.Plus.9.tr">
-  <title lang="tr">G.Anderson – R.Smith</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Millwall – Wolves (İngiltere Championship).</desc>
+ <programme start="20270113203000 +0300" stop="20270113221500 +0300" channel="S.Sport.Plus.8.tr">
+  <title lang="tr">Elversberg – Eintracht Frankfurt</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Beşiktaş Fuzul – Partizan (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101180000 +0300" stop="20270101193000 +0300" channel="S.Sport.Plus.9.tr">
-  <title lang="tr">Wrexham – Bolton Wanderers</title>
-  <desc lang="tr">İngiltere Championship. Devam eden: G.Anderson – R.Smith (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270113221500 +0300" stop="20270113223000 +0300" channel="S.Sport.Plus.8.tr">
+  <title lang="tr">Olympiakos – Baskonia</title>
+  <desc lang="tr">Euroleague. Devam eden: Elversberg – Eintracht Frankfurt (Almanya Bundesliga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101193000 +0300" stop="20270101200000 +0300" channel="S.Sport.Plus.9.tr">
-  <title lang="tr">Al Nassr – Al Hilal</title>
-  <desc lang="tr">Suudi Arabistan Pro Lig. Devam eden: Wrexham – Bolton Wanderers (İngiltere Championship).</desc>
+ <programme start="20270113223000 +0300" stop="20270114003000 +0300" channel="S.Sport.Plus.8.tr">
+  <title lang="tr">Bayern Münih – Bayer Leverkusen</title>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Freiburg – Hamburg (Almanya Bundesliga); Union Berlin – Paderborn (Almanya Bundesliga). Devam eden: Olympiakos – Baskonia (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101200000 +0300" stop="20270101203000 +0300" channel="S.Sport.Plus.9.tr">
-  <title lang="tr">Notre Dame – Iowa</title>
-  <desc lang="tr">NCAA Amerikan Futbolu. Devam eden: Al Nassr – Al Hilal (Suudi Arabistan Pro Lig).</desc>
+ <programme start="20270114210000 +0300" stop="20270114214500 +0300" channel="S.Sport.Plus.8.tr">
+  <title lang="tr">Zalgiris Kaunas – Kizilyildiz</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101203000 +0300" stop="20270101223000 +0300" channel="S.Sport.Plus.9.tr">
-  <title lang="tr">Burnley – Sheffield Utd</title>
-  <desc lang="tr">İngiltere Championship. Devam eden: Al Nassr – Al Hilal (Suudi Arabistan Pro Lig); Notre Dame – Iowa (NCAA Amerikan Futbolu).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101223000 +0300" stop="20270101233000 +0300" channel="S.Sport.Plus.9.tr">
-  <title lang="tr">L.Humphries – A.Gilding</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Notre Dame – Iowa (NCAA Amerikan Futbolu).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101234500 +0300" stop="20270101235900 +0300" channel="S.Sport.Plus.9.tr">
-  <title lang="tr">L.Littler – R.Cross</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101235900 +0300" stop="20270102032900 +0300" channel="S.Sport.Plus.9.tr">
-  <title lang="tr">Georgia Bulldogs – BYU Cougars</title>
-  <desc lang="tr">NCAA Amerikan Futbolu. Devam eden: L.Littler – R.Cross (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270114214500 +0300" stop="20270115000000 +0300" channel="S.Sport.Plus.8.tr">
+  <title lang="tr">Hapoel Tel Aviv – Valencia Basket</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20270102040000 +0300" stop="20270102043000 +0300" channel="S.Sport.Plus.9.tr">
@@ -148768,54 +148396,39 @@
   <desc lang="tr">Euroleague. Aynı saatte: Panathinaikos – Valencia Basket (Euroleague). Devam eden: Leipzig – Stuttgart (Almanya Bundesliga); Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270112223000 +0300" stop="20270113003000 +0300" channel="S.Sport.Plus.9.tr">
+ <programme start="20270112223000 +0300" stop="20270113004500 +0300" channel="S.Sport.Plus.9.tr">
   <title lang="tr">Augsburg – Monchengladbach</title>
-  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga); Barcelona – Olimpia Milano (Euroleague); Virtus Bologna – Anadolu Efes (Euroleague). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101153000 +0300" stop="20270101171500 +0300" channel="S.Sport.Plus.10.tr">
-  <title lang="tr">Millwall – Wolves</title>
-  <desc lang="tr">İngiltere Championship. Aynı saatte: A.Soutar – R.Joyce (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270113200000 +0300" stop="20270113203000 +0300" channel="S.Sport.Plus.9.tr">
+  <title lang="tr">Beşiktaş Fuzul – Partizan</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101171500 +0300" stop="20270101180000 +0300" channel="S.Sport.Plus.10.tr">
-  <title lang="tr">G.Anderson – R.Smith</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Millwall – Wolves (İngiltere Championship).</desc>
+ <programme start="20270113203000 +0300" stop="20270113221500 +0300" channel="S.Sport.Plus.9.tr">
+  <title lang="tr">Elversberg – Eintracht Frankfurt</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Beşiktaş Fuzul – Partizan (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101180000 +0300" stop="20270101193000 +0300" channel="S.Sport.Plus.10.tr">
-  <title lang="tr">Wrexham – Bolton Wanderers</title>
-  <desc lang="tr">İngiltere Championship. Devam eden: G.Anderson – R.Smith (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270113221500 +0300" stop="20270113223000 +0300" channel="S.Sport.Plus.9.tr">
+  <title lang="tr">Olympiakos – Baskonia</title>
+  <desc lang="tr">Euroleague. Devam eden: Elversberg – Eintracht Frankfurt (Almanya Bundesliga).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101193000 +0300" stop="20270101200000 +0300" channel="S.Sport.Plus.10.tr">
-  <title lang="tr">Al Nassr – Al Hilal</title>
-  <desc lang="tr">Suudi Arabistan Pro Lig. Devam eden: Wrexham – Bolton Wanderers (İngiltere Championship).</desc>
+ <programme start="20270113223000 +0300" stop="20270114003000 +0300" channel="S.Sport.Plus.9.tr">
+  <title lang="tr">Bayern Münih – Bayer Leverkusen</title>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Freiburg – Hamburg (Almanya Bundesliga); Union Berlin – Paderborn (Almanya Bundesliga). Devam eden: Olympiakos – Baskonia (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101200000 +0300" stop="20270101203000 +0300" channel="S.Sport.Plus.10.tr">
-  <title lang="tr">Notre Dame – Iowa</title>
-  <desc lang="tr">NCAA Amerikan Futbolu. Devam eden: Al Nassr – Al Hilal (Suudi Arabistan Pro Lig).</desc>
+ <programme start="20270114210000 +0300" stop="20270114214500 +0300" channel="S.Sport.Plus.9.tr">
+  <title lang="tr">Zalgiris Kaunas – Kizilyildiz</title>
+  <desc lang="tr">Euroleague.</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270101203000 +0300" stop="20270101223000 +0300" channel="S.Sport.Plus.10.tr">
-  <title lang="tr">Burnley – Sheffield Utd</title>
-  <desc lang="tr">İngiltere Championship. Devam eden: Al Nassr – Al Hilal (Suudi Arabistan Pro Lig); Notre Dame – Iowa (NCAA Amerikan Futbolu).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101223000 +0300" stop="20270101233000 +0300" channel="S.Sport.Plus.10.tr">
-  <title lang="tr">L.Humphries – A.Gilding</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi. Devam eden: Notre Dame – Iowa (NCAA Amerikan Futbolu).</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101234500 +0300" stop="20270101235900 +0300" channel="S.Sport.Plus.10.tr">
-  <title lang="tr">L.Littler – R.Cross</title>
-  <desc lang="tr">PDC Dünya Dart Şampiyonasi.</desc>
-  <category lang="tr">Sport</category>
- </programme>
- <programme start="20270101235900 +0300" stop="20270102032900 +0300" channel="S.Sport.Plus.10.tr">
-  <title lang="tr">Georgia Bulldogs – BYU Cougars</title>
-  <desc lang="tr">NCAA Amerikan Futbolu. Devam eden: L.Littler – R.Cross (PDC Dünya Dart Şampiyonasi).</desc>
+ <programme start="20270114214500 +0300" stop="20270115000000 +0300" channel="S.Sport.Plus.9.tr">
+  <title lang="tr">Hapoel Tel Aviv – Valencia Basket</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20270102040000 +0300" stop="20270102043000 +0300" channel="S.Sport.Plus.10.tr">
@@ -149238,9 +148851,39 @@
   <desc lang="tr">Euroleague. Aynı saatte: Panathinaikos – Valencia Basket (Euroleague). Devam eden: Leipzig – Stuttgart (Almanya Bundesliga); Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
- <programme start="20270112223000 +0300" stop="20270113003000 +0300" channel="S.Sport.Plus.10.tr">
+ <programme start="20270112223000 +0300" stop="20270113004500 +0300" channel="S.Sport.Plus.10.tr">
   <title lang="tr">Augsburg – Monchengladbach</title>
-  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Köln – Borussia Dortmund (Almanya Bundesliga); Mainz – Hoffenheim (Almanya Bundesliga); Barcelona – Olimpia Milano (Euroleague); Virtus Bologna – Anadolu Efes (Euroleague). Devam eden: Kizilyildiz – Real Madrid (Euroleague); Asvel Villeurbanne – Zalgiris Kaunas (Euroleague); Maccabi Fox – Bayern Münih (Euroleague); Panathinaikos – Valencia Basket (Euroleague).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270113200000 +0300" stop="20270113203000 +0300" channel="S.Sport.Plus.10.tr">
+  <title lang="tr">Beşiktaş Fuzul – Partizan</title>
+  <desc lang="tr">Euroleague.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270113203000 +0300" stop="20270113221500 +0300" channel="S.Sport.Plus.10.tr">
+  <title lang="tr">Elversberg – Eintracht Frankfurt</title>
+  <desc lang="tr">Almanya Bundesliga. Devam eden: Beşiktaş Fuzul – Partizan (Euroleague).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270113221500 +0300" stop="20270113223000 +0300" channel="S.Sport.Plus.10.tr">
+  <title lang="tr">Olympiakos – Baskonia</title>
+  <desc lang="tr">Euroleague. Devam eden: Elversberg – Eintracht Frankfurt (Almanya Bundesliga).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270113223000 +0300" stop="20270114003000 +0300" channel="S.Sport.Plus.10.tr">
+  <title lang="tr">Bayern Münih – Bayer Leverkusen</title>
+  <desc lang="tr">Almanya Bundesliga. Aynı saatte: Freiburg – Hamburg (Almanya Bundesliga); Union Berlin – Paderborn (Almanya Bundesliga). Devam eden: Olympiakos – Baskonia (Euroleague).</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270114210000 +0300" stop="20270114214500 +0300" channel="S.Sport.Plus.10.tr">
+  <title lang="tr">Zalgiris Kaunas – Kizilyildiz</title>
+  <desc lang="tr">Euroleague.</desc>
+  <category lang="tr">Sport</category>
+ </programme>
+ <programme start="20270114214500 +0300" stop="20270115000000 +0300" channel="S.Sport.Plus.10.tr">
+  <title lang="tr">Hapoel Tel Aviv – Valencia Basket</title>
+  <desc lang="tr">Euroleague. Devam eden: Zalgiris Kaunas – Kizilyildiz (Euroleague).</desc>
   <category lang="tr">Sport</category>
  </programme>
  <programme start="20270101040000 +0300" stop="20270101050000 +0300" channel="idman">

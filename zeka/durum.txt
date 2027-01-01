@@ -1,49 +1,49 @@
-Son calisma (UTC): 2027-01-01 07:34
+Son calisma (UTC): 2027-01-01 16:54
 Model: claude-sonnet-5-6 (surum 4)
 
 Kaynaklar:
-  [okundu]    epgshare01.online/epg_ripper_AU1.xml.gz                3 kanal   141 satir
-  [okundu]    free-epg.de/au.xml.gz                                  3 kanal   141 satir
-  [okundu]    epgshare01.online/epg_ripper_CA2.xml.gz                1 kanal    48 satir
-  [okundu]    free-epg.de/ca.xml.gz                                  1 kanal    49 satir
-  [okundu]    free-epg.de/de.xml.gz                                 14 kanal   374 satir
-  [okundu]    epgshare01.online/epg_ripper_DE1.xml.gz               14 kanal   374 satir
-  [okundu]    epgshare01.online/epg_ripper_FR1.xml.gz                6 kanal    45 satir
-  [okundu]    xmltvfr.fr/xmltv_fr.xml.gz                            10 kanal   122 satir
-  [okundu]    epgshare01.online/epg_ripper_IT1.xml.gz               18 kanal   613 satir
-  [okundu]    free-epg.de/it.xml.gz                                 18 kanal   587 satir
-  [okundu]    www.open-epg.com/italy.xml.gz                          2 kanal    27 satir
-  [okundu]    al7omed.github.io/guide.xml                           16 kanal   612 satir
-  [okundu]    www.open-epg.com/qatar.xml.gz                         16 kanal   346 satir
-  [okundu]    epgshare01.online/epg_ripper_US2.xml.gz                2 kanal   106 satir
-  [okundu]    free-epg.de/us.xml.gz                                  2 kanal   102 satir
-  [okundu]    epgshare01.online/epg_ripper_RS1.xml.gz               20 kanal  1134 satir
-  [okundu]    free-epg.de/rs.xml.gz                                 23 kanal   745 satir
-  [okundu]    www.open-epg.com/serbia.xml.gz                         3 kanal   114 satir
-  [okundu]    www.open-epg.com/bosnia.xml.gz                        14 kanal   227 satir
-  [okundu]    www.open-epg.com/montenegro.xml.gz                    12 kanal   212 satir
-  [okundu]    free-epg.de/me.xml.gz                                 13 kanal   459 satir
-  [okundu]    www.open-epg.com/macedonia.xml.gz                     12 kanal   210 satir
-  [okundu]    free-epg.de/mk.xml.gz                                 10 kanal   340 satir
-  [okundu]    www.open-epg.com/slovenia.xml.gz                      12 kanal   390 satir
-  [okundu]    epgshare01.online/epg_ripper_HR1.xml.gz               12 kanal   366 satir
-  [okundu]    free-epg.de/hr.xml.gz                                 19 kanal   615 satir
-  [okundu]    www.open-epg.com/croatia.xml.gz                        8 kanal   274 satir
-  [okundu]    epgshare01.online/epg_ripper_SPORTKLUB1.xml.gz         6 kanal   223 satir
-  [okundu]    epgshare01.online/epg_ripper_GR1.xml.gz               15 kanal   374 satir
-  [okundu]    ext.greektv.app/epg.xml.gz                             7 kanal   292 satir
-  [okundu]    www.open-epg.com/greece.xml.gz                         6 kanal   132 satir
-  [okundu]    free-epg.de/gr.xml.gz                                 28 kanal   474 satir
+  [okundu]    epgshare01.online/epg_ripper_AU1.xml.gz                3 kanal   131 satir
+  [okunamadi] free-epg.de/au.xml.gz                                HTTPError: HTTP Error 404: Not Found
+  [okundu]    epgshare01.online/epg_ripper_CA2.xml.gz                1 kanal    50 satir
+  [okunamadi] free-epg.de/ca.xml.gz                                HTTPError: HTTP Error 404: Not Found
+  [okunamadi] free-epg.de/de.xml.gz                                HTTPError: HTTP Error 404: Not Found
+  [okundu]    epgshare01.online/epg_ripper_DE1.xml.gz               13 kanal   382 satir
+  [okundu]    epgshare01.online/epg_ripper_FR1.xml.gz                6 kanal    29 satir
+  [okundu]    xmltvfr.fr/xmltv_fr.xml.gz                            10 kanal   126 satir
+  [okundu]    epgshare01.online/epg_ripper_IT1.xml.gz               20 kanal   618 satir
+  [okunamadi] free-epg.de/it.xml.gz                                HTTPError: HTTP Error 404: Not Found
+  [okundu]    www.open-epg.com/italy.xml.gz                          2 kanal    59 satir
+  [okundu]    al7omed.github.io/guide.xml                           16 kanal   602 satir
+  [okundu]    www.open-epg.com/qatar.xml.gz                         16 kanal   504 satir
+  [okundu]    epgshare01.online/epg_ripper_US2.xml.gz                2 kanal   105 satir
+  [okunamadi] free-epg.de/us.xml.gz                                HTTPError: HTTP Error 404: Not Found
+  [okundu]    epgshare01.online/epg_ripper_RS1.xml.gz               20 kanal  1148 satir
+  [okunamadi] free-epg.de/rs.xml.gz                                HTTPError: HTTP Error 404: Not Found
+  [okundu]    www.open-epg.com/serbia.xml.gz                         3 kanal    92 satir
+  [okundu]    www.open-epg.com/bosnia.xml.gz                        15 kanal   387 satir
+  [okundu]    www.open-epg.com/montenegro.xml.gz                    13 kanal   384 satir
+  [okunamadi] free-epg.de/me.xml.gz                                HTTPError: HTTP Error 404: Not Found
+  [okundu]    www.open-epg.com/macedonia.xml.gz                     13 kanal   356 satir
+  [okunamadi] free-epg.de/mk.xml.gz                                HTTPError: HTTP Error 404: Not Found
+  [okundu]    www.open-epg.com/slovenia.xml.gz                      12 kanal   312 satir
+  [okundu]    epgshare01.online/epg_ripper_HR1.xml.gz               12 kanal   375 satir
+  [okunamadi] free-epg.de/hr.xml.gz                                HTTPError: HTTP Error 404: Not Found
+  [okundu]    www.open-epg.com/croatia.xml.gz                        8 kanal   224 satir
+  [okundu]    epgshare01.online/epg_ripper_SPORTKLUB1.xml.gz         8 kanal   220 satir
+  [okundu]    epgshare01.online/epg_ripper_GR1.xml.gz               15 kanal   389 satir
+  [okundu]    ext.greektv.app/epg.xml.gz                             7 kanal   287 satir
+  [okundu]    www.open-epg.com/greece.xml.gz                         6 kanal   199 satir
+  [okunamadi] free-epg.de/gr.xml.gz                                HTTPError: HTTP Error 404: Not Found
   [okundu]    github.com/xmltv_GREECE_el.xml.gz                      0 kanal     0 satir
-  [okundu]    epgshare01.online/epg_ripper_CY1.xml.gz               17 kanal   401 satir
-  [okunamadi] free-epg.de/cy.xml.gz                                HTTPError: HTTP Error 503: Service Unavailable
-  [okundu]    www.open-epg.com/cyprus.xml.gz                         3 kanal    10 satir
+  [okundu]    epgshare01.online/epg_ripper_CY1.xml.gz               17 kanal   402 satir
+  [okunamadi] free-epg.de/cy.xml.gz                                HTTPError: HTTP Error 404: Not Found
+  [okundu]    www.open-epg.com/cyprus.xml.gz                         3 kanal    19 satir
 
 Yapay zeka:
-  toplu is UK6M5ETX bitti (claude-sonnet-5-6): 8 istek, 313 metin, girdi 71540, cikti 38916 belirtec, 0.237 dolar (metin basina 0.00076)
-  rehberde 196 kanal, 411 farkli yeni metin (7 acil, 404 toplu), eski surumden yenilenecek 2 metin, onbellekte 5781 metin
-  hemen soruldu: 1 istek, 7 metin, girdi 5153, cikti 1075 belirtec, 0.023 dolar (metin basina 0.00333)
-  toplu is gonderildi: 11 istek, 406 metin, en cok 0.98 dolar (sonucu sonraki calismada alinir)
+  toplu is KbnnmT6i bitti (claude-sonnet-5-6): 11 istek, 406 metin, girdi 91482, cikti 52329 belirtec, 0.311 dolar (metin basina 0.00077)
+  rehberde 198 kanal, 571 farkli yeni metin (77 acil, 494 toplu), eski surumden yenilenecek 0 metin, onbellekte 6192 metin
+  hemen soruldu: 2 istek, 77 metin, girdi 17648, cikti 11856 belirtec, 0.148 dolar (metin basina 0.00192)
+  toplu is gonderildi: 13 istek, 494 metin, en cok 1.16 dolar (sonucu sonraki calismada alinir)
 
-Cikti: spor-dunya.tsv.gz  196 kanal, 5690 satir, 5225 satir islenmis (%91), bunlarin 5222 tanesi guncel surumle
-Bu ay: 0.26 dolar, 9 istek, girdi 76693, cikti 39991 belirtec (sinir 50 dolar; bekleyen toplu isler icin ayrilan 0.98 dolar)
+Cikti: spor-dunya.tsv.gz  198 kanal, 5627 satir, 4974 satir islenmis (%88), bunlarin 4974 tanesi guncel surumle
+Bu ay: 0.72 dolar, 22 istek, girdi 185823, cikti 104176 belirtec (sinir 50 dolar; bekleyen toplu isler icin ayrilan 1.16 dolar)

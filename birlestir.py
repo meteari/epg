@@ -12,6 +12,8 @@ tabii Spor 1-7 maclari da sporekrani.com'dan okunur; sayfa her macin hangi numar
 oldugunu yazdigi icin her kanala yalniz kendi maclari yazilir.
 open-epg Turkiye dosyasindaki diger butun kanallar da oldugu gibi eklenir; asagidaki listelerde
 zaten bulunan kanallar bunun disinda tutulur ve onlarin kaynagi, kimligi, satirlari degismez.
+open-epg bu kanallardan birinde ileriye dogru satir vermiyorsa (dosya aciliyor ama satirlar eskide
+bitiyorsa) devami epgshare01 TR1 dosyasindaki ayni adli kanaldan eklenir (yedek_doldur).
 
 Cikti: epg.xml, epg.xml.gz ve durum.txt (bu betigin yanina yazilir).
 Yalniz Python 3 standart kutuphanesini kullanir.
@@ -82,6 +84,9 @@ KAYNAKLAR = [
         # aksam saatleri dahil dolu olanlar asagidaki kimliklerdir.
         "ad": "epgshare01 TR1",
         "adres": "https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz",
+        # Bu dosyanin butun kanallari ikinci kaynak olarak da okunur (yedek_doldur): open-epg'nin
+        # "diger butun kanallar"indan biri ileriye dogru satir vermiyorsa devami buradan alinir.
+        "yedek_havuz": True,
         "kanallar": {
             "Beinsports.tr": "beIN SPORTS 1",
             "Beinsports.2.tr": "beIN SPORTS 2",
@@ -241,6 +246,19 @@ KAYMA_DENETIMI = ("beINMOVIESPREMIERE.tr", "beINMOVIESSTARS.tr", "beINSPORTS5.tr
                   "beIN.tr", "beINHAndE.tr", "CBeebies.tr", "RAI1.tr", "MEZZO.tr",
                   "ALJAZEERACHANNEL.tr", "MCMTOP.tr")
 KAYMA = dt.timedelta(hours=3)
+
+# Ikinci kaynak: open-epg'nin dosyasi aciliyor ama bir kanalin satirlari ileriye ulasmiyor olabilir.
+# 1 Ocak 2027'de boyle oldu: TRT 1, atv, Kanal D, TRT Spor ve 40 kadar kanalin satirlari 31 Aralik
+# gece yarisinda bitiyordu, kaynak "tamam" gorundugu icin de fark edilmedi. Tam calismada, "diger butun
+# kanallar"dan birinin son satiri su andan YEDEK_UFUK kadar ileriye ulasmiyorsa devami, "yedek_havuz"
+# isaretli kaynaktaki ayni adli kanaldan eklenir (ad karsilastirmasi anahtar() ile). open-epg duzelince
+# kosul saglanmaz ve ikinci kaynaga bakilmaz. Tam calisma gunde bir kez oldugu icin ufuk bir gundur.
+YEDEK_UFUK = dt.timedelta(hours=24)
+# Adi ikinci kaynakta baska yazilan kanallar: open-epg kimligi -> ikinci kaynaktaki kimlik.
+YEDEK_ESLEME = {
+    "24.tr": "24.TV.tr",
+    "NHKWORLDJAPAN.tr": "NHK.WORLD.tr",
+}
 
 KLASOR = os.path.dirname(os.path.abspath(__file__))
 CIKTI = os.path.join(KLASOR, "epg.xml")
@@ -1141,6 +1159,109 @@ def toplu_ekle(kanallar, programlar, istenen, okundu, hafif, eski, eski_kanallar
     return list(kap), tum_satirlar, yeni_satir
 
 
+def utc_yaz(an):
+    """Tarih-saati XMLTV bicimine cevirir (UTC, open-epg satirlariyla ayni yazilis)."""
+    return an.astimezone(dt.timezone.utc).strftime("%Y%m%d%H%M%S") + " +0000"
+
+
+def yedek_doldur(toplu_kanallar, toplu_programlar, yedek, eski, simdi, rapor):
+    """Satirlari ileriye ulasmayan "diger" kanallari ikinci kaynaktan tamamlar; eklenen satir sayisini verir.
+
+    yedek: (kaynak adi, kanal kayitlari, satirlar) ya da ikinci kaynak bu calismada okunamadiysa None.
+    Okunamadiysa, onceki dosyada ayni kanal icin daha once eklenmis ileri tarihli satirlar tasinir.
+    Kanalin kendi satirlarina dokunulmaz; yalniz son satirinin bitisinden sonra baslayanlar eklenir.
+    toplu_programlar yerinde guncellenir, eklenen satirlar kanalin kendi satirlarinin hemen ardina girer.
+    """
+    ufuk = simdi + YEDEK_UFUK
+    son = {}
+    for p in toplu_programlar:
+        bit = zaman(p.get("stop")) or zaman(p.get("start"))
+        if bit is not None and (p.get("channel") not in son or bit > son[p.get("channel")]):
+            son[p.get("channel")] = bit
+
+    def ileri_sayisi(satirlar):
+        return sum(1 for p in satirlar if (zaman(p.get("stop")) or zaman(p.get("start")) or simdi) > simdi)
+
+    havuz, yedek_satir = {}, {}
+    kaynak_adi = next((k["ad"] for k in KAYNAKLAR if k.get("yedek_havuz")), "ikinci kaynak")
+    if yedek:
+        kaynak_adi, yedek_kanal, yedek_satir = yedek
+        for kimlik, kayit in yedek_kanal.items():
+            ileri = ileri_sayisi(yedek_satir.get(kimlik) or [])
+            if not ileri:
+                continue
+            adlar = [kimlik] + [(dn.text or "") for dn in kayit.findall("display-name")]
+            for a in {anahtar(m) for m in adlar} - {""}:
+                # ayni ada iki kimlik denk gelirse (TRT.1.tr, TRT.1.HD.tr) ileri satiri cok olan, esitse ilki
+                if a not in havuz or ileri > havuz[a][0]:
+                    havuz[a] = (ileri, kimlik)
+
+    ekler, satirlar_rapor, karsiliksiz, geride = {}, [], [], 0
+    for kanal in toplu_kanallar:
+        kimlik = kanal.get("id")
+        bitis = son.get(kimlik)
+        if bitis is None or bitis >= ufuk:
+            continue
+        geride += 1
+        adlar = [(dn.text or "").strip() for dn in kanal.findall("display-name")]
+        gorunen = adlar[0] if adlar and adlar[0] else kimlik
+        if yedek:
+            hedef = YEDEK_ESLEME.get(kimlik)
+            if not hedef or not ileri_sayisi(yedek_satir.get(hedef) or []):
+                hedef = None
+                for a in [anahtar(m) for m in [kimlik] + adlar]:
+                    if a in havuz:
+                        hedef = havuz[a][1]
+                        break
+            adaylar, nereden = (yedek_satir.get(hedef) or [], hedef) if hedef else ([], None)
+        else:
+            adaylar, nereden = eski.get(kimlik, []), "onceki dosyadan"
+        yeni, gorulen = [], set()
+        for p in adaylar:
+            bas = zaman(p.get("start"))
+            if bas is None or bas < bitis:
+                continue
+            bit = zaman(p.get("stop"))
+            ayirt = (bas, bit, p.findtext("title") or "")
+            if ayirt in gorulen:
+                continue
+            gorulen.add(ayirt)
+            k = copy.deepcopy(p)
+            k.set("channel", kimlik)
+            k.set("start", utc_yaz(bas))
+            if bit is not None:
+                k.set("stop", utc_yaz(bit))
+            yeni.append((bas, k))
+        yeni.sort(key=lambda c: c[0])
+        yeni = [k for _, k in yeni]
+        if not ileri_sayisi(yeni):
+            karsiliksiz.append("%s (%s)" % (kimlik, gorunen))
+            continue
+        ekler[kimlik] = yeni
+        satirlar_rapor.append("  %-26s %-24s open-epg son: %s  +%3d satir (%s)  ->  %s" % (
+            kimlik, gorunen[:24], utc_yaz(bitis), len(yeni), nereden, yeni[-1].get("stop") or yeni[-1].get("start")))
+
+    eklenen = sum(len(v) for v in ekler.values())
+    if ekler:
+        kalan, liste = dict(ekler), []
+        for i, p in enumerate(toplu_programlar):
+            liste.append(p)
+            kimlik = p.get("channel")
+            sonraki = toplu_programlar[i + 1].get("channel") if i + 1 < len(toplu_programlar) else None
+            if sonraki != kimlik and kimlik in kalan:
+                liste.extend(kalan.pop(kimlik))
+        toplu_programlar[:] = liste
+    if geride:
+        rapor.append("[ikinci kaynak: %s] open-epg'de satirlari %d saat icinde biten %d kanal var; %d'i dolduruldu (+%d satir)%s" % (
+            kaynak_adi, int(YEDEK_UFUK.total_seconds() // 3600), geride, len(ekler), eklenen,
+            "" if yedek else " (ikinci kaynak okunamadi; onceki dosyadaki ileri tarihli satirlar tasindi)"))
+        rapor.extend(satirlar_rapor)
+        if karsiliksiz:
+            rapor.append("  ikinci kaynakta karsiligi olmayan, bos kalan (%d): %s" % (len(karsiliksiz), ", ".join(karsiliksiz)))
+        rapor.append("")
+    return eklenen
+
+
 def sigdir(tv, toplu_kanallar, toplu_programlar, simdi, rapor):
     """Acilmis dosyayi BOYUT_SINIRI'nin altinda tutar; yazilacak veriyi, kalan toplu kanallari ve satirlari verir.
 
@@ -1212,6 +1333,7 @@ def main():
     es_kanal = 0
     toplu_kanallar, toplu_programlar = [], []
     epgx_yedek_havuzu = {}
+    yedek = None  # ikinci kaynak: (ad, kanal kayitlari, satirlar); okunamadiysa None kalir
 
     for kaynak in KAYNAKLAR:
         istenen = kaynak["kanallar"]
@@ -1248,11 +1370,14 @@ def main():
                     kanallar, programlar, bilgi = livesoccertv_oku(yol, istenen)
                 else:
                     yedek_oku = kaynak.get("yedek_oku") or ()
-                    kanallar, okunan = oku(yol, istenen, hepsi=bool(kaynak.get("toplu")), ek_kimlikler=yedek_oku)
+                    kanallar, okunan = oku(yol, istenen, hepsi=bool(kaynak.get("toplu") or kaynak.get("yedek_havuz")),
+                                           ek_kimlikler=yedek_oku)
                     for yk in yedek_oku:
                         if okunan.get(yk):
                             epgx_yedek_havuzu[yk] = okunan[yk]
                     programlar = okunan
+                    if kaynak.get("yedek_havuz"):
+                        yedek = (kaynak["ad"], kanallar, okunan)
             except Exception as e:  # kaynak acilmadiysa digerleriyle devam et
                 hata = "%s: %s" % (type(e).__name__, e)
             finally:
@@ -1382,6 +1507,11 @@ def main():
         print("\n".join(rapor))
         print("Hicbir kanal icin satir yok; eski dosyaya dokunulmadi.", file=sys.stderr)
         return 1
+
+    # open-epg'nin ileriye dogru satir vermedigi kanallar ikinci kaynaktan tamamlanir (yalniz tam calismada;
+    # ara calismada onceki dosyadaki satirlar, daha once eklenenlerle birlikte, oldugu gibi tasinmistir).
+    if not HAFIF:
+        yeni_satir += yedek_doldur(toplu_kanallar, toplu_programlar, yedek, eski, simdi, rapor)
 
     # Kanal kayitlari: once listelerdeki kanallar, sonra open-epg'nin diger kanallari.
     # Satirlar: once diger kanallar (ara calismalarda degismez), sonra listelerdeki kanallar;

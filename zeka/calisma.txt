@@ -1,2 +1,2 @@
 anahtar: var
-calisma (UTC): 2027-01-02 00:03
+calisma (UTC): 2027-01-02 07:01
